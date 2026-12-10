@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: delphine-bergeron
+name: Josephine Delphine (Bergeron) DuFresne
+sex: F
+living: false
+confidence: C
+birth:
+  date: 27 Oct 1868 (or Aug 1867)
+  place: Canada
+  confidence: C
+  sources:
+    - sbn-dufresne-15
+death:
+  date: "1946"
+  confidence: C
+  sources:
+    - dcl-fc
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - dcl-fc
+parents:
+  father: anton-bergeron
+  mother: delphine-tovette
+  confidence: C
+spouses:
+  - person: john-louis-dufresne
+conflicts:
+  - "Birth: Aug 1867 (1900 census) vs 27 Oct 1868 (SS-5)."
+notes: '"Josephine" in the census and "Delphine" on the grave and SS-5 are the same woman (P).'
+sources:
+  - nosorigines

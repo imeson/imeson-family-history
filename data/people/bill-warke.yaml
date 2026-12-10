@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bill-warke
+name: Dr. William Robert "Bill" Warke
+sex: M
+living: true
+confidence: C
+parents:
+  father: william-warke
+  mother: eleanor-forrest
+  confidence: C
+spouses:
+  - person: corrine-mizener
+    marriage:
+      date: "1963"
+      place: Weirton, West Virginia
+      confidence: C
+      sources:
+        - corrine-obit
+notes: Elizabeth's brother (family-confirmed and named in her 2018 obituary). Metallurgical engineer. Living status not confirmed; treated as living, so only names, places and years are shown.
+sources:
+  - ei-obit
+  - corrine-obit
+  - astm

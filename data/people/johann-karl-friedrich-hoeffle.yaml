@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-karl-friedrich-hoeffle
+name: Johann Karl Friedrich Höffle
+sex: M
+living: false
+confidence: U
+birth:
+  date: 7 Jun 1789
+  place: Füllmenbacherhof (bapt. Diefenbach), Württemberg
+  confidence: P
+  sources:
+    - zim-hoeffle
+    - eb-book
+death:
+  date: 27 Aug 1838
+  place: Waterloo, near Odessa
+  confidence: P
+  sources:
+    - zim-hoeffle
+notes: From the Illingen/Zaisersweiher area. Named as Friederike's father in the family book and Zimbelmann; uncertain.
+sources: []

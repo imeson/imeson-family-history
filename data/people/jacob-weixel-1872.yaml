@@ -1,0 +1,52 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-weixel-1872
+name: Jacob Weixel Sr.
+sex: M
+living: false
+confidence: C
+birth:
+  date: 9 Aug 1872
+  place: Russia (probably Friedenstal, Bessarabia)
+  confidence: C
+  sources:
+    - fag-58852332
+    - fs-M9VP-DG2
+death:
+  date: 12 May 1932
+  place: Logan Co., North Dakota
+  confidence: C
+  sources:
+    - fag-58852332
+    - fs-QV2M-YYYH
+burial:
+  place: Lehr City Cemetery, North Dakota
+  confidence: C
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: P
+spouses:
+  - person: katherine-weisenburger
+    marriage:
+      date: about 1899
+      confidence: C
+      sources:
+        - fs-M9VP-DG2
+facts:
+  - type: Immigration
+    text: Arrived 1888 (1900 census).
+    confidence: C
+    sources:
+      - fs-M9VP-DG2
+conflicts:
+  - His own 1872 baptism is not in the Friedenstal indexes. A search summary claiming "born 1872 in Friedenstal" was not confirmed by any source.
+  - "A different Jacob Weixel married Katherine Lang (children Alvin, Ella, Theodore, Adelia, Ireene); do not merge. Also distinct: Jacob J. Weixel, mayor of Eureka SD (1932)."
+open_questions:
+  - His 1932 ND death certificate (may name parents) and the 1921/1929 obituaries of Jacob (b. 1826) and Eva.
+notes: 'Weixel is the American spelling of Weichsel. Census: 1910 Hillsberg, Logan Co. ("Weiysel"); 1920; 1930.'
+sources:
+  - fs-MLGN-QDD
+  - fs-MC8T-WXC
+  - fs-XKV7-2P2

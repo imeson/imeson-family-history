@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-johansson-1824
+name: Johan Johansson
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1824"
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1824-1835-12
+    - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: johan-ersson-witik
+  mother: anna-mattsdotter
+  confidence: P
+sources: []

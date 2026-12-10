@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-wiedmaier
+name: Christina Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1824"
+  confidence: P
+  sources:
+    - zim-f75165
+parents:
+  father: karl-wiedmaier
+  mother: elisabeth-rudolph
+  confidence: P
+sources: []

@@ -1,0 +1,11 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katie-imeson
+name: Katie Imeson
+sex: F
+living: true
+confidence: C
+spouses:
+  - person: blake-imeson
+notes: Named as "Blake (Katie) Imeson" in Elizabeth Imeson's 2018 obituary.
+sources:
+  - ei-obit

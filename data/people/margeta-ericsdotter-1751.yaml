@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margeta-ericsdotter-1751
+name: Margeta Ericsdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1751"
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1763-1769-88
+parents:
+  father: erik-ericsson-witik-elder
+  mother: brita-witik
+  confidence: P
+sources: []

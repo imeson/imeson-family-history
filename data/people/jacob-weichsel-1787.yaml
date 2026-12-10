@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-weichsel-1787
+name: Jacob Weichsel
+sex: M
+living: false
+confidence: U
+birth:
+  date: "1787"
+  place: Ottweiler, Saarland
+  confidence: U
+  sources:
+    - zim-f107095
+death:
+  date: 17 Nov 1837
+  place: Friedenstal, Bessarabia
+  confidence: U
+  sources:
+    - zim-f107095
+spouses:
+  - person: louisa-weichsel
+    marriage:
+      date: "1819"
+      place: Zweibrücken
+      confidence: U
+      sources:
+        - zim-f107095
+notes: From a MyHeritage-based tree only. No 1837 Friedenstal death found in the index. The Friedenstal founders list has a "Weichsel, Johann, Zweibrücken, Pfalz", not tied to him.
+sources:
+  - friedenstal-founders

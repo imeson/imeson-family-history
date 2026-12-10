@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-dufresne
+name: Margaret O. "Maggie" (DuFresne) White
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1892
+  confidence: C
+  sources: []
+parents:
+  father: john-louis-dufresne
+  mother: delphine-bergeron
+  confidence: C
+spouses:
+  - name: Fred White
+    marriage:
+      date: 23 Aug 1909
+      confidence: C
+      sources:
+        - fs-N3VT-8MP
+sources:
+  - fs-MSM9-GM3

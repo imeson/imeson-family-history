@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martha-weixel
+name: Martha (Weixel) Schlecht
+sex: F
+living: false
+confidence: C
+birth:
+  date: 10 Mar 1908
+  place: Lehr, North Dakota
+  confidence: P
+  sources: []
+death:
+  date: 29 Oct 1995
+  place: Jamestown, North Dakota
+  confidence: P
+  sources: []
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+spouses:
+  - name: Mike Schlecht
+    marriage:
+      date: "1928"
+      confidence: P
+      sources: []
+sources:
+  - fag-152700321
+  - fag-58852333

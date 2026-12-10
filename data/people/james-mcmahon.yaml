@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-mcmahon
+name: James P. McMahon
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1878-79
+  place: Pennsylvania or California
+  confidence: C
+  sources:
+    - fs-MWS1-798
+death:
+  date: "1972"
+  confidence: C
+  sources:
+    - dcl-fc
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - dcl-fc
+parents:
+  father: patrick-mcmahon
+  mother: nora-mulvahill
+  confidence: C
+conflicts:
+  - Birthplace Pennsylvania (1880) vs California (1900).
+sources: []

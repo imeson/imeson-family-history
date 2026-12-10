@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-sofia-mattsdotter
+name: Maja Sofia Mattsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 2 Mar 1829
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+notes: Married by 1850-56 ("Gift, se pag. 259"). Her baptism was not found in Lohtaja.
+sources: []

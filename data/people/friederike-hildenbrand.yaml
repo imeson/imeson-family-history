@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friederike-hildenbrand
+name: Friederike Hildebrandt
+sex: F
+living: false
+confidence: C
+birth:
+  date: 19 Mar 1835
+  place: Borodino, Bessarabia
+  confidence: C
+  sources:
+    - o3-bes183xb
+parents:
+  father: johannes-hildenbrand-1789
+  mother: christina-ruff
+  confidence: C
+sources: []

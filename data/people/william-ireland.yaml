@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-ireland
+name: William Ireland
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 May 1799
+  place: Dundee, Scotland
+  confidence: P
+  sources:
+    - rw145n
+death:
+  date: 4 Sep 1870
+  place: Dundee, Scotland
+  confidence: P
+  sources:
+    - rw145n
+spouses:
+  - person: mary-lowden
+facts:
+  - type: Occupation
+    text: Jute weaver.
+    confidence: P
+    sources:
+      - rw145n
+sources: []

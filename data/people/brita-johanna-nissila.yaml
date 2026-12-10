@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: brita-johanna-nissila
+name: Brita Johanna Mattsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 2 Mar 1865
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1871-1876-72
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: C
+sources: []

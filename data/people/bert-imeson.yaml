@@ -1,0 +1,55 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bert-imeson
+name: Bert (Bertrum) Smith Imeson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 31 Dec 1903
+  place: Wakefield, Quebec, Canada
+  confidence: P
+  sources:
+    - fag-216545595
+    - rw281
+death:
+  date: 9 Mar 1976
+  place: Florida (Dunedin or New Port Richey)
+  confidence: C
+  sources:
+    - fag-216545595
+    - rw281
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-216545595
+parents:
+  father: george-john-imeson
+  mother: isabella-ireland
+  confidence: C
+spouses:
+  - person: ione-williamson
+    marriage:
+      date: 21 Apr 1924
+      place: Big Rapids, Mecosta Co., Michigan
+      confidence: C
+      sources:
+        - fs-NQQK-6H9
+facts:
+  - type: Immigration
+    text: Came to the US with his mother via Sault Ste. Marie, Nov 1914.
+    confidence: C
+    sources:
+      - rw281
+  - type: Occupation
+    text: "1930: Grand Rapids, wholesale grocery manager."
+    confidence: C
+    sources:
+      - rw281
+conflicts:
+  - "Birthplace: \"Wakefield, Ontario\" (RootsWeb) vs Wakefield, Quebec (sister Bessie's NUMIDENT; family in Masham, Quebec in 1901). Quebec is likely."
+  - "Death place: Dunedin, Pinellas (RootsWeb) vs New Port Richey, Pasco (Find a Grave)."
+  - "Marriage year: 1924 (marriage record, Find a Grave) vs 21 Apr 1925 (RootsWeb). The record says 1924; son Bill was born Feb 1925."
+notes: RootsWeb also lists a living daughter of Bert and Ione (name not recorded here).
+sources:
+  - sbn-imeson

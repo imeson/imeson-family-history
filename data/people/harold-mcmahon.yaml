@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: harold-mcmahon
+name: Harold McMahon
+sex: M
+living: false
+confidence: C
+parents:
+  father: john-mcmahon
+  mother: mary-dufrisne
+  confidence: C
+sources:
+  - gbuff-ruthie
+  - gbuff-george
+  - nora-obit
+  - verne-obit

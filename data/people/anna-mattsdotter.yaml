@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-mattsdotter
+name: Anna Mattsdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 10 or 12 Apr 1796
+  place: '"Strik..." (place not read; outside Kaarlela?)'
+  confidence: U
+  sources:
+    - sshy-kaarlela-rippikirja_1824-1835-12
+    - sshy-kaarlela-rippikirja_1810-1816-8
+spouses:
+  - person: johan-ersson-witik
+open_questions:
+  - Her origin "Strik..." and her baptism (not in Kaarlela April 1796).
+sources: []

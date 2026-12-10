@@ -1,0 +1,19 @@
+{
+  "name": "family-history-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Imeson / Bellon family history: data, static site, GEDCOM",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "serve": "node scripts/serve.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

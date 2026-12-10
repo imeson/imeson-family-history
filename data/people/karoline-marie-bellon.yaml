@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karoline-marie-bellon
+name: Karoline Marie Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 26 Mar 1861
+  place: Waterloo
+  confidence: C
+  sources:
+    - o3-rohr186b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+sources: []

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alexander-dodds
+name: Alexander Dodds
+sex: M
+living: false
+confidence: P
+birth:
+  date: 15 May 1781
+  place: Channelkirk, Berwickshire, Scotland
+  confidence: P
+  sources:
+    - rw145n
+death:
+  date: 29 Aug 1843
+  place: Bathurst Twp., Lanark Co., Ontario
+  confidence: P
+  sources:
+    - rw145n
+spouses:
+  - person: sarah-smith
+sources: []

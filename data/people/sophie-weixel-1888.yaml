@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sophie-weixel-1888
+name: Sophie Weixel
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1888"
+  confidence: P
+  sources:
+    - fag-58852332
+death:
+  date: "1903"
+  confidence: P
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: P
+sources: []

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ida-raiche
+name: Ida (Raiche) Gamache
+sex: F
+living: false
+confidence: C
+birth:
+  date: 6 Sep 1902
+  place: Hermansville, Michigan
+  confidence: C
+  sources:
+    - sbn-raiche-2
+parents:
+  father: albert-raiche
+  mother: alfreda-paquin
+  confidence: C
+sources:
+  - sbn-raiche-2
+  - fs-NQF6-ZHZ

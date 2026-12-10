@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joachim-johann-weichsel
+name: Joachim Johann Weichsel
+sex: M
+living: false
+confidence: C
+birth:
+  date: 4 Sep 1850
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+    - bsgr-fr-186x
+    - bsgr-fr-drefs
+parents:
+  father: jakob-weichsel-1826
+  mother: julianna-giessler
+  confidence: C
+sources: []

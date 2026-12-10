@@ -1,0 +1,39 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katherine-weisenburger
+name: Katherine (Weisenburger) Weixel
+sex: F
+living: false
+confidence: C
+birth:
+  date: 8 Feb 1880 (or 1879)
+  place: Columbus, Platte Co., Nebraska
+  confidence: C
+  sources:
+    - fag-58852333
+    - sbn-weixel-3
+    - fs-QVS3-J7PB
+death:
+  date: 5 Feb 1975
+  place: Wishek / Lehr, North Dakota
+  confidence: C
+  sources:
+    - fs-QV2M-YYYC
+    - fs-J541-WMP
+burial:
+  place: Lehr City Cemetery, North Dakota
+  confidence: C
+  sources:
+    - fag-58852333
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: P
+spouses:
+  - person: jacob-weixel-1872
+conflicts:
+  - Birth year 1880 (SSDI, Find a Grave, AHSGR) vs 8 Feb 1879 (Zimbelmann); her sister Rosina was born 30 May 1880, so 1879 fits better.
+  - Birthplace Columbus, Nebraska vs South Dakota (1900 census, probably residence).
+notes: Called Katie (Weisenberger) Weixel in her son Harold's obituary.
+sources:
+  - zim-i89897
+  - harold-obit

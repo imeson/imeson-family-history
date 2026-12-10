@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: helen-gillespie
+name: Helen (Gillespie) Forrest
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: william-forrest
+notes: Named as Andrew's mother only in an Ancestry public summary (unverified).
+sources: []

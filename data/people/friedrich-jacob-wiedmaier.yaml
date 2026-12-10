@@ -1,0 +1,37 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-jacob-wiedmaier
+name: Friedrich Jacob Wiedmaier
+sex: M
+living: false
+confidence: P
+birth:
+  date: 16 May 1768
+  place: Sindelfingen, Württemberg
+  confidence: P
+  sources:
+    - zim-f89193
+death:
+  date: 16 Sep 1848
+  place: Großliebental, South Russia
+  confidence: P
+  sources:
+    - zim-f89193
+parents:
+  father: jacob-friedrich-wiedmaier-1741
+  mother: maria-johanna-hauser
+  confidence: P
+spouses:
+  - person: margaretha-dahlinger
+    marriage:
+      date: 7 Feb 1794
+      place: Sindelfingen
+      confidence: P
+      sources:
+        - zim-f89193
+facts:
+  - type: Emigration
+    text: 'Stumpp: "Wiedmaier, Friedrich, 1805, nach Alexanderhilf".'
+    confidence: P
+    sources:
+      - stumpp
+sources: []

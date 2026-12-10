@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: fritz-bellon-1836
+name: Fritz Bellon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1836"
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - stumpp
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: penny-bellon
+name: Penny Sue (Bellon) Imeson
+sex: F
+living: true
+confidence: C
+birth:
+  date: "1960"
+  confidence: U
+  sources: []
+parents:
+  father: wesley-bellon
+  mother: gaynal-raiche
+  confidence: C
+spouses:
+  - person: david-imeson
+notes: Birth year is family-provided.
+sources:
+  - wb-obit
+  - fag-300027462

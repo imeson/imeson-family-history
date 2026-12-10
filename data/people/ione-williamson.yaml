@@ -1,0 +1,44 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ione-williamson
+name: Ione A. (Williamson) Imeson
+sex: F
+living: false
+confidence: C
+birth:
+  date: 3 Sep 1901
+  place: Greenland (Mass City area), Ontonagon Co., Michigan
+  confidence: C
+  sources:
+    - fag-216545576
+    - fs-NQ62-PQH
+death:
+  date: 24 Mar 1989
+  place: Grand Rapids, Michigan
+  confidence: C
+  sources:
+    - fag-216545576
+    - migenweb-kent
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-216545576
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+spouses:
+  - person: bert-imeson
+facts:
+  - type: Census
+    text: Listed as "Ina" (1910) and "Enna" (1920) in the Williamson household, Forsyth, Marquette Co.
+    confidence: C
+    sources:
+      - fs-MLR4-RDS
+      - fs-MZQD-KXH
+conflicts:
+  - Her 1924 marriage record names her mother as "Amelia Johnson"; her birth record and her parents' 1898 marriage give Amalia Kangas.
+sources:
+  - sbn-imeson
+  - fs-QVPB-ZBJB
+  - rw281

@@ -1,0 +1,49 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wesley-bellon
+name: Wesley Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 25 Oct 1934
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - wb-obit
+    - hild
+death:
+  date: 18 Mar 2022
+  confidence: C
+  sources:
+    - wb-obit
+    - fag-300027483
+burial:
+  place: Chapel Hill Memorial Gardens, Watertown Twp., Clinton Co., Michigan
+  confidence: C
+  sources:
+    - fag-300027483
+parents:
+  father: victor-bellon
+  mother: marie-weixel
+  confidence: C
+spouses:
+  - person: gaynal-raiche
+    marriage:
+      date: 26 Jun 1954
+      place: Lansing, Michigan
+      confidence: C
+      sources:
+        - hild
+        - wb-obit
+facts:
+  - type: Occupation
+    text: Worked in groceries from age 11 in Hardin, Montana; family moved to Michigan when he was 15; meat cutter; owned Bellon's Grocery, Laingsburg, Michigan.
+    confidence: C
+    sources:
+      - wb-obit
+      - ai-blog
+notes: "Fifth child of Victor and Marie Bellon. Six children: Joseph, Peggy, Patsy, Penny, Pamela, Polly."
+sources:
+  - wb-obit
+  - ai-blog
+  - hild

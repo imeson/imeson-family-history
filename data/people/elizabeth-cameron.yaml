@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-cameron
+name: Elizabeth Smith (Cameron) Forrest
+sex: F
+living: false
+confidence: C
+birth:
+  date: Jun 1873
+  place: Glasgow, Scotland
+  confidence: C
+  sources:
+    - fag-187633065
+death:
+  date: "1954"
+  confidence: C
+  sources:
+    - fag-187633065
+burial:
+  place: Mount Hope Cemetery, Chicago, Illinois
+  confidence: C
+  sources:
+    - fag-187633065
+parents:
+  father: william-cameron
+  mother: margaret-weir
+  confidence: P
+spouses:
+  - person: andrew-forrest
+sources: []

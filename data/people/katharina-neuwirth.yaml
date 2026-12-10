@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-neuwirth
+name: Katharina Margaretha Barbara (Neuwirth) Rudolph
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: georg-michael-rudolph
+sources:
+  - zim-f75165

@@ -1,0 +1,50 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-warke
+name: William Warke
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 Jun 1898
+  place: Saint Johnston, County Donegal, Ireland
+  confidence: C
+  sources:
+    - fag-216545536
+    - fs-6YKZ-CX3H
+death:
+  date: 18 Sep 1974
+  place: Sault Ste. Marie, Michigan
+  confidence: C
+  sources:
+    - fag-216545536
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-216545536
+spouses:
+  - person: eleanor-forrest
+    marriage:
+      date: 5 Feb 1930
+      place: Cook Co., Illinois
+      confidence: C
+      sources:
+        - fs-Q21J-ZMGW
+facts:
+  - type: Identity (probable)
+    text: "Probably the Plymouth Brethren evangelist William Warke (1898-1974): raised Presbyterian in Ireland, converted 1916 at Sion Mills, full-time preacher in North America from 1924, home assembly in Chicago (1947-50). Strong circumstantial match, not proven by a single document."
+    confidence: P
+    sources:
+      - gospelhall
+      - bp-illinois
+      - bp-akron
+      - bp-matoaca
+      - bp-stark
+conflicts:
+  - A WikiTree William Warke b. 26 Dec 1898, Articlave, Co. Londonderry is probably a different man.
+open_questions:
+  - Parents and townland in Ireland (Irish civil birth index 1898, Raphoe/Strabane district).
+  - Immigration record.
+sources:
+  - wikitree-warke
+  - cotyrone-stj

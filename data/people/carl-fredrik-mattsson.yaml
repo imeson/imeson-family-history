@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-fredrik-mattsson
+name: Carl Fredrik Mattsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 22 Sep 1841
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+sources: []

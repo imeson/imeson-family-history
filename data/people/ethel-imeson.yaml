@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ethel-imeson
+name: Ethel Imeson
+sex: F
+living: false
+confidence: C
+parents:
+  father: george-john-imeson
+  mother: isabella-ireland
+  confidence: C
+sources:
+  - fag-125651186
+  - rw145

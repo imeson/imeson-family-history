@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: heinrich-wilhelm-bellon
+name: Heinrich Wilhelm Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 26 Dec 1870
+  place: Otar, Crimea
+  confidence: C
+  sources:
+    - bsgr-neusatz-1871
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+conflicts:
+  - 26 Dec 1871 in Zimbelmann; the record says 1870.
+sources: []

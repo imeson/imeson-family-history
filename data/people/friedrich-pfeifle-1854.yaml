@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-pfeifle-1854
+name: Friedrich Pfeifle
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1854"
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+parents:
+  father: andreas-pfeifle
+  mother: rosina-sinkbeil
+  confidence: C
+sources: []

@@ -1,0 +1,52 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: irella-mcmahon
+name: Irella Marie (McMahon) Raiche Hopkins
+sex: F
+living: false
+confidence: C
+birth:
+  date: 11 Sep 1917
+  place: Hardwood, Dickinson Co., Michigan
+  confidence: C
+  sources:
+    - fag-67471620
+    - af-hopkins
+death:
+  date: 24 Mar 2011
+  place: East Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-67471620
+    - af-hopkins
+burial:
+  place: St. Joseph Catholic Cemetery, Lansing Twp., Ingham Co., Michigan
+  confidence: C
+  sources:
+    - fag-67471620
+parents:
+  father: john-mcmahon
+  mother: mary-dufrisne
+  confidence: C
+spouses:
+  - person: lawrence-raiche
+  - name: Mr. Hopkins (first name unknown)
+    confidence: C
+    note: Married after 1950; name and date not found.
+facts:
+  - type: Funeral
+    text: Funeral Mass 29 Mar 2011, Immaculate Heart of Mary Catholic Church, Lansing.
+    confidence: C
+    sources:
+      - fag-67471620
+conflicts:
+  - Surname spellings McMahon / "McMahan" (Find a Grave title).
+  - Death place East Lansing (obituary) vs Lansing (Find a Grave field).
+  - Her sister Ruthie also has an 11 Sep birthday (1925); possibly a coincidence.
+open_questions:
+  - First name of her second husband Hopkins and the marriage date.
+  - Whether Gaynal had half-siblings.
+notes: "Family-provided: Irella's birth surname was McMahon; Raiche was her first marriage; she was from Iron Mountain. She used Raiche again in 2010-12 obituaries of her siblings."
+sources:
+  - gb-obit
+  - fs-QV2X-BY22
+  - fs-JG1H-Z61

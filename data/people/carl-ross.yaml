@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-ross
+name: Karl (Carl) Ross
+sex: M
+living: false
+confidence: C
+birth:
+  date: 21 Nov 1816
+  confidence: P
+  sources:
+    - zim-f107096
+spouses:
+  - person: luise-kurz
+    marriage:
+      date: 25 Jun 1839
+      place: Arzis
+      confidence: P
+      sources:
+        - zim-f107096
+sources:
+  - bsgr-fr-drefs

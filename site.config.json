@@ -1,0 +1,66 @@
+{
+  "title": "Imeson & Bellon Family History",
+  "subtitle": "Blake Imeson's ancestors on every line, with sources",
+  "rootPerson": "blake-imeson",
+  "repoUrl": "https://github.com/imeson/imeson-family-history",
+  "branch": "main",
+  "allowIndexing": false,
+  "branches": [
+    {
+      "key": "imeson",
+      "person": "bert-imeson",
+      "label": "Imeson / Ireland",
+      "color": "#2f6db5",
+      "origin": "Ontario & Quebec; England and Scotland"
+    },
+    {
+      "key": "williamson",
+      "person": "ione-williamson",
+      "label": "Williamson / Nissilä / Witik",
+      "color": "#1f9e89",
+      "origin": "Ostrobothnia, Finland"
+    },
+    {
+      "key": "warke",
+      "person": "william-warke",
+      "label": "Warke",
+      "color": "#7b4fb3",
+      "origin": "County Donegal, Ireland"
+    },
+    {
+      "key": "forrest",
+      "person": "eleanor-forrest",
+      "label": "Forrest / Cameron",
+      "color": "#b5467d",
+      "origin": "Scotland"
+    },
+    {
+      "key": "bellon",
+      "person": "victor-bellon",
+      "label": "Bellon / Hildenbrand",
+      "color": "#c8641e",
+      "origin": "Black Sea Germans; Württemberg; Huguenot Queyras"
+    },
+    {
+      "key": "weixel",
+      "person": "marie-weixel",
+      "label": "Weixel / Weisenburger",
+      "color": "#b8962a",
+      "origin": "Friedenstal, Bessarabia; Palatinate"
+    },
+    {
+      "key": "raiche",
+      "person": "lawrence-raiche",
+      "label": "Raiche / Paquin",
+      "color": "#3f8f3f",
+      "origin": "Quebec; Menominee Co., Michigan"
+    },
+    {
+      "key": "mcmahon",
+      "person": "irella-mcmahon",
+      "label": "McMahon / DuFresne",
+      "color": "#c23b3b",
+      "origin": "Ireland; Quebec; Dickinson Co., Michigan"
+    }
+  ]
+}

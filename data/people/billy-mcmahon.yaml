@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: billy-mcmahon
+name: Billy McMahon
+sex: M
+living: false
+confidence: C
+parents:
+  father: john-mcmahon
+  mother: mary-dufrisne
+  confidence: C
+open_questions:
+  - Possibly William J. McMahon (1923-1965, USNR WWII) of Foster City Cemetery; not verified.
+sources:
+  - gbuff-ruthie
+  - gbuff-george
+  - nora-obit
+  - verne-obit

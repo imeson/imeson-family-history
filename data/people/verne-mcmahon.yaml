@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: verne-mcmahon
+name: Veronica "Verne" E. (McMahon) Schei
+sex: F
+living: false
+confidence: C
+birth:
+  date: 21 May 1919
+  confidence: C
+  sources:
+    - verne-obit
+death:
+  date: 24 Jul 2012
+  confidence: C
+  sources:
+    - verne-obit
+parents:
+  father: john-mcmahon
+  mother: mary-dufrisne
+  confidence: C
+sources:
+  - gbuff-ruthie
+  - gbuff-george
+  - nora-obit
+  - verne-obit

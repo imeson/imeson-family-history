@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: emma-weixel
+name: Emma E. (Weixel) Ruff
+sex: F
+living: false
+confidence: C
+birth:
+  date: 16 Sep 1899
+  place: Streeter, North Dakota
+  confidence: P
+  sources:
+    - zim-emma
+death:
+  date: "1974"
+  confidence: C
+  sources:
+    - fag-152700321
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+spouses:
+  - name: Ludwig B. Ruff
+    marriage:
+      date: 20 Oct 1920
+      confidence: P
+      sources:
+        - lehr73
+notes: She and Ludwig farmed the Jacob Weixel farm (Lehr 1973 history).
+sources:
+  - fag-152700321
+  - fag-58852333

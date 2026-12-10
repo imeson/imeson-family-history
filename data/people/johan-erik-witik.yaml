@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-erik-witik
+name: Johan Erik Eriksson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 29 Nov 1835
+  place: Korplax, Kaarlela, Finland
+  confidence: C
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: erik-johansson-witik
+  mother: anna-brita-jacobsdotter
+  confidence: C
+sources: []

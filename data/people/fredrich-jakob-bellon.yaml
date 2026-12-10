@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: fredrich-jakob-bellon
+name: Fredrich Jakob Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 24 Oct 1863
+  place: Neusatz parish, Crimea
+  confidence: C
+  sources:
+    - o3-neus186b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+conflicts:
+  - 1864 in Zimbelmann; the record says 24 Oct 1863.
+sources: []

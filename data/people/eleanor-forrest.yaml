@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eleanor-forrest
+name: Eleanor (Forrest) Warke
+sex: F
+living: false
+confidence: C
+birth:
+  date: 19 May 1898
+  place: Homestead, Allegheny Co., Pennsylvania
+  confidence: C
+  sources:
+    - fag-216545512
+death:
+  date: 20 Jun 1978
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-216545512
+    - sbn-warke-2
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-216545512
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: C
+spouses:
+  - person: william-warke
+sources:
+  - fag-187633065

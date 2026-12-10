@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-alexander-imeson
+name: John Alexander Imeson
+sex: M
+living: false
+confidence: C
+parents:
+  father: george-john-imeson
+  mother: isabella-ireland
+  confidence: C
+notes: Died in infancy.
+sources:
+  - fag-125651186
+  - rw145

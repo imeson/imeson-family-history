@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cecilia-raiche
+name: Cecilia Raiche
+sex: F
+living: false
+confidence: U
+birth:
+  date: "1870"
+  place: Bic, Quebec
+  confidence: U
+  sources:
+    - gcom-rache
+parents:
+  father: joseph-raiche
+  mother: emilie-garon
+  confidence: U
+notes: Named only in an unsourced 2000 forum post.
+sources:
+  - gcom-rache

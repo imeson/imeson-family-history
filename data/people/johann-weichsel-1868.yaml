@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-weichsel-1868
+name: Johann Weichsel
+sex: M
+living: false
+confidence: C
+birth:
+  date: 11 May 1868
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-186x
+    - bsgr-fr-187x
+    - bsgr-fr-drefs
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: C
+sources: []

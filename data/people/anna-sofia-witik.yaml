@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-sofia-witik
+name: Anna Sofia Eriksdotter Witik
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Sofia
+  - Sophia Nitikka/Vitikka (US records)
+birth:
+  date: 14 Feb 1838
+  place: Korplax village, Kaarlela parish, Finland
+  confidence: C
+  sources:
+    - sshy-kaarlela-syntyneet_1808-1841-212
+parents:
+  father: erik-johansson-witik
+  mother: anna-brita-jacobsdotter
+  confidence: C
+spouses:
+  - person: matts-wilhelm-nissila
+facts:
+  - type: Baptism
+    text: 'Baptised 16 Feb 1838: "B.Son Eric Joh:s Witik och H:u Anna ... Anna Sophia" (Korplax).'
+    confidence: C
+    sources:
+      - sshy-kaarlela-syntyneet_1808-1841-212
+conflicts:
+  - "Her surname appears in US records as Nitikka, Nitilka, Vitilka and Wetikka: all readings of Witik/Vitikka, the Korplax farm. Herman's death record calls her Annie."
+sources:
+  - sshy-lohtaja-rippikirja_1857-1863-413
+  - sshy-lohtaja-rippikirja_1871-1876-72

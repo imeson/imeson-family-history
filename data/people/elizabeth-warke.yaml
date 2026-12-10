@@ -1,0 +1,51 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-warke
+name: Dr. Elizabeth Cameron (Warke) Imeson
+sex: F
+living: false
+confidence: C
+birth:
+  date: 21 Oct 1931
+  place: Chicago, Cook Co., Illinois
+  confidence: C
+  sources:
+    - fag-144671047
+    - ei-obit
+death:
+  date: 7 Jul 2018
+  place: Michigan (Grand Rapids area)
+  confidence: C
+  sources:
+    - fag-144671047
+    - ei-obit
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan (Sec J, Lot 40G)
+  confidence: C
+  sources:
+    - fag-144671047
+parents:
+  father: william-warke
+  mother: eleanor-forrest
+  confidence: C
+spouses:
+  - person: roger-imeson
+facts:
+  - type: Education
+    text: M.D., Northwestern University Medical School; internship in Seattle; MPH, University of Michigan.
+    confidence: C
+    sources:
+      - ei-obit
+  - type: Occupation
+    text: Physician-researcher in Maternal Child Health (Michigan Dept. of Public Health), nursing-home staff physician in East Lansing, medical director of a Lansing methadone program.
+    confidence: C
+    sources:
+      - ei-obit
+      - wellness
+  - type: Residence
+    text: Grand Rapids for her last 4 years; East Lansing before that.
+    confidence: C
+    sources:
+      - ei-obit
+notes: Her 2018 obituary names her children Anne, David, John and Amalia Ruth, her brother William Robert Warke, and grandchild Blake (Katie) Imeson.
+sources:
+  - ei-obit

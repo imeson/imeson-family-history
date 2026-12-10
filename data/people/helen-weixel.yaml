@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: helen-weixel
+name: Helen (Weixel) Buchholz
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1920"
+  confidence: C
+  sources: []
+death:
+  date: "2011"
+  confidence: C
+  sources: []
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+sources:
+  - fag-152700321
+  - fag-58852333

@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabella-ireland
+name: Isabella "Bella" Urquhart (Ireland) Imeson
+sex: F
+living: false
+confidence: C
+birth:
+  date: 8 Aug 1866
+  place: Perth, Lanark Co., Ontario
+  confidence: C
+  sources:
+    - rw145n
+    - fag-125651186
+death:
+  date: 2 Sep 1936
+  place: Alpena, Michigan
+  confidence: C
+  sources:
+    - rw145n
+    - fag-125651186
+burial:
+  place: Evergreen Cemetery, Alpena, Michigan
+  confidence: C
+  sources:
+    - fag-125651186
+parents:
+  father: john-smith-ireland
+  mother: sarah-ann-dodds
+  confidence: C
+spouses:
+  - person: george-john-imeson
+conflicts:
+  - Find a Grave gives 1867-1935; her Michigan death record (quoted by RootsWeb) gives 8 Aug 1866 and 2 Sep 1936.
+notes: Her Michigan death record names her father John D. Ireland (b. Dundee) and mother Sarah Dodd.
+sources:
+  - rw145

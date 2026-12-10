@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-forrest
+name: David Grainger Robert Forrest
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1900"
+  confidence: C
+  sources:
+    - fag-187633065
+death:
+  date: "1973"
+  confidence: C
+  sources:
+    - fag-187633065
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: C
+sources: []

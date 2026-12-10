@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-gottfried-hildenbrand
+name: Johannes Gottfried Hildenbrand
+sex: M
+living: false
+confidence: P
+birth:
+  date: 2 Apr 1826
+  place: Borodino, Bessarabia
+  confidence: P
+  sources:
+    - hild
+death:
+  date: 8 Jul 1877
+  place: Borodino, Bessarabia
+  confidence: P
+  sources:
+    - hild
+parents:
+  father: johannes-hildenbrand-1789
+  mother: christina-ruff
+  confidence: P
+spouses:
+  - name: (first wife, not named in the notes)
+    confidence: P
+  - person: barbara-wiedmaier
+    marriage:
+      confidence: P
+      sources:
+        - hild
+notes: Barbara Wiedmaier was his second wife.
+sources: []

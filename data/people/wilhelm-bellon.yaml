@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelm-bellon
+name: Wilhelm Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: "9 Aug 1854 (Stumpp: 1852)"
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - o3-rohr185b
+    - stumpp
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

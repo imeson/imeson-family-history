@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: annie-dufresne
+name: Annie DuFresne
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1890
+  confidence: C
+  sources: []
+parents:
+  father: john-louis-dufresne
+  mother: delphine-bergeron
+  confidence: C
+sources:
+  - fs-MSM9-GM3

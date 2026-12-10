@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: williamson-child-1909
+name: Williamson child (indexed "Segii" / "Sreh")
+sex: U
+living: false
+confidence: P
+birth:
+  date: about 1909-10
+  place: Michigan
+  confidence: P
+  sources:
+    - fs-MLR4-RDS
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+notes: Listed as Segii (age 0, 1910) and Sreh (10, 1920). Real first name unreadable in the indexes.
+sources: []

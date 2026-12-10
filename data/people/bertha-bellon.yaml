@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bertha-bellon
+name: Bertha Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1851"
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - fs-6P65-W5R2
+death:
+  date: "1857"
+  confidence: C
+  sources:
+    - fs-6P65-W5R2
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

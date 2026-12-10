@@ -1,0 +1,52 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: amalia-kangas
+name: Amalia "Amelia" (Kangas) Williamson
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Millie
+  - Amelia Johnson (on Ione's 1924 marriage)
+birth:
+  date: about Dec 1878 (1876-78)
+  place: Finland
+  confidence: C
+  sources:
+    - fs-img-marr-1898
+    - fs-MS9C-DR5
+parents:
+  father: isaac-kangas
+  mother: sanna-annala
+  confidence: P
+spouses:
+  - person: christian-williamson
+facts:
+  - type: Immigration
+    text: 1898 per the 1900 census (the year she married).
+    confidence: U
+    sources:
+      - census1900-ed125
+  - type: Occupation
+    text: Domestic (1898 marriage register).
+    confidence: C
+    sources:
+      - fs-img-marr-1898
+  - type: Residence
+    text: Forsyth, Marquette Co., 1930; Little Lake, 1940.
+    confidence: C
+    sources:
+      - fs-XQ17-3RK
+      - fs-K4GK-PRN
+conflicts:
+  - "Birth: Dec 1878 (1900) vs about 1876 (1910, 1920 ages); age 20 in Mar 1898."
+  - Maiden name Kangas (birth record of Ione, 1898 marriage) vs Johnson (Ione's 1924 marriage, RootsWeb note).
+  - A Carl Mathew Katila (b. 1914 Fairport Harbor, Ohio) also has a mother "Amalia Kangas"; probably a different woman. Not merged.
+open_questions:
+  - "Her baptism and home parish: not found in Lohtaja (Jan 1877 - Mar 1880), Kaarlela or Kälviä (Dec 1878). Kokkola town and Himanka not searched; HisKi needs a browser."
+  - Her death record (after 1940).
+sources:
+  - sbn-katila
+images:
+  - file: records/1898-marriage-parents.jpg
+    caption: "1898 marriage register: bride's parents Isaac Kangas and Sanna Annala."
+    source: fs-img-marr-1898

@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-weir
+name: Margaret (Weir) Cameron
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: william-cameron
+sources:
+  - fag-233019696

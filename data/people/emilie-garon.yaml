@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: emilie-garon
+name: Emilie (Garon) Raiche
+sex: F
+living: false
+confidence: C
+birth:
+  date: 1 Dec 1851
+  place: Quebec, Canada
+  confidence: C
+  sources:
+    - fs-KFQ6-DY5
+death:
+  date: 15 Apr 1932
+  place: Hermansville, Michigan
+  confidence: C
+  sources:
+    - fs-KFQ6-DY5
+parents:
+  father: regis-garon
+  mother: ursule-poirier
+  confidence: P
+spouses:
+  - person: joseph-raiche
+conflicts:
+  - "Birth: Nov 1850 (1900 census) vs 1 Dec 1851 (death record)."
+  - "Parents: Régis Garon and Ursule Poirier (1868 marriage) vs Richard Garon and Hazel Poirier (1932 death record)."
+notes: Also recorded as Emeline, Emelie, Amelia, and "Millie Gorrow" (1901 marriage of her son).
+sources:
+  - fs-QVK1-QYGQ

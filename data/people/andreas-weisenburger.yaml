@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-weisenburger
+name: Andreas Weisenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1882"
+  place: Russia [sic]
+  confidence: U
+  sources:
+    - zim-f27927
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+sources:
+  - fag-58852333
+  - zim-f27927

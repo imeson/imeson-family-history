@@ -1,0 +1,69 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erik-eriksson-witik-1753
+name: Erik Eriksson Witik
+sex: M
+living: false
+confidence: P
+birth:
+  date: 1753 (day 12, month unread)
+  place: Korplax, Kaarlela, Finland (probably Witik farm)
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1763-1769-88
+    - sshy-kaarlela-rippikirja_1776-1781-111
+death:
+  date: 23 Oct 1792 (buried 26 Oct)
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-kuolleet_1771-1792-41
+    - sshy-kaarlela-rippikirja_1789-1795-115
+parents:
+  father: erik-ericsson-witik-elder
+  mother: brita-witik
+  confidence: P
+spouses:
+  - person: anna-ersdotter-1757
+    marriage:
+      date: about 17 Dec 1777
+      place: Kaarlela, Finland
+      confidence: P
+      sources:
+        - sshy-kaarlela-vihityt_1771-1792-5
+facts:
+  - type: Death
+    text: '"Husbond Erik Ericsson Witik af rödsot" (dysentery), age 39.'
+    confidence: P
+    sources:
+      - sshy-kaarlela-kuolleet_1771-1792-41
+  - type: Household
+    text: Head of the Witik household in 1789-95 with wife Anna Ersdotter and six children.
+    confidence: C
+    sources:
+      - sshy-kaarlela-rippikirja_1789-1795-115
+conflicts:
+  - An earlier reading gave his birth as 1757 and his death as 1802-03; the closer check of image 115 corrected this to 1753 and 1792.
+open_questions:
+  - His baptism (1752-53 Kaarlela baptisms only scanned by date and village column).
+notes: The oldest ancestor on Roger Imeson's Finnish line whose birth and death are both documented (P).
+sources: []
+images:
+  - file: records/kaarlela-1792-death.jpg
+    caption: 'Kaarlela burials 1792, image 41: "Husbond Erik Ericsson Witik af rödsot", age 39.'
+    source: sshy-kaarlela-kuolleet_1771-1792-41
+  - file: records/kaarlela-1777-marriage.jpg
+    caption: 'Kaarlela marriages 1777, image 5: "Witik Erik Erikson med Dr. Anna Ersd:r".'
+    source: sshy-kaarlela-vihityt_1771-1792-5
+  - file: records/kaarlela-1789-95-witik-top.jpg
+    caption: "Kaarlela communion book 1789-95, image 115: Erik Eriksson b. 1753 heads the Witik household."
+    source: sshy-kaarlela-rippikirja_1789-1795-115
+  - file: records/kaarlela-1789-95-witik-death.jpg
+    caption: "Same page: death column reading 1792."
+    source: sshy-kaarlela-rippikirja_1789-1795-115
+  - file: records/kaarlela-1776-81-witik.jpg
+    caption: "Kaarlela communion book 1776-81, image 111: Erik Ericsson b. 1753 in Jacob Johansson's Witik household."
+    source: sshy-kaarlela-rippikirja_1776-1781-111
+  - file: records/kaarlela-1763-69-witik.jpg
+    caption: "Kaarlela communion book 1763-69, image 88: Margeta, Erik, Matts and Brita Ericsson/Ericsd."
+    source: sshy-kaarlela-rippikirja_1763-1769-88

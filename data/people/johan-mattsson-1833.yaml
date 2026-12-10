@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-mattsson-1833
+name: Johan Mattsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 18 May 1833
+  place: (not baptised in Lohtaja, P)
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+notes: Twin of Anders. In 1857-63 married to Maria Abramsdotter (b. 6 Apr 1842); son Matti b. 17 Jun 1862.
+sources: []

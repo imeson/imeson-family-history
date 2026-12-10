@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lidia-paquin
+name: Lidia (Paquin) Raiche
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1882
+  confidence: C
+  sources: []
+parents:
+  father: edward-paquin
+  mother: amelia-lafrance
+  confidence: C
+spouses:
+  - name: Joseph Napoleon Raiche (son of Frank Raiche and Christina Duby)
+    marriage:
+      date: "1900"
+      confidence: C
+      sources: []
+sources:
+  - fs-QPMQ-P3K9

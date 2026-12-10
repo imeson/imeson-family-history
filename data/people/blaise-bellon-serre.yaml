@@ -1,0 +1,39 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: blaise-bellon-serre
+name: Blasius (Blaise) Bellon-Serre
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1663"
+  place: Abriès, Queyras, Dauphiné, France
+  confidence: P
+  sources:
+    - sorensen-f17747
+death:
+  date: "1718"
+  place: Kirchfembach, Franconia
+  confidence: P
+  sources:
+    - sorensen-f17747
+parents:
+  father: david-bellon-serre
+  mother: suzanne-martin
+  confidence: P
+spouses:
+  - person: marie-tiers
+    marriage:
+      date: about 1695
+      place: Bobbio Pellice, Piedmont
+      confidence: P
+      sources:
+        - sorensen-f17747
+facts:
+  - type: Migration
+    text: Huguenot refugee from Abriès; reached Dürrmenz (Württemberg) in May 1699 after the expulsion from the Piedmont valleys.
+    confidence: P
+    sources:
+      - eb-book
+      - waldenser-duerrmenz
+notes: Children born at Dürrmenz 1702-1708. The Dürrmenz French Reformed register starts in 1724, so this generation was not checked against church books.
+sources: []

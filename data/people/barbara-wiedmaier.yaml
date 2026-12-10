@@ -1,0 +1,40 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: barbara-wiedmaier
+name: Barbara (Wiedmaier) Hildenbrand Köpplin
+sex: F
+living: false
+confidence: P
+birth:
+  date: 18 Oct 1842
+  place: Alexanderhilf, South Russia
+  confidence: P
+  sources:
+    - hild
+death:
+  date: 29 Mar 1915 (Zimbelmann) or after 1910
+  place: Napoleon, Logan Co., North Dakota
+  confidence: P
+  sources:
+    - zim-f75165
+    - hild
+parents:
+  father: karl-wiedmaier
+  mother: elisabeth-rudolph
+  confidence: P
+spouses:
+  - person: johannes-gottfried-hildenbrand
+  - name: Mr. Köpplin (probably after 1877)
+    marriage:
+      confidence: U
+      sources:
+        - fs-QP51-W99W
+facts:
+  - type: Baptism
+    text: Baptised 23 Oct 1842, Grossliebental parish.
+    confidence: C
+    sources:
+      - fs-Q242-6V7P
+      - wikitree-wiedmaier
+conflicts:
+  - Death 29 Mar 1915 (Zimbelmann) vs "after 1910" (Hildenbrand tree).
+sources: []

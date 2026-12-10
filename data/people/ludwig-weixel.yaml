@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ludwig-weixel
+name: Ludwig Weixel
+sex: M
+living: false
+confidence: C
+birth:
+  date: 20 Jan 1883
+  place: Friedenstal, Bessarabia
+  confidence: P
+  sources:
+    - zim-f37170
+death:
+  date: "1965"
+  confidence: P
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: P
+spouses:
+  - name: Emilia Weisenburger (Katherine's sister)
+    marriage:
+      date: 18 Mar 1906
+      place: Eureka, South Dakota
+      confidence: P
+      sources: []
+sources: []

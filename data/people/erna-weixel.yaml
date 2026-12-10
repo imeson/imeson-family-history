@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erna-weixel
+name: Erna (Weixel) Miller
+sex: F
+living: false
+confidence: C
+birth:
+  date: 9 May 1922
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - sbn-weixel-3
+death:
+  date: 8 Jul 1999
+  confidence: C
+  sources:
+    - sbn-weixel-3
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+sources:
+  - fag-152700321
+  - fag-58852333

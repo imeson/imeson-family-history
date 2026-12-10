@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-tiers
+name: Marie (Tiers) Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  place: Les Meyriès
+  confidence: P
+  sources:
+    - sorensen-f17747
+spouses:
+  - person: blaise-bellon-serre
+sources: []

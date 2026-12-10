@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-vollmer
+name: Anna Maria (Vollmer) Weißenburger
+sex: F
+living: false
+confidence: P
+birth:
+  date: 11 May 1769
+  place: Neuburg am Rhein, Pfalz
+  confidence: P
+  sources:
+    - zim-f27888
+death:
+  date: 20 Jul 1838
+  place: Großliebental, South Russia
+  confidence: P
+  sources:
+    - zim-f27888
+spouses:
+  - person: daniel-weissenburger
+sources: []

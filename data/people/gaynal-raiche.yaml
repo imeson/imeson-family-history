@@ -1,0 +1,41 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gaynal-raiche
+name: Gaynal Therese (Raiche) Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 24 Feb 1936
+  place: Iron Mountain, Michigan
+  confidence: C
+  sources:
+    - fag-300027462
+    - hild
+death:
+  date: 17 Jun 2022
+  confidence: C
+  sources:
+    - fag-300027462
+    - ingham-2022
+burial:
+  place: Chapel Hill Memorial Gardens, Clinton Co., Michigan
+  confidence: C
+  sources:
+    - fag-300027462
+parents:
+  father: lawrence-raiche
+  mother: irella-mcmahon
+  confidence: C
+spouses:
+  - person: wesley-bellon
+facts:
+  - type: Census
+    text: 1940 census Lansing (as "Gayaval", 4) and 1950 census (as "Gaydal T") in Lawrence and Irella's household.
+    confidence: C
+    sources:
+      - fs-K4LF-81S
+      - fs-6JJS-SR51
+notes: Eldest child and only daughter of Lawrence and Irella Raiche. The family moved to Lansing, where she met Wesley in high school.
+sources:
+  - gb-obit
+  - fs-XMV9-S1L3

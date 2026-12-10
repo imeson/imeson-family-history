@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: amalie-bellon
+name: Amalie Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 31 Jul 1868
+  place: Neusatz parish, Crimea
+  confidence: C
+  sources:
+    - o3-neus186b
+death:
+  date: 13 Aug 1868
+  confidence: C
+  sources:
+    - o3-neus186b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+sources: []

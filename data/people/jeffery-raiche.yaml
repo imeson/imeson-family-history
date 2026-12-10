@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeffery-raiche
+name: Jeffery L. Raiche
+sex: M
+living: true
+confidence: P
+parents:
+  father: lawrence-raiche
+  mother: irella-mcmahon
+  confidence: P
+spouses:
+  - person: judean-london
+notes: Son Jeffery L. in the 1950 census household (C). Identity with the Jeffery L. Raiche who married Judean P. London is probable (same name and city). Living status unknown; treated as living.
+sources:
+  - fs-6JJS-SR51
+  - fs-6KQN-YL13
+  - sbn-raiche-4

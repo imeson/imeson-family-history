@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-bellon-father
+name: David Bellon
+sex: M
+living: false
+confidence: P
+parents:
+  father: david-bellon-grandfather
+  confidence: P
+spouses:
+  - person: anna-maria-scheible
+notes: Of Schönenberg; 12 children named in the family book.
+sources:
+  - eb-book

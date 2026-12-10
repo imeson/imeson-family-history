@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-lowden
+name: Mary (Lowden) Ireland
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1801
+  place: St Andrews, Fife, Scotland
+  confidence: P
+  sources:
+    - rw145n
+spouses:
+  - person: william-ireland
+sources: []

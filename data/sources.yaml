@@ -1,0 +1,1058 @@
+# Sources registry. Each person file cites sources by id.
+sources:
+  - id: af-hopkins
+    title: "AncientFaces: Hopkins SSDI entries"
+    url: https://www.ancientfaces.com/surname/hopkins-family-history/1710/people/22
+    type: index
+  - id: ai-blog
+    title: Andrew Imeson, "A Tribute to My Grandfather" (2022)
+    url: https://micro.andrewimeson.com/p/a_tribute_to_my_grandfather/
+    type: article
+  - id: astm
+    title: "ASTM press release: award to Dr. William Warke"
+    url: https://www.astm.org/news/press-releases/astm-international-steel-committee-presents-most-prestigious-award-dr-william-warke
+    type: article
+  - id: bp-akron
+    title: "BrethrenPedia: Visiting Ministry at Akron Gospel Hall"
+    url: https://brethrenpedia.org/index.php?title=Visiting_Ministry_at_Akron_Gospel_Hall%2C_OH
+    type: article
+  - id: bp-illinois
+    title: "BrethrenPedia: Illinois history"
+    url: https://brethrenpedia.org/index.php/Illinois_history
+    type: article
+  - id: bp-matoaca
+    title: "BrethrenPedia: Visiting Ministry at Matoaca Gospel Hall"
+    url: https://brethrenpedia.org/index.php/Visiting_Ministry_at_Matoaca_Gospel_Hall,_VA
+    type: article
+  - id: bp-stark
+    title: "BrethrenPedia: Visiting Ministry at Stark Road Gospel Hall"
+    url: https://brethrenpedia.org/index.php/Visiting_Ministry_at_Stark_Road_Gospel_Hall,_MI
+    type: article
+  - id: bsgr-borodino-dai
+    title: "BSGR: Borodino 1816 inhabitants list (DAI film 635)"
+    url: https://www.blackseagr.org/dai/borodino_dai635.htm
+    type: census
+  - id: bsgr-fr-185x
+    title: "BSGR: Friedenstal births 185x"
+    url: https://www.blackseagr.org/pdfs/st-petes/friedenstal-births-185x.pdf
+    type: church-index
+  - id: bsgr-fr-186x
+    title: "BSGR: Friedenstal births 186x"
+    url: https://www.blackseagr.org/pdfs/st-petes/friedenstal-births-186x.pdf
+    type: church-index
+  - id: bsgr-fr-187x
+    title: "BSGR: Friedenstal births 187x"
+    url: https://www.blackseagr.org/pdfs/st-petes/friedenstal-births-187x.pdf
+    type: church-index
+  - id: bsgr-fr-deaths
+    title: "BSGR: Friedenstal deaths 1842-49, 1865-66, 1872"
+    url: https://www.blackseagr.org/pdfs/st-petes/friedenstal%20deaths-1842-1849-1865-1866-1872.pdf
+    type: church-index
+  - id: bsgr-fr-drefs
+    title: "BSGR: Friedenstal births (Drefs list 1844-1872)"
+    url: https://www.blackseagr.org/pdfs/st-petes/Friedenstal-births.pdf
+    type: church-index
+  - id: bsgr-neusatz-1871
+    title: "BSGR: Neusatz (Krim) births 1871-1879"
+    url: https://www.blackseagr.org/pdfs/st-petes/neusatz-krim-1871-1879-births.pdf
+    type: church-index
+  - id: bsgr-waterloo-183x
+    title: "BSGR: Johannestal-Waterloo births 183x"
+    url: https://www.blackseagr.org/pdfs/st-petes/johannestal-waterloo-births-183x.pdf
+    type: church-index
+  - id: bsgr-waterloo-184x
+    title: "BSGR: Johannestal-Waterloo births 184x"
+    url: https://www.blackseagr.org/pdfs/st-petes/johannestal-waterloo-births-184x.pdf
+    type: church-index
+  - id: census1900-ed125
+    title: 1900 US census transcription, Negaunee 2nd Ward, ED 125 (us-census.org)
+    url: https://us-census.org/pub/usgenweb/census/mi/marquette/1900/ed125-4.txt
+    type: census
+  - id: corrine-obit
+    title: Corrine Warke obituary (Colonial Chapel)
+    url: https://www.colonialchapel.com/obituaries/corrine-warke
+    type: obituary
+  - id: cotyrone-stj
+    title: St. Johnston Presbyterian marriages 1835-1905
+    url: https://www.cotyroneireland.com/marriages/stjohnston.html
+    type: index
+  - id: dcl-breen
+    title: Breen Township history (Dickinson County Library)
+    url: https://history.dickinsoncountylibrary.org/LRHFiles/File2/F2BreenTwp.pdf
+    type: history
+  - id: dcl-fc
+    title: Foster City Cemetery listing (Dickinson County Library)
+    url: https://history.dickinsoncountylibrary.org/LRHFiles/File2/F2CemFC.pdf
+    type: cemetery
+  - id: dcl-fcnews
+    title: Foster City news items (Dickinson County Library)
+    url: https://history.dickinsoncountylibrary.org/LRHFiles/File2/F2FosterCityNews.pdf
+    type: newspaper
+  - id: dcl-im2
+    title: Iron Mountain Cemetery Park listing (Dickinson County Library)
+    url: https://history.dickinsoncountylibrary.org/LRHFiles/File2/F2CemIM2.pdf
+    type: cemetery
+  - id: drum1822
+    title: 1822 Drummond land list
+    url: https://ontariofamilyhistory.org/family_sites/grannysgardens/Granny2/drum1822.html
+    type: index
+  - id: eb-biblio
+    title: "Waldensian bibliography: Eugen Bellon"
+    url: https://www.waldensian-bibliography.com/person.php?id=774&lang=de
+    type: bibliography
+  - id: eb-book
+    title: Eugen Bellon's family book, as summarized at Bellon Mir (Russian)
+    url: https://www.bellonmir.de/%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE-1/
+    type: compiled-tree
+  - id: ei-obit
+    title: Dr. Elizabeth Imeson obituary, 2018 (Gorsline Runciman)
+    url: https://www.dignitymemorial.com/obituaries/east-lansing-mi/elizabeth-imeson-7907665
+    type: obituary
+  - id: fag-115972631
+    title: "Find a Grave: Loren George Christian Imeson"
+    url: https://www.findagrave.com/memorial/115972631/loren_george_christian-imeson
+    type: find-a-grave
+  - id: fag-125651166
+    title: "Find a Grave: George J. Imeson"
+    url: https://www.findagrave.com/memorial/125651166/george_j-imeson
+    type: find-a-grave
+  - id: fag-125651186
+    title: "Find a Grave: Isabel J. Imeson"
+    url: https://www.findagrave.com/memorial/125651186/isabel_j-imeson
+    type: find-a-grave
+  - id: fag-133722284
+    title: "Find a Grave: Franz Weisenburger"
+    url: https://www.findagrave.com/memorial/133722284/franz-weisenburger
+    type: find-a-grave
+  - id: fag-138241487
+    title: "Find a Grave: Eva Weixel"
+    url: https://www.findagrave.com/memorial/138241487/eva-weixel
+    type: find-a-grave
+  - id: fag-138241508
+    title: "Find a Grave: Jacob Weixel (1826-1921)"
+    url: https://www.findagrave.com/memorial/138241508/jacob-weixel
+    type: find-a-grave
+  - id: fag-144671047
+    title: "Find a Grave: Elizabeth Cameron Imeson"
+    url: https://www.findagrave.com/memorial/144671047/elizabeth-cameron-imeson
+    type: find-a-grave
+  - id: fag-144671085
+    title: "Find a Grave: Roger Wayne Imeson"
+    url: https://www.findagrave.com/memorial/144671085/roger-wayne-imeson
+    type: find-a-grave
+  - id: fag-152700321
+    title: "Find a Grave: Jacob Weixel Jr. (1906-1923), lists parents and siblings"
+    url: https://www.findagrave.com/memorial/152700321/jacob-weixel
+    type: find-a-grave
+  - id: fag-164939803
+    title: "Find a Grave: Arney A. Williamson"
+    url: https://www.findagrave.com/memorial/164939803/arney-a-williamson
+    type: find-a-grave
+  - id: fag-164939827
+    title: "Find a Grave: Alfred Williamson (1867-1917)"
+    url: https://www.findagrave.com/memorial/164939827/alfred-williamson
+    type: find-a-grave
+  - id: fag-168978190
+    title: "Find a Grave: Elmer Christian Williamson"
+    url: https://www.findagrave.com/memorial/168978190/elmer-christian-williamson
+    type: find-a-grave
+  - id: fag-170734845
+    title: "Find a Grave: John William Williamson"
+    url: https://www.findagrave.com/memorial/170734845/john-william-williamson
+    type: find-a-grave
+  - id: fag-184945494
+    title: "Find a Grave: Marie Bellon"
+    url: https://www.findagrave.com/memorial/184945494/marie-bellon
+    type: find-a-grave
+  - id: fag-184945538
+    title: "Find a Grave: Victor Bellon"
+    url: https://www.findagrave.com/memorial/184945538/victor-bellon
+    type: find-a-grave
+  - id: fag-187633056
+    title: "Find a Grave: Andrew Gillespie Forrest"
+    url: https://www.findagrave.com/memorial/187633056/andrew_gillespie-forrest
+    type: find-a-grave
+  - id: fag-187633065
+    title: "Find a Grave: Elizabeth Smith Forrest"
+    url: https://www.findagrave.com/memorial/187633065/elizabeth_smith-forrest
+    type: find-a-grave
+  - id: fag-213860316
+    title: "Find a Grave: Herman Williamson (1869-1900)"
+    url: https://www.findagrave.com/memorial/213860316/herman-williamson
+    type: find-a-grave
+  - id: fag-216545512
+    title: "Find a Grave: Eleanor Warke"
+    url: https://www.findagrave.com/memorial/216545512/eleanor-warke
+    type: find-a-grave
+  - id: fag-216545536
+    title: "Find a Grave: William Warke"
+    url: https://www.findagrave.com/memorial/216545536/william-warke
+    type: find-a-grave
+  - id: fag-216545576
+    title: "Find a Grave: Ione A. Imeson"
+    url: https://www.findagrave.com/memorial/216545576/ione_a-imeson
+    type: find-a-grave
+  - id: fag-216545595
+    title: "Find a Grave: Bert S. Imeson"
+    url: https://www.findagrave.com/memorial/216545595/bert_s-imeson
+    type: find-a-grave
+  - id: fag-233019696
+    title: "Find a Grave: William Cameron"
+    url: https://www.findagrave.com/memorial/233019696/william-cameron
+    type: find-a-grave
+  - id: fag-300027462
+    title: "Find a Grave: Gaynal Therese Bellon (with obituary)"
+    url: https://www.findagrave.com/memorial/300027462/gaynal_therese-bellon
+    type: find-a-grave
+  - id: fag-300027483
+    title: "Find a Grave: Wesley Bellon"
+    url: https://www.findagrave.com/memorial/300027483/wesley-bellon
+    type: find-a-grave
+  - id: fag-46130621
+    title: "Find a Grave: John Smith Ireland"
+    url: https://www.findagrave.com/memorial/46130621/john_smith-ireland
+    type: find-a-grave
+  - id: fag-58851667
+    title: "Find a Grave: Johann Bellon"
+    url: https://www.findagrave.com/memorial/58851667/johann-bellon
+    type: find-a-grave
+  - id: fag-58851670
+    title: "Find a Grave: Maria Bellon"
+    url: https://www.findagrave.com/memorial/58851670/maria-bellon
+    type: find-a-grave
+  - id: fag-58852332
+    title: "Find a Grave: Jacob Weixel Sr."
+    url: https://www.findagrave.com/memorial/58852332/jacob-weixel
+    type: find-a-grave
+  - id: fag-58852333
+    title: "Find a Grave: Katherine Weixel"
+    url: https://www.findagrave.com/memorial/58852333/katherine-weixel
+    type: find-a-grave
+  - id: fag-67471620
+    title: "Find a Grave: Irella Marie Hopkins (obituary text)"
+    url: https://www.findagrave.com/memorial/67471620/irella-marie-hopkins
+    type: find-a-grave
+  - id: fag-negaunee-isaacson
+    title: "Find a Grave: Negaunee Cemetery search, Isaacson (Maria Koivisto Isaacson)"
+    url: https://www.findagrave.com/cemetery/1185/memorial-search?lastname=Isaacson
+    type: find-a-grave
+  - id: fahc-bethel
+    title: "FAHC PastPerfect listing: Suomi Synod congregations (Bethel, Ishpeming)"
+    url: https://fahc.pastperfectonline.com/Vocabulary?keyword=Suomi+Synod+Congregations&letter=S&page=39&searchType=searchterm&showsearch=True
+    type: archive
+  - id: fahc-laest
+    title: "FAHC: 19th-century Laestadian ministers index"
+    url: https://fahc.finlandiafoundation.org/wp-content/uploads/2017/03/19th_Century_Laestadian_index.pdf
+    type: index
+  - id: fern-obit
+    title: Fern Imeson obituary (MLive, 2017)
+    url: https://obits.mlive.com/us/obituaries/grandrapids/name/fern-imeson-obituary?id=11355533
+    type: obituary
+  - id: friedenstal-founders
+    title: Friedenstal founders list (alt.bessarabien.de)
+    url: https://alt.bessarabien.de/upload/friedenstal.pdf
+    type: history
+  - id: fs-6JJS-SR51
+    title: "FamilySearch: 1950 census, Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:6JJS-SR51
+    type: familysearch
+  - id: fs-6KQ6-FZ52
+    title: "FamilySearch: NUMIDENT: Christian Andrew Williamson"
+    url: https://www.familysearch.org/ark:/61903/1:1:6KQ6-FZ52
+    type: familysearch
+  - id: fs-6KQN-YL13
+    title: "FamilySearch: NUMIDENT: Jeffery L. Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:6KQN-YL13
+    type: familysearch
+  - id: fs-6KQX-P347
+    title: "FamilySearch: NUMIDENT: Sally Eleanor Holmes"
+    url: https://www.familysearch.org/ark:/61903/1:1:6KQX-P347
+    type: familysearch
+  - id: fs-6P65-W5R2
+    title: "FamilySearch: Bertha Bellon, 1851-1857"
+    url: https://www.familysearch.org/ark:/61903/1:1:6P65-W5R2
+    type: familysearch
+  - id: fs-6YKZ-CX3H
+    title: "FamilySearch: Naturalization of William Warke"
+    url: https://www.familysearch.org/ark:/61903/1:1:6YKZ-CX3H
+    type: familysearch
+  - id: fs-731Z-ZC2M
+    title: "FamilySearch: Find a Grave index: Lawrence Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:731Z-ZC2M
+    type: familysearch
+  - id: fs-FCDJ-FJ3
+    title: "FamilySearch: Marriage of John McMahon and May Dufrense, 1908"
+    url: https://www.familysearch.org/ark:/61903/1:1:FCDJ-FJ3
+    type: familysearch
+  - id: fs-FH2M-7YV
+    title: "FamilySearch: Michigan death record of Herman Williamson, 1900"
+    url: https://www.familysearch.org/ark:/61903/1:1:FH2M-7YV
+    type: familysearch
+  - id: fs-FMVH-BTL
+    title: "FamilySearch: Ontario marriage of George J. Imeson, 1888"
+    url: https://www.familysearch.org/ark:/61903/1:1:FMVH-BTL
+    type: familysearch
+  - id: fs-img-bic-1868
+    title: "FamilySearch image: Sainte-Cécile-du-Bic register 1868, marriage M.15 (film 005469843, image 396)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-ZKQX?i=395
+    type: familysearch
+  - id: fs-img-marr-1898
+    title: "FamilySearch image: Marquette Co. marriage register 1898, image 568, row 201 (Williamson-Kangas)"
+    url: https://www.familysearch.org/ark:/61903/3:1:939V-JX99-K4
+    type: familysearch
+  - id: fs-J541-WMP
+    title: "FamilySearch: SSDI: Katherine Weixel"
+    url: https://www.familysearch.org/ark:/61903/1:1:J541-WMP
+    type: familysearch
+  - id: fs-JG1H-Z61
+    title: "FamilySearch: SSDI: Irella Hopkins"
+    url: https://www.familysearch.org/ark:/61903/1:1:JG1H-Z61
+    type: familysearch
+  - id: fs-K4GK-PRN
+    title: "FamilySearch: 1940 census Little Lake, Amalia Williamson"
+    url: https://www.familysearch.org/ark:/61903/1:1:K4GK-PRN
+    type: familysearch
+  - id: fs-K4LF-81S
+    title: "FamilySearch: 1940 census, Lansing, Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:K4LF-81S
+    type: familysearch
+  - id: fs-KF4P-W47
+    title: "FamilySearch: Death certificate of George J. Imeson, 1950"
+    url: https://www.familysearch.org/ark:/61903/1:1:KF4P-W47
+    type: familysearch
+  - id: fs-KFHZ-3G2
+    title: "FamilySearch: Michigan death certificate of Anders Christian Williamson, 1945"
+    url: https://www.familysearch.org/ark:/61903/1:1:KFHZ-3G2
+    type: familysearch
+  - id: fs-KFQ6-41Q
+    title: "FamilySearch: Michigan death record of Edward Paquin, 1922"
+    url: https://www.familysearch.org/ark:/61903/1:1:KFQ6-41Q
+    type: familysearch
+  - id: fs-KFQ6-DY5
+    title: "FamilySearch: Michigan death record of Amelia Raiche, 1932"
+    url: https://www.familysearch.org/ark:/61903/1:1:KFQ6-DY5
+    type: familysearch
+  - id: fs-KFQ6-VZG
+    title: "FamilySearch: Michigan death certificate of Joseph Raiche, 1945"
+    url: https://www.familysearch.org/ark:/61903/1:1:KFQ6-VZG
+    type: familysearch
+  - id: fs-M4W3-6Q7
+    title: "FamilySearch: 1871 census Perth, John Imeson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:M4W3-6Q7
+    type: familysearch
+  - id: fs-M9VP-DG2
+    title: "FamilySearch: 1900 census Bloomenfield Twp, Weixel household"
+    url: https://www.familysearch.org/ark:/61903/1:1:M9VP-DG2
+    type: familysearch
+  - id: fs-MC8T-WXC
+    title: "FamilySearch: 1920 census, Weixel household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MC8T-WXC
+    type: familysearch
+  - id: fs-MLGN-QDD
+    title: "FamilySearch: 1910 census Hillsberg, Weixel household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MLGN-QDD
+    type: familysearch
+  - id: fs-MLP1-C55
+    title: "FamilySearch: 1910 census Breen, McMahon household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MLP1-C55
+    type: familysearch
+  - id: fs-MLR4-RDS
+    title: "FamilySearch: 1910 census Forsyth, Williamson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MLR4-RDS
+    type: familysearch
+  - id: fs-MLRD-ZKG
+    title: "FamilySearch: 1910 census, Meyer, Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MLRD-ZKG
+    type: familysearch
+  - id: fs-MS98-GVT
+    title: "FamilySearch: 1900 census Menominee, Hercule Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS98-GVT
+    type: familysearch
+  - id: fs-MS9C-DR5
+    title: "FamilySearch: 1900 census Negaunee, Williamson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS9C-DR5
+    type: familysearch
+  - id: fs-MS9C-J4H
+    title: "FamilySearch: 1900 census Negaunee, Alfred Williamson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS9C-J4H
+    type: familysearch
+  - id: fs-MS9D-Z21
+    title: "FamilySearch: 1900 census Meyer, Paquin household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS9D-Z21
+    type: familysearch
+  - id: fs-MS9D-Z2Z
+    title: "FamilySearch: 1900 census Meyer Twp, Joe Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS9D-Z2Z
+    type: familysearch
+  - id: fs-MSM9-GM3
+    title: "FamilySearch: 1900 census Breen Twp, Dufrisne household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MSM9-GM3
+    type: familysearch
+  - id: fs-MSMV-L1Y
+    title: "FamilySearch: 1900 census Stambaugh, McMahon household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MSMV-L1Y
+    type: familysearch
+  - id: fs-MWS1-798
+    title: "FamilySearch: 1880 census Spalding, McMahon household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MWS1-798
+    type: familysearch
+  - id: fs-MWTW-B77
+    title: "FamilySearch: 1851 census Drummond, John Imeson"
+    url: https://www.familysearch.org/ark:/61903/1:1:MWTW-B77
+    type: familysearch
+  - id: fs-MWTW-B7Q
+    title: "FamilySearch: 1851 census Drummond, Joseph Imeson"
+    url: https://www.familysearch.org/ark:/61903/1:1:MWTW-B7Q
+    type: familysearch
+  - id: fs-MZQD-KXH
+    title: "FamilySearch: 1920 census Forsyth, Williamson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZQD-KXH
+    type: familysearch
+  - id: fs-MZQF-8BD
+    title: "FamilySearch: 1920 census Meyer, Alex Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZQF-8BD
+    type: familysearch
+  - id: fs-MZQF-8SB
+    title: "FamilySearch: 1920 census, Spalding, Raiche household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZQF-8SB
+    type: familysearch
+  - id: fs-MZSG-ZRS
+    title: "FamilySearch: Marriage index naming John McMahon's parents"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZSG-ZRS
+    type: familysearch
+  - id: fs-N38N-L5T
+    title: "FamilySearch: Michigan marriage index, Raiche-Paquin 1901"
+    url: https://www.familysearch.org/ark:/61903/1:1:N38N-L5T
+    type: familysearch
+  - id: fs-N3FQ-K42
+    title: "FamilySearch: Marriage of Herman Williamson and Hilma Niemi, 1899"
+    url: https://www.familysearch.org/ark:/61903/1:1:N3FQ-K42
+    type: familysearch
+  - id: fs-N3VT-8MP
+    title: "FamilySearch: Michigan marriage of Margaret O. Dufresne and Fred White, 1909"
+    url: https://www.familysearch.org/ark:/61903/1:1:N3VT-8MP
+    type: familysearch
+  - id: fs-N3XK-TK5
+    title: "FamilySearch: Michigan marriages index, 1898"
+    url: https://www.familysearch.org/ark:/61903/1:1:N3XK-TK5
+    type: familysearch
+  - id: fs-NQ36-NQG
+    title: "FamilySearch: Marriage of Alfred Williamson, 1896"
+    url: https://www.familysearch.org/ark:/61903/1:1:NQ36-NQG
+    type: familysearch
+  - id: fs-NQ62-PQH
+    title: "FamilySearch: Michigan birth of Ione Williamson, 1901"
+    url: https://www.familysearch.org/ark:/61903/1:1:NQ62-PQH
+    type: familysearch
+  - id: fs-NQ9L-TP4
+    title: "FamilySearch: Marriage of Celia Raiche, 1923"
+    url: https://www.familysearch.org/ark:/61903/1:1:NQ9L-TP4
+    type: familysearch
+  - id: fs-NQF6-ZHZ
+    title: "FamilySearch: Michigan birth of Ida Raiche, 1902"
+    url: https://www.familysearch.org/ark:/61903/1:1:NQF6-ZHZ
+    type: familysearch
+  - id: fs-NQQK-6H9
+    title: "FamilySearch: Marriage of Bert Imeson and Ione Williamson, 1924"
+    url: https://www.familysearch.org/ark:/61903/1:1:NQQK-6H9
+    type: familysearch
+  - id: fs-Q21J-ZMGW
+    title: "FamilySearch: Cook County marriage, Warke-Forrest 1930"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q21J-ZMGW
+    type: familysearch
+  - id: fs-Q242-6V7P
+    title: "FamilySearch: Baptism of Barbara Wiedmaier, 1842"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q242-6V7P
+    type: familysearch
+  - id: fs-Q242-89XL
+    title: "FamilySearch: Dorothea Carolina Bellon"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q242-89XL
+    type: familysearch
+  - id: fs-Q2SP-DW8R
+    title: "FamilySearch: Marquette County marriage index, 1898"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q2SP-DW8R
+    type: familysearch
+  - id: fs-QP2C-5D17
+    title: "FamilySearch: WWII draft registration of Lawrence Joseph Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:QP2C-5D17
+    type: familysearch
+  - id: fs-QP4R-9NR3
+    title: "FamilySearch: Michigan birth of Christian William Williamson, 1898"
+    url: https://www.familysearch.org/ark:/61903/1:1:QP4R-9NR3
+    type: familysearch
+  - id: fs-QP51-W99W
+    title: "FamilySearch: AHSGR obituary index: Barbara Whitmayer Hildenbrand Köpplin"
+    url: https://www.familysearch.org/ark:/61903/1:1:QP51-W99W
+    type: familysearch
+  - id: fs-QPMQ-GPRH
+    title: "FamilySearch: Marriage of Bert Raiche and Alfreda Paquin, 1901"
+    url: https://www.familysearch.org/ark:/61903/1:1:QPMQ-GPRH
+    type: familysearch
+  - id: fs-QPMQ-P3K9
+    title: "FamilySearch: Marriage of Lidia Paquin, 1900"
+    url: https://www.familysearch.org/ark:/61903/1:1:QPMQ-P3K9
+    type: familysearch
+  - id: fs-QV2M-YYYC
+    title: "FamilySearch: Find a Grave index: Katherine Weixel"
+    url: https://www.familysearch.org/ark:/61903/1:1:QV2M-YYYC
+    type: familysearch
+  - id: fs-QV2M-YYYH
+    title: "FamilySearch: Find a Grave index: Jacob Weixel Sr."
+    url: https://www.familysearch.org/ark:/61903/1:1:QV2M-YYYH
+    type: familysearch
+  - id: fs-QV2W-P4MF
+    title: "FamilySearch: Find a Grave index: Edward Paquin"
+    url: https://www.familysearch.org/ark:/61903/1:1:QV2W-P4MF
+    type: familysearch
+  - id: fs-QV2X-BY22
+    title: "FamilySearch: Find a Grave index: Irella Hopkins"
+    url: https://www.familysearch.org/ark:/61903/1:1:QV2X-BY22
+    type: familysearch
+  - id: fs-QVG2-J5L5
+    title: "FamilySearch: Grave record: Patrick McMahon"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVG2-J5L5
+    type: familysearch
+  - id: fs-QVG2-J5LG
+    title: "FamilySearch: Grave record: Mary Jane Dufrisne McMahon"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVG2-J5LG
+    type: familysearch
+  - id: fs-QVG2-J5LP
+    title: "FamilySearch: Grave record: Nora McMahon"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVG2-J5LP
+    type: familysearch
+  - id: fs-QVK1-QYGQ
+    title: "FamilySearch: Find a Grave index: Emilie Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVK1-QYGQ
+    type: familysearch
+  - id: fs-QVKJ-RJYG
+    title: "FamilySearch: Find a Grave index: John Imeson, Elmwood, Perth"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVKJ-RJYG
+    type: familysearch
+  - id: fs-QVLN-B2XJ
+    title: "FamilySearch: Grave record: Alfreda Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVLN-B2XJ
+    type: familysearch
+  - id: fs-QVPB-ZBJB
+    title: "FamilySearch: Ione Imeson obituary index"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVPB-ZBJB
+    type: familysearch
+  - id: fs-QVS3-J7PB
+    title: "FamilySearch: AHSGR obituary index: Katherine Weixel"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVS3-J7PB
+    type: familysearch
+  - id: fs-V37V-5XQ
+    title: "FamilySearch: SSDI: Lawrence Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:V37V-5XQ
+    type: familysearch
+  - id: fs-VTSW-MV4
+    title: "FamilySearch: Birth of Friedrich Bellon, 1852"
+    url: https://www.familysearch.org/ark:/61903/1:1:VTSW-MV4
+    type: familysearch
+  - id: fs-VZYB-NSW
+    title: "FamilySearch: Michigan Death Index: Laurence J Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:VZYB-NSW
+    type: familysearch
+  - id: fs-X43R-9KW2
+    title: "FamilySearch: Quebec marriage index, Raiche-Garon 1868"
+    url: https://www.familysearch.org/ark:/61903/1:1:X43R-9KW2
+    type: familysearch
+  - id: fs-XHQT-8X2B
+    title: "FamilySearch: Death notice of Joseph Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:XHQT-8X2B
+    type: familysearch
+  - id: fs-XKV7-2P2
+    title: "FamilySearch: 1930 census, Jacob Weixel"
+    url: https://www.familysearch.org/ark:/61903/1:1:XKV7-2P2
+    type: familysearch
+  - id: fs-XMV9-S1L3
+    title: "FamilySearch: Gaynal Bellon obituary record"
+    url: https://www.familysearch.org/ark:/61903/1:1:XMV9-S1L3
+    type: familysearch
+  - id: fs-XQ17-3RK
+    title: "FamilySearch: 1930 census Forsyth, Amalia Williamson"
+    url: https://www.familysearch.org/ark:/61903/1:1:XQ17-3RK
+    type: familysearch
+  - id: fs-XQYZ-5N6
+    title: "FamilySearch: 1930 census, McMahon household"
+    url: https://www.familysearch.org/ark:/61903/1:1:XQYZ-5N6
+    type: familysearch
+  - id: fs-XSGV-P5F
+    title: "FamilySearch: 1930 census Chicago, Lawrence Raiche"
+    url: https://www.familysearch.org/ark:/61903/1:1:XSGV-P5F
+    type: familysearch
+  - id: gb-obit
+    title: Gaynal Bellon obituary (Dignity Memorial)
+    url: https://www.dignitymemorial.com/obituaries/east-lansing-mi/gaynal-bellon-10801572
+    type: obituary
+  - id: gbuff-george
+    title: George McMahon obituary (GenealogyBuff)
+    url: https://www.genealogybuff.com/ucd/webbbs_config.pl/read/4477
+    type: obituary
+  - id: gbuff-ruthie
+    title: Ruthie Robinette obituary (GenealogyBuff)
+    url: https://www.genealogybuff.com/ucd/webbbs_config.pl/read/4471
+    type: obituary
+  - id: gcom-rache
+    title: Genealogy.com forum post on Raiche family (2000, unsourced)
+    url: https://www.genealogy.com/forum/surnames/topics/rache/4/
+    type: forum
+  - id: geneanet-nissila
+    title: "Geneanet index: Nissilä"
+    url: https://fi.geneanet.org/fonds/individus/?nom=NISSILA
+    type: index
+  - id: gospelhall
+    title: William Warke testimony (Gospel Hall Audio)
+    url: https://gospelhallaudio.org/sermons/william-warke-testimony-salvation-9-min/
+    type: article
+  - id: grhs-abel
+    title: "GRHS: Karen Abel's Weisenburger research note"
+    url: https://www.grhs.org/chapters/gdo/karenabel.html
+    type: article
+  - id: harold-obit
+    title: Harold Weixel obituary (NewsDakota, 2012)
+    url: https://www.newsdakota.com/2012/05/04/18041/
+    type: obituary
+  - id: hcpress
+    title: Watauga County obituaries Sept 18 2012 (Lillian Imeson)
+    url: https://www.hcpress.com/obituaries/watauga-county-obituaries-compiled-sept-18-2012.html
+    type: obituary
+  - id: hild
+    title: '"Descendants of Johannes Hildenbrand" compiled tree'
+    url: https://www.oocities.org/mcintoshcond/hildenbrand_tree.html
+    type: compiled-tree
+  - id: howden
+    title: "Howdenshire History: Yorkshire-Canada emigration"
+    url: https://howdenshirehistory.co.uk/yorkshire-canada-emigration/
+    type: article
+  - id: ingham-2022
+    title: Ingham Co. Clerk deceased list, Jul 2022
+    url: http://docs.ingham.org/Department/County%20Clerk/Deceased%20Report/2022/Deceased22.07.18.pdf?t=202207181235170
+    type: index
+  - id: lac-1851
+    title: Library and Archives Canada, 1851 census, Drummond family 11 (John Imeson)
+    url: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=census&IdNumber=23110288
+    type: census
+  - id: lac-1851-joseph
+    title: "LAC 1851 census: Joseph Imeson, 80, in John's household"
+    url: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=census&IdNumber=23110291
+    type: census
+  - id: lac-1881
+    title: Library and Archives Canada, 1881 census, Perth B, family 126 (John Imeson)
+    url: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=census&IdNumber=19066421
+    type: census
+  - id: lac-1881-george
+    title: "LAC 1881 census: George Imeson, 18"
+    url: https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=census&IdNumber=19066423
+    type: census
+  - id: lccpg
+    title: Obituary of a different William Warke (1932-2015), ruled out
+    url: https://www.lccpg.com/obituaries/william-warke
+    type: obituary
+  - id: lco-f1003
+    title: "Lanark County Origins: Robert Imeson family F1003"
+    url: https://miller.familygenes.ca/familygroup.php?familyID=F1003&tree=T3
+    type: compiled-tree
+  - id: lco-f5503
+    title: "Lanark County Origins: John Imeson family group F5503"
+    url: https://miller.familygenes.ca/familygroup.php?familyID=F5503&tree=T3
+    type: compiled-tree
+  - id: lehr48
+    title: Lehr Golden Jubilee 1898-1948 bios (transcribed)
+    url: https://www.oocities.org/mcintoshcond/bios.html
+    type: history
+  - id: lehr73
+    title: Lehr Diamond Jubilee 1973 (Digital Horizons)
+    url: https://digitalhorizonsonline.org/digital/api/collection/ndsl-books/id/138715/download
+    type: history
+  - id: lehr73b
+    title: Lehr Diamond Jubilee 1973, Werre family (Digital Horizons)
+    url: https://digitalhorizonsonline.org/digital/api/collection/ndsl-books/id/138729/download
+    type: history
+  - id: loren-obit
+    title: Loren Imeson obituary, Tampa Bay Times 2013
+    url: https://www.legacy.com/us/obituaries/tampabaytimes/name/loren-imeson-obituary?id=11403380
+    type: obituary
+  - id: mcgill-atlas
+    title: "McGill County Atlas: Charles Imeson, Drummond"
+    url: https://digital.library.mcgill.ca/countyatlas/showrecord.php?PersonID=5842
+    type: index
+  - id: migenweb-kent
+    title: Grand Rapids Press obituary index (MiGenWeb Kent)
+    url: https://migenweb.org/archive_ftp/kent/index/index80b.txt
+    type: index
+  - id: nora-obit
+    title: Nora Cerasoli obituary (Ernash Funeral Homes)
+    url: https://www.ernashfuneralhomes.com/obituaries/nora-cerasoli-35619/
+    type: obituary
+  - id: nosorigines
+    title: "Nos Origines: Marguerite Dufresne entry"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=White_Fred-Wilfred&pid=1228894
+    type: compiled-tree
+  - id: o3-bes183xb
+    title: "Odessa3: Bessarabia births 183x"
+    url: http://odessa3.org/collections/stpete/bess/link/bes183xb.txt
+    type: church-index
+  - id: o3-bess185m
+    title: "Odessa3: Bessarabia marriages 185x"
+    url: http://odessa3.org/collections/stpete/bess/link/bess185m.txt
+    type: church-index
+  - id: o3-bess187m
+    title: "Odessa3: Bessarabia marriages 187x"
+    url: http://odessa3.org/collections/stpete/bess/link/bess187m.txt
+    type: church-index
+  - id: o3-neus186b
+    title: "Odessa3: Neusatz births 186x"
+    url: http://odessa3.org/collections/stpete/neusatz/link/neus186b.txt
+    type: church-index
+  - id: o3-rohr183b
+    title: "Odessa3: Rohrbach births 183x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr183b.txt
+    type: church-index
+  - id: o3-rohr184m
+    title: "Odessa3: Rohrbach marriages 184x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr184m.txt
+    type: church-index
+  - id: o3-rohr185b
+    title: "Odessa3: Rohrbach births 185x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr185b.txt
+    type: church-index
+  - id: o3-rohr185d
+    title: "Odessa3: Rohrbach deaths 185x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr185d.txt
+    type: church-index
+  - id: o3-rohr185m
+    title: "Odessa3: Rohrbach marriages 185x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr185m.txt
+    type: church-index
+  - id: o3-rohr186b
+    title: "Odessa3: Rohrbach births 186x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr186b.txt
+    type: church-index
+  - id: o3-rohr187b
+    title: "Odessa3: Rohrbach births 187x"
+    url: http://odessa3.org/collections/stpete/rohr/link/rohr187b.txt
+    type: church-index
+  - id: poyer
+    title: Poyer compiled tree (Hercule Raiche family)
+    url: https://www.genealogy.com/ftm/p/o/y/Jennifer-M-Poyer/WEBSITE-0001/UHP-Index.html
+    type: compiled-tree
+  - id: rw145
+    title: RootsWeb Imeson/Ireland/Dodds family page pafg145 (archived)
+    url: https://web.archive.org/web/2020/https://freepages.rootsweb.com/~wlonie/history/pafg145.htm
+    type: compiled-tree
+  - id: rw145n
+    title: RootsWeb Imeson/Ireland/Dodds notes page pafn145 (archived)
+    url: https://web.archive.org/web/2020/https://freepages.rootsweb.com/~wlonie/history/pafn145.htm
+    type: compiled-tree
+  - id: rw281
+    title: RootsWeb "Dow, Keay and Williamson Families" family page pafg281 (archived)
+    url: https://web.archive.org/web/2020/https://freepages.rootsweb.com/~wlonie/history/pafg281.htm
+    type: compiled-tree
+  - id: rw281n
+    title: RootsWeb notes page pafn281 (archived)
+    url: https://web.archive.org/web/2020/https://freepages.rootsweb.com/~wlonie/history/pafn281.htm
+    type: compiled-tree
+  - id: sbn-bellon-11
+    title: SSA NUMIDENT transcriptions, Bellon (sortedbyname)
+    url: https://sortedbyname.com/letter_b/bellon/index_11.html
+    type: index
+  - id: sbn-dufresne-15
+    title: "SSA SS-5 transcription: Delphine Bergeron Dufresne"
+    url: https://sortedbyname.com/letter_d/dufresne/index_15.html
+    type: index
+  - id: sbn-holmes
+    title: "SSA NUMIDENT transcription: Sally Eleanor Holmes"
+    url: https://sortedbyname.com/letter_h/holmes/index_1426.html
+    type: index
+  - id: sbn-imeson
+    title: SSA NUMIDENT/DMF transcriptions, Imeson (sortedbyname)
+    url: https://sortedbyname.com/letter_i/imeson/index_1.html
+    type: index
+  - id: sbn-imeson-2
+    title: SSA transcriptions, Imeson page 2 (sortedbyname)
+    url: https://sortedbyname.com/letter_i/imeson/index_2.html
+    type: index
+  - id: sbn-katila
+    title: "SSA transcription: Carl Mathew Katila (mother Amalia Kangas)"
+    url: https://sortedbyname.com/letter_k/katila/index_1.html
+    type: index
+  - id: sbn-raiche-1
+    title: SSA transcriptions, Raiche p.1
+    url: https://sortedbyname.com/letter_r/raiche/index_1.html
+    type: index
+  - id: sbn-raiche-2
+    title: SSA transcriptions, Raiche p.2
+    url: https://sortedbyname.com/letter_r/raiche/index_2.html
+    type: index
+  - id: sbn-raiche-4
+    title: SSA transcriptions, Raiche p.4
+    url: https://sortedbyname.com/letter_r/raiche/index_4.html
+    type: index
+  - id: sbn-raiche-6
+    title: SSA transcriptions, Raiche p.6
+    url: https://sortedbyname.com/letter_r/raiche/index_6.html
+    type: index
+  - id: sbn-raiche-7
+    title: SSA transcriptions, Raiche p.7 (sortedbyname)
+    url: https://sortedbyname.com/letter_r/raiche/index_7.html
+    type: index
+  - id: sbn-raiche-8
+    title: SSA transcriptions, Raiche p.8 (sortedbyname)
+    url: https://sortedbyname.com/letter_r/raiche/index_8.html
+    type: index
+  - id: sbn-warke-2
+    title: SSA transcriptions, Warke (sortedbyname)
+    url: https://sortedbyname.com/letter_w/warke/index_2.html
+    type: index
+  - id: sbn-weixel-3
+    title: SSA transcriptions, Weixel (sortedbyname)
+    url: https://sortedbyname.com/letter_w/weixel/index_3.html
+    type: index
+  - id: sorensen-f17747
+    title: "Sorensen webtrees: Blaise Bellon-Serre and Marie Tiers"
+    url: https://www.sorensen.com.au/family/index.php?route=%2Ffamily%2Ftree%2FSorensen%2Ffamily%2FF17747%2FBlaise-Bellon-Serre-Marie-Tiers
+    type: compiled-tree
+  - id: sorensen-f17751
+    title: "Sorensen webtrees: David Bellon-Serre and Suzanne Martin"
+    url: https://www.sorensen.com.au/family/index.php?route=%2Ffamily%2Ftree%2FSorensen%2Ffamily%2FF17751%2FDavid-Bellon-Serre-Suzanne-Martin
+    type: compiled-tree
+  - id: sshy-kaarlela-kuolleet_1771-1792-41
+    title: "Finnish church book (SSHY): Kaarlela burials 1771-92, image 41 (Erik Ericsson Witik, Oct 1792)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/kuolleet_1771-1792_mko219-220/kuvat/41.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-kuulutetut_1824-1854-30
+    title: "Finnish church book (SSHY): Kaarlela banns 1824-54, image 30 (Eric Witik and Anna Brita Räiha, 1835)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/kuulutetut_1824-1854_mko166-169/kuvat/30.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1756-1762-82
+    title: "Finnish church book (SSHY): Kaarlela communion book 1756-62, image 82, Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1756-1762_mko24-30/kuvat/82.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1763-1769-88
+    title: "Finnish church book (SSHY): Kaarlela communion book 1763-69, image 88 (p. 85), Wittick"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1763-1769_mko31-36/kuvat/88.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1770-1775-102
+    title: "Finnish church book (SSHY): Kaarlela communion book 1770-75, image 102 (p. 100), Wittick"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1770-1775_mko37-44/kuvat/102.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1776-1781-111
+    title: "Finnish church book (SSHY): Kaarlela communion book 1776-81, image 111 (p. 110), Witick"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1776-1781_mko45-52/kuvat/111.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1789-1795-115
+    title: "Finnish church book (SSHY): Kaarlela communion book 1789-95, image 115 (p. 113), Korplax, Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1789-1795_mko62-70/kuvat/115.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1796-1802-122
+    title: "Finnish church book (SSHY): Kaarlela communion book 1796-1802, image 122 (p. 119), Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1796-1802_mko71-79/kuvat/122.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1810-1816-8
+    title: "Finnish church book (SSHY): Kaarlela communion book 1810-16, p. 7, Korplax, Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1810-1816_mko89-96/kuvat/8.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1824-1835-12
+    title: "Finnish church book (SSHY): Kaarlela communion book 1824-35, p. 11, Korplax, Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1824-1835_mko105-113/kuvat/12.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-rippikirja_1836-1842-15
+    title: "Finnish church book (SSHY): Kaarlela communion book 1836-42, p. 15, Korplax, Witik"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1836-1842_mko114-123/kuvat/15.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-syntyneet_1808-1841-212
+    title: "Finnish church book (SSHY): Kaarlela baptisms 1808-41, image 212 (Anna Sophia, 14 Feb 1838)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/syntyneet_1808-1841_mko65-73/kuvat/212.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-syntyneet_1808-1841-46
+    title: "Finnish church book (SSHY): Kaarlela baptisms 1808-41, image 46 (Eric, 23 Nov 1814)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/syntyneet_1808-1841_mko65-73/kuvat/46.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-vihityt_1771-1792-5
+    title: "Finnish church book (SSHY): Kaarlela marriages 1771-92, image 5 (Witik Erik Erikson, Dec 1777)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/vihityt_1771-1792_mko196/kuvat/5.jpg
+    type: church-book-image
+  - id: sshy-kaarlela-vihityt_1860-1875-6
+    title: "Finnish church book (SSHY): Kaarlela marriages 1860-75, image 6 (13 Jul 1862)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/vihityt_1860-1875_mko200/kuvat/6.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-rippikirja_1817-1824-174
+    title: "Finnish church book (SSHY): Lohtaja communion book 1817-24, image 174, Havela"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/rippikirja_1817-1824_uk517/kuvat/174.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-rippikirja_1850-1856-280
+    title: "Finnish church book (SSHY): Lohtaja communion book 1850-56, p. 285, Lohtea No 22 Havela"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/rippikirja_1850-1856_mko108-119/kuvat/280.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-rippikirja_1857-1863-413
+    title: "Finnish church book (SSHY): Lohtaja communion book 1857-63, p. 422, Perttula"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/rippikirja_1857-1863_mko120-135/kuvat/413.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-rippikirja_1871-1876-72
+    title: "Finnish church book (SSHY): Lohtaja communion book 1871-76, p. 71, Nissilä"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/rippikirja_1871-1876_mko148-156/kuvat/72.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1795-1814-18
+    title: "Finnish church book (SSHY): Lohtaja baptisms 1795-1814, image 18 (26 Jan 1797, Havela torpare)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1795-1814_mko398-403/kuvat/18.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1837-1861-18
+    title: "Finnish church book (SSHY): Lohtaja baptisms 1837-61, image 18 (Matts Wilhelm, 13 Nov 1838)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1837-1861_mko412-419/kuvat/18.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1862-1886-23
+    title: "Finnish church book (SSHY): Lohtaja baptisms, image 23 (Matts Alfred, 26 Sep 1867)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1862-1886_mko420-425/kuvat/23.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1862-1886-32
+    title: "Finnish church book (SSHY): Lohtaja baptisms, image 32 (Johan Herman, 20 Feb 1870)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1862-1886_mko420-425/kuvat/32.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1862-1886-39
+    title: "Finnish church book (SSHY): Lohtaja baptisms 1862-1886, image 39 (Anders Christian, 26 Nov 1871)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1862-1886_mko420-425/kuvat/39.jpg
+    type: church-book-image
+  - id: sshy-lohtaja-syntyneet_1862-1886-5
+    title: "Finnish church book (SSHY): Lohtaja baptisms, image 5 (Hilma Sofia, 22 Oct 1862)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/lohtaja/syntyneet_1862-1886_mko420-425/kuvat/5.jpg
+    type: church-book-image
+  - id: stumpp
+    title: Karl Stumpp, The Emigration from Germany to Russia 1763-1862 (PDF)
+    url: https://stumpp.foxping.com/docs/Stumpp%20Emigration%20from%20Germany%20to%20Russia%20that%20includes%20comments.pdf
+    type: book
+  - id: uplook-2004
+    title: UPLOOK magazine, Oct-Nov 2004 (death notice)
+    url: https://www.uplook.org/images/pdf/2004_08.pdf
+    type: periodical
+  - id: verne-obit
+    title: Veronica "Verne" Schei obituary (Griffin Funeral Home)
+    url: https://www.griffinfuneralhome.com/obituary/6203753
+    type: obituary
+  - id: waldenser-duerrmenz
+    title: "waldenser.de: Dürrmenz"
+    url: https://www.waldenser.de/orte/standard-titel-15
+    type: article
+  - id: waldenser-schoenenberg
+    title: "waldenser.de: Schönenberg"
+    url: https://www.waldenser.de/orte/standard-titel-3
+    type: article
+  - id: wb-obit
+    title: Wesley Bellon obituary (Gorsline Runciman, 2022)
+    url: https://www.dignitymemorial.com/obituaries/east-lansing-mi/wesley-bellon-10636694
+    type: obituary
+  - id: weist-f73
+    title: weist.net Pfeifle family sheet
+    url: https://www.weist.net/family/f73.html
+    type: compiled-tree
+  - id: wellness
+    title: "Wellness.com listing: Elizabeth Warke Imeson MD"
+    url: https://www.wellness.com/dir/2240037/general-practitioner/mi/lansing/elizabeth-warke-imeson-md
+    type: web
+  - id: wiki-tolonen
+    title: "Finnish Wikipedia: Karl Leonhard Tolonen"
+    url: https://fi.wikipedia.org/wiki/Karl_Leonhard_Tolonen
+    type: article
+  - id: wikitree-warke
+    title: WikiTree WARKE surname page
+    url: https://www.wikitree.com/genealogy/WARKE
+    type: compiled-tree
+  - id: wikitree-wiedmaier
+    title: "WikiTree: Barbara Wiedmaier (Wiedmaier-20)"
+    url: https://www.wikitree.com/wiki/Wiedmaier-20
+    type: compiled-tree
+  - id: zenodo
+    title: Finnish migration records 1800-1920 dataset (Zenodo 15606656)
+    url: https://zenodo.org/records/15606656
+    type: dataset
+  - id: zim-emma
+    title: "Zimbelmann tree: Emma E. Weixel"
+    url: https://www.uwe-zimbelmann.de/getperson.php?personID=I138461&tree=tree1
+    type: compiled-tree
+  - id: zim-f107095
+    title: "Zimbelmann tree: Jacob Weichsel (b. 1787) and Louisa"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F107095&tree=tree1
+    type: compiled-tree
+  - id: zim-f107096
+    title: "Zimbelmann tree: Carl Ross and Louisa Kurz"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F107096&tree=tree1
+    type: compiled-tree
+  - id: zim-f13924
+    title: "Zimbelmann tree: Andreas Pfeifle and Rosina Sinkbeil"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F13924&tree=tree1
+    type: compiled-tree
+  - id: zim-f27888
+    title: "Zimbelmann tree: Daniel Weißenburger and Anna Maria Vollmer"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27888&tree=tree1
+    type: compiled-tree
+  - id: zim-f27889
+    title: "Zimbelmann tree: Johann Valentin Weißenburger and Anna Barbara Kauder"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27889&tree=tree1
+    type: compiled-tree
+  - id: zim-f27901
+    title: "Zimbelmann tree: Valentin Weißenburger family F27901"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27901&tree=tree1
+    type: compiled-tree
+  - id: zim-f27926
+    title: "Zimbelmann tree: Valentin Weißenburger family F27926"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27926&tree=tree1
+    type: compiled-tree
+  - id: zim-f27927
+    title: "Zimbelmann tree: Franz Weißenburger and Maria Christina Pfeifle"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27927&tree=tree1
+    type: compiled-tree
+  - id: zim-f27932
+    title: "Zimbelmann tree: Jacob Weixel and Katharina Weißenburger"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F27932&tree=tree1
+    type: compiled-tree
+  - id: zim-f37170
+    title: "Zimbelmann tree: Jacob Weichsel and Eva Ross"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F37170&tree=tree1
+    type: compiled-tree
+  - id: zim-f71930
+    title: "Zimbelmann tree: Johann Georg Bellon and Karolina Vaatz"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F71930&tree=tree1
+    type: compiled-tree
+  - id: zim-f71936
+    title: "Zimbelmann tree: Andreas Bellon and Friederike Höffle"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F71936&tree=tree1
+    type: compiled-tree
+  - id: zim-f73963
+    title: "Zimbelmann tree: Ruff and Ochner family"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F73963&tree=tree1
+    type: compiled-tree
+  - id: zim-f75165
+    title: "Zimbelmann tree: Wiedmaier family F75165"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F75165&tree=tree1
+    type: compiled-tree
+  - id: zim-f89193
+    title: "Zimbelmann tree: Wiedmaier family F89193"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F89193&tree=tree1
+    type: compiled-tree
+  - id: zim-f89194
+    title: "Zimbelmann tree: Wiedmaier family F89194"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F89194&tree=tree1
+    type: compiled-tree
+  - id: zim-f94280
+    title: "Zimbelmann tree: Jakob Pfeifle and Anna Dorothea Renz"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F94280&tree=tree1
+    type: compiled-tree
+  - id: zim-f96221
+    title: "Zimbelmann tree: Vaatz and Stief"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F96221&tree=tree1
+    type: compiled-tree
+  - id: zim-hoeffle
+    title: "Zimbelmann tree: Johann Karl Friedrich Höffle"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I248273&tree=tree1
+    type: compiled-tree
+  - id: zim-i89897
+    title: "Zimbelmann tree: Katharina Weißenburger"
+    url: https://www.uwe-zimbelmann.de/getperson.php?personID=I89897&tree=tree1
+    type: compiled-tree
+  - id: zim-johann
+    title: "Zimbelmann tree: Johann Bellon"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I84469&tree=tree1
+    type: compiled-tree
+  - id: zionhist
+    title: Eureka SD Zion Lutheran history (Odessa3)
+    url: http://odessa3.org/collections/churches/link/zionhist.txt
+    type: history

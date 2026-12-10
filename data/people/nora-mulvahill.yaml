@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nora-mulvahill
+name: Nora (Mulvahill) McMahon
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1846"
+  place: Ireland
+  confidence: C
+  sources:
+    - fs-QVG2-J5LP
+death:
+  date: 1 May 1930
+  confidence: C
+  sources:
+    - fs-QVG2-J5LP
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - dcl-fc
+spouses:
+  - person: patrick-mcmahon
+conflicts:
+  - Maiden name Mulvahill (1908 marriage index) / "Muvahill" (grave record); not verified elsewhere.
+sources:
+  - fs-MZSG-ZRS

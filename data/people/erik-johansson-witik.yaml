@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erik-johansson-witik
+name: Erik Johansson Witik
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 Nov 1814
+  place: Korplax village, Kaarlela, Finland
+  confidence: C
+  sources:
+    - sshy-kaarlela-syntyneet_1808-1841-46
+    - sshy-kaarlela-rippikirja_1836-1842-15
+    - sshy-kaarlela-rippikirja_1824-1835-12
+parents:
+  father: johan-ersson-witik
+  mother: anna-mattsdotter
+  confidence: C
+spouses:
+  - person: anna-brita-jacobsdotter
+    marriage:
+      date: about Oct 1835 (banns 26 Sep 1835)
+      place: Kaarlela, Finland
+      confidence: C
+      sources:
+        - sshy-kaarlela-kuulutetut_1824-1854-30
+facts:
+  - type: Baptism
+    text: 'Baptised 25 Nov 1814: "Bd. Joh. Ersson Witik H. Anna, Son Eric"; sponsors Joh. Matts. Witik and Matts Erics.'
+    confidence: C
+    sources:
+      - sshy-kaarlela-syntyneet_1808-1841-46
+notes: The 1829-36 Kaarlela marriages are missing from the SSHY scan, so the marriage entry itself was not seen.
+sources: []

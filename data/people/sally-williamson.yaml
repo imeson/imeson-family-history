@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sally-williamson
+name: Sally Eleanor (Williamson) Holmes
+sex: F
+living: false
+confidence: C
+birth:
+  date: 16 Nov 1915
+  place: Gwinn, Marquette Co., Michigan
+  confidence: C
+  sources:
+    - sbn-holmes
+    - fs-6KQX-P347
+death:
+  date: 24 Sep 2005
+  confidence: C
+  sources:
+    - sbn-holmes
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+notes: Probably the child indexed as "Charlette" (age 4) in the 1920 census (P). Her NUMIDENT names father "Andrews C Williamson" and mother Amalia Kangas.
+sources: []

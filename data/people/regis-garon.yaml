@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: regis-garon
+name: Régis (or Richard) Garon
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: ursule-poirier
+facts:
+  - type: Occupation
+    text: Cultivateur; witness at his daughter's 1868 marriage.
+    confidence: P
+    sources:
+      - fs-img-bic-1868
+conflicts:
+  - First name read as Régis (1868 register, uncertain) vs Richard (1932 death record).
+sources: []

@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alexander-mattsson
+name: Alexander Mattsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 30 Jul 1849
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+sources: []

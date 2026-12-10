@@ -1,0 +1,54 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: roger-imeson
+name: Roger Wayne Imeson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 27 Jul 1931
+  place: Sault Ste. Marie, Chippewa Co., Michigan
+  confidence: C
+  sources:
+    - fag-144671085
+    - sbn-imeson
+death:
+  date: 27 Oct 2004
+  place: East Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-144671085
+    - sbn-imeson
+burial:
+  place: Evergreen Cemetery, Lansing, Michigan (Sec J, Lot 40G)
+  confidence: C
+  sources:
+    - fag-144671085
+parents:
+  father: bert-imeson
+  mother: ione-williamson
+  confidence: C
+spouses:
+  - person: elizabeth-warke
+    marriage:
+      confidence: C
+      sources:
+        - ei-obit
+facts:
+  - type: Military
+    text: US Army, 19 Jun 1954 - 31 Mar 1956.
+    confidence: C
+    sources:
+      - fag-144671085
+  - type: Death notice
+    text: Death notice in UPLOOK (Christian Brethren magazine), Oct-Nov 2004.
+    confidence: C
+    sources:
+      - uplook-2004
+conflicts:
+  - "Death date: 27 Oct 2004 (NUMIDENT, Find a Grave) vs 28 Oct 2004 (Army file)."
+  - A RootsWeb note citing a marriage on 24 May 1958 to Elsie Maxine Lundy belongs to George Ross Imeson, not Roger.
+open_questions:
+  - Date and place of Roger and Elizabeth's marriage (possibly Cook Co., Illinois, late 1950s).
+sources:
+  - rw281
+  - sbn-imeson

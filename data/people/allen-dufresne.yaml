@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: allen-dufresne
+name: Allen J. DuFrisne
+sex: M
+living: false
+confidence: C
+birth:
+  date: Oct 1897
+  place: Breen Twp., Michigan
+  confidence: C
+  sources: []
+parents:
+  father: john-louis-dufresne
+  mother: delphine-bergeron
+  confidence: C
+sources:
+  - fs-MSM9-GM3

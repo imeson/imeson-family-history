@@ -1,0 +1,51 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-raiche
+name: Joseph Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: 3 Aug 1848
+  place: Quebec, Canada
+  confidence: C
+  sources:
+    - fs-KFQ6-VZG
+death:
+  date: 23 Jul 1945
+  place: Meyer Twp., Menominee Co., Michigan
+  confidence: C
+  sources:
+    - fs-KFQ6-VZG
+parents:
+  father: francois-raiche
+  mother: adelaide-lavoie
+  confidence: C
+spouses:
+  - person: emilie-garon
+    marriage:
+      date: 14 Sep 1868
+      place: Sainte-Cécile-du-Bic, Rimouski, Quebec
+      confidence: C
+      sources:
+        - fs-X43R-9KW2
+        - fs-img-bic-1868
+facts:
+  - type: Census
+    text: "1900 Meyer Twp: Joe 54 (b. Aug 1846), Emeline 50, married 32 years, 13 children (7 living)."
+    confidence: C
+    sources:
+      - fs-MS9D-Z2Z
+  - type: Census
+    text: "1920 Meyer: Joseph 72, father in son Alex's household, arrived 1870."
+    confidence: C
+    sources:
+      - fs-MZQF-8BD
+  - type: Death notice
+    text: Names children Henry, Alex, Bert, Mrs Paquin and Mrs Rochon.
+    confidence: C
+    sources:
+      - fs-XHQT-8X2B
+conflicts:
+  - "Birth: Aug 1846 (1900 census) vs 3 Aug 1848 (death certificate)."
+  - 'Father: "Joseph Raiche" (1945 death certificate) vs François Raiche (1868 marriage, where François is a witness). The marriage is preferred.'
+sources: []

@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-weisenburger-1858
+name: Daniel Weisenburger
+sex: M
+living: false
+confidence: C
+birth:
+  date: 17 Sep 1858
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+parents:
+  father: valentin-weissenburger
+  mother: anna-gall
+  confidence: C
+sources: []

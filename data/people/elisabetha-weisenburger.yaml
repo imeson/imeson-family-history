@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabetha-weisenburger
+name: Elisabetha Weisenburger
+sex: F
+living: false
+confidence: P
+birth:
+  date: 22 Aug 1883
+  place: South Dakota
+  confidence: P
+  sources:
+    - zim-f27927
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+sources:
+  - fag-58852333
+  - zim-f27927

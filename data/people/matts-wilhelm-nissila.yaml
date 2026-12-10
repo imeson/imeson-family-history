@@ -1,0 +1,54 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matts-wilhelm-nissila
+name: Matts Wilhelm Mattsson Nissilä (Havila)
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Matt W. Nissila
+  - Matt Williamson
+  - Wm. Junttila (Herman's marriage)
+birth:
+  date: 13 Nov 1838
+  place: Lohtea village, Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-syntyneet_1837-1861-18
+    - sshy-lohtaja-rippikirja_1850-1856-280
+    - sshy-lohtaja-rippikirja_1871-1876-72
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+spouses:
+  - person: anna-sofia-witik
+    marriage:
+      date: 13 Jul 1862
+      place: Kaarlela parish, Finland
+      confidence: C
+      sources:
+        - sshy-kaarlela-vihityt_1860-1875-6
+facts:
+  - type: Residence
+    text: Havela farm, Lohtea (1850-56, with his parents); Perttula farm (1857-63, with his parents and his young family); Nissilä holding, Lohtea (1871-76).
+    confidence: C
+    sources:
+      - sshy-lohtaja-rippikirja_1850-1856-280
+      - sshy-lohtaja-rippikirja_1857-1863-413
+      - sshy-lohtaja-rippikirja_1871-1876-72
+  - type: Status
+    text: "\"Bondeson\" (farmer's son) in 1862; \"Landbonde\" at Christian's 1871 baptism."
+    confidence: C
+    sources:
+      - sshy-kaarlela-vihityt_1860-1875-6
+      - sshy-lohtaja-syntyneet_1862-1886-39
+conflicts:
+  - His farm-name changes (Havila/Havela, Berttula/Perttula, Nissilä) follow where he lived. In the US his sons gave his name as Matt W. Nissila, Matt Williamson or Wm. Junttila.
+sources: []
+images:
+  - file: records/lohtaja-1857-63-perttula-b.jpg
+    caption: "Lohtaja communion book 1857-63, image 413: Matts Vilhelm Mattsson, wife Anna Sofia, daughter Hilma Sofia."
+    source: sshy-lohtaja-rippikirja_1857-1863-413
+  - file: records/lohtaja-1857-63-perttula-c.jpg
+    caption: Same page, continued.
+    source: sshy-lohtaja-rippikirja_1857-1863-413

@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-michael-rudolph
+name: Georg Michael Rudolph
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: katharina-neuwirth
+sources:
+  - zim-f75165

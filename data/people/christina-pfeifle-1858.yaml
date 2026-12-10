@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-pfeifle-1858
+name: Christina Pfeifle
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1858"
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+parents:
+  father: jakob-pfeifle
+  mother: dorothea-renz
+  confidence: C
+sources: []

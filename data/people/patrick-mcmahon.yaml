@@ -1,0 +1,43 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: patrick-mcmahon
+name: Patrick McMahon
+sex: M
+living: false
+confidence: C
+birth:
+  date: Mar 1842
+  place: Ireland
+  confidence: C
+  sources:
+    - fs-MSMV-L1Y
+death:
+  date: 15 Mar 1931
+  confidence: C
+  sources:
+    - fs-QVG2-J5L5
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - dcl-fc
+spouses:
+  - person: nora-mulvahill
+    marriage:
+      date: about 1875
+      confidence: P
+      sources:
+        - fs-MSMV-L1Y
+facts:
+  - type: Census
+    text: "1880 Spalding, Menominee: Patric 35 and Hannora 32, both b. Ireland, son James 1."
+    confidence: C
+    sources:
+      - fs-MWS1-798
+  - type: Census
+    text: "1900 Stambaugh, Iron Co.: Patrick 58, Nora 55, married 25 years; Jas 21, John 18, Maggie 16."
+    confidence: C
+    sources:
+      - fs-MSMV-L1Y
+open_questions:
+  - Irish county of origin, immigration and marriage.
+sources: []

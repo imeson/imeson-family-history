@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabeth-rudolph
+name: Elisabeth Catherina (Rudolph) Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: 5 Sep 1803
+  place: Adersbach, Baden
+  confidence: P
+  sources:
+    - zim-f75165
+death:
+  date: 30 Dec 1858
+  place: Alexanderhilf, South Russia
+  confidence: P
+  sources:
+    - zim-f75165
+parents:
+  father: georg-michael-rudolph
+  mother: katharina-neuwirth
+  confidence: P
+spouses:
+  - person: karl-wiedmaier
+sources: []

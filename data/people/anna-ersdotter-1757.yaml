@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-ersdotter-1757
+name: Anna Ersdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 14 Sep 1757
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1796-1802-122
+spouses:
+  - person: erik-eriksson-witik-1753
+facts:
+  - type: Widowhood
+    text: Widow and head of the Witik household by 1796-1802; still listed as "Mod" (mother) in 1810-16.
+    confidence: P
+    sources:
+      - sshy-kaarlela-rippikirja_1796-1802-122
+      - sshy-kaarlela-rippikirja_1810-1816-8
+open_questions:
+  - Her baptism (not found 12-17 Sep 1757 in Kaarlela) and her home village (written in the 1777 marriage entry but not read).
+sources: []
+images:
+  - file: records/kaarlela-1796-1802-witik.jpg
+    caption: "Kaarlela communion book 1796-1802, image 122: the widow Anna Ersd:r 1757 and her children."
+    source: sshy-kaarlela-rippikirja_1796-1802-122

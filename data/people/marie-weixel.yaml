@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-weixel
+name: Mary "Marie" (Weixel) Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 9 May 1903
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - fag-184945494
+    - sbn-bellon-11
+death:
+  date: 21 Apr 1989
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-184945494
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+spouses:
+  - person: victor-bellon
+conflicts:
+  - "Birth: 9 May 1903 (Find a Grave and SSA) vs 9 Mar 1903 (Hildenbrand tree). SSA is likely right."
+sources:
+  - fag-152700321
+  - hild

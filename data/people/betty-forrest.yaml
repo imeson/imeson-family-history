@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: betty-forrest
+name: Betty Cameron Elizabeth (Forrest) Whiting
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1911"
+  confidence: C
+  sources:
+    - fag-187633065
+death:
+  date: "1990"
+  confidence: C
+  sources:
+    - fag-187633065
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: C
+sources: []

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karolina-wiedmaier
+name: Karolina Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: 1 Mar 1827
+  confidence: P
+  sources:
+    - zim-f75165
+parents:
+  father: karl-wiedmaier
+  mother: elisabeth-rudolph
+  confidence: P
+sources: []

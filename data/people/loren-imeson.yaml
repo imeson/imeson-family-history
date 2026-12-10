@@ -1,0 +1,46 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: loren-imeson
+name: Loren George Christian Imeson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 8 Nov 1929
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - loren-obit
+    - fag-115972631
+death:
+  date: 22 Aug 2013
+  place: Bethlen Home, Ligonier, Pennsylvania
+  confidence: C
+  sources:
+    - loren-obit
+burial:
+  place: Lakeview Cemetery, Kinross, Chippewa Co., Michigan
+  confidence: C
+  sources:
+    - fag-115972631
+parents:
+  father: bert-imeson
+  mother: ione-williamson
+  confidence: C
+spouses:
+  - person: lillian-kujala
+facts:
+  - type: Military
+    text: US Army Sgt., Korea (1951-52).
+    confidence: C
+    sources:
+      - loren-obit
+  - type: Residence
+    text: Clearwater, Florida, and Blowing Rock, North Carolina (Blowing Rock Inn).
+    confidence: C
+    sources:
+      - loren-obit
+conflicts:
+  - Death year 2013 (DMF, obituary) vs 2011 (Army file).
+  - RootsWeb pafg281 omits Loren from Bert and Ione's children, but its own 1930 census note lists "Loren, 1" (indexed as Iverson).
+sources:
+  - sbn-imeson-2

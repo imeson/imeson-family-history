@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ruth-williamson
+name: Ruth Williamson
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1917-18
+  place: Michigan
+  confidence: P
+  sources:
+    - fs-MZQD-KXH
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+open_questions:
+  - Possibly the "Williamson, Ruth Fellers (Forsyth)" card at the Archives of Michigan (U).
+sources: []

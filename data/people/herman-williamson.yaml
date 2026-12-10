@@ -1,0 +1,50 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: herman-williamson
+name: Johan Herman "Herman" Williamson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 20 Feb 1870
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-syntyneet_1862-1886-32
+    - sshy-lohtaja-rippikirja_1871-1876-72
+death:
+  date: 13 Aug 1900
+  place: Negaunee, Michigan
+  confidence: C
+  sources:
+    - fs-FH2M-7YV
+burial:
+  place: Ishpeming Cemetery, Michigan (plot 8-9-23)
+  confidence: C
+  sources:
+    - fag-213860316
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: P
+spouses:
+  - name: Hilma Niemi (daughter of Jacob Niemi and Johanna)
+    marriage:
+      date: 27 May 1899
+      confidence: C
+      sources:
+        - fs-N3FQ-K42
+facts:
+  - type: Census
+    text: "1900 Negaunee: brother in Alfred Williamson's household; teamster; immigrated 1890."
+    confidence: C
+    sources:
+      - census1900-ed125
+  - type: Occupation
+    text: Miner (death record).
+    confidence: C
+    sources:
+      - fs-FH2M-7YV
+conflicts:
+  - "Birth: 20 Feb 1870 (baptism) vs Apr 1870 (1900 census) vs 1869 (grave)."
+  - Parents given as Matt Williamson and Annie Wetikka (death) and as Wm. Junttila and Sophia Vitilka (marriage).
+sources: []

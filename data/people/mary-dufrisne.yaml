@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-dufrisne
+name: Mary Jane "Mamie" (DuFrisne) McMahon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 4 Apr 1889 (or Feb 1888)
+  place: Michigan (or Wisconsin)
+  confidence: C
+  sources:
+    - fs-QVG2-J5LG
+death:
+  date: 6 Dec 1973
+  confidence: C
+  sources:
+    - fs-QVG2-J5LG
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - fs-QVG2-J5LG
+parents:
+  father: john-louis-dufresne
+  mother: delphine-bergeron
+  confidence: P
+spouses:
+  - person: john-mcmahon
+conflicts:
+  - "Birth date: 4 Apr 1889 (grave record) vs Feb 1888 (1900 census)."
+  - "Birthplace: Wisconsin (1908 marriage) vs Michigan (1900 census, an Ancestry tree)."
+  - Surname spelled DuFrisne / DuFresne / Dufrense.
+notes: "Parents probable-strong: she is the \"Mamie\" (12) in John and Josephine Dufrisne's 1900 household; her 1908 marriage names her father Jack Dufrense."
+sources:
+  - fs-MSM9-GM3

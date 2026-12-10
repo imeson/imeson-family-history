@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: laura-paquin
+name: Laura Paquin
+sex: F
+living: false
+confidence: C
+birth:
+  confidence: C
+  sources: []
+parents:
+  father: edward-paquin
+  mother: amelia-lafrance
+  confidence: C
+sources:
+  - fs-MS9D-Z21

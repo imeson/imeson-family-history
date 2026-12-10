@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-friedrich-wiedmaier-1741
+name: Jacob Friedrich Wiedmaier
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Feb 1741
+  place: Sindelfingen, Württemberg
+  confidence: P
+  sources:
+    - zim-f89194
+death:
+  date: 12 Aug 1816
+  confidence: P
+  sources:
+    - zim-f89194
+parents:
+  father: johann-jakob-wiedmaier
+  confidence: P
+spouses:
+  - person: maria-johanna-hauser
+    marriage:
+      date: 27 Nov 1764
+      place: Sindelfingen
+      confidence: P
+      sources:
+        - zim-f89194
+sources: []

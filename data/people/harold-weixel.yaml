@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: harold-weixel
+name: Harold Weixel
+sex: M
+living: false
+confidence: C
+birth:
+  date: 11 Aug 1917
+  place: near Lehr, North Dakota
+  confidence: C
+  sources:
+    - harold-obit
+death:
+  date: 2 May 2012
+  confidence: C
+  sources:
+    - harold-obit
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+sources:
+  - fag-152700321
+  - fag-58852333

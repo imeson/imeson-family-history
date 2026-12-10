@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-ersson-witik
+name: Johan Ersson Witik
+sex: M
+living: false
+confidence: P
+birth:
+  date: 16 or 28 Mar 1784
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+    - sshy-kaarlela-rippikirja_1824-1835-12
+    - sshy-kaarlela-rippikirja_1810-1816-8
+    - sshy-kaarlela-rippikirja_1796-1802-122
+death:
+  date: before 1842 (cross in the 1836-42 book)
+  confidence: U
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: erik-eriksson-witik-1753
+  mother: anna-ersdotter-1757
+  confidence: P
+spouses:
+  - person: anna-mattsdotter
+    marriage:
+      date: about 1813
+      confidence: P
+      sources:
+        - sshy-kaarlela-rippikirja_1810-1816-8
+conflicts:
+  - "Birth date: 16 Mar 1784 (1796-1802 book) vs 28 Mar 1784 (1810-16, 1824-35, 1836-42 books). Neither date is in the Kaarlela baptisms for March 1784."
+open_questions:
+  - His baptism (not in the Kaarlela 1784 baptisms for 12 Mar-30 Apr).
+sources: []

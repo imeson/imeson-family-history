@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lillian-kujala
+name: Lillian Eleanor (Kujala) Imeson
+sex: F
+living: false
+confidence: C
+birth:
+  date: 24 Jun 1931
+  place: Rudyard, Michigan
+  confidence: C
+  sources:
+    - hcpress
+death:
+  date: 16 Sep 2012
+  confidence: C
+  sources:
+    - loren-obit
+    - hcpress
+spouses:
+  - person: loren-imeson
+notes: Daughter of Matti and Ida (Haapala) Kujala; siblings Lena Piirainen, Wilho, Emil, Ernest, Albert. Lutheran. Finnish ancestry by marriage into the Imeson family (Loren's line, not Roger's).
+sources:
+  - hcpress

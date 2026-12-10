@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karl-wiedmaier
+name: Karl Friedrich Wiedmaier
+sex: M
+living: false
+confidence: P
+birth:
+  date: 3 Oct 1800
+  place: Sindelfingen, Württemberg
+  confidence: P
+  sources:
+    - zim-f75165
+death:
+  date: 12 Oct 1850
+  place: Alexanderhilf, South Russia
+  confidence: P
+  sources:
+    - zim-f75165
+parents:
+  father: friedrich-jacob-wiedmaier
+  mother: margaretha-dahlinger
+  confidence: P
+spouses:
+  - person: elisabeth-rudolph
+    marriage:
+      date: 27 Aug 1828
+      place: Alexanderhilf
+      confidence: P
+      sources:
+        - zim-f75165
+conflicts:
+  - "Marriage 1828 is after daughters Christina (1824) and Karolina (1 Mar 1827): a date is wrong or Christina is from an earlier marriage."
+sources: []

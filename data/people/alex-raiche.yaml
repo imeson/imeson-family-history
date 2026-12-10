@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alex-raiche
+name: Alexander "Aleck" Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1892
+  confidence: C
+  sources: []
+parents:
+  father: joseph-raiche
+  mother: emilie-garon
+  confidence: C
+notes: Joseph lived in Alex's household in 1920. Alex married a Paquin (Leoville).
+sources:
+  - fs-MS9D-Z2Z
+  - fs-XHQT-8X2B

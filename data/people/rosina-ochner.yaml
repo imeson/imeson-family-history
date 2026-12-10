@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rosina-ochner
+name: Rosina (Ochner) Ruff
+sex: F
+living: false
+confidence: P
+birth:
+  date: 29 Nov 1762
+  place: Feldrennach, Württemberg
+  confidence: P
+  sources:
+    - zim-f73963
+parents:
+  father: johannes-ochner
+  mother: anna-maria-mitschele
+  confidence: P
+spouses:
+  - person: jacob-friedrich-ruff
+notes: '"Rosina Ochuerin" in the Hildenbrand tree = Ochner with the feminine -in ending.'
+sources: []

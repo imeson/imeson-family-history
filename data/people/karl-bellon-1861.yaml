@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karl-bellon-1861
+name: Karl Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 5 Sep 1861
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - o3-rohr186b
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

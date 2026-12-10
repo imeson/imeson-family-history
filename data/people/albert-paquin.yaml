@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: albert-paquin
+name: Albert Paquin
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1894
+  confidence: C
+  sources: []
+parents:
+  father: edward-paquin
+  mother: amelia-lafrance
+  confidence: C
+sources:
+  - fs-MS9D-Z21

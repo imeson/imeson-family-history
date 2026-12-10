@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-ersson-1789
+name: Jacob Ersson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 5 or 18 Sep 1789
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1796-1802-122
+parents:
+  father: erik-eriksson-witik-1753
+  mother: anna-ersdotter-1757
+  confidence: P
+spouses:
+  - name: Brita Magdalena (b. 1790 or 1798)
+    marriage:
+      confidence: P
+      sources:
+        - sshy-kaarlela-rippikirja_1824-1835-12
+sources: []

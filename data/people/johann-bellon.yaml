@@ -1,0 +1,60 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-bellon
+name: Johann Friedrich "John" Bellon Sr.
+sex: M
+living: false
+confidence: C
+birth:
+  date: 25 Jun 1862
+  place: Crimea, Neusatz Lutheran parish, South Russia
+  confidence: C
+  sources:
+    - o3-neus186b
+    - lehr48
+    - eb-book
+death:
+  date: 11 Jan 1939
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - fag-58851667
+burial:
+  place: Lehr City Cemetery, North Dakota
+  confidence: C
+  sources:
+    - fag-58851667
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+spouses:
+  - person: maria-hildenbrand
+    marriage:
+      date: "1886"
+      place: South Russia
+      confidence: C
+      sources:
+        - fag-58851670
+        - hild
+facts:
+  - type: Baptism
+    text: '"Bellon, Johann Fredrich, 25 Jun 1862, Neusatz, father Johann Georg" (late entry, film 1884123-4, p. 421, reg. 57).'
+    confidence: C
+    sources:
+      - o3-neus186b
+  - type: Emigration
+    text: Left in winter 1893-94 with 5 children via Warsaw, Berlin and Hamburg (family book, P); arrived spring 1894 at Kulm, ND.
+    confidence: C
+    sources:
+      - lehr48
+      - eb-book
+  - type: Homestead
+    text: Sod house on NE1/4 Sec. 27-132-69, McIntosh Co.; later NW1/4 Sec. 26-133-69, Logan Co. Cream buyer, Logan Co. assessor, school clerk. 15 children, the first 5 born in Russia.
+    confidence: C
+    sources:
+      - lehr48
+conflicts:
+  - "Birthplace: Worms, Beresan (Hildenbrand tree, Zimbelmann) vs Crimea (Neusatz record, Lehr 1948 history, family book). Crimea wins."
+sources:
+  - zim-johann
+  - hild

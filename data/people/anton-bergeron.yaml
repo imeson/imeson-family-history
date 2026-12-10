@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anton-bergeron
+name: Anton Bergeron
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: delphine-tovette
+sources:
+  - sbn-dufresne-15

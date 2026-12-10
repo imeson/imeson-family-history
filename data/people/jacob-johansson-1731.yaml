@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-johansson-1731
+name: Jacob Johansson (Witik)
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1731"
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1776-1781-111
+    - sshy-kaarlela-rippikirja_1763-1769-88
+spouses:
+  - person: brita-witik
+notes: Head of the Witik household 1763-81; probably Erik b. 1753's stepfather. Children with Brita include Lisa Jacobsdotter (1766) and Jacob (1770).
+sources: []

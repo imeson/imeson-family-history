@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabelle-raiche
+name: Isabelle Verna (Raiche) Dufresne
+sex: F
+living: false
+confidence: C
+birth:
+  date: 25 Jan 1908
+  confidence: C
+  sources:
+    - sbn-raiche-1
+parents:
+  father: albert-raiche
+  mother: alfreda-paquin
+  confidence: C
+sources:
+  - sbn-raiche-1

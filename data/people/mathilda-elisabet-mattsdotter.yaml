@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mathilda-elisabet-mattsdotter
+name: Mathilda Elisabet Mattsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 14 Mar 1853
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+sources: []

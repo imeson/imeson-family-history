@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-carl-weixel
+name: John Carl Weixel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1880"
+  confidence: P
+  sources:
+    - fag-58852332
+death:
+  date: "1956"
+  confidence: P
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: P
+sources: []

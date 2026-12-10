@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-imeson-1846
+name: Elizabeth Imeson
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1846
+  place: Canada
+  confidence: P
+  sources:
+    - lac-1851
+parents:
+  father: john-imeson-1816
+  mother: mary-ann-imeson
+  confidence: P
+sources:
+  - rw145n

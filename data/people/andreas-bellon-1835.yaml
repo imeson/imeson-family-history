@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-bellon-1835
+name: Andreas Bellon
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1835
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - stumpp
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: P
+spouses:
+  - name: Magdalene Frank
+    marriage:
+      date: 2 Nov 1854
+      place: Rohrbach
+      confidence: C
+      sources:
+        - o3-rohr185m
+notes: Probably the Andreas Bellon who married Magdalene Frank 2 Nov 1854 at Rohrbach.
+sources: []

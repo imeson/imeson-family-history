@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-koivisto
+name: Maria (Koivisto) Williamson Isaacson
+sex: F
+living: false
+confidence: C
+birth:
+  date: 25 Jul 1874
+  confidence: C
+  sources:
+    - fag-negaunee-isaacson
+death:
+  date: 21 Feb 1941
+  confidence: C
+  sources:
+    - fag-negaunee-isaacson
+burial:
+  place: Negaunee Cemetery, Michigan
+  confidence: C
+  sources:
+    - fag-negaunee-isaacson
+spouses:
+  - person: alfred-williamson
+  - name: Mr. Isaacson
+    confidence: U
+notes: Later surname Isaacson (probably a second marriage). Her sons Eino Leonard (1905-1977) and Leo (1914-1982) Isaacson are listed on Find a Grave as siblings of the Williamson children.
+sources:
+  - fag-negaunee-isaacson
+  - fag-170734845

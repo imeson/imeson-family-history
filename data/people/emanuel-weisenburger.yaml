@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: emanuel-weisenburger
+name: Emanuel Weisenburger
+sex: M
+living: false
+confidence: C
+birth:
+  date: 19 May 1892
+  place: Eureka, South Dakota
+  confidence: P
+  sources:
+    - zim-f27927
+death:
+  date: "1970"
+  confidence: P
+  sources:
+    - fag-58852333
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+sources:
+  - fag-58852333
+  - zim-f27927

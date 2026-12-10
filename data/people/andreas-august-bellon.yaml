@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-august-bellon
+name: Andreas August Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 14 Mar 1865
+  place: Neusatz parish, Crimea
+  confidence: C
+  sources:
+    - o3-neus186b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+conflicts:
+  - Lichtenfeld in Zimbelmann.
+sources: []

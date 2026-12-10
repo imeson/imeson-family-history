@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-weisenburger
+name: Christina (Weisenburger) Schopp
+sex: F
+living: false
+confidence: C
+birth:
+  date: 5 Jan 1876
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-187x
+death:
+  date: "1964"
+  confidence: P
+  sources:
+    - fag-58852333
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+spouses:
+  - name: Jacob Schopp Sr.
+    marriage:
+      date: 8 Jul 1895
+      place: McIntosh Co., North Dakota
+      confidence: P
+      sources: []
+sources:
+  - fag-58852333
+  - zim-f27927

@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erik-ericsson-witik-elder
+name: Erik Ericsson (Witik)
+sex: M
+living: false
+confidence: U
+death:
+  date: before 1763-69
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1763-1769-88
+spouses:
+  - person: brita-witik
+notes: Known only from the patronymic of his children (Margeta, Erik, Matts, Brita Ericsdotter/Ericsson) on the Witik farm. Possibly the Erik Eriksson with wife "Dorotea Johansdr" in the 1756-62 book (U).
+sources:
+  - sshy-kaarlela-rippikirja_1756-1762-82
+  - sshy-kaarlela-rippikirja_1763-1769-88

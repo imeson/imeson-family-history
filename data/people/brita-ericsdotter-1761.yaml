@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: brita-ericsdotter-1761
+name: Brita Ericsdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1761"
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1763-1769-88
+parents:
+  father: erik-ericsson-witik-elder
+  mother: brita-witik
+  confidence: P
+sources: []

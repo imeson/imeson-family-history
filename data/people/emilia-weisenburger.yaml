@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: emilia-weisenburger
+name: Emilia (Weisenburger) Weixel
+sex: F
+living: false
+confidence: C
+birth:
+  date: 14 Jun 1885
+  place: Yankton, South Dakota
+  confidence: C
+  sources:
+    - sbn-weixel-3
+death:
+  date: "1971"
+  confidence: P
+  sources:
+    - fag-58852333
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+spouses:
+  - name: Ludwig Weixel (probably Jacob Sr.'s brother)
+    marriage:
+      date: 18 Mar 1906
+      place: Eureka, South Dakota
+      confidence: P
+      sources: []
+sources:
+  - fag-58852333
+  - zim-f27927

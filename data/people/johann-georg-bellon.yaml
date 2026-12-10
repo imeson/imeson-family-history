@@ -1,0 +1,38 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-bellon
+name: Johann Georg "Hansjörg" Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 1839 or 1840
+  place: Crimea or Waterloo (near Odessa)
+  confidence: P
+  sources:
+    - stumpp
+    - eb-book
+    - zim-f71930
+death:
+  date: about 1907 or 1911
+  place: Hoffnungsfeld, Dagestan (at son Heinrich's)
+  confidence: P
+  sources:
+    - eb-book
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: P
+spouses:
+  - person: karolina-vaatz
+facts:
+  - type: Occupation
+    text: Estate manager in Crimea; from 1885 leased land near Odessa (Zhukovo, Dubovo, Rosmaritz); later went with sons to the North Caucasus.
+    confidence: P
+    sources:
+      - eb-book
+conflicts:
+  - Birth year 1839 (Stumpp, family book) vs 1840 (Zimbelmann). Death about 1907 (text) vs 1911 (heading) in the family book.
+open_questions:
+  - "His baptism: not in the Rohrbach/Waterloo 183x index."
+notes: Father of Johann (C, baptism record). Son of Andreas Bellon and Friederike Höffle is P-strong (Stumpp's child list, Zimbelmann, the family book; no baptism).
+sources: []

@@ -1,0 +1,37 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: edward-paquin
+name: Edward Paquin
+sex: M
+living: false
+confidence: C
+birth:
+  date: 12 Apr 1850 (or Apr 1840)
+  place: Quebec, Canada
+  confidence: C
+  sources:
+    - fs-KFQ6-41Q
+death:
+  date: 15 Apr 1922
+  place: Big Rapids, Michigan
+  confidence: C
+  sources:
+    - fs-KFQ6-41Q
+burial:
+  place: Meyer Township Cemetery, Michigan
+  confidence: C
+  sources:
+    - fs-QV2W-P4MF
+parents:
+  father: joe-paquin
+  confidence: C
+spouses:
+  - person: amelia-lafrance
+facts:
+  - type: Census
+    text: "1900 Meyer: Ed 60 (b. Apr 1840), Armelia 44, married 26 years; children Edmond, Freddie, Alfred, Permelia, Albert, Laura. Alfreda was already married."
+    confidence: C
+    sources:
+      - fs-MS9D-Z21
+conflicts:
+  - "Birth: Apr 1840 (1900 census) vs 12 Apr 1850 (death record)."
+sources: []

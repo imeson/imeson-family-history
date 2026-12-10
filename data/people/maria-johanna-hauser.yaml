@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-johanna-hauser
+name: Maria Johanna (Hauser) Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: 23 Apr 1741
+  confidence: P
+  sources:
+    - zim-f89194
+death:
+  date: 20 Feb 1813
+  confidence: P
+  sources:
+    - zim-f89194
+parents:
+  father: abraham-friedrich-hauser
+  mother: maria-johanna-koerner
+  confidence: P
+spouses:
+  - person: jacob-friedrich-wiedmaier-1741
+sources: []

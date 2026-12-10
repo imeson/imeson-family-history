@@ -1,0 +1,11 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: judean-london
+name: Judean P. (London) Raiche
+sex: F
+living: true
+confidence: C
+spouses:
+  - person: jeffery-raiche
+sources:
+  - fs-6KQN-YL13
+  - sbn-raiche-6

@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eva-ross
+name: Eva Luise (Ross) Weixel
+sex: F
+living: false
+confidence: C
+birth:
+  date: 20 Sep 1844
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-drefs
+death:
+  date: 30 Jan 1929
+  place: Stutsman Co., North Dakota
+  confidence: P
+  sources:
+    - fag-138241487
+parents:
+  father: carl-ross
+  mother: luise-kurz
+  confidence: C
+spouses:
+  - person: jakob-weichsel-1826
+sources:
+  - fag-138241487

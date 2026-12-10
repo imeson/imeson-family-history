@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christopher-imeson
+name: Christopher Imeson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1854
+  place: Ontario
+  confidence: P
+  sources:
+    - fs-M4W3-6Q7
+parents:
+  father: john-imeson-1816
+  mother: mary-ann-imeson
+  confidence: P
+sources:
+  - rw145n

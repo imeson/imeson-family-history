@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alfreda-paquin
+name: Alfreda (Paquin) Raiche
+sex: F
+living: false
+confidence: C
+birth:
+  date: May 1884
+  place: Canada
+  confidence: C
+  sources:
+    - fs-QVLN-B2XJ
+death:
+  date: "1966"
+  place: Iron Mountain area, Michigan
+  confidence: C
+  sources:
+    - dcl-im2
+burial:
+  place: Cemetery Park, Iron Mountain, Michigan
+  confidence: C
+  sources:
+    - dcl-im2
+    - fs-QVLN-B2XJ
+parents:
+  father: edward-paquin
+  mother: amelia-lafrance
+  confidence: C
+spouses:
+  - person: albert-raiche
+notes: Spelled "Alferda Poquoin" (age 17) in the 1901 marriage record.
+sources: []

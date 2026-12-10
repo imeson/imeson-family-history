@@ -1,0 +1,38 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: victor-bellon
+name: Victor Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 May 1899
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - hild
+    - fag-184945538
+death:
+  date: 10 Jan 1990
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - fag-184945538
+burial:
+  place: Chapel Hill Memorial Gardens, Michigan
+  confidence: C
+  sources:
+    - fag-184945538
+parents:
+  father: johann-bellon
+  mother: maria-hildenbrand
+  confidence: C
+spouses:
+  - person: marie-weixel
+    marriage:
+      date: 27 Nov 1921
+      place: Lehr, North Dakota
+      confidence: C
+      sources:
+        - hild
+sources:
+  - wb-obit

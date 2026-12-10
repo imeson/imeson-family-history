@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-ruff
+name: Christina Barbara (Ruff) Hildenbrand
+sex: F
+living: false
+confidence: C
+birth:
+  date: 1 Mar 1794
+  place: Dobel (Neuenbürg/Calw), Württemberg
+  confidence: P
+  sources:
+    - zim-f73963
+    - hild
+death:
+  date: 19 Aug 1855
+  place: Borodino, Bessarabia
+  confidence: P
+  sources:
+    - hild
+parents:
+  father: jacob-friedrich-ruff
+  mother: rosina-ochner
+  confidence: P
+spouses:
+  - person: johannes-hildenbrand-1789
+notes: '"Tobel" in the Hildenbrand tree is Dobel. Her brother Johann Philipp (b. 1 Jan 1801, d. 10 Feb 1836 Borodino) also came to Borodino in 1814.'
+sources:
+  - o3-bes183xb
+  - stumpp

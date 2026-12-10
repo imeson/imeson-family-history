@@ -1,0 +1,56 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-imeson-1816
+name: John Imeson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1816-20
+  place: England
+  confidence: C
+  sources:
+    - lac-1851
+    - lac-1881
+death:
+  date: 27 Jun 1883
+  place: Perth, Lanark Co., Ontario
+  confidence: P
+  sources:
+    - lco-f5503
+    - fs-QVKJ-RJYG
+burial:
+  place: Elmwood Cemetery, Perth, Ontario
+  confidence: P
+  sources:
+    - fs-QVKJ-RJYG
+parents:
+  father: joseph-imeson-1771
+  confidence: P
+spouses:
+  - person: mary-ann-imeson
+facts:
+  - type: Census
+    text: "1851 Drummond: John 35 b. England with Mary Anne 25, Elizabeth 5, Sarah Jane 4, Joseph 2, and Joseph 80 b. England in the same family."
+    confidence: C
+    sources:
+      - lac-1851
+      - fs-MWTW-B77
+  - type: Census
+    text: "1871 Perth: John 53, b. England, Church of England, with Mary Ann 44 and nine children."
+    confidence: C
+    sources:
+      - fs-M4W3-6Q7
+  - type: Census
+    text: "1881 Perth B, family 126: John 64 b. England, Maryann 63, George, James, Hanna, Adaline."
+    confidence: C
+    sources:
+      - lac-1881
+conflicts:
+  - Another John Imeson (1818-1889) is also buried at Elmwood, Perth; do not confuse.
+open_questions:
+  - His English origin (Imeson is a Yorkshire surname; possibly the Howden/Drummond Imesons). Howden baptisms 1770-1860 need FamilySearch.
+  - 1861 census and his 1883 death record.
+notes: "George John's father is probable: the censuses place George in his household, and George's death certificate and marriage name a John Imeson."
+sources:
+  - rw145n
+  - lco-f5503

@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: suzanne-martin
+name: Suzanne (Martin) Bellon-Serre
+sex: F
+living: false
+confidence: P
+death:
+  date: "1730"
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17751
+spouses:
+  - person: david-bellon-serre
+sources: []

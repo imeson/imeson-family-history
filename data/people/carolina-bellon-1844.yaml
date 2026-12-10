@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carolina-bellon-1844
+name: Carolina Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 10 Apr 1844
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - bsgr-waterloo-184x
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

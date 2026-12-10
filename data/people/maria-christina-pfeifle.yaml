@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-christina-pfeifle
+name: Maria Christina (Pfeifle) Weisenburger
+sex: F
+living: false
+confidence: C
+birth:
+  date: 3 Feb 1856
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+death:
+  date: 7 Aug 1933
+  place: Venturia, North Dakota
+  confidence: P
+  sources:
+    - zim-f27927
+parents:
+  father: andreas-pfeifle
+  mother: rosina-sinkbeil
+  confidence: C
+spouses:
+  - person: franz-weisenburger
+conflicts:
+  - Birth 3 Feb 1856 Friedenstal (church book) vs 4 Feb, Neu-Friedenstal (Zimbelmann). Church book wins.
+sources:
+  - weist-f73

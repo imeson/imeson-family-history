@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-forrest
+name: William Forrest
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: helen-gillespie
+notes: Named as Andrew's father only in an Ancestry public summary (unverified).
+sources: []

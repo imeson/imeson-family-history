@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-gall
+name: Anna (or Maria) Gall
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1821
+  confidence: P
+  sources:
+    - zim-f27926
+spouses:
+  - person: valentin-weissenburger
+conflicts:
+  - Named "Maria" Gall in Franz's 1856 birth entry; "Anna Gall" in the compiled trees.
+open_questions:
+  - Her parents.
+sources: []

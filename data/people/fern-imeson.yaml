@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: fern-imeson
+name: Fern Imeson
+sex: F
+living: false
+confidence: C
+death:
+  date: 20 Nov 2017
+  place: Wyoming, Michigan
+  confidence: C
+  sources:
+    - fern-obit
+spouses:
+  - person: bill-imeson-1925
+notes: Age 90 at death. Obituary names children Karen Carpenter and Mark Imeson, sister Louise Miller, and sister-in-law Elizabeth Imeson.
+sources:
+  - fern-obit

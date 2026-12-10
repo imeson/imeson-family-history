@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matts-eriksson-1778
+name: Matts Eriksson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 7 Oct 1778
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1796-1802-122
+parents:
+  father: erik-eriksson-witik-1753
+  mother: anna-ersdotter-1757
+  confidence: P
+spouses:
+  - name: Brita Jacobsdotter (b. 1773)
+    marriage:
+      confidence: P
+      sources:
+        - sshy-kaarlela-rippikirja_1796-1802-122
+sources: []

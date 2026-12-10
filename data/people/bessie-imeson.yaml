@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bessie-imeson
+name: Elizabeth "Bessie" (Imeson) Plowman
+sex: F
+living: false
+confidence: C
+parents:
+  father: george-john-imeson
+  mother: isabella-ireland
+  confidence: C
+notes: Her NUMIDENT gives her birthplace as Wakefield, Quebec.
+sources:
+  - fag-125651186
+  - rw145

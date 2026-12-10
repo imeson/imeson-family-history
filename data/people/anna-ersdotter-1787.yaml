@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-ersdotter-1787
+name: Anna Ersdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 28 Mar 1787
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1796-1802-122
+parents:
+  father: erik-eriksson-witik-1753
+  mother: anna-ersdotter-1757
+  confidence: P
+conflicts:
+  - Read as "Brita 5/3 1787" in an earlier low-zoom reading of the 1810-16 book.
+sources: []

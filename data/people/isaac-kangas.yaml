@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isaac-kangas
+name: Isaac (Iisakki) Kangas
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: sanna-annala
+notes: Named as the bride's father in the 1898 Ishpeming marriage register. An "Iisakki Ollinpoika Kangas" went to the United States in 1891 as a Laestadian minister; the name is the only link (U).
+sources:
+  - fs-img-marr-1898
+  - fahc-laest

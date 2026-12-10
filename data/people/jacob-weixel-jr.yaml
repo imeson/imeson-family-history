@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-weixel-jr
+name: Jacob Weixel Jr.
+sex: M
+living: false
+confidence: C
+birth:
+  date: 9 Mar 1906
+  confidence: C
+  sources:
+    - fag-152700321
+death:
+  date: 9 Apr 1923
+  confidence: C
+  sources:
+    - fag-152700321
+burial:
+  place: Ebenezer Church Cemetery, Logan Co., North Dakota
+  confidence: C
+  sources:
+    - fag-152700321
+parents:
+  father: jacob-weixel-1872
+  mother: katherine-weisenburger
+  confidence: C
+sources:
+  - fag-152700321
+  - fag-58852333

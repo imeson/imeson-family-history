@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eva-raiche
+name: Eva Raiche
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1886
+  confidence: C
+  sources: []
+parents:
+  father: joseph-raiche
+  mother: emilie-garon
+  confidence: C
+sources:
+  - fs-MS9D-Z2Z
+  - fs-XHQT-8X2B

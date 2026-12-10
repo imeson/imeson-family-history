@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-brita-jacobsdotter
+name: Anna Brita Jacobsdotter (Räiha)
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1816"
+  place: Räiha village, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+spouses:
+  - person: erik-johansson-witik
+open_questions:
+  - Her baptism (about 1816, Räiha) and her father Jacob, a Räiha farmer.
+notes: '"Anna Brita Räiha" in the 1835 banns; came from Räiha (1836-42 book).'
+sources:
+  - sshy-kaarlela-kuulutetut_1824-1854-30

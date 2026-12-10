@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karl-august-nissila
+name: Karl August Mattsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 11 Jul 1874
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1871-1876-72
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: C
+sources: []

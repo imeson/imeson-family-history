@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-barbara-oertel
+name: Anna Barbara (Örtel) Weißenburger
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: johann-daniel-weissenburger
+sources:
+  - zim-f27889

@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louise-weixel
+name: Louise (Weixel) Grossman
+sex: F
+living: false
+confidence: C
+birth:
+  date: 27 Jan 1877
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-186x
+    - bsgr-fr-187x
+    - bsgr-fr-drefs
+death:
+  date: "1962"
+  confidence: P
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: C
+sources: []

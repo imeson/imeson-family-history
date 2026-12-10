@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gottlieb-weichsel
+name: Gottlieb Weichsel
+sex: M
+living: false
+confidence: C
+birth:
+  date: 7 Feb 1875
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-186x
+    - bsgr-fr-187x
+    - bsgr-fr-drefs
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: C
+sources: []

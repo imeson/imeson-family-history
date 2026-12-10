@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-vaatz
+name: Friedrich (Christian) Vaatz
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1794"
+  place: Drohndorf, Anhalt
+  confidence: P
+  sources:
+    - stumpp
+death:
+  date: 15 Jan or 17 Feb 1853
+  place: Waterloo, near Odessa
+  confidence: C
+  sources:
+    - o3-rohr185d
+    - zim-f96221
+spouses:
+  - person: stief-vaatz
+facts:
+  - type: Emigration
+    text: From Neuplatendorf/Merseburg (Prussia) to Odessa, 1835 (Stumpp). Sons August, Friedrich Andreas, Friedrich Karl (b. 30 Nov 1844), Karl August (b. 29 Sep 1851).
+    confidence: P
+    sources:
+      - stumpp
+conflicts:
+  - Death 15 Jan 1853 (Zimbelmann) vs 17 Feb 1853 (Rohrbach death index).
+  - "A son born 1851 to a wife born 1796 is unlikely: perhaps two wives or two Friedrichs."
+sources: []

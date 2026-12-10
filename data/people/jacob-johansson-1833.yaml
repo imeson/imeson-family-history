@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-johansson-1833
+name: Jacob Johansson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 1833 (or 1835)
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1824-1835-12
+    - sshy-kaarlela-rippikirja_1836-1842-15
+death:
+  date: 1835?
+  confidence: U
+  sources:
+    - sshy-kaarlela-rippikirja_1824-1835-12
+parents:
+  father: johan-ersson-witik
+  mother: anna-mattsdotter
+  confidence: P
+conflicts:
+  - Read as Jacob 1833 (+1835) in 1824-35 and Jacob 1835 (+) in 1836-42.
+sources: []

@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: russell-williamson
+name: Russell Williamson
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1902"
+  confidence: C
+  sources: []
+death:
+  date: "1967"
+  confidence: C
+  sources: []
+parents:
+  father: alfred-williamson
+  mother: maria-koivisto
+  confidence: C
+sources:
+  - fag-164939803

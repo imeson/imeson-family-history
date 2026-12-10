@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-ann-imeson
+name: "Mary Ann Imeson (maiden name uncertain: Willis or Smith)"
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1826-28
+  place: Ontario (or England)
+  confidence: U
+  sources:
+    - lac-1851
+    - lac-1881
+    - lco-f5503
+death:
+  date: 21 Jun 1900
+  place: Drummond Twp., Lanark Co., Ontario
+  confidence: P
+  sources:
+    - lco-f5503
+spouses:
+  - person: john-imeson-1816
+conflicts:
+  - "Maiden name: Willis (Lanark County Origins; born Ramsay Twp) vs Smith (George's 1950 death certificate \"Mary Smith\" and 1888 marriage \"Donnda Smith\"); another tree says Dorinda Smith."
+  - "Birthplace: Canada/Ontario (1851, 1871) vs England (1881 census, George's 1930 census)."
+  - "Age: 25 in 1851 and 44 in 1871 (b. c.1826-27) vs 63 in 1881 (b. c.1818). Possibly two wives or an enumerator error."
+notes: Recorded as one person until a record shows two wives.
+sources: []

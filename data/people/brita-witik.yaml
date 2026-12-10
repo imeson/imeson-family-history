@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: brita-witik
+name: Brita (maiden name unknown)
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1730-31
+  confidence: U
+  sources:
+    - sshy-kaarlela-rippikirja_1776-1781-111
+death:
+  date: 11 Nov 1777 (obit column)
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1776-1781-111
+spouses:
+  - person: erik-ericsson-witik-elder
+  - person: jacob-johansson-1731
+conflicts:
+  - 'Mother of Erik b. 1753: "Brita" (1776-81 book, P) vs "Dorotea Johansdr" (1756-62 book reading, U). Either a misreading or two wives.'
+notes: Probably remarried Jacob Johansson (b. 1731), head of the Witik household in 1763-81, where her Ericsson children are listed as (step)sons and daughters.
+sources:
+  - sshy-kaarlela-rippikirja_1770-1775-102

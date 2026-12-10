@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mark-imeson
+name: Mark Imeson
+sex: M
+living: true
+confidence: C
+parents:
+  father: bill-imeson-1925
+  mother: fern-imeson
+  confidence: C
+sources:
+  - fern-obit

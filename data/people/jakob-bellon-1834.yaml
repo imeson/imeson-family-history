@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-bellon-1834
+name: Jakob Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 15 Jul 1834
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - o3-rohr183b
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

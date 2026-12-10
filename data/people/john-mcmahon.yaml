@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-mcmahon
+name: John M. McMahon
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1883-85
+  place: Norway, Michigan
+  confidence: C
+  sources:
+    - fs-FCDJ-FJ3
+death:
+  date: "1974"
+  confidence: P
+  sources:
+    - dcl-fc
+burial:
+  place: Foster City Cemetery, Breen Twp., Dickinson Co., Michigan
+  confidence: P
+  sources:
+    - dcl-fc
+parents:
+  father: patrick-mcmahon
+  mother: nora-mulvahill
+  confidence: C
+spouses:
+  - person: mary-dufrisne
+    marriage:
+      date: 17 Feb 1908
+      place: Escanaba, Michigan
+      confidence: C
+      sources:
+        - fs-FCDJ-FJ3
+facts:
+  - type: Census
+    text: "1930: Patrick (87) and Nora (84), both b. Ireland, live in John's household; daughter Irella 12."
+    confidence: C
+    sources:
+      - fs-XQYZ-5N6
+  - type: News
+    text: 'Iron Mountain Daily News, 20 Sep 1923: deputies destroyed a still on "the farm of John McMahon" near Foster City.'
+    confidence: U
+    sources:
+      - dcl-fcnews
+notes: 12 children per the obituaries of his children.
+sources: []

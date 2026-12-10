@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-ochner
+name: Johannes Ochner
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: anna-maria-mitschele
+sources:
+  - zim-f73963

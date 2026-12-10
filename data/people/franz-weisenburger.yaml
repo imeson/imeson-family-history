@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: franz-weisenburger
+name: Franz Weisenburger
+sex: M
+living: false
+confidence: C
+birth:
+  date: 22 Jan 1856
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-185x
+death:
+  date: 14 Jul 1942
+  place: Venturia, McIntosh Co., North Dakota
+  confidence: P
+  sources:
+    - fag-133722284
+    - zim-f27927
+burial:
+  place: Friedens Lutheran Cemetery, near Eureka, South Dakota
+  confidence: P
+  sources:
+    - fag-133722284
+    - zim-f27927
+parents:
+  father: valentin-weissenburger
+  mother: anna-gall
+  confidence: C
+spouses:
+  - person: maria-christina-pfeifle
+    marriage:
+      date: 28 Oct 1875
+      place: Arzis, Bessarabia
+      confidence: C
+      sources:
+        - o3-bess187m
+facts:
+  - type: Migration
+    text: Nebraska (1879-80, Columbus), Yankton area SD (1885), Eureka SD (1889 onward); officer of the Eureka Lutheran parish 1890-91.
+    confidence: P
+    sources:
+      - zim-f27927
+      - sbn-weixel-3
+      - zionhist
+notes: "\"At least 11 children\" (Find a Grave). Katherine's parentage is P-strong: compiled trees and Find a Grave family links; the parents' own records are confirmed."
+sources: []

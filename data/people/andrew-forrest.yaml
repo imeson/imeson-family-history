@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andrew-forrest
+name: Andrew Gillespie Forrest
+sex: M
+living: false
+confidence: C
+birth:
+  date: Aug 1868
+  place: Scotland
+  confidence: C
+  sources:
+    - fag-187633056
+death:
+  date: "1931"
+  confidence: C
+  sources:
+    - fag-187633056
+burial:
+  place: Mount Hope Cemetery, Chicago, Illinois
+  confidence: C
+  sources:
+    - fag-187633056
+parents:
+  father: william-forrest
+  mother: helen-gillespie
+  confidence: U
+spouses:
+  - person: elizabeth-cameron
+conflicts:
+  - An Ancestry public summary gives b. Aug 1869 Dundee, d. 1934 Cook Co. (U).
+sources: []

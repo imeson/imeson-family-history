@@ -1,0 +1,45 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: george-mcmahon
+name: George C. McMahon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 22 Feb 1916
+  place: Hardwood, Michigan
+  confidence: C
+  sources:
+    - gbuff-george
+death:
+  date: 5 Sep 2001
+  confidence: C
+  sources:
+    - gbuff-george
+burial:
+  place: Quinnesec Cemetery, Michigan
+  confidence: C
+  sources:
+    - gbuff-george
+parents:
+  father: john-mcmahon
+  mother: mary-dufrisne
+  confidence: C
+spouses:
+  - name: Arlene Winquist
+    marriage:
+      date: 18 Jun 1943
+      place: Seattle, Washington
+      confidence: C
+      sources:
+        - gbuff-george
+facts:
+  - type: Military
+    text: US Navy, WWII.
+    confidence: C
+    sources:
+      - gbuff-george
+sources:
+  - gbuff-ruthie
+  - gbuff-george
+  - nora-obit
+  - verne-obit

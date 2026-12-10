@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-bellon-1852
+name: Friedrich Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 25 Oct 1852
+  place: Novorossiysk
+  confidence: C
+  sources:
+    - fs-VTSW-MV4
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

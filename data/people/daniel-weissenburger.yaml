@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-weissenburger
+name: Daniel Weißenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: 31 Dec 1766
+  place: Neuburg am Rhein, Pfalz
+  confidence: P
+  sources:
+    - zim-f27888
+death:
+  date: 10 Dec 1842
+  place: Großliebental, South Russia
+  confidence: P
+  sources:
+    - zim-f27888
+parents:
+  father: johann-valentin-weissenburger
+  mother: anna-barbara-kauder
+  confidence: P
+spouses:
+  - person: anna-maria-vollmer
+notes: Per Karen Abel, the Weisenburgers were among the first arrivals in Großliebental in 1804.
+sources:
+  - grhs-abel

@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: august-friedrich-bellon
+name: August Friedrich Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 Aug 1866
+  place: Neusatz parish, Crimea
+  confidence: C
+  sources:
+    - o3-neus186b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+sources: []

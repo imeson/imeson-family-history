@@ -1,0 +1,52 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alfred-williamson
+name: Matts Alfred "Alfred" Williamson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 26 Sep 1867
+  place: Lohtaja, Finland
+  confidence: P
+  sources:
+    - sshy-lohtaja-syntyneet_1862-1886-23
+    - sshy-lohtaja-rippikirja_1871-1876-72
+death:
+  date: "1917"
+  place: Negaunee, Michigan
+  confidence: C
+  sources:
+    - fag-164939827
+burial:
+  place: Negaunee Cemetery, Michigan
+  confidence: C
+  sources:
+    - fag-164939827
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: P
+spouses:
+  - person: maria-koivisto
+    marriage:
+      date: 30 May 1896
+      place: Ely Township, Marquette Co., Michigan
+      confidence: C
+      sources:
+        - fs-NQ36-NQG
+facts:
+  - type: Immigration
+    text: 1886 (1900 census).
+    confidence: C
+    sources:
+      - census1900-ed125
+  - type: Occupation
+    text: Butcher, Negaunee (1900).
+    confidence: C
+    sources:
+      - census1900-ed125
+conflicts:
+  - "Birth year: Sep 1867 (transcription, grave) vs Sep 1864 (FamilySearch 1900 index MS9C-J4H)."
+notes: Identified as the Lohtaja-born Matts Alfred Nissilä by name, date and his neighbouring household and trade (P-strong).
+sources:
+  - fs-MS9C-J4H

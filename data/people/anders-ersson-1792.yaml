@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anders-ersson-1792
+name: Andreas (Anders) Ersson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 18 Oct 1792
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1789-1795-115
+    - sshy-kaarlela-rippikirja_1796-1802-122
+parents:
+  father: erik-eriksson-witik-1753
+  mother: anna-ersdotter-1757
+  confidence: P
+sources: []

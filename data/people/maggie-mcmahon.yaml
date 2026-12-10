@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maggie-mcmahon
+name: Maggie (Margueritte) McMahon
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1884
+  place: Michigan
+  confidence: C
+  sources:
+    - fs-MSMV-L1Y
+parents:
+  father: patrick-mcmahon
+  mother: nora-mulvahill
+  confidence: C
+sources:
+  - fs-MLP1-C55

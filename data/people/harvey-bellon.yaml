@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: harvey-bellon
+name: Harvey Victor Bellon
+sex: M
+living: true
+confidence: C
+parents:
+  father: victor-bellon
+  mother: marie-weixel
+  confidence: C
+notes: Child of Victor and Marie Bellon. No dates recorded in the research; living status unknown, so treated as living.
+sources:
+  - hild
+  - wb-obit

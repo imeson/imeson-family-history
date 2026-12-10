@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sarah-smith
+name: Sarah (Smith) Dodds
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1794
+  place: Northumberland, England
+  confidence: P
+  sources:
+    - rw145n
+death:
+  date: "1875"
+  place: Bathurst Twp., Lanark Co., Ontario
+  confidence: P
+  sources:
+    - rw145n
+spouses:
+  - person: alexander-dodds
+notes: Possibly the origin of the family's "Smith" middle name (Sarah Smith > John Smith Ireland > Bert Smith Imeson > Dave Smith Imeson). Speculative.
+sources: []

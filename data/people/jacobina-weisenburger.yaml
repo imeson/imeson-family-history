@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacobina-weisenburger
+name: Jacobina (Weisenburger) Knodel
+sex: F
+living: false
+confidence: C
+birth:
+  date: 7 Jul 1887
+  confidence: P
+  sources:
+    - zim-f27927
+death:
+  date: "1974"
+  confidence: P
+  sources:
+    - fag-58852333
+parents:
+  father: franz-weisenburger
+  mother: maria-christina-pfeifle
+  confidence: C
+sources:
+  - fag-58852333
+  - zim-f27927

@@ -1,0 +1,9 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joe-paquin
+name: Joe Paquin
+sex: M
+living: false
+confidence: C
+notes: Named as Edward Paquin's father on Edward's 1922 death record.
+sources:
+  - fs-KFQ6-41Q

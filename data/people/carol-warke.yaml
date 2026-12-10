@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carol-warke
+name: Carol (Warke) Tiesma
+sex: F
+living: true
+confidence: C
+parents:
+  father: bill-warke
+  mother: corrine-mizener
+  confidence: C
+sources:
+  - corrine-obit

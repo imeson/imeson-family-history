@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lisa-andersdotter
+name: Lisa Andersdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 1806 (day unclear, perhaps 21 Apr)
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+    - sshy-lohtaja-rippikirja_1857-1863-413
+spouses:
+  - person: matts-johansson-havela
+open_questions:
+  - "Her origin and baptism: not found in Lohtaja April 1806."
+  - "Marriage to Matts Johansson: not found in Lohtaja 1825-29."
+sources: []

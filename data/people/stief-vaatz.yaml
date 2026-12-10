@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: stief-vaatz
+name: Maria or Katharina (Stief) Vaatz
+sex: F
+living: false
+confidence: P
+birth:
+  date: 4 May 1796 (Zimbelmann)
+  confidence: U
+  sources:
+    - zim-f96221
+spouses:
+  - person: friedrich-vaatz
+conflicts:
+  - First name Katharina (Stumpp) vs Maria (Zimbelmann).
+sources: []

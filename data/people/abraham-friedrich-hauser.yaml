@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: abraham-friedrich-hauser
+name: Abraham Friedrich Hauser
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: maria-johanna-koerner
+sources:
+  - zim-f89194

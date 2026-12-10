@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elmer-williamson
+name: Elmer Christian Williamson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 5 Jun 1906
+  place: Palmer, Michigan
+  confidence: C
+  sources:
+    - fag-168978190
+death:
+  date: 3 Feb 1970
+  place: Ishpeming, Michigan
+  confidence: C
+  sources:
+    - fag-168978190
+parents:
+  father: alfred-williamson
+  mother: maria-koivisto
+  confidence: C
+sources:
+  - fag-168978190

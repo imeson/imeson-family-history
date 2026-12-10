@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: celia-raiche
+name: Celia Raiche
+sex: F
+living: false
+confidence: C
+parents:
+  father: albert-raiche
+  mother: alfreda-paquin
+  confidence: C
+notes: Her 1923 marriage record gives her mother's maiden name as Paquin.
+sources:
+  - fs-NQ9L-TP4

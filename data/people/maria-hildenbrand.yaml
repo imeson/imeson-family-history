@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-hildenbrand
+name: Maria (Hildenbrand) Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 19 Aug 1866
+  place: Borodino, Bessarabia, South Russia
+  confidence: C
+  sources:
+    - fag-58851670
+    - hild
+death:
+  date: 9 Sep 1929
+  place: Lehr, North Dakota
+  confidence: C
+  sources:
+    - fag-58851670
+parents:
+  father: johannes-gottfried-hildenbrand
+  mother: barbara-wiedmaier
+  confidence: P
+spouses:
+  - person: johann-bellon
+notes: Children born in Crimea until 1893, then in Lehr from 1895.
+sources: []

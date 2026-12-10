@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-imeson
+name: David "Dave" Smith Imeson
+sex: M
+living: true
+confidence: C
+birth:
+  date: "1960"
+  confidence: U
+  sources: []
+parents:
+  father: roger-imeson
+  mother: elizabeth-warke
+  confidence: C
+spouses:
+  - person: penny-bellon
+facts:
+  - type: Identity
+    text: "\"David (Penny) Imeson\" is listed among Elizabeth Imeson's children in her 2018 obituary; \"Penny (David) Imeson\" is Wesley and Gaynal Bellon's daughter and son-in-law."
+    confidence: C
+    sources:
+      - ei-obit
+      - wb-obit
+      - fag-300027462
+notes: Birth year is family-provided.
+sources:
+  - ei-obit
+  - wb-obit
+  - fag-300027462

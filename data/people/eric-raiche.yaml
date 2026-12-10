@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eric-raiche
+name: Eric Laurence Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: 21 Nov 1965
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - sbn-raiche-4
+death:
+  date: 8 Oct 2006
+  confidence: C
+  sources:
+    - sbn-raiche-4
+parents:
+  father: jeffery-raiche
+  mother: judean-london
+  confidence: C
+sources:
+  - sbn-raiche-6

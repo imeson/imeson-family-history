@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: leander-mattsson
+name: Leander Mattsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 2 Dec 1844
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+parents:
+  father: matts-johansson-havela
+  mother: lisa-andersdotter
+  confidence: C
+notes: Living at Nissilä in 1871-76 with wife Maria (Hakola?).
+sources: []

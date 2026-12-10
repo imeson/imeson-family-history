@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-friedrich-ruff
+name: Jacob Friedrich Ruff
+sex: M
+living: false
+confidence: P
+birth:
+  date: 29 Sep 1758
+  place: Dobel, Württemberg
+  confidence: P
+  sources:
+    - zim-f73963
+parents:
+  father: johann-georg-ruff
+  mother: catharina-sinn
+  confidence: P
+spouses:
+  - person: rosina-ochner
+    marriage:
+      date: 20 Apr 1784
+      place: Dobel
+      confidence: P
+      sources:
+        - zim-f73963
+conflicts:
+  - Birth 1758 (Zimbelmann) vs "1745?" (Stumpp's Jakob Ruff of Dobel).
+sources: []

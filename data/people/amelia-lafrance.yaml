@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: amelia-lafrance
+name: Amelia (LaFrance?) Paquin
+sex: F
+living: false
+confidence: C
+birth:
+  date: Mar 1856
+  confidence: C
+  sources:
+    - fs-MS9D-Z21
+spouses:
+  - person: edward-paquin
+conflicts:
+  - Maiden name indexed as Lafrancman / La Francewan (1901), la Francin (1900). A partly fictional blog names her Hermeline LaFrancois (U).
+sources: []

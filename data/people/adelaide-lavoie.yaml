@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adelaide-lavoie
+name: Adélaïde (Lavoie or Lacroix) Raiche
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: francois-raiche
+conflicts:
+  - Surname read as Lavoie on the 1868 register (uncertain reading); a 2000 genealogy.com post gives Lacroix.
+sources:
+  - fs-img-bic-1868
+  - gcom-rache

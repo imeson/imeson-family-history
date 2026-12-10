@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-bellon-grandfather
+name: David Bellon
+sex: M
+living: false
+confidence: P
+parents:
+  father: samuel-bellon
+  confidence: P
+notes: Moved the family to Schönenberg (family book).
+sources:
+  - eb-book

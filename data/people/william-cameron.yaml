@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-cameron
+name: William Cameron
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1840"
+  place: Scotland
+  confidence: C
+  sources:
+    - fag-233019696
+death:
+  date: 26 Sep 1923
+  place: Butler, Pennsylvania
+  confidence: C
+  sources:
+    - fag-233019696
+burial:
+  place: North Side Cemetery, Butler, Pennsylvania
+  confidence: C
+  sources:
+    - fag-233019696
+spouses:
+  - person: margaret-weir
+sources: []

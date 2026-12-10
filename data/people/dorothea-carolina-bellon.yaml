@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dorothea-carolina-bellon
+name: Dorothea Carolina Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  place: Waterloo or Crimea
+  confidence: C
+  sources:
+    - fs-Q242-89XL
+parents:
+  father: andreas-bellon
+  mother: friederike-hoeffle
+  confidence: C
+sources: []

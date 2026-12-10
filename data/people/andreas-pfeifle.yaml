@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-pfeifle
+name: Johann Friedrich Andreas Pfeifle
+sex: M
+living: false
+confidence: P
+birth:
+  date: 15 Dec 1834
+  place: Güldendorf, South Russia
+  confidence: P
+  sources:
+    - zim-f13924
+death:
+  date: 4 Feb 1907
+  place: Venturia, North Dakota
+  confidence: P
+  sources:
+    - zim-f13924
+parents:
+  father: jakob-pfeifle
+  mother: dorothea-renz
+  confidence: P
+spouses:
+  - person: rosina-sinkbeil
+sources:
+  - weist-f73
+  - bsgr-fr-185x

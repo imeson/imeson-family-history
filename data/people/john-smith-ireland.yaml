@@ -1,0 +1,46 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-smith-ireland
+name: John Smith Ireland
+sex: M
+living: false
+confidence: C
+birth:
+  date: 25 Jun 1832
+  place: Dundee, Scotland
+  confidence: C
+  sources:
+    - fag-46130621
+    - rw145
+death:
+  date: "1915"
+  place: Owen Sound, Ontario (per RootsWeb)
+  confidence: C
+  sources:
+    - fag-46130621
+    - rw145
+burial:
+  place: Elmwood Cemetery, Perth, Ontario
+  confidence: C
+  sources:
+    - fag-46130621
+parents:
+  father: william-ireland
+  mother: mary-lowden
+  confidence: P
+spouses:
+  - person: sarah-ann-dodds
+    marriage:
+      date: 8 Nov 1861
+      place: Perth, Ontario
+      confidence: C
+      sources:
+        - rw145
+facts:
+  - type: Occupation
+    text: Tanner and currier at Glen Tay, Bathurst Twp., Lanark Co.; settled there 1855.
+    confidence: C
+    sources:
+      - rw145
+conflicts:
+  - 'Death: 1915 (Find a Grave) vs "after 1914, Owen Sound" (RootsWeb).'
+sources: []

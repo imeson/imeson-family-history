@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-dahlinger
+name: Margaretha Maria (Dahlinger) Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1774"
+  place: Göppingen, Württemberg
+  confidence: P
+  sources:
+    - zim-f89193
+death:
+  date: 12 Oct 1834
+  place: Alexanderhilf, South Russia
+  confidence: P
+  sources:
+    - zim-f89193
+spouses:
+  - person: friedrich-jacob-wiedmaier
+sources: []

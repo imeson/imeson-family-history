@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louisa-weichsel
+name: Louisa Weichsel
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: jacob-weichsel-1787
+sources:
+  - zim-f107095

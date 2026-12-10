@@ -1,0 +1,11 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sanna-annala
+name: Sanna (Susanna) Annala
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: isaac-kangas
+notes: 'Named "Sanna Annala" (index: "Sauna Annala") in the 1898 marriage register. Annala is probably a farm name (it occurs in Lapua).'
+sources:
+  - fs-img-marr-1898

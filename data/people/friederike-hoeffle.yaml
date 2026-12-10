@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friederike-hoeffle
+name: Friederike (Höffle) Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1808
+  confidence: P
+  sources:
+    - eb-book
+parents:
+  father: johann-karl-friedrich-hoeffle
+  confidence: U
+spouses:
+  - person: andreas-bellon
+conflicts:
+  - Zimbelmann's child list for Johann Karl Friedrich Höffle (married 1814) does not include a Friederike b. about 1808.
+sources:
+  - o3-rohr183b
+  - fs-VTSW-MV4

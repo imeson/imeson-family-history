@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hilma-sofia-nissila
+name: Hilma Sofia Mattsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 22 Oct 1862
+  place: Lohtaja, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-syntyneet_1862-1886-5
+    - sshy-lohtaja-rippikirja_1871-1876-72
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: C
+sources: []

@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: patsy-bellon
+name: Patsy Bellon
+sex: F
+living: true
+confidence: C
+parents:
+  father: wesley-bellon
+  mother: gaynal-raiche
+  confidence: C
+notes: One of Wesley and Gaynal Bellon's six children named in Wesley's obituary (married surnames not recorded here).
+sources:
+  - wb-obit

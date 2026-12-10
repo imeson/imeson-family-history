@@ -1,0 +1,55 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lawrence-raiche
+name: Lawrence Joseph Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 Nov 1906
+  place: Hermansville, Menominee Co., Michigan
+  confidence: C
+  sources:
+    - fs-QP2C-5D17
+death:
+  date: 12 Oct 1980
+  place: Lansing, Michigan
+  confidence: C
+  sources:
+    - fs-VZYB-NSW
+    - fs-V37V-5XQ
+burial:
+  place: Saint Joseph Catholic Cemetery, Lansing, Michigan
+  confidence: C
+  sources:
+    - fs-731Z-ZC2M
+parents:
+  father: albert-raiche
+  mother: alfreda-paquin
+  confidence: C
+spouses:
+  - person: irella-mcmahon
+    marriage:
+      confidence: C
+      sources:
+        - fs-K4LF-81S
+facts:
+  - type: Census
+    text: 1910 Meyer Twp, Menominee (Lawrence 3); 1920 Spalding (Lawrence J 12); 1940 Lansing with Irella and Gaynal; 1950 with Irella, Gaydal T and Jeffery L.
+    confidence: C
+    sources:
+      - fs-MLRD-ZKG
+      - fs-MZQF-8SB
+      - fs-K4LF-81S
+      - fs-6JJS-SR51
+  - type: Census (uncertain)
+    text: "1930: a Lawrence Raiche, 21, roomer in Chicago with Chester Raiche, 20."
+    confidence: U
+    sources:
+      - fs-XSGV-P5F
+conflicts:
+  - "Birth day: 23 Nov 1906 (draft card) vs 25 Nov 1906 (SSDI, Michigan death index)."
+open_questions:
+  - Marriage record of Lawrence and Irella (about 1934-35, probably Dickinson Co.). Not found.
+sources:
+  - sbn-raiche-7
+  - sbn-raiche-8

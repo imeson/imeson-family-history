@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bill-imeson-1925
+name: William "Bill" Bertrum Imeson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 2 Feb 1925
+  place: Alpena, Michigan
+  confidence: C
+  sources:
+    - sbn-imeson
+    - rw281
+death:
+  date: 19 Dec 1976
+  place: Wyoming, Kent Co., Michigan
+  confidence: C
+  sources:
+    - sbn-imeson
+parents:
+  father: bert-imeson
+  mother: ione-williamson
+  confidence: C
+spouses:
+  - person: fern-imeson
+notes: Roger's eldest brother, named in Loren's obituary.
+sources:
+  - loren-obit

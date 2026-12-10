@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: leander-ericsson-witik
+name: Leander Ericsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1842"
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: erik-johansson-witik
+  mother: anna-brita-jacobsdotter
+  confidence: P
+sources: []

@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-louis-dufresne
+name: John Louis "Jack" DuFresne
+sex: M
+living: false
+confidence: C
+birth:
+  date: Aug 1861
+  place: Canada
+  confidence: C
+  sources:
+    - fs-MSM9-GM3
+death:
+  date: "1920"
+  confidence: C
+  sources:
+    - dcl-fc
+burial:
+  place: Foster City Cemetery, Michigan
+  confidence: C
+  sources:
+    - dcl-fc
+spouses:
+  - person: delphine-bergeron
+facts:
+  - type: Residence
+    text: Settled at Hylas, Breen Twp., about 1895; 15 children.
+    confidence: C
+    sources:
+      - dcl-breen
+open_questions:
+  - His parents and Quebec parish.
+sources: []

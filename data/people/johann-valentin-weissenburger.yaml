@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-valentin-weissenburger
+name: Johann Valentin Weißenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: 25 Jul 1739
+  place: Neuburg am Rhein, Pfalz
+  confidence: P
+  sources:
+    - zim-f27889
+death:
+  date: 17 Jan 1795
+  confidence: P
+  sources:
+    - zim-f27889
+parents:
+  father: johann-daniel-weissenburger
+  mother: anna-barbara-oertel
+  confidence: P
+spouses:
+  - person: anna-barbara-kauder
+    marriage:
+      date: 22 Nov 1763
+      place: Neuburg am Rhein
+      confidence: P
+      sources:
+        - zim-f27889
+sources: []

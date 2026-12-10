@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-imeson-1771
+name: Joseph Imeson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1771
+  place: England
+  confidence: C
+  sources:
+    - lac-1851-joseph
+facts:
+  - type: Census
+    text: "1851 Drummond: age 80, b. England, widowed, listed in John Imeson's family (family 11)."
+    confidence: C
+    sources:
+      - lac-1851-joseph
+      - fs-MWTW-B7Q
+  - type: Land
+    text: 1822 Drummond land list shows two Josephs "Immerson" (lot 6 con 1 and lot 4 con 4); one may be him.
+    confidence: U
+    sources:
+      - drum1822
+open_questions:
+  - Whether he is John's father (probable from the shared household and naming custom; no baptism, will or marriage proves it).
+  - Whether he is related to the Howden family of Richard Imeson (1780-1817) and Betty Fearn, who settled in Drummond; and the "Joseph Imeson and Elizabeth Alcock" said to have emigrated.
+sources:
+  - howden
+  - mcgill-atlas

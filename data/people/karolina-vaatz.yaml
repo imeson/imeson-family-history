@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karolina-vaatz
+name: Karolina (Vaatz) Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 13 Jun 1835
+  confidence: P
+  sources:
+    - zim-f96221
+death:
+  date: "1906"
+  place: Schiss-Khutor near Khasavyurt, North Caucasus
+  confidence: P
+  sources:
+    - eb-book
+parents:
+  father: friedrich-vaatz
+  mother: stief-vaatz
+  confidence: P
+spouses:
+  - person: johann-georg-bellon
+notes: "Mother named \"Fahts\" (1861) and \"Faatz, Caroline\" (1870) in her children's baptisms: two records, two spellings of Vaatz."
+sources:
+  - o3-rohr186b
+  - bsgr-neusatz-1871

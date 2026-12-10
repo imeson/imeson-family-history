@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-jakob-wiedmaier
+name: Johann Jakob Wiedmaier
+sex: M
+living: false
+confidence: P
+sources:
+  - zim-f89194

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francois-raiche
+name: François Raiche
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: adelaide-lavoie
+facts:
+  - type: Occupation
+    text: Cultivateur (farmer), Le Bic; witness at his son's 1868 marriage.
+    confidence: C
+    sources:
+      - fs-img-bic-1868
+sources:
+  - gcom-rache

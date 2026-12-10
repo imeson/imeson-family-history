@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rosina-sinkbeil
+name: Rosina (Sinkbeil/Zinkbeil) Pfeifle
+sex: F
+living: false
+confidence: C
+birth:
+  date: 25 Dec 1832
+  place: '"Königshetz, Prussia"'
+  confidence: P
+  sources:
+    - zim-f13924
+death:
+  date: 7 Feb 1928
+  place: Venturia, North Dakota
+  confidence: P
+  sources:
+    - zim-f13924
+spouses:
+  - person: andreas-pfeifle
+sources:
+  - bsgr-fr-185x

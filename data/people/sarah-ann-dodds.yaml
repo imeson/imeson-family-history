@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sarah-ann-dodds
+name: Sarah Ann (Dodds) Ireland
+sex: F
+living: false
+confidence: C
+birth:
+  date: 26 Aug 1833
+  place: Bathurst Twp., Lanark Co., Ontario
+  confidence: C
+  sources:
+    - rw145
+death:
+  date: 11 Dec 1906
+  place: Owen Sound, Ontario
+  confidence: C
+  sources:
+    - rw145
+parents:
+  father: alexander-dodds
+  mother: sarah-smith
+  confidence: P
+spouses:
+  - person: john-smith-ireland
+notes: Spelled "Dedels" in the 1888 marriage index of her daughter.
+sources: []

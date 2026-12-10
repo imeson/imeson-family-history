@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: blake-imeson
+name: Blake Wesley Imeson
+sex: M
+living: true
+confidence: C
+parents:
+  father: david-imeson
+  mother: penny-bellon
+  confidence: C
+spouses:
+  - person: katie-imeson
+notes: Root of this tree. Named as a grandchild ("Blake (Katie) Imeson") in Dr. Elizabeth Imeson's 2018 obituary.
+sources:
+  - ei-obit

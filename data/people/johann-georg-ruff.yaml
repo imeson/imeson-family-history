@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-ruff
+name: Johann Georg Ruff
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: catharina-sinn
+sources:
+  - zim-f73963

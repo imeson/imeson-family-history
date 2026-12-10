@@ -1,0 +1,51 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: valentin-weissenburger
+name: Valentin Weißenburger
+sex: M
+living: false
+confidence: C
+birth:
+  date: 23 Apr 1795
+  place: Neuburg am Rhein, Kreis Germersheim, Pfalz
+  confidence: P
+  sources:
+    - zim-f27926
+death:
+  date: 24 Jun 1866
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-deaths
+parents:
+  father: daniel-weissenburger
+  mother: anna-maria-vollmer
+  confidence: P
+spouses:
+  - name: Katharina Schlagel (m. 1814 Großliebental; d. 5 Oct 1846 Friedenstal; b. about 1791 Glarus, Switzerland)
+    marriage:
+      date: "1814"
+      place: Großliebental
+      confidence: P
+      sources:
+        - zim-f27926
+  - person: anna-gall
+    marriage:
+      date: 27 Nov 1847
+      place: Arzis
+      confidence: P
+      sources:
+        - zim-f27901
+  - name: Rosina Deutsch
+    marriage:
+      confidence: C
+      sources:
+        - bsgr-fr-185x
+facts:
+  - type: Death
+    text: '"Weissenburger, Valentin, 24 Jun 1866, Friedenstal, age 70y 2m, born Neuburg, Rhine River, married 3 [times]".'
+    confidence: C
+    sources:
+      - bsgr-fr-deaths
+conflicts:
+  - "The 1850s Friedenstal births show Valentin with two women at once: Franz (22 Jan 1856) and Daniel (17 Sep 1858) by Gall, Johann Friedrich (17 Jul 1856) and Valentin (2 May 1858) by Rosina Deutsch. Unresolved."
+sources: []

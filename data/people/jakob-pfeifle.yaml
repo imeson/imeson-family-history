@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-pfeifle
+name: Jakob Pfeifle
+sex: M
+living: false
+confidence: P
+birth:
+  date: 30 Jul 1809
+  place: Egenhausen, Calw, Württemberg
+  confidence: P
+  sources:
+    - zim-f94280
+death:
+  date: 24 Mar 1874
+  place: Friedenstal, Bessarabia
+  confidence: P
+  sources:
+    - zim-f94280
+spouses:
+  - person: dorothea-renz
+    marriage:
+      date: 23 Apr 1834
+      place: Rohrbach
+      confidence: P
+      sources:
+        - zim-f94280
+sources:
+  - bsgr-fr-185x

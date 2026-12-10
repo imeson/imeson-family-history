@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-eriksson-witik
+name: Carl Eriksson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 Sep 1839
+  place: Korplax, Kaarlela, Finland
+  confidence: P
+  sources:
+    - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: erik-johansson-witik
+  mother: anna-brita-jacobsdotter
+  confidence: P
+notes: Listed with Anna Sofia and Leander at the bottom of the 1836-42 Witik page without a head (P that they are Erik and Anna Brita's).
+sources: []

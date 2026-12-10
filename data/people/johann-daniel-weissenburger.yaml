@@ -1,0 +1,11 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-daniel-weissenburger
+name: Johann Daniel Weißenburger
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: anna-barbara-oertel
+notes: Zimbelmann family F27890 (not opened).
+sources:
+  - zim-f27889

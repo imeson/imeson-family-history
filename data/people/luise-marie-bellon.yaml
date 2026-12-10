@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: luise-marie-bellon
+name: Luise Marie Bellon
+sex: F
+living: false
+confidence: C
+birth:
+  date: 25 Dec 1874
+  place: Worms
+  confidence: C
+  sources:
+    - o3-rohr187b
+parents:
+  father: johann-georg-bellon
+  mother: karolina-vaatz
+  confidence: C
+sources: []

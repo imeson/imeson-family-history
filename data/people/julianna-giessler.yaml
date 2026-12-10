@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: julianna-giessler
+name: Julianna (Giessler) Weichsel
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1830
+  place: Borodino, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-deaths
+death:
+  date: 22 May 1865
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-deaths
+spouses:
+  - person: jakob-weichsel-1826
+notes: Died aged 35 years 6 days, ten days after the birth of her son Andreas.
+sources: []

@@ -1,0 +1,40 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matts-johansson-havela
+name: Matts Johansson (Havela)
+sex: M
+living: false
+confidence: C
+birth:
+  date: 1797 or 1799
+  confidence: C
+  sources:
+    - sshy-lohtaja-rippikirja_1850-1856-280
+    - sshy-lohtaja-rippikirja_1857-1863-413
+spouses:
+  - person: lisa-andersdotter
+facts:
+  - type: Residence
+    text: Havela farm, Lohtea, Lohtaja (1850-56); Perttula (1857-63), "kommen ifrån Havela"; with his son's family at Nissilä (1871-76).
+    confidence: C
+    sources:
+      - sshy-lohtaja-rippikirja_1850-1856-280
+      - sshy-lohtaja-rippikirja_1857-1863-413
+      - sshy-lohtaja-rippikirja_1871-1876-72
+  - type: "1838"
+    text: Father of Matts Wilhelm at his 1838 baptism ("Bonden Matts Johansson [farm word unclear, Mattila?] och h. Lisa Andersd:r").
+    confidence: C
+    sources:
+      - sshy-lohtaja-syntyneet_1837-1861-18
+conflicts:
+  - Birth year 1799 (1850-56 book) vs 1797 (1857-63 book); day 1/2 or 1/3 unclear.
+  - "Ruled out (P): Matts b. 20 May 1796, son of Johan Michelsson at Lill Havela. He married Maria Simonsdotter and moved to Rantsila in 1824."
+open_questions:
+  - His parents and baptism. A Havela torpare Matts Johansson with wife Lisa Johansdotter (child baptised 26 Jan 1797) is an unidentified lead.
+  - Where the family lived about 1828-1837 (first children not baptised in Lohtaja).
+sources:
+  - sshy-lohtaja-syntyneet_1795-1814-18
+  - sshy-lohtaja-rippikirja_1817-1824-174
+images:
+  - file: records/lohtaja-1857-63-perttula-a.jpg
+    caption: "Lohtaja communion book 1857-63, image 413 (Perttula): Matts Johansson's household."
+    source: sshy-lohtaja-rippikirja_1857-1863-413

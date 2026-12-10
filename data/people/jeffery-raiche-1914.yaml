@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeffery-raiche-1914
+name: Jeffery Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1914"
+  confidence: C
+  sources:
+    - dcl-im2
+death:
+  date: "1930"
+  confidence: C
+  sources:
+    - dcl-im2
+burial:
+  place: Cemetery Park, Iron Mountain, Michigan (Omaway section)
+  confidence: C
+  sources:
+    - dcl-im2
+parents:
+  father: albert-raiche
+  mother: alfreda-paquin
+  confidence: C
+notes: Likely namesake of Gaynal's brother Jeffery.
+sources:
+  - dcl-im2

@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-bellon
+name: Samuel Bellon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1708"
+  place: Dürrmenz, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17747
+parents:
+  father: blaise-bellon-serre
+  mother: marie-tiers
+  confidence: P
+spouses:
+  - name: (wife not named in the notes)
+    marriage:
+      date: 25 Oct 1736
+      place: Dürrmenz
+      confidence: P
+      sources:
+        - sorensen-f17747
+facts:
+  - type: Occupation
+    text: Stocking maker; married at Sengach (family book).
+    confidence: P
+    sources:
+      - eb-book
+sources:
+  - eb-book

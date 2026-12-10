@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-william-williamson
+name: John William Williamson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 19 Aug 1898
+  place: Ishpeming, Michigan
+  confidence: C
+  sources:
+    - fag-170734845
+death:
+  date: 19 Feb 1955
+  confidence: C
+  sources:
+    - fag-170734845
+parents:
+  father: alfred-williamson
+  mother: maria-koivisto
+  confidence: C
+sources:
+  - fag-170734845

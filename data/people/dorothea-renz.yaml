@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dorothea-renz
+name: Anna Dorothea (Renz) Pfeifle
+sex: F
+living: false
+confidence: P
+birth:
+  date: 29 Sep 1816
+  place: Nikolajewka, Bessarabia
+  confidence: P
+  sources:
+    - zim-f94280
+death:
+  date: about 1900
+  place: McPherson Co., South Dakota
+  confidence: P
+  sources:
+    - zim-f94280
+spouses:
+  - person: jakob-pfeifle
+sources:
+  - bsgr-fr-185x

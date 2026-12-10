@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>%%TITLE%%</title>
+<meta name="description" content="%%SUBTITLE%%">%%ROBOTS%%
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/tree.css">
+</head>
+<body class="treepage">
+<header class="top">
+  <a class="brand" href="/">%%TITLE%%</a>
+  <div class="searchbox">
+    <input id="q" type="search" placeholder="Search a name" autocomplete="off" aria-label="Search by name">
+    <ul id="results" role="listbox" hidden></ul>
+  </div>
+  <nav><a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav>
+</header>
+<div id="viewport" tabindex="0" aria-label="Family tree. Drag to pan, scroll or pinch to zoom.">
+  <div id="world"></div>
+</div>
+<div class="controls" role="toolbar" aria-label="Zoom controls">
+  <button id="zin" title="Zoom in" aria-label="Zoom in">+</button>
+  <button id="zout" title="Zoom out" aria-label="Zoom out">&minus;</button>
+  <button id="zfit" title="Fit the whole tree" aria-label="Fit whole tree">Fit</button>
+  <button id="zroot" title="Go to the start person" aria-label="Go to start person">Me</button>
+</div>
+<details class="legend" id="legend">
+  <summary>Legend &amp; options</summary>
+  <label class="opt"><input type="checkbox" id="sibs"> Show brothers &amp; sisters of each ancestor</label>
+  <div id="branchlist"></div>
+  <div class="confkey"><span class="conf conf-C">C</span> confirmed <span class="conf conf-P">P</span> probable <span class="conf conf-U">U</span> unverified</div>
+  <p class="muted small">Ancestors go up, one row per generation; each colour is one great-grandparent's line. Tap a card to open that person's page. Drag to move; scroll, pinch or use + / &minus; to zoom.</p>
+</details>
+<div id="toast" hidden></div>
+<script id="treedata" type="application/json">%%DATA%%</script>
+<script src="/assets/tree.js"></script>
+</body>
+</html>

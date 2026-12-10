@@ -1,0 +1,64 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: george-john-imeson
+name: George John Imeson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 26 May 1862
+  place: Drummond or Perth, Lanark Co., Ontario
+  confidence: C
+  sources:
+    - fag-125651166
+    - rw145n
+death:
+  date: 24 Jul 1950
+  place: Alpena, Michigan
+  confidence: C
+  sources:
+    - fag-125651166
+burial:
+  place: Evergreen Cemetery, Alpena, Michigan
+  confidence: C
+  sources:
+    - fag-125651166
+parents:
+  father: john-imeson-1816
+  mother: mary-ann-imeson
+  confidence: P
+spouses:
+  - person: isabella-ireland
+    marriage:
+      date: 12 Jun 1888
+      place: Smiths Falls, Ontario
+      confidence: C
+      sources:
+        - rw145
+        - fs-FMVH-BTL
+facts:
+  - type: Residence
+    text: Masham, Wright Co., Quebec in 1901.
+    confidence: C
+    sources:
+      - rw145
+  - type: Immigration
+    text: Moved to Alpena, Michigan in 1914.
+    confidence: C
+    sources:
+      - rw145
+  - type: Occupation
+    text: Woolen mill manager, later president.
+    confidence: C
+    sources:
+      - fag-125651166
+  - type: Census
+    text: 1871 (age 11) and 1881 (age 18) in John Imeson's household, Perth, Lanark South.
+    confidence: P
+    sources:
+      - fs-M4W3-6Q7
+      - lac-1881-george
+conflicts:
+  - "Birthplace: Drummond vs Perth (both Lanark Co.)."
+  - 'Parents: John Imeson and Mary Smith (1950 death certificate KF4P-W47); John Imeson and "Donnda Smith" (1888 marriage); Joseph Imeson and Dorinda Smith (an online tree); the censuses show him with John and Mary Ann. Father John is probable; mother unresolved.'
+sources:
+  - fs-KF4P-W47

@@ -1,0 +1,77 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-williamson
+name: Anders Christian "Christian" Williamson (born Nissilä)
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Anders Kristian Mattsson Nissilä
+  - Antti Kristian
+  - Christ Williamson
+  - Andrews C. Williamson
+birth:
+  date: 26 Nov 1871
+  place: Lohtea village, Lohtaja parish, Finland
+  confidence: C
+  sources:
+    - sshy-lohtaja-syntyneet_1862-1886-39
+    - sshy-lohtaja-rippikirja_1871-1876-72
+death:
+  date: 16 Jul 1945
+  place: Sault Ste. Marie, Michigan
+  confidence: P
+  sources:
+    - fs-KFHZ-3G2
+parents:
+  father: matts-wilhelm-nissila
+  mother: anna-sofia-witik
+  confidence: C
+spouses:
+  - person: amalia-kangas
+    marriage:
+      date: 19 Mar 1898
+      place: Ishpeming, Marquette Co., Michigan
+      confidence: C
+      sources:
+        - fs-img-marr-1898
+        - fs-Q2SP-DW8R
+        - fs-N3XK-TK5
+facts:
+  - type: Baptism
+    text: 'Baptised 30 Nov 1871, Lohtaja: "Landbonde Matts Wilhelm Nissilä och h. Sofia, barn Anders Christian".'
+    confidence: C
+    sources:
+      - sshy-lohtaja-syntyneet_1862-1886-39
+  - type: Immigration
+    text: Arrived in the US in 1893 (1900 census) or 1882 (1920 census); 1893 fits the arrival order of his brothers (Alfred 1886, Herman 1890).
+    confidence: P
+    sources:
+      - census1900-ed125
+  - type: Occupation
+    text: Miner (1898 marriage register); butcher (1900 census, Negaunee 2nd Ward).
+    confidence: C
+    sources:
+      - fs-img-marr-1898
+      - census1900-ed125
+  - type: Census
+    text: 1900 Negaunee; 1910 and 1920 Forsyth, Marquette Co.
+    confidence: C
+    sources:
+      - fs-MS9C-DR5
+      - fs-MLR4-RDS
+      - fs-MZQD-KXH
+conflicts:
+  - "Birth year: 26 Nov 1871 (baptism, death certificate) vs 1872 (marriage) vs May 1873 (1900 census) vs about 1868 (1910 age)."
+  - "Immigration: 1893 (1900 census) vs 1882 (1920 census)."
+  - Father named "Matt W. Nissila" on his 1898 marriage; Williamson is the American surname the brothers used.
+notes: "The Finnish claim is supported on this line: he was born on the Nissilä holding in Lohtea, Lohtaja, in Ostrobothnia. A 1945 death certificate for Anders Christian Williamson is tied to him by Sally's NUMIDENT naming \"Andrews C Williamson\" and Amalia Kangas (P-strong). Married by Rev. K. L. Tolonen, Finnish Lutheran (Suomi Synod) pastor at Ishpeming."
+sources:
+  - wiki-tolonen
+  - fs-6KQ6-FZ52
+images:
+  - file: records/1898-marriage-parents.jpg
+    caption: "1898 Ishpeming marriage register, row 201: parents' names (\"Matt W. Nissi[la]\", \"Sophia Nitikka\", \"Isaac Kangas\", \"Sanna Annala\"). Reading by Blake."
+    source: fs-img-marr-1898
+  - file: records/1898-marriage-left.jpg
+    caption: "1898 Ishpeming marriage register, row 201: groom and bride."
+    source: fs-img-marr-1898

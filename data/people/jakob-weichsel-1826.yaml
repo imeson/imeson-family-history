@@ -1,0 +1,54 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-weichsel-1826
+name: Jakob Weichsel (Jacob Weixel)
+sex: M
+living: false
+confidence: P
+birth:
+  date: 29 Sep 1826
+  place: '"Poland" / "Mogoweitz, Prussia" (probably a stopover in Prussian Poland)'
+  confidence: U
+  sources:
+    - fag-138241508
+    - zim-f37170
+death:
+  date: 5 Feb 1921
+  place: Streeter, Stutsman Co., North Dakota
+  confidence: P
+  sources:
+    - fag-138241508
+burial:
+  place: Germania Evangelical Cemetery, Stutsman Co., North Dakota
+  confidence: P
+  sources:
+    - fag-138241508
+parents:
+  father: jacob-weichsel-1787
+  mother: louisa-weichsel
+  confidence: U
+spouses:
+  - person: julianna-giessler
+    marriage:
+      date: 10 Aug 1850
+      place: Klöstitz
+      confidence: C
+      sources:
+        - o3-bess185m
+  - person: eva-ross
+    marriage:
+      date: 11 Nov 1865
+      confidence: P
+      sources:
+        - zim-f37170
+        - fag-138241508
+facts:
+  - type: Residence
+    text: Friedenstal, Akkerman district, Bessarabia (Arzis parish), where his children were baptised 1850-1878.
+    confidence: C
+    sources:
+      - bsgr-fr-185x
+      - bsgr-fr-186x
+      - bsgr-fr-187x
+      - bsgr-fr-drefs
+notes: Children by Julianna Giessler (1850-65) and by Eva Ross (1866-88); the four older Find a Grave siblings of Jacob Sr. are half-siblings from the Giessler marriage.
+sources: []

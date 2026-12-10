@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sarah-jane-imeson
+name: Sarah Jane Imeson
+sex: F
+living: false
+confidence: P
+birth:
+  date: 21 Sep 1848
+  place: Perth, Ontario
+  confidence: P
+  sources:
+    - lco-f5503
+parents:
+  father: john-imeson-1816
+  mother: mary-ann-imeson
+  confidence: P
+sources:
+  - rw145n

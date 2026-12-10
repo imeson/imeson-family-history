@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-bellon-serre
+name: David Bellon-Serre
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1630"
+  place: Abriès, Queyras, Dauphiné, France
+  confidence: P
+  sources:
+    - sorensen-f17751
+spouses:
+  - person: suzanne-martin
+sources: []

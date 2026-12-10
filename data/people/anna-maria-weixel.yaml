@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-weixel
+name: Anna Maria "Maria" (Weixel) Zimmerman
+sex: F
+living: false
+confidence: C
+birth:
+  date: 3 Dec 1878
+  place: Friedenstal, Bessarabia
+  confidence: C
+  sources:
+    - bsgr-fr-186x
+    - bsgr-fr-187x
+    - bsgr-fr-drefs
+death:
+  date: "1962"
+  confidence: P
+  sources:
+    - fag-58852332
+parents:
+  father: jakob-weichsel-1826
+  mother: eva-ross
+  confidence: C
+notes: Married 17 Oct 1895 at Eureka, SD.
+sources: []

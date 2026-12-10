@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: robert-warke
+name: Robert Warke
+sex: M
+living: true
+confidence: C
+parents:
+  father: bill-warke
+  mother: corrine-mizener
+  confidence: C
+sources:
+  - corrine-obit

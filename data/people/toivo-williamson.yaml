@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: toivo-williamson
+name: Toivo Williamson
+sex: M
+living: false
+confidence: P
+birth:
+  date: Feb 1900
+  place: Michigan
+  confidence: C
+  sources:
+    - census1900-ed125
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+notes: Indexed as Toiva (1900 transcription), Loiva, Lowe and Tiavo; Toivo is the most likely name.
+sources:
+  - census1900-ed125
+  - fs-MS9C-DR5

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-william-williamson
+name: Christian William Williamson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 12 Dec 1898
+  place: Ishpeming, Marquette Co., Michigan
+  confidence: C
+  sources:
+    - fs-QP4R-9NR3
+parents:
+  father: christian-williamson
+  mother: amalia-kangas
+  confidence: C
+notes: The "William" of the 1900-1910 censuses.
+sources:
+  - census1900-ed125

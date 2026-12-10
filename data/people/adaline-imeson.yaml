@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adaline-imeson
+name: Adaline Imeson
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1872
+  place: Ontario
+  confidence: P
+  sources:
+    - lac-1881
+parents:
+  father: john-imeson-1816
+  mother: mary-ann-imeson
+  confidence: P
+sources:
+  - rw145n

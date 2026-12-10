@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-imeson-living
+name: John Imeson
+sex: M
+living: true
+confidence: C
+parents:
+  father: roger-imeson
+  mother: elizabeth-warke
+  confidence: C
+notes: Named among Elizabeth Imeson's children in her 2018 obituary.
+sources:
+  - ei-obit

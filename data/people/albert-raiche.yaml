@@ -1,0 +1,44 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: albert-raiche
+name: Albert "Bert" Raiche
+sex: M
+living: false
+confidence: C
+birth:
+  date: Jan 1883 (or 25 Jan 1882)
+  place: Michigan
+  confidence: C
+  sources:
+    - fs-MS9D-Z2Z
+    - sbn-raiche-2
+death:
+  date: Sep 1968
+  confidence: C
+  sources:
+    - sbn-raiche-2
+    - dcl-im2
+burial:
+  place: Cemetery Park, Iron Mountain, Michigan (Omaway section)
+  confidence: C
+  sources:
+    - dcl-im2
+parents:
+  father: joseph-raiche
+  mother: emilie-garon
+  confidence: C
+spouses:
+  - person: alfreda-paquin
+    marriage:
+      date: 24 Sep 1901
+      place: Spalding, Menominee Co., Michigan
+      confidence: C
+      sources:
+        - fs-QPMQ-GPRH
+        - fs-N38N-L5T
+conflicts:
+  - "Birth: 25 Jan 1882 (SSDI) vs Jan 1883 (1900 census)."
+  - A different Albert William Raiche (b. Dec 1883, d. 1942), son of Hercule and Emily (Beaupre) Raiche of Menominee, is NOT this Bert.
+notes: Bert and Albert are the same man (1910 and 1920 censuses).
+sources:
+  - poyer
+  - fs-MS98-GVT

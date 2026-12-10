@@ -1,1 +1,16 @@
-# imeson-family-history
+# Imeson & Bellon Family History
+
+A family-history website built from plain YAML files: an interactive zoomable tree (home page),
+a page per person, a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
+
+* **Data:** `data/people/*.yaml` (one per person) and `data/sources.yaml`
+* **Build:** `npm ci && npm run build` writes static files to `dist/`
+* **Preview:** `npm run serve`, then open http://localhost:8788
+* **Validate only:** `npm run check`
+* **Deploy:** Cloudflare Workers static assets (`wrangler.jsonc`); see CONTRIBUTING.md
+
+How to add or correct a person, the confidence labels (C/P/U), the living-people rule and the
+deploy steps are all in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Layout: `scripts/build.mjs` (validation, privacy scrub, tree layout, pages, GEDCOM),
+`site/` (tree page template, about page, CSS/JS), `static/` (copied as is: record crops, favicon).

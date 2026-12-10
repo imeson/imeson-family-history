@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: corrine-mizener
+name: Corrine Anne (Mizener) Warke
+sex: F
+living: false
+confidence: C
+death:
+  date: 1 Aug 2024
+  confidence: C
+  sources:
+    - corrine-obit
+burial:
+  place: Fairmount-Willow Hills Memorial Park, Willow Springs, Illinois
+  confidence: C
+  sources:
+    - corrine-obit
+spouses:
+  - person: bill-warke
+sources:
+  - corrine-obit
