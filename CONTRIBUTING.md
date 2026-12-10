@@ -150,23 +150,24 @@ Keep full-page scans out of the repository. Link to them through a source URL in
 ## Deploying (Cloudflare Workers)
 
 The site is plain static files in `dist/`, served by a Cloudflare Worker with static assets
-(`wrangler.jsonc`). It works from the root of a domain.
+(`wrangler.jsonc`). It is published at https://ancestry.blakeimeson.com (Worker name
+`imeson-family-history`).
 
 **One-time setup (Workers Builds, deploys on every merge):**
 
 1. In the Cloudflare dashboard go to **Workers & Pages → Create → Import a repository** and
    pick this GitHub repository.
 2. Settings:
-   * Project/Worker name: `family-history` (must match `name` in `wrangler.jsonc`)
+   * Project/Worker name: `imeson-family-history` (must match `name` in `wrangler.jsonc`)
    * Production branch: `main`
    * Build command: `npm run build`
    * Deploy command: `npx wrangler deploy`
    * Root directory: `/` (leave blank)
    * Environment variable (optional): `NODE_VERSION=22`
 3. After the first deploy, open the Worker → **Settings → Domains & Routes → Add → Custom
-   domain**, and enter the domain or subdomain (for example `family.example.com`). The
-   domain's DNS must be on Cloudflare. Instead of step 3, you can uncomment the `routes`
-   block in `wrangler.jsonc` with the domain filled in.
+   domain**, and enter the domain or subdomain (for this site: `ancestry.blakeimeson.com`).
+   The domain's DNS must be on Cloudflare. Instead of step 3, you can uncomment the
+   `routes` block in `wrangler.jsonc` with the domain filled in.
 
 **Manual deploy from a computer:**
 

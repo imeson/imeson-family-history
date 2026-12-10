@@ -2,14 +2,14 @@
   // Cloudflare Worker that serves the built static site (no server code).
   // Build first with "npm run build"; the output goes to ./dist.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "family-history",
+  "name": "imeson-family-history",
   "compatibility_date": "2026-12-09",
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   }
-  // To serve on your own domain, add it under Workers > family-history > Settings > Domains & Routes,
+  // To serve on your own domain, add it under Workers > imeson-family-history > Settings > Domains & Routes,
   // or uncomment and edit:
-  // "routes": [{ "pattern": "family.example.com", "custom_domain": true }]
+  // "routes": [{ "pattern": "ancestry.blakeimeson.com", "custom_domain": true }]
 }

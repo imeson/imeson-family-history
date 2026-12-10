@@ -7,7 +7,8 @@ a page per person, a sources page and a GEDCOM export (`/family.ged`) for geneal
 * **Build:** `npm ci && npm run build` writes static files to `dist/`
 * **Preview:** `npm run serve`, then open http://localhost:8788
 * **Validate only:** `npm run check`
-* **Deploy:** Cloudflare Workers static assets (`wrangler.jsonc`); see CONTRIBUTING.md
+* **Deploy:** Cloudflare Worker `imeson-family-history` (`wrangler.jsonc`), published at
+  https://ancestry.blakeimeson.com; see CONTRIBUTING.md
 
 How to add or correct a person, the confidence labels (C/P/U), the living-people rule and the
 deploy steps are all in [CONTRIBUTING.md](CONTRIBUTING.md).
