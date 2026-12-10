@@ -10,13 +10,18 @@
   var MINK = 0.02, MAXK = 2.5;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function textScale() {
+    var n = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--text-scale'));
+    return n > 0 ? n : 1;
+  }
   function apply() {
-    world.style.transform = 'translate(' + T.x + 'px,' + T.y + 'px) scale(' + T.k + ')';
-    world.style.setProperty('--inv', (1 / T.k).toFixed(3));
-    world.classList.toggle('tinyrows', T.k * (D.layouts[mode].rowh || ROWH) < 15);
-    if (T.k < 0.45) for (var i = 0; i < regionEls.length; i++) { var re = regionEls[i]; re.classList.toggle('tight', re._w * T.k < re._need); }
-    world.classList.toggle('far', T.k < 0.45);
-    world.classList.toggle('veryfar', T.k < 0.18);
+    var ts = textScale(), ek = T.k * ts;
+    world.style.transform = 'translate(' + T.x + 'px,' + T.y + 'px) scale(' + ek + ')';
+    world.style.setProperty('--inv', (1 / ek).toFixed(3));
+    world.classList.toggle('tinyrows', ek * (D.layouts[mode].rowh || ROWH) < 15);
+    if (ek < 0.45) for (var i = 0; i < regionEls.length; i++) { var re = regionEls[i]; re.classList.toggle('tight', re._w * ek < re._need); }
+    world.classList.toggle('far', ek < 0.45);
+    world.classList.toggle('veryfar', ek < 0.18);
   }
   function render() {
     var L = D.layouts[mode]; cards = {};
@@ -72,15 +77,18 @@
   function labelPx() { return window.innerWidth < 600 ? 11 : 14; }
   function ordinal(n) { return (n % 10 === 1 && n !== 11) ? 'st' : (n % 10 === 2 && n !== 12) ? 'nd' : (n % 10 === 3 && n !== 13) ? 'rd' : 'th'; }
   function fit(animate) {
-    var r = vp.getBoundingClientRect(), pad = 30;
-    var k = Math.min((r.width - pad * 2) / (bounds.x1 - bounds.x0), (r.height - pad * 2) / (bounds.y1 - bounds.y0 + 40));
-    k = Math.max(MINK, Math.min(1, k));
-    go({ k: k, x: (r.width - (bounds.x1 - bounds.x0) * k) / 2 - bounds.x0 * k, y: (r.height - (bounds.y1 - bounds.y0) * k) / 2 - bounds.y0 * k }, animate);
+    var r = vp.getBoundingClientRect(), pad = 30, ts = textScale();
+    var k = Math.min((r.width - pad * 2) / ((bounds.x1 - bounds.x0) * ts), (r.height - pad * 2) / ((bounds.y1 - bounds.y0 + 40) * ts));
+    k = Math.max(MINK, Math.min(1 / ts, k));
+    var ek = k * ts;
+    go({ k: k, x: (r.width - (bounds.x1 - bounds.x0) * ek) / 2 - bounds.x0 * ek, y: (r.height - (bounds.y1 - bounds.y0) * ek) / 2 - bounds.y0 * ek }, animate);
   }
   function center(id, k, animate) {
     var n = D.layouts[mode].nodes.filter(function (m) { return m.id === id; })[0]; if (!n) return false;
-    var r = vp.getBoundingClientRect(); k = k || Math.max(T.k, 0.9);
-    go({ k: k, x: r.width / 2 - n.x * k, y: r.height / 2 - (n.y + H / 2) * k }, animate);
+    var r = vp.getBoundingClientRect(), ts = textScale();
+    k = k || Math.max(T.k, 0.9 / ts);
+    var ek = k * ts;
+    go({ k: k, x: r.width / 2 - n.x * ek, y: r.height / 2 - (n.y + H / 2) * ek }, animate);
     if (highlighted && cards[highlighted]) cards[highlighted].classList.remove('hl');
     highlighted = id; if (cards[id]) cards[id].classList.add('hl');
     return true;
@@ -140,9 +148,10 @@
     var ns = D.layouts[mode].nodes.filter(function (m) { return m.g <= 2 && m.kind !== 'sibling' || m.kind === 'spouse' || m.kind === 'root'; });
     var x0 = Math.min.apply(null, ns.map(function (m) { return m.x - W / 2; })), x1 = Math.max.apply(null, ns.map(function (m) { return m.x + W / 2; }));
     var y0 = Math.min.apply(null, ns.map(function (m) { return m.y; })), y1 = Math.max.apply(null, ns.map(function (m) { return m.y + H; }));
-    var r = vp.getBoundingClientRect(), pad = 40;
-    var k = Math.max(r.width < 600 ? 0.3 : 0.2, Math.min(0.9, (r.width - pad * 2) / (x1 - x0), (r.height - pad * 2) / (y1 - y0)));
-    go({ k: k, x: r.width / 2 - (x0 + x1) / 2 * k, y: r.height / 2 - (y0 + y1) / 2 * k }, animate);
+    var r = vp.getBoundingClientRect(), pad = 40, ts = textScale();
+    var k = Math.max((r.width < 600 ? 0.3 : 0.2) / ts, Math.min(0.9 / ts, (r.width - pad * 2) / ((x1 - x0) * ts), (r.height - pad * 2) / ((y1 - y0) * ts)));
+    var ek = k * ts;
+    go({ k: k, x: r.width / 2 - (x0 + x1) / 2 * ek, y: r.height / 2 - (y0 + y1) / 2 * ek }, animate);
   }
   document.getElementById('zroot').onclick = function () { home(true); };
   vp.addEventListener('keydown', function (e) {
@@ -189,5 +198,9 @@
     try { if (!sessionStorage.getItem('fh-hint')) { sessionStorage.setItem('fh-hint', '1'); toast(matchMedia('(pointer: coarse)').matches ? 'Pinch or tap + to zoom, drag to move, tap a person to open their page.' : 'Scroll or use + / &minus; to zoom, drag to move, click a person to open their page.'); } } catch (e) {}
   }
   window.addEventListener('resize', function () { if (!highlighted) fit(false); });
+  window.addEventListener('fh-text-size', function () {
+    if (highlighted && cards[highlighted]) center(highlighted, T.k, false);
+    else apply();
+  });
   window.__tree = { fit: fit, center: center, T: function () { return T; } };
 })();
