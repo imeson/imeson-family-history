@@ -293,8 +293,9 @@ function personPage(id) {
   if (sibs.length) h += '<dt>Siblings</dt><dd>' + sibs.map(([s, k]) => plink(s) + (k === 'half' ? ' <span class="muted">(half)</span>' : '')).join('<br>') + '</dd>';
   h += '</dl></section>';
   if (p.facts?.length) h += '<section><h2>Other facts</h2><ul class="factlist">' + p.facts.map(x => '<li><b>' + esc(x.type) + ':</b> ' + esc(x.text) + ' ' + badge(x.confidence) + cite(x.sources) + '</li>').join('') + '</ul></section>';
-  if (p.conflicts?.length) h += '<section class="warn"><h2>Conflicts</h2><ul>' + p.conflicts.map(x => '<li>' + linkify(x) + '</li>').join('') + '</ul></section>';
-  if (p.open_questions?.length) h += '<section class="open"><h2>Open questions</h2><ul>' + p.open_questions.map(x => '<li>' + linkify(x) + '</li>').join('') + '</ul></section>';
+  const asText = x => typeof x === 'string' ? x : Object.entries(x || {}).map(([k, v]) => k + (v != null && v !== '' ? ': ' + v : '')).join(' ');
+  if (p.conflicts?.length) h += '<section class="warn"><h2>Conflicts</h2><ul>' + p.conflicts.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
+  if (p.open_questions?.length) h += '<section class="open"><h2>Open questions</h2><ul>' + p.open_questions.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
   if (p.notes) h += '<section><h2>Notes</h2><p>' + linkify(p.notes) + '</p></section>';
   if (p.images?.length) h += '<section><h2>Records</h2>' + p.images.map(im => '<figure><a href="/' + esc(im.file) + '"><img loading="lazy" src="/' + esc(im.file) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' ' + cite([im.source]) + ' <a href="' + esc(sources.get(im.source).url) + '" rel="noopener">Full page image</a>' : '') + '</figcaption></figure>').join('') + '</section>';
   // general sources (and number them)
