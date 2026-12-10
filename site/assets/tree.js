@@ -10,12 +10,8 @@
   var MINK = 0.02, MAXK = 2.5;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function textScale() {
-    var n = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--text-scale'));
-    return n > 0 ? n : 1;
-  }
   function apply() {
-    var ts = textScale(), ek = T.k * ts;
+    var ek = T.k;
     world.style.transform = 'translate(' + T.x + 'px,' + T.y + 'px) scale(' + ek + ')';
     world.style.setProperty('--inv', (1 / ek).toFixed(3));
     world.classList.toggle('tinyrows', ek * (D.layouts[mode].rowh || ROWH) < 15);
@@ -208,9 +204,5 @@
     try { if (!sessionStorage.getItem('fh-hint')) { sessionStorage.setItem('fh-hint', '1'); toast(matchMedia('(pointer: coarse)').matches ? 'Pinch or tap + to zoom, drag to move, tap a person to open their page.' : 'Scroll or use + / &minus; to zoom, drag to move, click a person to open their page.'); } } catch (e) {}
   }
   window.addEventListener('resize', function () { if (!highlighted) fit(false); });
-  window.addEventListener('fh-text-size', function () {
-    if (highlighted && cards[highlighted]) center(highlighted, T.k, false);
-    else apply();
-  });
   window.__tree = { fit: fit, center: center, T: function () { return T; } };
 })();

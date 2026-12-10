@@ -8,7 +8,6 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="stylesheet" href="/assets/tree.css">
-<script>(function(){try{var s=localStorage.getItem('fh-text-size');if(s){var n=parseFloat(s);if(n>=1&&n<=1.5)document.documentElement.style.setProperty('--text-scale',String(n));}}catch(e){}})();</script>
 </head>
 <body class="treepage">
 <header class="top">
@@ -17,15 +16,7 @@
     <input id="q" type="search" placeholder="Search a name" autocomplete="off" aria-label="Search by name">
     <ul id="results" role="listbox" hidden></ul>
   </div>
-  <nav>%%TREENAV%%<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a>
-    <div class="textsize" role="group" aria-labelledby="text-size-label">
-      <span class="textsize-label" id="text-size-label">Text size</span>
-      <button type="button" id="text-smaller" title="Decrease text size" aria-label="Decrease text size">A&minus;</button>
-      <span class="textsize-status" id="text-size-status" aria-hidden="true">Default</span>
-      <button type="button" id="text-larger" title="Increase text size" aria-label="Increase text size">A+</button>
-      <span id="text-size-live" class="visually-hidden" aria-live="polite"></span>
-    </div>
-  </nav>
+  <nav>%%TREENAV%%<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav>
 </header>
 %%HEADING%%
 <div id="viewport" tabindex="0" aria-label="Family tree. Drag to pan, scroll or pinch to zoom.">
@@ -46,7 +37,6 @@
 </details>
 <div id="toast" hidden></div>
 <script id="treedata" type="application/json">%%DATA%%</script>
-<script src="/assets/text-size.js"></script>
 <script src="/assets/tree.js"></script>
 </body>
 </html>
