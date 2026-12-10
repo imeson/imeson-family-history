@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: george-e-mohr
+name: George E. Mohr
+sex: M
+living: false
+confidence: P
+birth:
+  date: 14 Dec 1871
+  confidence: C
+  sources:
+    - fag-70989555
+    - txgenweb-friedens
+death:
+  date: 24 Sep 1957
+  confidence: C
+  sources:
+    - fag-70989555
+    - txgenweb-friedens
+burial:
+  place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
+  confidence: C
+  sources:
+    - fag-70989555
+    - txgenweb-friedens
+spouses:
+  - person: wilhelmine-bosse
+open_questions:
+  - His parents. A Heinrich (1847-1920) and Kathrine (1848-1915) Mohr buried in the same cemetery are a possible but unproven lead.
+notes: Linked as Walter Sr.'s father on Find a Grave (user-contributed family links).
+sources:
+  - fag-70989555
+  - txgenweb-friedens

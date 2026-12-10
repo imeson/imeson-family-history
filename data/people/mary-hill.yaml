@@ -1,0 +1,40 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-hill
+name: Mary (Hill) Edwards
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Mary Hill Riviere
+birth:
+  date: 30 Oct 1900
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-208116710
+death:
+  date: 16 Jul 1996
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-208116710
+burial:
+  place: Rose Hill Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-208116710
+parents:
+  father: robert-hill
+  mother: elizabeth-sailes
+  confidence: C
+spouses:
+  - name: Wilbert Welby Edwards (1903-1981)
+    marriage:
+      date: "1961"
+      confidence: P
+      sources:
+        - fag-208116710
+notes: Marie Riviere Gibson's obituary names her grandfather as Dr. Robert Hill, Presbyterian pastor in Dallas and Tyler, which matches Find a Grave's parent links for Mary.
+sources:
+  - fag-208116710
+  - marie-gibson-obit

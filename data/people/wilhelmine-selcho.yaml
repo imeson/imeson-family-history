@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelmine-selcho
+name: Wilhelmine (Selcho) Roloff
+sex: F
+living: false
+confidence: P
+birth:
+  date: 2 Aug 1792
+  place: Czarnków ("Czarnkaw"), Poland
+  confidence: P
+  sources:
+    - brp-i18324
+death:
+  date: 12 Apr 1867
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i18324
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+sources:
+  - brp-i18324

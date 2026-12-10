@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gottlieb-rauther
+name: Gottlieb Rauther
+sex: M
+living: false
+confidence: P
+birth:
+  date: 11 Feb 1835
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i12105
+death:
+  date: 10 Feb 1923
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i12105
+parents:
+  father: johann-rauther
+  mother: katharina-borth
+  confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+spouses:
+  - person: justine-struemske
+sources:
+  - brp-i12105

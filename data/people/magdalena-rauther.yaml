@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: magdalena-rauther
+name: Magdalena Lydia (Rauther) Roloff
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Magdalena Rauter
+  - Magdeline Roloff
+birth:
+  date: 5 Apr 1865
+  place: Kulm, Akkerman, Bessarabia, Russian Empire
+  confidence: C
+  sources:
+    - fag-14812973
+    - brp-i16017
+death:
+  date: 4 Mar 1950
+  place: Walla Walla Co., Washington (of Freewater, Oregon)
+  confidence: C
+  sources:
+    - fag-14812973
+burial:
+  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-14812973
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+conflicts:
+  - 'Death date: 4 Mar 1950 (obituary transcription on Find a Grave, "died Saturday, March 4") vs 6 Mar 1950 (compiled tree; 6 March was her service in Walla Walla). 4 March used.'
+sources:
+  - fag-14812973
+  - brp-i16017

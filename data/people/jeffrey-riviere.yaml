@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeffrey-riviere
+name: Jeffrey Scott Riviere
+sex: M
+living: false
+confidence: C
+birth:
+  date: 11 Mar 1952
+  place: Oakland, California
+  confidence: C
+  sources:
+    - jeff-riviere-obit
+    - jeff-riviere-obit-pi
+death:
+  date: 10 Jun 2021
+  place: Chattanooga, Tennessee
+  confidence: C
+  sources:
+    - jeff-riviere-obit
+    - jeff-riviere-obit-pi
+parents:
+  father: roy-riviere-jr
+  mother: doris-peterson
+  confidence: C
+sources:
+  - jeff-riviere-obit
+  - jeff-riviere-obit-pi

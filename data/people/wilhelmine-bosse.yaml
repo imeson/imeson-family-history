@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelmine-bosse
+name: Wilhelmine (Bosse) Mohr
+sex: F
+living: false
+confidence: P
+birth:
+  date: 18 Feb 1872
+  confidence: C
+  sources:
+    - fag-70989778
+    - txgenweb-friedens
+death:
+  date: 29 Feb 1956
+  confidence: C
+  sources:
+    - fag-70989778
+    - txgenweb-friedens
+burial:
+  place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
+  confidence: C
+  sources:
+    - fag-70989778
+notes: '"Wife of George E. Mohr" (cemetery transcription).'
+sources:
+  - fag-70989778
+  - txgenweb-friedens

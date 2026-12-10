@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelmine-uttecht
+name: Wilhelmine Justina (Uttecht) Suko
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1840"
+  confidence: P
+  sources:
+    - fag-141418056
+notes: Named as Ferdinand Suko's mother in his Find a Grave biography.
+sources:
+  - fag-141418056

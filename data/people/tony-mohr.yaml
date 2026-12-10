@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: tony-mohr
+name: Tony Lynn Mohr
+sex: M
+living: true
+confidence: C
+also_known_as:
+  - Tony Mohr
+parents:
+  father: dan-mohr
+  mother: bonnie-roloff
+  confidence: C
+spouses:
+  - person: kay-riviere
+facts:
+  - type: Education
+    text: "Tony Lynn Mohr of Othello, Washington: B.S. in Biology, Whitworth College, 1980."
+    confidence: P
+    sources:
+      - whitworth-1980
+  - type: Residence
+    text: Of Orlando, Florida (2024), with wife Kay.
+    confidence: C
+    sources:
+      - dan-mohr-obit
+notes: Blake first wrote "Tony, Lynne, Mohr" and then confirmed the full name Tony Lynn Mohr. The 1980 Whitworth commencement program lists a Tony Lynn Mohr from Othello, where Dan and Bonnie Mohr raised their three children, which fits.
+sources:
+  - dan-mohr-obit
+  - dan-mohr-obit-cbh
+  - jeff-riviere-obit
+  - whitworth-1980

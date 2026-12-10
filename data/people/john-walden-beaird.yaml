@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-walden-beaird
+name: John Walden Beaird
+sex: M
+living: false
+confidence: P
+birth:
+  date: 22 Jan 1834
+  place: Alabama
+  confidence: P
+  sources:
+    - fag-270508483
+death:
+  date: 22 Mar 1864
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-270508483
+spouses:
+  - person: isabelle-hood
+    marriage:
+      date: 24 Sep 1857
+      place: Fort Worth, Texas
+      confidence: P
+      sources:
+        - fag-270508483
+open_questions:
+  - Find a Grave names his parents as Benjamin Beaird (1799-1876) and Caroline Crockett McCullers (1804-1878) (U, not checked).
+sources:
+  - fag-270508483

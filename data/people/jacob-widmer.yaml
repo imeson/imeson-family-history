@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-widmer
+name: Jacob J. Widmer Sr.
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1849"
+  confidence: P
+  sources:
+    - fag-141418097
+death:
+  date: "1917"
+  confidence: P
+  sources:
+    - fag-141418097
+notes: Named as Anna Maria Suko's father in her Find a Grave biography; he emigrated to the U.S. about 1901.
+spouses:
+  - person: dorothea-finkbeiner
+sources:
+  - fag-141418097

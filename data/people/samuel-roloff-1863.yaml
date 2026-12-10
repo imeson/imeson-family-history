@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-roloff-1863
+name: Samuel Roloff
+sex: M
+living: false
+confidence: C
+birth:
+  date: 7 Sep 1863
+  place: Kulm, Akkerman, Bessarabia, Russian Empire
+  confidence: C
+  sources:
+    - fag-14812978
+    - brp-i16018
+death:
+  date: 24 Mar 1944
+  place: Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-14812978
+    - brp-i16018
+burial:
+  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-14812978
+parents:
+  father: samuel-roloff-1832
+  mother: justina-fredrich
+  confidence: P
+spouses:
+  - person: magdalena-rauther
+    marriage:
+      date: "1889"
+      place: Kulm, Bessarabia
+      confidence: C
+      sources:
+        - fag-14812978
+        - brp-i16018
+facts:
+  - type: Immigration
+    text: Came to the United States in 1901 and homesteaded 3.5 miles south of Warden; charter member of Warden Congregational church (Ritzville Journal-Times obituary, 30 Mar 1944, transcribed on Find a Grave).
+    confidence: C
+    sources:
+      - fag-14812978
+sources:
+  - fag-14812978
+  - brp-i16018

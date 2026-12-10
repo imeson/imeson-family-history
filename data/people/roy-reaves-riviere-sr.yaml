@@ -1,0 +1,42 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: roy-reaves-riviere-sr
+name: Roy Reaves Riviere Sr.
+sex: M
+living: false
+confidence: C
+birth:
+  date: 2 Oct 1893
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-39756124
+death:
+  date: 6 Jul 1948
+  place: Smith Co., Texas
+  confidence: C
+  sources:
+    - fag-39756124
+    - fag-34961223
+burial:
+  place: Rose Hill Cemetery, Tyler, Smith Co., Texas
+  confidence: C
+  sources:
+    - fag-39756124
+    - fag-34961223
+parents:
+  father: richard-andrews-riviere
+  mother: mollie-beaird
+  confidence: P
+spouses:
+  - person: mary-hill
+    marriage:
+      date: "1922"
+      confidence: P
+      sources:
+        - fag-39756124
+        - fag-208116710
+notes: '"Roy and Mary Riviere" are named as parents of Marie Riviere Gibson (born Tyler, 1923), whose brother was Rev. Dr. Roy Riviere. Find a Grave has two memorials for him (39756124 and 34961223).'
+sources:
+  - fag-39756124
+  - fag-34961223
+  - marie-gibson-obit

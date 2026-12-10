@@ -1,0 +1,48 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: roy-riviere-jr
+name: Roy Reaves Riviere Jr.
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Roy Riviere
+  - Rev. Dr. Roy Riviere
+  - Roy Reeves Riviere Jr. (family spelling)
+death:
+  date: before Jun 2021
+  confidence: C
+  sources:
+    - jeff-riviere-obit
+parents:
+  father: roy-reaves-riviere-sr
+  mother: mary-hill
+  confidence: C
+spouses:
+  - person: doris-peterson
+facts:
+  - type: Occupation
+    text: Longtime Young Life staff; present at the dedication of Frontier Ranch, Colorado (1951).
+    confidence: C
+    sources:
+      - yl-frontier
+  - type: Occupation
+    text: Southeastern Regional Director of the Young Life Campaign (1965 newspaper; seen only as a search-index excerpt, the page itself did not open).
+    confidence: P
+    sources:
+      - pembroke-1965
+  - type: Residence
+    text: Orlando, Florida, with his wife Doris (2008).
+    confidence: C
+    sources:
+      - marie-gibson-obit
+conflicts:
+  - "Middle name spelling: Blake gives \"Reeves\"; his father's grave reads \"Reaves\". Records' spelling used."
+open_questions:
+  - Find his birth (probably Tyler, Texas, about 1925-1930) and death dates. No obituary or grave found yet.
+  - No record seen yet calls him "Jr."; it rests on Blake's information and his father's grave reading "Roy Reaves Riviere Sr.".
+notes: Identified as the brother "Rev. Dr. Roy Riviere and wife Doris of Orlando, Florida" in the 2008 obituary of Marie Riviere Gibson, daughter of Roy and Mary Riviere of Tyler; and as father of Jeffrey Scott Riviere and Kay Mohr. Jeff attended school in Colorado Springs and Atlanta, matching Roy's Young Life postings.
+sources:
+  - marie-gibson-obit
+  - jeff-riviere-obit
+  - jeff-riviere-obit-pi
+  - yl-frontier

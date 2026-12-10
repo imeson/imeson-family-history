@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-roloff-1832
+name: Samuel Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: 6 May 1832
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i15689
+death:
+  date: 27 Jun 1871
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i15689
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+spouses:
+  - person: justina-fredrich
+sources:
+  - brp-i15689

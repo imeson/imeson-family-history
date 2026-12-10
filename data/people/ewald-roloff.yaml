@@ -1,0 +1,49 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ewald-roloff
+name: Ewald Roloff
+sex: M
+living: false
+confidence: C
+birth:
+  date: 21 Mar 1896
+  place: Bessarabia, Russian Empire (Kulm or Tarutino)
+  confidence: C
+  sources:
+    - fag-14812967
+    - brp-i16077
+death:
+  date: 18 Nov 1980
+  place: Othello, Adams Co., Washington
+  confidence: C
+  sources:
+    - fag-14812967
+    - brp-i16077
+burial:
+  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-14812967
+parents:
+  father: samuel-roloff-1863
+  mother: magdalena-rauther
+  confidence: C
+spouses:
+  - person: bertha-suko
+    marriage:
+      date: 20 Oct 1918
+      place: Warden, Grant Co., Washington
+      confidence: P
+      sources:
+        - brp-f11412
+conflicts:
+  - "Birthplace: Tarutino (Find a Grave) vs Kulm, Akkerman district (compiled tree). Both are German colonies in Bessarabia a few miles apart."
+facts:
+  - type: Military
+    text: Veteran (Find a Grave).
+    confidence: P
+    sources:
+      - fag-14812967
+sources:
+  - fag-14812967
+  - brp-i16077
+  - brp-f11412

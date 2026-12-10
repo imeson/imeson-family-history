@@ -1,0 +1,46 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ferdinand-suko
+name: Ferdinand Suko
+sex: M
+living: false
+confidence: P
+birth:
+  date: 26 Oct 1864
+  place: Tarutino, Bessarabia, Russian Empire
+  confidence: P
+  sources:
+    - fag-141418056
+death:
+  date: 21 Dec 1940
+  place: Warden, Grant Co., Washington
+  confidence: P
+  sources:
+    - fag-141418056
+burial:
+  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-141418056
+parents:
+  father: samuel-suko-1836
+  mother: wilhelmine-uttecht
+  confidence: P
+spouses:
+  - person: anna-maria-widmer
+    marriage:
+      date: 7 Nov 1892
+      place: Tarutino area, Bessarabia
+      confidence: P
+      sources:
+        - fag-141418056
+  - name: Maria Gierrmann
+    note: first wife, died June 1892 (Find a Grave biography)
+    confidence: P
+facts:
+  - type: Immigration
+    text: Emigrated with his family in 1902 via Ellis Island to Ritzville, Washington, then homesteaded at Warden.
+    confidence: P
+    sources:
+      - fag-141418056
+sources:
+  - fag-141418056

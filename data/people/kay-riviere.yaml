@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kay-riviere
+name: Kay (Riviere) Mohr
+sex: F
+living: true
+confidence: C
+also_known_as:
+  - Katherine Marie Riviere (full name per family, not yet seen in a record)
+  - Kay Riviere
+parents:
+  father: roy-riviere-jr
+  mother: doris-peterson
+  confidence: C
+spouses:
+  - person: tony-mohr
+open_questions:
+  - Blake gives her full name as Katherine Marie Riviere, with Kay as a nickname. No record seen yet gives Katherine Marie; find a birth or marriage record.
+  - Find Tony and Kay's marriage record (date and place).
+notes: Named "Kay (& Tony) Mohr" as the sister of Jeffrey Scott Riviere, son of Roy Riviere and Doris (Peterson) Riviere, in his 2021 obituary; and "Tony (Kay) Mohr of Orlando" in Dan Mohr's 2024 obituary.
+sources:
+  - jeff-riviere-obit
+  - jeff-riviere-obit-pi
+  - dan-mohr-obit

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-christina-radach
+name: Anna Christina (Radach) Strümske
+sex: F
+living: false
+confidence: P
+birth:
+  date: 5 May 1795
+  place: Poland
+  confidence: P
+  sources:
+    - brp-i15449
+death:
+  date: 4 Jul 1873
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i15449
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+sources:
+  - brp-i15449

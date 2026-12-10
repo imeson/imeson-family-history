@@ -21,7 +21,7 @@
   function render() {
     var L = D.layouts[mode]; cards = {};
     var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
-    L.nodes.forEach(function (n) { minX = Math.min(minX, n.x - W / 2); maxX = Math.max(maxX, n.x + W / 2); minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y + H); });
+    L.nodes.forEach(function (n) { minX = Math.min(minX, n.x - W / 2); maxX = Math.max(maxX, n.x + W / 2); minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y + H + (D.people[n.id].tr ? 44 : 0)); });
     var labelX = minX - 260;
     bounds = { x0: labelX, x1: maxX, y0: minY, y1: maxY };
     var pos = {}; L.nodes.forEach(function (n) { pos[n.id] = n; });
@@ -61,6 +61,7 @@
       html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + '" data-id="' + esc(n.id) + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
         + '<span class="conf conf-' + esc(p.c) + '" title="' + ({ C: 'Confirmed', P: 'Probable', U: 'Unverified' }[p.c]) + '">' + esc(p.c) + '</span>'
         + '<span class="nm">' + esc(p.n) + '</span><span class="ls">' + esc(p.l || (p.v ? 'Living' : '')) + (n.kind === 'sibling' ? ' <i>' + (n.half ? 'half-' : '') + 'sibling</i>' : '') + '</span></a>';
+      if (p.tr) html += '<a class="treelink" href="' + esc(p.tr) + '" style="left:' + (n.x - W / 2) + 'px;top:' + (n.y + H + 8) + 'px">' + esc(p.tl || 'Open tree') + ' &rarr;</a>';
     });
     world.innerHTML = html;
     Array.prototype.forEach.call(world.querySelectorAll('.card'), function (el) { cards[el.dataset.id] = el; });

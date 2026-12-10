@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-rauther
+name: Johann Rauther
+sex: M
+living: false
+confidence: P
+birth:
+  date: 4 Apr 1801
+  place: Brinkendorf, Prussia
+  confidence: P
+  sources:
+    - brp-i16514
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+spouses:
+  - person: katharina-borth
+sources:
+  - brp-i16514

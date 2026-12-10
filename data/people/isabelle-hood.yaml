@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabelle-hood
+name: Isabelle Jane (Hood) Garner
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Isabelle Jane Beaird
+birth:
+  date: 10 May 1840
+  confidence: P
+  sources:
+    - fag-13531952
+death:
+  date: 4 Nov 1879
+  confidence: P
+  sources:
+    - fag-13531952
+burial:
+  place: Rest Haven Cemetery, Belton, Bell Co., Texas
+  confidence: P
+  sources:
+    - fag-13531952
+spouses:
+  - name: William Lewis Garner (1810-1886)
+    note: second husband
+    confidence: P
+open_questions:
+  - Find a Grave names her parents as Joseph Churchill Strong Hood (1812-1853) and Mary "Polly" Weir Olinger (1813-1902) (U, not checked).
+sources:
+  - fag-13531952

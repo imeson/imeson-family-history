@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-sailes
+name: Elizabeth (Sailes) Hill
+sex: F
+living: false
+confidence: P
+birth:
+  date: 24 May 1868
+  place: Pennsylvania
+  confidence: P
+  sources:
+    - fag-35949253
+death:
+  date: 27 Dec 1935
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-35949253
+burial:
+  place: Rose Hill Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-35949253
+open_questions:
+  - Find a Grave names her parents as J. T. Sailes and Mary Watson Davidson Sailes (1842-1909) (U, not checked). Her husband's mother is also given as a Sailes; a family link is possible but unexamined.
+sources:
+  - fag-35949253

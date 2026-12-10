@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mollie-beaird
+name: Mary Caroline "Mollie" (Beaird) Riviere
+sex: F
+living: false
+confidence: P
+birth:
+  date: 2 Feb 1859
+  place: Denton Co., Texas
+  confidence: P
+  sources:
+    - fag-64383230
+death:
+  date: 12 Oct 1945
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-64383230
+burial:
+  place: Oakwood Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-64383230
+parents:
+  father: john-walden-beaird
+  mother: isabelle-hood
+  confidence: P
+sources:
+  - fag-64383230

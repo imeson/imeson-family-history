@@ -1,0 +1,53 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dan-mohr
+name: Daniel Mohr
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Dan Mohr
+birth:
+  date: 18 May 1931
+  place: Washington, Washington Co., Texas
+  confidence: C
+  sources:
+    - dan-mohr-obit
+    - dan-mohr-obit-cbh
+death:
+  date: 31 May 2024
+  place: Orlando, Florida
+  confidence: C
+  sources:
+    - dan-mohr-obit
+    - dan-mohr-obit-cbh
+parents:
+  father: walter-mohr-sr
+  mother: hilda-krueger
+  confidence: C
+spouses:
+  - person: bonnie-roloff
+    marriage:
+      date: "1953"
+      place: Warden, Grant Co., Washington
+      confidence: C
+      sources:
+        - dan-mohr-obit
+        - outlook-1953-wedding
+facts:
+  - type: Military
+    text: U.S. Air Force, 637th Radar Squadron, Othello, Washington; Staff Sergeant at Othello Air Force Base in 1953.
+    confidence: C
+    sources:
+      - dan-mohr-obit
+      - outlook-1953-wedding
+  - type: Residence
+    text: Othello, Washington for 50 years; Washington, Texas from 2002 (on his Mohr grandparents' homestead); Orlando, Florida from 2023.
+    confidence: C
+    sources:
+      - dan-mohr-obit
+notes: Blake gives his name as Dan Mohr with no middle name; the obituaries give Daniel Mohr, no middle name. Baptized and confirmed at Friedens Evangelical & Reformed Church, Washington, Texas. Memorial service there 3 Aug 2024.
+sources:
+  - dan-mohr-obit
+  - dan-mohr-obit-cbh
+  - lydia-rust-obit
+  - roger-mohr-obit

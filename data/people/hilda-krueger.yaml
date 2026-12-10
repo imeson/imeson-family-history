@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hilda-krueger
+name: Hilda (Krueger) Mohr
+sex: F
+living: false
+confidence: C
+birth:
+  date: 5 Aug 1901
+  confidence: C
+  sources:
+    - fag-96151620
+death:
+  date: 9 Feb 1987
+  confidence: C
+  sources:
+    - fag-96151620
+burial:
+  place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
+  confidence: C
+  sources:
+    - fag-96151620
+open_questions:
+  - Her parents are not identified. A C. J. and L. Krueger family in the Krueger Cemetery, Washington Co., is only a guess and is not linked.
+sources:
+  - fag-96151620
+  - dan-mohr-obit
+  - lydia-rust-obit
+  - roger-mohr-obit

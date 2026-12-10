@@ -1,11 +1,21 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: katie-imeson
-name: Katie Imeson
+name: Katharine Lynn (Mohr) Imeson
 sex: F
 living: true
 confidence: C
+also_known_as:
+  - Katharine Lynn Imeson (Mohr)
+  - Katie Imeson
+  - Katie Mohr
+parents:
+  father: tony-mohr
+  mother: kay-riviere
+  confidence: C
 spouses:
   - person: blake-imeson
-notes: Named as "Blake (Katie) Imeson" in Elizabeth Imeson's 2018 obituary.
+notes: Root of Katharine's tree (/katharine/). Named as "Blake (Katie) Imeson" in Elizabeth Imeson's 2018 obituary, and as granddaughter "Katie (Blake) Imeson" in Dan Mohr's 2024 obituary. Full name Katharine Lynn and parents Tony Lynn Mohr and Kay (Riviere) Mohr as given by Blake, her husband.
 sources:
   - ei-obit
+  - dan-mohr-obit
+  - dan-mohr-obit-cbh

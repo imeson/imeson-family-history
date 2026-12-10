@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bertha-suko
+name: Bertha (Suko) Roloff
+sex: F
+living: false
+confidence: C
+birth:
+  date: 5 Feb 1899
+  place: Tarutino, Bessarabia, Russian Empire
+  confidence: C
+  sources:
+    - fag-14812964
+    - brp-i16132
+death:
+  date: 15 Jun 1995
+  place: Othello, Adams Co., Washington
+  confidence: C
+  sources:
+    - fag-14812964
+    - brp-i16132
+burial:
+  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
+  confidence: C
+  sources:
+    - fag-14812964
+parents:
+  father: ferdinand-suko
+  mother: anna-maria-widmer
+  confidence: P
+sources:
+  - fag-14812964
+  - brp-i16132

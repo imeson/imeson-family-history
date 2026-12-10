@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-struemske
+name: Andreas Strümske
+sex: M
+living: false
+confidence: P
+birth:
+  place: Poland
+  confidence: P
+  sources:
+    - brp-i18267
+death:
+  date: 6 Jan 1853
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i18267
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+sources:
+  - brp-i18267

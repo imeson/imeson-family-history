@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-struemske
+name: Samuel Strümske
+sex: M
+living: false
+confidence: P
+birth:
+  date: 22 Aug 1807
+  place: Poland
+  confidence: P
+  sources:
+    - brp-i15448
+death:
+  date: 5 Apr 1880
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i15448
+parents:
+  father: andreas-struemske
+  confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+spouses:
+  - person: anna-christina-radach
+sources:
+  - brp-i15448

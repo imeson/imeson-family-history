@@ -1,0 +1,9 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-roloff
+name: Johann Roloff
+sex: M
+living: false
+confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. No dates given.
+sources:
+  - brp-i33022

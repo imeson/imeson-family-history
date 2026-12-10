@@ -41,3 +41,7 @@ svg .rowline{stroke:#e3ddcf;stroke-width:1;stroke-dasharray:2 10}
 #world.far .genlabel i{display:block;font-weight:700;color:#8a806c;font-size:calc(var(--inv,1) * 11px)}
 #world.veryfar .genlabel{font-size:15px}
 #world.tinyrows .genlabel{visibility:hidden}
+.treelink{position:absolute;width:190px;box-sizing:border-box;padding:7px 10px;border-radius:9px;background:#22303f;color:#fff;font-size:13px;font-weight:650;text-align:center;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.treelink:hover{background:#34475c}
+#world.far .treelink{font-size:17px;padding:10px}#world.veryfar .treelink{visibility:hidden}
+.treehead{padding:6px 14px;background:#22303f;color:#fff;font-weight:650;font-size:14px}

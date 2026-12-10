@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-suko-1836
+name: Samuel Suko
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1836"
+  confidence: P
+  sources:
+    - fag-141418056
+death:
+  date: "1897"
+  confidence: P
+  sources:
+    - fag-141418056
+notes: Named as Ferdinand Suko's father in his Find a Grave biography and family links.
+spouses:
+  - person: wilhelmine-uttecht
+sources:
+  - fag-141418056

@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: randy-mohr
+name: Randy Mohr
+sex: M
+living: true
+confidence: C
+parents:
+  father: dan-mohr
+  mother: bonnie-roloff
+  confidence: C
+notes: One of Dan and Bonnie Mohr's three children.
+sources:
+  - dan-mohr-obit

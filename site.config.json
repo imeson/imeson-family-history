@@ -62,5 +62,67 @@
       "color": "#c23b3b",
       "origin": "Ireland; Quebec; Dickinson Co., Michigan"
     }
+  ],
+  "treeLabel": "Blake's tree",
+  "trees": [
+    {
+      "key": "katharine",
+      "root": "katie-imeson",
+      "path": "/katharine/",
+      "label": "Katharine's family tree",
+      "navLabel": "Katharine's tree",
+      "subtitle": "Katharine Lynn (Mohr) Imeson's ancestors on every line, with sources",
+      "branches": [
+        {
+          "key": "mohr",
+          "person": "walter-mohr-sr",
+          "label": "Mohr / Bosse",
+          "color": "#2f6db5",
+          "origin": "Washington County, Texas (German Texans)"
+        },
+        {
+          "key": "krueger",
+          "person": "hilda-krueger",
+          "label": "Krueger",
+          "color": "#1f9e89",
+          "origin": "Washington County, Texas"
+        },
+        {
+          "key": "roloff",
+          "person": "ewald-roloff",
+          "label": "Roloff / Rauther",
+          "color": "#7b4fb3",
+          "origin": "Kulm, Bessarabia; Warden, Washington"
+        },
+        {
+          "key": "suko",
+          "person": "bertha-suko",
+          "label": "Suko / Widmer",
+          "color": "#b5467d",
+          "origin": "Tarutino, Bessarabia; Warden, Washington"
+        },
+        {
+          "key": "riviere",
+          "person": "roy-reaves-riviere-sr",
+          "label": "Riviere / Beaird",
+          "color": "#c8641e",
+          "origin": "Tyler, Texas"
+        },
+        {
+          "key": "hill",
+          "person": "mary-hill",
+          "label": "Hill / Sailes",
+          "color": "#b8962a",
+          "origin": "Belfast, Ireland; Tyler, Texas"
+        },
+        {
+          "key": "peterson",
+          "person": "doris-peterson",
+          "label": "Peterson",
+          "color": "#3f8f3f",
+          "origin": "Not yet traced"
+        }
+      ]
+    }
   ]
 }

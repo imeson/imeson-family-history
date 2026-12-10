@@ -87,15 +87,14 @@ const siblingsOf = id => {
 };
 const lifespan = p => { const b = yearOf(p.birth?.date), d = yearOf(p.death?.date); if (p.living) return b ? 'b. ' + b : 'Living'; if (!b && !d) return ''; return (b ?? '?') + '\u2013' + (d ?? (p.death ? '?' : '')); };
 
-// ---------- generations and branches ----------
-const ROOTID = config.rootPerson;
+// ---------- generations and branches (one call per tree) ----------
+function buildTree(ROOTID, branches) {
 const gen = new Map([[ROOTID, 0]]), anc = [ROOTID];
 const branch = new Map();
 for (let i = 0; i < anc.length; i++) {
   const id = anc[i], p = people.get(id);
   for (const r of ['father', 'mother']) { const par = p.parents?.[r]; if (par && !gen.has(par)) { gen.set(par, gen.get(id) + 1); anc.push(par); } }
 }
-const branches = config.branches || [];
 for (const b of branches) {
   const stack = [b.person];
   while (stack.length) { const id = stack.pop(); if (!gen.has(id) || branch.has(id)) continue; branch.set(id, b.key); const p = people.get(id); for (const r of ['father', 'mother']) if (p.parents?.[r]) stack.push(p.parents[r]); }
@@ -189,6 +188,16 @@ const treeData = {
   people: Object.fromEntries([...people.keys()].map(id => [id, { ...cardData(id), a: (people.get(id).also_known_as || []).join(' | '), t: onTree.has(id) ? 1 : 0 }])),
   layouts,
 };
+return { ROOTID, gen, branch, branches, relName, rootFirst, layouts, onTree, treeData };
+}
+const MAIN = buildTree(config.rootPerson, config.branches || []);
+const { ROOTID, gen, branch, branches, relName, rootFirst, layouts, onTree, treeData } = MAIN;
+// Extra trees (for example a spouse's ancestors) get their own page and are linked from the root person's card.
+const EXTRA = (config.trees || []).map(t => { if (!people.has(t.root)) { console.error('error: site.config.json trees: root "' + t.root + '" not found'); process.exit(1); } return { ...t, T: buildTree(t.root, t.branches || []) }; });
+for (const t of EXTRA) {
+  if (treeData.people[t.root]) { treeData.people[t.root].tr = t.path; treeData.people[t.root].tl = 'Open ' + (t.navLabel || t.label); }
+  const back = t.T.treeData.people[ROOTID]; if (back) { back.tr = '/'; back.tl = 'Open ' + (config.treeLabel || rootFirst + "'s tree"); }
+}
 
 // ---------- html helpers ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -199,7 +208,7 @@ const linkify = t => esc(t).replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" rel=
 function page({ title, body, desc = '', extraHead = '' }) {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + extraHead + '</head><body>'
-    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a><a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
+    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
     + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
 }
 const srcList = new Map(); // per page numbering
@@ -217,8 +226,15 @@ function personPage(id) {
   if (id === ROOTID) rel = 'Root of this tree';
   else if (g) rel = rootFirst + "'s " + relName(g, p.sex);
   else { const sibOf = layouts.full.nodes.find(n => n.id === id && n.kind === 'sibling'); if (sibOf) { const og = gen.get(sibOf.of); rel = (sibOf.half ? 'Half-' : '') + (p.sex === 'M' ? 'brother' : p.sex === 'F' ? 'sister' : 'sibling') + ' of ' + (og === 0 ? rootFirst : rootFirst + "'s " + relName(og, people.get(sibOf.of).sex)); } }
-  const br = branches.find(b => b.key === branch.get(id));
-  let h = '<main class="person"><p class="crumbs"><a href="/?focus=' + esc(id) + '">Show on tree</a>' + (onTree.has(id) ? '' : ' <span class="muted">(this person is not drawn on the tree; use the links below)</span>') + '</p>';
+  let treePath = '/', inTree = onTree.has(id), brs = branches, brm = branch;
+  if (!gen.has(id) || id === ROOTID && false) for (const t of EXTRA) if (t.T.gen.has(id) || t.T.onTree.has(id)) {
+    treePath = t.path; inTree = t.T.onTree.has(id); brs = t.T.branches; brm = t.T.branch; const tg = t.T.gen.get(id);
+    if (tg === 0) rel = (rel ? rel + ', ' : '') + 'start of ' + t.label; else if (tg) rel = t.T.rootFirst + "'s " + t.T.relName(tg, p.sex);
+    else { const sb = t.T.layouts.full.nodes.find(n => n.id === id && n.kind === 'sibling'); if (sb) { const og = t.T.gen.get(sb.of); rel = (sb.half ? 'Half-' : '') + (p.sex === 'M' ? 'brother' : p.sex === 'F' ? 'sister' : 'sibling') + ' of ' + (og === 0 ? t.T.rootFirst : t.T.rootFirst + "'s " + t.T.relName(og, people.get(sb.of).sex)); } }
+    break;
+  }
+  const br = brs.find(b => b.key === brm.get(id));
+  let h = '<main class="person"><p class="crumbs"><a href="' + treePath + '?focus=' + esc(id) + '">Show on tree</a>' + EXTRA.filter(t => t.root === id).map(t => ' &middot; <a href="' + esc(t.path) + '">Open ' + esc(t.label) + ' &rarr;</a>').join('') + (inTree ? '' : ' <span class="muted">(this person is not drawn on the tree; use the links below)</span>') + '</p>';
   h += '<h1>' + esc(p.name) + '</h1><p class="sub">' + esc(lifespan(p)) + (rel ? ' &middot; ' + esc(rel) : '') + (br ? ' &middot; <span class="branch" style="--bc:' + esc(br.color) + '">' + esc(br.label) + ' line</span>' : '') + '</p>';
   h += '<p>Overall: ' + badge(p.confidence) + ' ' + esc(CONFTXT[p.confidence] || '') + (p.living ? ' &middot; <span class="living">Living: names, places and years only</span>' : '') + '</p>';
   if (p.also_known_as?.length) h += '<p class="muted">Also recorded as: ' + p.also_known_as.map(esc).join('; ') + '</p>';
@@ -312,10 +328,13 @@ const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(pa
 const copyDir = (from, to) => { if (!fs.existsSync(from)) return; for (const e of fs.readdirSync(from, { withFileTypes: true })) { const a = path.join(from, e.name), b = path.join(to, e.name); if (e.isDirectory()) { fs.mkdirSync(b, { recursive: true }); copyDir(a, b); } else { fs.mkdirSync(path.dirname(b), { recursive: true }); fs.copyFileSync(a, b); } } };
 copyDir(path.join(ROOT, 'static'), OUT);
 copyDir(path.join(ROOT, 'site', 'assets'), path.join(OUT, 'assets'));
-const treeHtml = fs.readFileSync(path.join(ROOT, 'site', 'tree.html'), 'utf8')
-  .replaceAll('%%ROBOTS%%', config.allowIndexing ? '' : '<meta name="robots" content="noindex">').replaceAll('%%TITLE%%', esc(config.title)).replaceAll('%%SUBTITLE%%', esc(config.subtitle || ''))
-  .replace('%%DATA%%', JSON.stringify(treeData).replace(/</g, '\\u003c'));
-write('index.html', treeHtml);
+const treeTpl = fs.readFileSync(path.join(ROOT, 'site', 'tree.html'), 'utf8');
+const renderTree = (td, subtitle, nav, heading) => treeTpl
+  .replaceAll('%%ROBOTS%%', config.allowIndexing ? '' : '<meta name="robots" content="noindex">').replaceAll('%%TITLE%%', esc(config.title)).replaceAll('%%SUBTITLE%%', esc(subtitle || ''))
+  .replaceAll('%%TREENAV%%', nav).replaceAll('%%HEADING%%', heading ? '<div class="treehead">' + esc(heading) + '</div>' : '')
+  .replace('%%DATA%%', JSON.stringify(td).replace(/</g, '\\u003c'));
+write('index.html', renderTree(treeData, config.subtitle, EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join(''), ''));
+for (const t of EXTRA) write(t.path.replace(/^\/|\/$/g, '') + '/index.html', renderTree(t.T.treeData, t.subtitle, '<a href="/">' + esc(config.treeLabel || rootFirst + "'s tree") + '</a>', t.label));
 for (const id of people.keys()) write('people/' + id + '/index.html', personPage(id));
 // people index
 const sorted = [...people.values()].sort((a, b) => a.name.localeCompare(b.name));
@@ -336,7 +355,7 @@ write('family.ged', gedcom());
 write('data/people.json', JSON.stringify([...people.values()], null, 1));
 write('robots.txt', config.allowIndexing ? 'User-agent: *\nAllow: /\n' : 'User-agent: *\nDisallow: /\n');
 const maxG = Math.max(...gen.values());
-console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. Output: dist/');
+console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Output: dist/');
 
 // "Mary (Weixel) Bellon" (female) -> birth name "Mary /Weixel/" plus married name "Mary /Bellon/".
 function gedNames(p) {

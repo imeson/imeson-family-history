@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: patti-riviere
+name: Patti (Riviere) Rice
+sex: F
+living: false
+confidence: C
+death:
+  date: before Jun 2021
+  confidence: C
+  sources:
+    - jeff-riviere-obit
+parents:
+  father: roy-riviere-jr
+  mother: doris-peterson
+  confidence: C
+notes: '"His sister, Patti Rice", who died before Jeffrey (2021 obituary).'
+sources:
+  - jeff-riviere-obit
+  - jeff-riviere-obit-pi

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: doris-peterson
+name: Doris (Peterson) Riviere
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Doris Irene? Peterson (middle name uncertain, family-provided)
+death:
+  date: before Jun 2021
+  confidence: C
+  sources:
+    - jeff-riviere-obit
+open_questions:
+  - Her parents, birth and death. Blake is unsure whether her middle name was Irene.
+notes: "\"Doris (Peterson) Riviere\" in her son Jeffrey's 2021 obituary; living in Orlando with Roy in 2008."
+sources:
+  - jeff-riviere-obit
+  - marie-gibson-obit

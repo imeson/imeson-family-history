@@ -1056,3 +1056,217 @@ sources:
     title: Eureka SD Zion Lutheran history (Odessa3)
     url: http://odessa3.org/collections/churches/link/zionhist.txt
     type: history
+  # ---- Katharine (Mohr) Imeson family ----
+  - id: dan-mohr-obit
+    title: Daniel "Dan" Mohr obituary (2024), Altogether Funeral
+    url: https://www.altogetherfuneral.com/obituaries/altogether/orlando-florida/daniel-mohr/may-2024
+    type: obituary
+  - id: dan-mohr-obit-cbh
+    title: "Columbia Basin Herald: Dan Mohr obituary (June 2024)"
+    url: https://columbiabasinherald.com/news/2024/jun/14/dan-mohr/
+    type: obituary
+  - id: whitworth-1980
+    title: Whitworth College Commencement Program 1980 (lists Tony Lynn Mohr, B.S. Biology, Othello)
+    url: https://digitalcommons.whitworth.edu/cgi/viewcontent.cgi?article=1036&context=commencement-programs
+    type: record
+  - id: outlook-1953-wedding
+    title: 'Othello Outlook, Feb 1953, p. 2: "Date For Wedding Set" (Bonnie Jean Roloff and S/Sgt. Daniel Mohr)'
+    url: https://oth.stparchive.com/Archive/OTH/OTH02131953P02.php
+    type: newspaper
+  - id: jeff-riviere-obit
+    title: Jeffrey Scott Riviere obituary (2021), Carter-Trent / Altogether
+    url: https://www.altogetherfuneral.com/obituaries/carter-trent-funeral-home/kingsport-tennessee/jeffrey-riviere/june-2021
+    type: obituary
+  - id: jeff-riviere-obit-pi
+    title: "Post Independent: Obituary, Jeffrey Scott Riviere (June 2021)"
+    url: https://www.postindependent.com/news/obituaries/obituary-jeffrey-scott-riviere/
+    type: obituary
+  - id: marie-gibson-obit
+    title: Marie Riviere Gibson obituary (2008), Stewart Family Funeral Home, Tyler
+    url: https://www.stewartfamilyfuneral.com/obituaries/marie-gibson-170775/
+    type: obituary
+  - id: yl-frontier
+    title: "Young Life blog: The History of Frontier Ranch (quotes longtime staff Roy Riviere)"
+    url: https://blog.younglife.org/legacy-and-impact/the-history-of-frontier-ranch/
+    type: article
+  - id: pembroke-1965
+    title: Pembroke Journal (Ga.), 19 Aug 1965, p. 2 (Roy Riviere, Southeastern Regional Director, Young Life)
+    url: https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053495/1965-08-19/ed-1/seq-2/
+    type: newspaper
+  - id: lydia-rust-obit
+    title: Lydia Rust obituary (2020), Memorial Oaks Chapel
+    url: https://www.memorialoakschapel.com/obituaries/lydia-rust
+    type: obituary
+  - id: roger-mohr-obit
+    title: Roger Mohr obituary (2013), Memorial Oaks Chapel
+    url: https://www.memorialoakschapel.com/obituaries/roger-mohr
+    type: obituary
+  - id: genlookups-washtx-m
+    title: "GenLookups: Washington County, Texas marriage records 1910-2000 (MOHR, Walter - KRUEGER, Hilda, 1922)"
+    url: https://www.genlookups.com/texas_marriages/txmar-47.htm
+    type: index
+  - id: txgenweb-friedens
+    title: "TXGenWeb: Friedens Cemetery, Washington County, Texas"
+    url: https://www.txgenwebcounties.com/washington/Cemeteries/freidencem.html
+    type: grave
+  - id: brp-f11412
+    title: "Ancestors of Brenda & Glen (TNG): Family group Ewald Roloff / Bertha Suko"
+    url: https://www.brpedersen.com/genealogy/familygroup.php?familyID=F11412&tree=Ancestors
+    type: tree
+  - id: fpc-tyler
+    title: "First Presbyterian Church Tyler: Our History (ministers list)"
+    url: http://www.fpctyler.com/our-history
+    type: article
+  - id: tylerpaper-riviere-house
+    title: "Tyler Morning Telegraph: Historic home in Tyler's history preserved (Riviere House, 2021)"
+    url: https://tylerpaper.com/2021/03/08/historic-home-in-tylers-history-preserved/
+    type: article
+  - id: brp-i16077
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Ewald Roloff"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16077&tree=Ancestors
+    type: tree
+  - id: brp-i16132
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Bertha Suko"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16132&tree=Ancestors
+    type: tree
+  - id: brp-i16018
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Samuel Roloff (1863)"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16018&tree=Ancestors
+    type: tree
+  - id: brp-i16017
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Magdalena Lydia Rauther"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16017&tree=Ancestors
+    type: tree
+  - id: brp-i15689
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Samuel Roloff (1832)"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15689&tree=Ancestors
+    type: tree
+  - id: brp-i15694
+    title: 'Ancestors of Brenda & Glen (TNG, compiled tree): Christina "Justina" Fredrich'
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15694&tree=Ancestors
+    type: tree
+  - id: brp-i12105
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Gottlieb Rauther"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I12105&tree=Ancestors
+    type: tree
+  - id: brp-i12106
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Justine Strümske"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I12106&tree=Ancestors
+    type: tree
+  - id: brp-i26852
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Christian Roloff"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I26852&tree=Ancestors
+    type: tree
+  - id: brp-i18324
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Wilhelmine Selcho"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I18324&tree=Ancestors
+    type: tree
+  - id: brp-i16514
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Johann Rauther"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16514&tree=Ancestors
+    type: tree
+  - id: brp-i16527
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Katharina Borth"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16527&tree=Ancestors
+    type: tree
+  - id: brp-i15448
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Samuel Strümske"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15448&tree=Ancestors
+    type: tree
+  - id: brp-i15449
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Anna Christina Radach"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15449&tree=Ancestors
+    type: tree
+  - id: brp-i18267
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Andreas Strümske"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I18267&tree=Ancestors
+    type: tree
+  - id: brp-i33022
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Johann Roloff"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I33022&tree=Ancestors
+    type: tree
+  - id: brp-i26854
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Gottlieb Fredrich"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I26854&tree=Ancestors
+    type: tree
+  - id: brp-i26855
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Eva Christina Banko"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I26855&tree=Ancestors
+    type: tree
+  - id: fag-96151675
+    title: "Find a Grave: Walter Adolph Fritz Mohr Sr. (1900-1985)"
+    url: https://www.findagrave.com/memorial/96151675
+    type: grave
+  - id: fag-96151620
+    title: "Find a Grave: Hilda Krueger Mohr (1901-1987)"
+    url: https://www.findagrave.com/memorial/96151620
+    type: grave
+  - id: fag-70989555
+    title: "Find a Grave: George E. Mohr (1871-1957)"
+    url: https://www.findagrave.com/memorial/70989555
+    type: grave
+  - id: fag-70989778
+    title: "Find a Grave: Wilhelmine Bosse Mohr (1872-1956)"
+    url: https://www.findagrave.com/memorial/70989778
+    type: grave
+  - id: fag-14812967
+    title: "Find a Grave: Ewald Roloff (1896-1980)"
+    url: https://www.findagrave.com/memorial/14812967
+    type: grave
+  - id: fag-14812964
+    title: "Find a Grave: Bertha Suko Roloff (1899-1995)"
+    url: https://www.findagrave.com/memorial/14812964
+    type: grave
+  - id: fag-14812978
+    title: "Find a Grave: Samuel Roloff (1863-1944)"
+    url: https://www.findagrave.com/memorial/14812978
+    type: grave
+  - id: fag-14812973
+    title: "Find a Grave: Magdalena Lydia Rauter Roloff (1865-1950)"
+    url: https://www.findagrave.com/memorial/14812973
+    type: grave
+  - id: fag-141418056
+    title: "Find a Grave: Ferdinand Suko (1864-1940)"
+    url: https://www.findagrave.com/memorial/141418056
+    type: grave
+  - id: fag-141418097
+    title: "Find a Grave: Anna Maria Widmer Suko (1871-1960)"
+    url: https://www.findagrave.com/memorial/141418097
+    type: grave
+  - id: fag-39756124
+    title: "Find a Grave: Roy Reaves Riviere Sr. (1893-1948)"
+    url: https://www.findagrave.com/memorial/39756124
+    type: grave
+  - id: fag-34961223
+    title: "Find a Grave: Roy Reaves Rivière (1893-1948), duplicate memorial"
+    url: https://www.findagrave.com/memorial/34961223
+    type: grave
+  - id: fag-208116710
+    title: "Find a Grave: Mary Hill Edwards (1900-1996)"
+    url: https://www.findagrave.com/memorial/208116710
+    type: grave
+  - id: fag-35949254
+    title: "Find a Grave: Dr Robert Hill (1868-1962)"
+    url: https://www.findagrave.com/memorial/35949254
+    type: grave
+  - id: fag-35949253
+    title: "Find a Grave: Elizabeth Sailes Hill (1868-1935)"
+    url: https://www.findagrave.com/memorial/35949253
+    type: grave
+  - id: fag-64383216
+    title: "Find a Grave: Richard Andrews Riviere Sr. (1849-1903)"
+    url: https://www.findagrave.com/memorial/64383216
+    type: grave
+  - id: fag-64383230
+    title: 'Find a Grave: Mary Caroline "Mollie" Beaird Riviere (1859-1945)'
+    url: https://www.findagrave.com/memorial/64383230
+    type: grave
+  - id: fag-270508483
+    title: "Find a Grave: John Walden Beaird (1834-1864)"
+    url: https://www.findagrave.com/memorial/270508483
+    type: grave
+  - id: fag-13531952
+    title: "Find a Grave: Isabelle Jane Hood Garner (1840-1879)"
+    url: https://www.findagrave.com/memorial/13531952
+    type: grave
+  

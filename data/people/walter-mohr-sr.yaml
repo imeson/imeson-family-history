@@ -1,0 +1,43 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: walter-mohr-sr
+name: Walter Adolph Fritz Mohr Sr.
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Walter A. Mohr
+birth:
+  date: 10 Jan 1900
+  confidence: C
+  sources:
+    - fag-96151675
+death:
+  date: 16 Sep 1985
+  confidence: C
+  sources:
+    - fag-96151675
+burial:
+  place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
+  confidence: C
+  sources:
+    - fag-96151675
+parents:
+  father: george-e-mohr
+  mother: wilhelmine-bosse
+  confidence: P
+spouses:
+  - person: hilda-krueger
+    marriage:
+      date: Nov 1922
+      place: Washington Co., Texas
+      confidence: C
+      sources:
+        - genlookups-washtx-m
+conflicts:
+  - An index entry for a Walter A. Mohr born 21 Nov 1889, died 16 May 1977 (WWI service) is a different man and is not merged here.
+notes: "Children's obituaries name their parents as Walter A. and Hilda (Krueger) Mohr of Washington, Texas; seven children: Lydia (Rust), May Dell (Lanham), Walter G. \"Jack\", Daniel, Roger, Virginia (Layton) and Jerry."
+sources:
+  - fag-96151675
+  - dan-mohr-obit
+  - lydia-rust-obit
+  - roger-mohr-obit

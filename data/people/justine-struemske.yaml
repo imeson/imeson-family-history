@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: justine-struemske
+name: Justine (Strümske) Rauther
+sex: F
+living: false
+confidence: P
+birth:
+  date: 15 Mar 1835
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i12106
+parents:
+  father: samuel-struemske
+  mother: anna-christina-radach
+  confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+sources:
+  - brp-i12106

@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-roloff
+name: Christian Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: 12 May 1789
+  place: '"Wubudna", Poland (as written in the compiled tree)'
+  confidence: P
+  sources:
+    - brp-i26852
+death:
+  date: 23 Dec 1873
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources:
+    - brp-i26852
+parents:
+  father: johann-roloff
+  confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. The oldest Roloff found.
+spouses:
+  - person: wilhelmine-selcho
+sources:
+  - brp-i26852

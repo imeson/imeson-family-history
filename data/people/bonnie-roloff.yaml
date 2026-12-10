@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bonnie-roloff
+name: Bonnie Jean (Roloff) Mohr
+sex: F
+living: true
+confidence: C
+also_known_as:
+  - B.J. Roloff
+parents:
+  father: ewald-roloff
+  mother: bertha-suko
+  confidence: C
+notes: '"Miss Bonnie Jean Roloff ... daughter of Mr. and Mrs. Ewald Roloff" (Othello Outlook, 1953 wedding notice). Survived her husband Dan in 2024; treated as living. A compiled tree lists "B.J. Roloff", wife of Daniel Mohr, as the youngest child of Ewald Roloff and Bertha Suko.'
+sources:
+  - outlook-1953-wedding
+  - dan-mohr-obit
+  - brp-f11412

@@ -1,0 +1,9 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eva-christina-banko
+name: Eva Christina (Banko) Fredrich
+sex: F
+living: false
+confidence: P
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. No dates given.
+sources:
+  - brp-i26855

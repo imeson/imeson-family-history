@@ -1,0 +1,38 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: richard-andrews-riviere
+name: Richard Andrews Riviere Sr.
+sex: M
+living: false
+confidence: P
+birth:
+  date: 19 Aug 1849
+  confidence: P
+  sources:
+    - fag-64383216
+death:
+  date: 29 May 1903
+  confidence: P
+  sources:
+    - fag-64383216
+burial:
+  place: Oakwood Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-64383216
+spouses:
+  - person: mollie-beaird
+    marriage:
+      date: "1880"
+      confidence: P
+      sources:
+        - fag-64383216
+facts:
+  - type: Residence
+    text: The Queen Anne style Riviere House in Tyler was built for him in 1890 (demolished 2021).
+    confidence: P
+    sources:
+      - tylerpaper-riviere-house
+open_questions:
+  - His parents and birthplace. The oldest Riviere found.
+sources:
+  - fag-64383216

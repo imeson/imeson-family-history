@@ -1,0 +1,38 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: robert-hill
+name: Dr. Robert Hill
+sex: M
+living: false
+confidence: C
+birth:
+  date: 9 Apr 1868
+  place: Belfast, Ireland
+  confidence: P
+  sources:
+    - fag-35949254
+death:
+  date: 25 Jul 1962
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-35949254
+burial:
+  place: Rose Hill Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - fag-35949254
+spouses:
+  - person: elizabeth-sailes
+facts:
+  - type: Occupation
+    text: "Presbyterian pastor over 60 years: Westminster Church, Dallas; First Presbyterian Church, Tyler, 1915-1946; then founded Moore Memorial (later Fifth Street) Presbyterian Church, Tyler."
+    confidence: C
+    sources:
+      - fpc-tyler
+      - marie-gibson-obit
+open_questions:
+  - Find a Grave's biography names his parents as John Hill and Sarah Sailes (U, not checked).
+sources:
+  - fag-35949254
+  - fpc-tyler
+  - marie-gibson-obit
