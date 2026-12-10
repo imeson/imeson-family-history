@@ -1,12 +1,35 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: david-bellon-grandfather
-name: David Bellon
+name: Johan David Bellon
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - David Bellon
+birth:
+  date: 3 May 1737
+  place: Sengach / Dürrmenz, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17734
+death:
+  date: 8 Apr 1810
+  confidence: P
+  sources:
+    - sorensen-f17734
 parents:
   father: samuel-bellon
   confidence: P
-notes: Moved the family to Schönenberg (family book).
+spouses:
+  - person: charlotte-vial
+    marriage:
+      date: 16 Jun 1761
+      confidence: P
+      sources:
+        - sorensen-f17734
+conflicts:
+  - "Sorensen gives birth 3 May 1732 but baptism 5 May 1737, and the parents married 25 Oct 1736. Prefer birth 3 May 1737 (1732 as a slip). Check the Dürrmenz register."
+notes: "Moved the family to Schönenberg (family book). Children born at Schönenberg from about 1764 (Sorensen)."
 sources:
   - eb-book
+  - sorensen-f17734

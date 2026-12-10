@@ -20,9 +20,18 @@ burial:
   sources:
     - fag-96151620
 open_questions:
-  - Her parents are not identified. A C. J. and L. Krueger family in the Krueger Cemetery, Washington Co., is only a guess and is not linked.
+  - 'Parents probably Charlie (Charles J.) Krueger (1870-1941) and Malinda Loesch Krueger (1876-1947) of Washington, Texas, both buried in Frieden Cemetery beside George E. and Wilhelmine Mohr. Evidence is circumstantial (P): her daughter Lydia was baptized "Lydia Wilhelmine Malinde Mohr" (Wilhelmine for the paternal grandmother, Malinde matching Malinda); Charlie and Malinda had eleven children, ten of them girls, at Washington and Friedens Church; Hilda (born 1901) fits the gap after their son Herbert (born and died 1900). No record yet names Hilda as their daughter.'
 sources:
   - fag-96151620
   - dan-mohr-obit
   - lydia-rust-obit
   - roger-mohr-obit
+  - sbn-mohr-walter-g
+also_known_as:
+  - Hilda L. Krueger
+facts:
+  - type: Name
+    text: "Middle initial L: her son Walter George Mohr Jr.'s Social Security record names his mother \"HILDA L KRUEGER\"."
+    confidence: C
+    sources:
+      - sbn-mohr-walter-g

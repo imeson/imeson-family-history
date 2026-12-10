@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-bellon-1701
+name: Jacques Bellon
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1701
+  place: Queyras / Dürrmenz colony
+  confidence: C
+  sources:
+    - refuge-huguenot
+parents:
+  father: blaise-bellon-serre
+  mother: marie-tiers
+  confidence: C
+spouses:
+  - name: Catherine Martin
+    marriage:
+      date: 14 Oct 1725
+      place: Neu-Isenburg (registered); of the Waldensian church of Dürrmenz
+      confidence: C
+      sources:
+        - refuge-huguenot
+facts:
+  - type: Occupation
+    text: Stocking weaver, age 24 at marriage (Neu-Isenburg register notice 118414).
+    confidence: C
+    sources:
+      - refuge-huguenot
+conflicts:
+  - "Sorensen gives birth 1706; the Neu-Isenburg register age 24 in Oct 1725 implies about 1701. Prefer the register."
+notes: "Son of \"feu BELLON Blaise et de TIERS Marie\", origin Queyras, Abriès, of the Dürrmenz colony."
+sources:
+  - refuge-huguenot

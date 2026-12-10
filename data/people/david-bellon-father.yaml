@@ -1,14 +1,40 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: david-bellon-father
-name: David Bellon
+name: Johann David Bellon
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - David Bellon
+birth:
+  date: 1 Oct 1776
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17739
+    - webgo-andreas-bellon
+death:
+  date: 28 Nov 1828
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17739
 parents:
   father: david-bellon-grandfather
+  mother: charlotte-vial
   confidence: P
 spouses:
   - person: anna-maria-scheible
-notes: Of Schönenberg; 12 children named in the family book.
+    marriage:
+      date: 16 Nov 1797
+      place: Schönenberg, Württemberg
+      confidence: P
+      sources:
+        - sorensen-f17739
+conflicts:
+  - "Sorensen also shows a second marriage 18 Nov 1802 to Susanne Granchet at Dürrmenz — the same day and place as his brother Jean's marriage to Susanne Granget. Treat as a duplicate in the compiled tree; Anna Maria Scheible lived until 1837."
+notes: "Of Schönenberg; 12 children from 1798 named in the family book. Father of Andreas Bellon (1806) and of Johann David (b. 24 Jan 1801, to America) per Eugen Bellon and Rzadkowski."
 sources:
   - eb-book
+  - sorensen-f17739
+  - webgo-andreas-bellon

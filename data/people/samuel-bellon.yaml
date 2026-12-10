@@ -9,24 +9,28 @@ birth:
   place: Dürrmenz, Württemberg
   confidence: P
   sources:
-    - sorensen-f17747
+    - sorensen-f17736
+    - eb-book
 parents:
   father: blaise-bellon-serre
   mother: marie-tiers
   confidence: P
 spouses:
-  - name: (wife not named in the notes)
+  - name: Susanne Armand
     marriage:
       date: 25 Oct 1736
-      place: Dürrmenz
+      place: Dürrmenz (family notes say Sengach, a branch of Dürrmenz)
       confidence: P
       sources:
-        - sorensen-f17747
+        - sorensen-f17736
+        - eb-book
 facts:
   - type: Occupation
-    text: Stocking maker; married at Sengach (family book).
+    text: Stocking maker (Strumpfwirker); married at Sengach (family book).
     confidence: P
     sources:
       - eb-book
+notes: "Not in the Neu-Isenburg register (which covers marriages at or notified to Neu-Isenburg). Parentage as a son of Blaise is P: Jacques and Suzanne are proven children of Blaise and Marie Tiers at Dürrmenz, and Samuel (1708) fits the same household. The Dürrmenz French register begins in 1724."
 sources:
   - eb-book
+  - sorensen-f17736

@@ -3,7 +3,7 @@ id: blaise-bellon-serre
 name: Blasius (Blaise) Bellon-Serre
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
   date: "1663"
   place: Abriès, Queyras, Dauphiné, France
@@ -11,15 +11,15 @@ birth:
   sources:
     - sorensen-f17747
 death:
-  date: "1718"
-  place: Kirchfembach, Franconia
-  confidence: P
+  date: before 14 Oct 1725
+  place: Dürrmenz, Württemberg
+  confidence: C
   sources:
-    - sorensen-f17747
+    - refuge-huguenot
 parents:
   father: david-bellon-serre
   mother: suzanne-martin
-  confidence: P
+  confidence: U
 spouses:
   - person: marie-tiers
     marriage:
@@ -29,11 +29,20 @@ spouses:
       sources:
         - sorensen-f17747
 facts:
-  - type: Migration
-    text: Huguenot refugee from Abriès; reached Dürrmenz (Württemberg) in May 1699 after the expulsion from the Piedmont valleys.
-    confidence: P
+  - type: Occupation
+    text: Baker (boulanger), as named in the Neu-Isenburg French Reformed marriage register.
+    confidence: C
     sources:
+      - refuge-huguenot
+  - type: Migration
+    text: Huguenot/Waldensian refugee from Abriès, Queyras. Settled in the Dürrmenz colony (communauté de Lucerne et Queyras). Arrival in May 1699 is from the family book (P); Abriès origin and Dürrmenz residence are confirmed by the Neu-Isenburg register.
+    confidence: C
+    sources:
+      - refuge-huguenot
       - eb-book
       - waldenser-duerrmenz
-notes: Children born at Dürrmenz 1702-1708. The Dürrmenz French Reformed register starts in 1724, so this generation was not checked against church books.
-sources: []
+conflicts:
+  - "Death place: Sorensen's compiled tree says 1718 at Kirchfembach, Franconia. The Neu-Isenburg register (Refuge huguenot notice 118790) says he died at Dürrmenz (\"Durmuntz\"). Prefer the contemporary register. A different Bellon-Serre branch did go to Franconia (Wilhelmsdorf); the Kirchfembach death likely belongs to someone else."
+notes: "Neu-Isenburg entries for his children call the family simply \"Bellon\". Whether he belonged to the Abriès \"Bellon-Serre\" branch is unverified (U); the compound surname is kept from older compiled trees. Documented children Jacques (about 1701) and Suzanne (about 1702) married through Neu-Isenburg in 1725 and 1733; Samuel (1708) is P as a son of the same Dürrmenz household. The Dürrmenz French Reformed register starts in 1724."
+sources:
+  - refuge-huguenot

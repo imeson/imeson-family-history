@@ -32,7 +32,9 @@ facts:
       - eb-book
 conflicts:
   - Birth year 1839 (Stumpp, family book) vs 1840 (Zimbelmann). Death about 1907 (text) vs 1911 (heading) in the family book.
+  - "Rzadkowski: the 2 Mar 1839 birth date \"is wrong, not in the church book, probably taken from a family tree; a child of the same name in Enzberg died.\" The Andreas → Johann Georg link still has no baptism (P, unchanged)."
 open_questions:
   - "His baptism: not in the Rohrbach/Waterloo 183x index."
 notes: Father of Johann (C, baptism record). Son of Andreas Bellon and Friederike Höffle is P-strong (Stumpp's child list, Zimbelmann, the family book; no baptism).
-sources: []
+sources:
+  - webgo-andreas-bellon

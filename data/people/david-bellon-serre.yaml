@@ -3,13 +3,15 @@ id: david-bellon-serre
 name: David Bellon-Serre
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1630"
   place: Abriès, Queyras, Dauphiné, France
-  confidence: P
+  confidence: U
   sources:
     - sorensen-f17751
 spouses:
   - person: suzanne-martin
-sources: []
+notes: "Appears only in Sorensen's compiled tree as Blaise's father. Eugen Bellon's family book (as summarized) does not name Blaise's parents. No contemporary record found. Kept as U; do not treat as confirmed."
+sources:
+  - sorensen-f17751

@@ -5,15 +5,34 @@ sex: F
 living: false
 confidence: C
 also_known_as:
+  - Doris P. Riviere
   - Doris Irene? Peterson (middle name uncertain, family-provided)
 death:
-  date: before Jun 2021
-  confidence: C
+  date: 27 Aug 2010
+  place: Orlando, Florida
+  confidence: P
   sources:
-    - jeff-riviere-obit
+    - otn-fl-riviere
 open_questions:
-  - Her parents, birth and death. Blake is unsure whether her middle name was Irene.
+  - Her parents (a Peterson family of Iowa, born about 1929). Not found.
+  - 'Middle name: Blake is unsure of Irene. Records give only "Doris P" (P is probably Peterson, her maiden name, used as a middle initial after marriage), so Irene is neither confirmed nor ruled out.'
+  - Exact birth and death dates rest on one Florida death-notice index; the 1950 census age (21 in April 1950) fits a January 1929 birth.
 notes: "\"Doris (Peterson) Riviere\" in her son Jeffrey's 2021 obituary; living in Orlando with Roy in 2008."
 sources:
   - jeff-riviere-obit
   - marie-gibson-obit
+  - census1950-riviere
+  - otn-fl-riviere
+birth:
+  date: 14 Jan 1929
+  place: Iowa
+  confidence: P
+  sources:
+    - census1950-riviere
+    - otn-fl-riviere
+facts:
+  - type: Census
+    text: '1950 census, Colorado Springs, Colorado: "Doris P", wife of Roy R Riviere, 21, married, born Iowa.'
+    confidence: C
+    sources:
+      - census1950-riviere

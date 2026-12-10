@@ -4,7 +4,27 @@ name: Anna Maria (Scheible) Bellon
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Regina Maria Scheiblin
+birth:
+  date: 25 Mar 1777
+  place: Schönenberg (bapt. Ötisheim), Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17739
+    - webgo-andreas-bellon
+death:
+  date: 6 Feb 1837
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17739
 spouses:
   - person: david-bellon-father
+conflicts:
+  - "Family book and Sorensen use Anna Maria; Rzadkowski uses Regina Maria Scheiblin with the same birth date (25 Mar 1777). Treat as one woman with a variant first name; check the Ötisheim Lutheran baptism."
+notes: Mother of Andreas Bellon of Waterloo / Crimea (P-strong across Eugen Bellon, Sorensen, and Rzadkowski).
 sources:
   - eb-book
+  - sorensen-f17739
+  - webgo-andreas-bellon

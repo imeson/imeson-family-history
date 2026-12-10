@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: suzanne-bellon-martin
+name: Suzanne (Bellon) Martin
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1702
+  place: Queyras / Dürrmenz colony
+  confidence: C
+  sources:
+    - refuge-huguenot
+parents:
+  father: blaise-bellon-serre
+  mother: marie-tiers
+  confidence: C
+spouses:
+  - name: David Martin
+    marriage:
+      date: 12 May 1733
+      place: Waldensian church of Dürrmenz (registered at Neu-Isenburg)
+      confidence: C
+      sources:
+        - refuge-huguenot
+notes: "Age 31 at marriage (Neu-Isenburg notices 118787 / 118790); \"fille de feu BELLON Blaise\", of Dürrmenz, origin Queyras, Abriès. Do not confuse with Suzanne Martin, the supposed mother of Blaise (U, not merged)."
+sources:
+  - refuge-huguenot

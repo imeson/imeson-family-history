@@ -5,14 +5,18 @@ sex: M
 living: false
 confidence: C
 also_known_as:
+  - Roy R. Riviere Jr.
   - Roy Riviere
   - Rev. Dr. Roy Riviere
+  - Pastor Riviere
   - Roy Reeves Riviere Jr. (family spelling)
 death:
-  date: before Jun 2021
+  date: 12 Mar 2011
+  place: Orlando, Florida
   confidence: C
   sources:
-    - jeff-riviere-obit
+    - birls-roy-riviere-jr
+    - legacy-roy-riviere
 parents:
   father: roy-reaves-riviere-sr
   mother: mary-hill
@@ -20,6 +24,11 @@ parents:
 spouses:
   - person: doris-peterson
 facts:
+  - type: Military
+    text: U.S. Navy, enlisted 10 Jan 1945, released 29 Jul 1946 (VA BIRLS index, as "RIVIERE, ROY R JR").
+    confidence: C
+    sources:
+      - birls-roy-riviere-jr
   - type: Occupation
     text: Longtime Young Life staff; present at the dedication of Frontier Ranch, Colorado (1951).
     confidence: C
@@ -35,14 +44,35 @@ facts:
     confidence: C
     sources:
       - marie-gibson-obit
+  - type: Residence
+    text: "Probably McComb, Mississippi, about 1980: his daughter Katherine Marie Riviere gave McComb as her home in the 1980 Whitworth commencement program."
+    confidence: P
+    sources:
+      - whitworth-1980
+  - type: Census
+    text: '1950 census, Colorado Springs, El Paso Co., Colorado: "Riviere, Roy R", head, 23, married, born Texas, "Young Life Staff Man", industry "Boys Camps"; with wife "Doris P", 21, born Iowa.'
+    confidence: C
+    sources:
+      - census1950-riviere
 conflicts:
-  - "Middle name spelling: Blake gives \"Reeves\"; his father's grave reads \"Reaves\". Records' spelling used."
+  - 'Middle name: Blake gives "Reeves". Records for the son give only the initial: "ROY R JR" (VA BIRLS), "Roy R" (1950 census), "Roy R Riviere" (Florida death notice index). The BIRLS "JR" confirms he was named for his father, whose grave and the USGenWeb Rose Hill transcription read "Reaves". No source found reads "Reeves" for either man. The full spelling for the son himself is still unseen, so "Reaves" for him is P (inferred from Jr.).'
 open_questions:
-  - Find his birth (probably Tyler, Texas, about 1925-1930) and death dates. No obituary or grave found yet.
-  - No record seen yet calls him "Jr."; it rests on Blake's information and his father's grave reading "Roy Reaves Riviere Sr.".
+  - A record that spells the son's middle name in full (Texas birth certificate 1926, SS-5, marriage record, or a full obituary). None found on open sites.
 notes: Identified as the brother "Rev. Dr. Roy Riviere and wife Doris of Orlando, Florida" in the 2008 obituary of Marie Riviere Gibson, daughter of Roy and Mary Riviere of Tyler; and as father of Jeffrey Scott Riviere and Kay Mohr. Jeff attended school in Colorado Springs and Atlanta, matching Roy's Young Life postings.
 sources:
   - marie-gibson-obit
   - jeff-riviere-obit
   - jeff-riviere-obit-pi
   - yl-frontier
+  - birls-roy-riviere-jr
+  - legacy-roy-riviere
+  - census1950-riviere
+  - whitworth-1980
+birth:
+  date: 8 Sep 1926
+  place: Texas
+  confidence: C
+  sources:
+    - birls-roy-riviere-jr
+    - legacy-roy-riviere
+    - census1950-riviere

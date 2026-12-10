@@ -1269,4 +1269,45 @@ sources:
     title: "Find a Grave: Isabelle Jane Hood Garner (1840-1879)"
     url: https://www.findagrave.com/memorial/13531952
     type: grave
-  
+
+  - id: birls-roy-riviere-jr
+    title: "SortedByName: VA BIRLS index, \"RIVIERE, ROY R JR\" (born 8 Sep 1926, U.S. Navy 1945-46, died 12 Mar 2011)"
+    url: https://sortedbyname.com/letter_r/riviere/index_15.html
+    type: index
+  - id: legacy-roy-riviere
+    title: "Legacy Remembers: Roy Riviere (1926-2011), resident of Orlando, Florida"
+    url: https://www.legacy.com/us/obituaries/legacyremembers/roy-riviere-obituary?pid=180864190
+    type: obituary
+  - id: census1950-riviere
+    title: "1950 U.S. Census, Colorado Springs, El Paso Co., Colorado, ED 21-17, sheet 14: Roy R and Doris P Riviere"
+    url: https://1950census.archives.gov/search/?county=El%20Paso&name=Riviere&state=CO
+    type: census
+  - id: otn-fl-riviere
+    title: "ObituariesOnTheNet: Florida death notices index (Roy R Riviere 1926-2011; Doris P Riviere 1929-2010, Orlando)"
+    url: https://obituariesonthenet.com/index.php?abc=R&pg=106799&st=FL
+    type: index
+  - id: sbn-mohr-walter-g
+    title: "SortedByName: NUMIDENT, Walter George Mohr Jr. (1929-1995), son of Walter A Mohr and Hilda L Krueger"
+    url: https://sortedbyname.com/letter_m/mohr/index_251.html
+    type: index
+
+  - id: refuge-huguenot
+    title: "Base de données du refuge huguenot (CNRS / LARHRA): Neu-Isenburg French Reformed marriage register notices for Blaise Bellon of Abriès"
+    url: https://refuge-huguenot.ish-lyon.cnrs.fr/
+    type: database
+  - id: sorensen-f17734
+    title: "Sorensen webtrees: Johan David Bellon and Charlotte Lucrèce Sophie Vial"
+    url: https://www.sorensen.com.au/family/index.php?route=%2Ffamily%2Ftree%2FSorensen%2Ffamily%2FF17734
+    type: compiled-tree
+  - id: sorensen-f17736
+    title: "Sorensen webtrees: Samuel Bellon and Susanne Armand"
+    url: https://www.sorensen.com.au/family/index.php?route=%2Ffamily%2Ftree%2FSorensen%2Ffamily%2FF17736
+    type: compiled-tree
+  - id: sorensen-f17739
+    title: "Sorensen webtrees: Johann David Bellon and Anna Maria Scheible"
+    url: https://www.sorensen.com.au/family/index.php?route=%2Ffamily%2Ftree%2FSorensen%2Ffamily%2FF17739
+    type: compiled-tree
+  - id: webgo-andreas-bellon
+    title: "Rzadkowski (Boris Clever) webtrees: Andreas Bellon of Schönenberg / Waterloo"
+    url: https://web138.webgo24-server52.de/webtrees/index.php?route=%2Fwebtrees%2Ftree%2Ftree1%2Findividual%2FX49148%2FAndreas-Bellon
+    type: compiled-tree
