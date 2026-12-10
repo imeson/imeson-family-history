@@ -1,0 +1,46 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matthew-imeson
+name: Matthew Imeson
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Matthew Iveson
+  - Matthew Ivison
+birth:
+  place: Howden, East Riding of Yorkshire, England
+  confidence: P
+  sources:
+    - genuki-howden-marr
+    - yprs-howden-48
+spouses:
+  - person: margaret-brooks
+    marriage:
+      date: 9 Jan 1759
+      place: Howden, East Riding of Yorkshire, England
+      confidence: C
+      sources:
+        - genuki-howden-marr
+        - yprs-howden-48
+facts:
+  - type: Occupation
+    text: Husbandman of Howden parish (marriage licence entry, 1759).
+    confidence: C
+    sources:
+      - genuki-howden-marr
+      - yprs-howden-48
+  - type: Residence
+    text: "Howden parish register lists children of Matthew Iveson/Imeson/Ivison of Howden, 1759–1774 (William, Sally, John, Caroline, William, Joseph, Richard)."
+    confidence: C
+    sources:
+      - genuki-howden-bap
+      - yprs-howden-48
+open_questions:
+  - His own baptism is not in the Howden register 1725–1740; he probably came from another parish.
+  - Death or burial not found in Howden burials 1724–1775 (may have died after 1775 or elsewhere).
+notes: The Howden clerk switches spellings (Iveson, Imeson, Ivison) among children of one Matthew. Probable father of Joseph Imeson of Drummond, Ontario; no single record yet links the Howden baptism of Joseph (1772) to the Drummond man.
+sources:
+  - yprs-howden-48
+  - genuki-howden-marr
+  - genuki-howden-bap
+  - howden

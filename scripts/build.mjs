@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -43,6 +44,10 @@ for (const p of people.values()) {
   for (const f of p.facts || []) { checkConf(w + '.facts', f.confidence); checkSrc(w + '.facts', f.sources); }
   checkSrc(w, p.sources);
   for (const im of p.images || []) { if (!fs.existsSync(path.join(ROOT, 'static', im.file))) errors.push(w + ': image not found static/' + im.file); if (im.source) checkSrc(w + '.images', [im.source]); }
+  if (p.origin && p.origin !== 'none' && typeof p.origin === 'object') {
+    if (p.origin.flag && p.origin.flag !== 'none' && !FLAG_META[p.origin.flag]) errors.push(w + ': origin.flag "' + p.origin.flag + '" is not a known flag');
+    checkConf(w + '.origin', p.origin.confidence);
+  }
   if (p.living && JSON.stringify(p).match(/\b\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}\b/)) warnings.push(w + ': living person has a full date in the file; the site shows only the year');
 }
 if (!people.has(config.rootPerson)) errors.push('site.config.json: rootPerson "' + config.rootPerson + '" not found');
@@ -50,6 +55,19 @@ for (const w of warnings) console.warn('warning: ' + w);
 if (errors.length) { for (const e of errors) console.error('error: ' + e); console.error(errors.length + ' error(s).'); process.exit(1); }
 console.log('Data OK: ' + people.size + ' people, ' + sources.size + ' sources.');
 if (CHECK_ONLY) process.exit(0);
+
+// ---------- origin flags (before living scrub; living people are later suppressed) ----------
+const origins = computeOrigins(people);
+{
+  const counts = {};
+  let shown = 0;
+  for (const o of origins.values()) {
+    if (!o?.show) continue;
+    shown++;
+    counts[o.flag] = (counts[o.flag] || 0) + 1;
+  }
+  console.log('Origin flags shown: ' + shown + ' (' + Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, n]) => k + ' ' + n).join(', ') + ').');
+}
 
 // ---------- privacy ----------
 // Living people: names, places and years only. Full dates are cut to the year everywhere they appear.
@@ -178,7 +196,13 @@ function layout(withSiblings, rowh) {
   }
   return { nodes, links, regions, rowh };
 }
-const cardData = id => { const p = people.get(id); return { n: p.name, l: lifespan(p), c: p.confidence || 'U', s: p.sex || 'U', v: p.living ? 1 : 0, b: branch.get(id) || null }; };
+const cardData = id => {
+  const p = people.get(id);
+  const o = origins.get(id);
+  const d = { n: p.name, l: lifespan(p), c: p.confidence || 'U', s: p.sex || 'U', v: p.living ? 1 : 0, b: branch.get(id) || null };
+  if (o?.show && o.flag) { d.f = o.flag; d.ft = o.title; d.fc = o.confidence; }
+  return d;
+};
 const layouts = { full: layout(true, ROWH), compact: layout(false, 200) };
 const onTree = new Set(layouts.full.nodes.map(n => n.id));
 const treeData = {
@@ -241,9 +265,13 @@ function personPage(id) {
     break;
   }
   const br = brs.find(b => b.key === brm.get(id));
+  const origin = origins.get(id);
   let h = '<main class="person"><p class="crumbs"><a href="' + treePath + '?focus=' + esc(id) + '">Show on tree</a>' + EXTRA.filter(t => t.root === id).map(t => ' &middot; <a href="' + esc(t.path) + '">Open ' + esc(t.label) + ' &rarr;</a>').join('') + (inTree ? '' : ' <span class="muted">(this person is not drawn on the tree; use the links below)</span>') + '</p>';
-  h += '<h1>' + esc(p.name) + '</h1><p class="sub">' + esc(lifespan(p)) + (rel ? ' &middot; ' + esc(rel) : '') + (br ? ' &middot; <span class="branch" style="--bc:' + esc(br.color) + '">' + esc(br.label) + ' line</span>' : '') + '</p>';
+  h += '<h1 class="person-title">' + esc(p.name) + (origin?.show ? ' ' + flagImgHtml(origin, { size: 'page' }) : '') + '</h1><p class="sub">' + esc(lifespan(p)) + (rel ? ' &middot; ' + esc(rel) : '') + (br ? ' &middot; <span class="branch" style="--bc:' + esc(br.color) + '">' + esc(br.label) + ' line</span>' : '') + '</p>';
   h += '<p>Overall: ' + badge(p.confidence) + ' ' + esc(CONFTXT[p.confidence] || '') + (p.living ? ' &middot; <span class="living">Living: names, places and years only</span>' : '') + '</p>';
+  if (origin?.show) {
+    h += '<p class="origin-line"><span class="origin-label">Origin:</span> ' + flagImgHtml(origin, { size: 'page' }) + ' ' + esc(origin.label) + ' ' + badge(origin.confidence) + ' <span class="muted">' + esc(origin.reason) + '</span></p>';
+  }
   if (p.also_known_as?.length) h += '<p class="muted">Also recorded as: ' + p.also_known_as.map(esc).join('; ') + '</p>';
   h += '<section><h2>Life events</h2><table class="facts">' + evRow('Born', p.birth) + evRow('Died', p.death) + evRow('Buried', p.burial);
   if (!p.birth && !p.death && !p.burial) h += '<tr><td class="muted">No dates or places recorded' + (p.living ? ' (living person)' : '') + '.</td></tr>';

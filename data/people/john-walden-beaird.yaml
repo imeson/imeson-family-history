@@ -6,9 +6,10 @@ living: false
 confidence: P
 birth:
   date: 22 Jan 1834
-  place: Alabama
+  place: Bibb Co., Alabama
   confidence: P
   sources:
+    - alagenealogy-edmund-beaird
     - fag-270508483
 death:
   date: 22 Mar 1864
@@ -16,6 +17,10 @@ death:
   confidence: P
   sources:
     - fag-270508483
+parents:
+  father: benjamin-beaird
+  mother: caroline-mccullars
+  confidence: P
 spouses:
   - person: isabelle-hood
     marriage:
@@ -24,7 +29,9 @@ spouses:
       confidence: P
       sources:
         - fag-270508483
-open_questions:
-  - Find a Grave names his parents as Benjamin Beaird (1799-1876) and Caroline Crockett McCullers (1804-1878) (U, not checked).
+        - alagenealogy-edmund-beaird
+notes: Parents raised from U to P using Loughery's 1897 biography of brother B. B. Beaird (Benjamin and Caroline C. McCullars) together with the compiled Descendants of Edmund Beaird list of fourteen children, which includes John Walden born 22 Jan 1834 in Bibb Co., Alabama.
 sources:
   - fag-270508483
+  - loughery-bb-beaird
+  - alagenealogy-edmund-beaird

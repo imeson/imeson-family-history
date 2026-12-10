@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-mccullers
+name: William McCullers
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - William McCullars
+birth:
+  date: "1777"
+  place: Georgia
+  confidence: P
+  sources:
+    - etfr-mccullers-472
+spouses:
+  - person: agnes-crockett
+    marriage:
+      date: about 1799
+      place: Georgia
+      confidence: P
+      sources:
+        - etfr-mccullers-472
+facts:
+  - type: Census
+    text: "Said to appear in the 1870 Smith Co., Texas census in the household of daughter Caroline (McCullers) Beaird and son-in-law Benjamin Beaird; migrated from the Coosa Co., Alabama area about 1849 (East Texas Family Records query)."
+    confidence: P
+    sources:
+      - etfr-mccullers-472
+open_questions:
+  - Confirm the 1870 Smith County census image first-hand.
+notes: Probable father of Caroline C. (McCullers) Beaird, per Gandrud's Bibb County marriage note and the East Texas Family Records query.
+sources:
+  - etfr-mccullers-472
+  - gandrud-bibb-marr

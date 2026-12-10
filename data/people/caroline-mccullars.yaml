@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: caroline-mccullars
+name: Caroline C. (McCullars) Beaird
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Caroline Crockett McCullers
+  - Caroline McCullers
+birth:
+  date: 30 Oct 1804
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+death:
+  date: 10 Feb 1878
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+parents:
+  father: william-mccullers
+  mother: agnes-crockett
+  confidence: P
+spouses:
+  - person: benjamin-beaird
+    marriage:
+      date: 7 Dec 1820
+      place: Bibb Co., Alabama
+      confidence: P
+      sources:
+        - gandrud-bibb-marr
+        - alagenealogy-edmund-beaird
+facts:
+  - type: Migration
+    text: Family moved from Alabama to Texas in 1846 (Loughery).
+    confidence: C
+    sources:
+      - loughery-bb-beaird
+conflicts:
+  - "Loughery gives her birth as about 1798, against 30 Oct 1804 in the compiled genealogy."
+  - "Death place: with Benjamin, Tyler about 1870 per Loughery vs 1878 date on the compiled page."
+notes: Maiden name McCullars (Loughery) / McCullers (Gandrud and East Texas Family Records). Probable mother of John Walden Beaird.
+sources:
+  - loughery-bb-beaird
+  - alagenealogy-edmund-beaird
+  - gandrud-bibb-marr
+  - etfr-mccullers-472

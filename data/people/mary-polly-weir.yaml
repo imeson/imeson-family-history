@@ -1,0 +1,61 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-polly-weir
+name: Mary "Polly" (Weir) Hood Olinger
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Mary Wear
+  - Mary Hood
+  - Mary Olinger
+birth:
+  date: 5 Jul 1813
+  place: Tennessee
+  confidence: P
+  sources:
+    - genforum-hood-1539
+death:
+  date: 23 Jan 1902
+  place: Bell Co., Texas
+  confidence: P
+  sources:
+    - genforum-hood-1539
+burial:
+  place: McDowell Cemetery, Nolanville, Bell Co., Texas
+  confidence: P
+  sources:
+    - genforum-hood-1539
+spouses:
+  - person: joseph-churchill-strong-hood
+    marriage:
+      date: 15 Dec 1831
+      place: Tennessee
+      confidence: P
+      sources:
+        - genforum-hood-1539
+  - name: Sylvanus Olinger
+    note: second husband; Olinger is her second married name, not her maiden name
+    marriage:
+      date: before 1859
+      confidence: C
+      sources:
+        - txgenweb-hood-estate
+facts:
+  - type: Guardianship
+    text: "1859 Tarrant County: \"Mary Olinger ... mother and only surviving parent of Mary Hood\" made guardian, with surety Syl Olinger."
+    confidence: C
+    sources:
+      - txgenweb-hood-estate
+  - type: Census
+    text: Alive in 1870 in the household of son O. M. Hood, Belton P.O., Bell Co., Texas, as "Olinger? Mary 56 ... Tenn" (secondary extract).
+    confidence: P
+    sources:
+      - genforum-hood-1539
+conflicts:
+  - Some secondary pages give her death as 1864, which contradicts the 1870 census line and the 1902 date used here.
+open_questions:
+  - Parents claimed as John Weir and Jane "Jenny" Beard Weir in descendant posts (U; not added as confirmed people).
+notes: Maiden name Weir/Wear. Olinger was her second married name after J. C. S. Hood's death, not a birth surname.
+sources:
+  - txgenweb-hood-estate
+  - genforum-hood-1539

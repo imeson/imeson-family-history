@@ -1,0 +1,51 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: benjamin-beaird
+name: Benjamin Beaird
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Benjamin Beard
+birth:
+  date: 20 Jun 1799
+  place: Milledgeville, Georgia
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+death:
+  date: 24 Apr 1876
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+parents:
+  father: edmund-beaird
+  mother: sarah-walding
+  confidence: P
+spouses:
+  - person: caroline-mccullars
+    marriage:
+      date: 7 Dec 1820
+      place: Bibb Co., Alabama
+      confidence: P
+      sources:
+        - gandrud-bibb-marr
+        - alagenealogy-edmund-beaird
+facts:
+  - type: Marriage licence
+    text: "Bibb Co., Alabama, Book A & B p. 9: Beard, Benjamin and Caroline McCullers, licence 28 Nov 1820; married 7 Dec 1820 by Agrippa Atkinson, J.P. Gandrud notes he was son of Edmond Beard and the widow Giles."
+    confidence: P
+    sources:
+      - gandrud-bibb-marr
+  - type: Migration
+    text: Moved from Bibb Co., Alabama to Shelby Co., Texas in 1846, then to Smith Co. (Loughery 1897).
+    confidence: C
+    sources:
+      - loughery-bb-beaird
+conflicts:
+  - "Death place: Dallas, Dallas Co. (compiled genealogy) vs Tyler, Smith Co. (Loughery 1897: both parents of B. B. Beaird \"died at Tyler ... about 1870\")."
+  - "Birth: about 1794 (Loughery) vs 20 Jun 1799 (compiled genealogy / Find a Grave family links)."
+notes: Probable father of John Walden Beaird. Loughery names Benjamin and Caroline C. Beaird as parents of Judge B. B. Beaird and says they reared fourteen children; the compiled Descendants of Edmund Beaird list matches that count and includes John Walden.
+sources:
+  - loughery-bb-beaird
+  - alagenealogy-edmund-beaird
+  - gandrud-bibb-marr

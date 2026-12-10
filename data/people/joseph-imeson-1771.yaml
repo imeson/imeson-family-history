@@ -5,12 +5,23 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: about 1771
-  place: England
-  confidence: C
+  date: 23 Feb 1772
+  place: Howden, East Riding of Yorkshire, England
+  confidence: P
   sources:
-    - lac-1851-joseph
+    - genuki-howden-bap
+    - yprs-howden-48
+parents:
+  father: matthew-imeson
+  mother: margaret-brooks
+  confidence: P
 facts:
+  - type: Baptism
+    text: "Howden parish register, 23 Feb 1772: \"Joseph, son to Matthew Ivison, Howden.\""
+    confidence: C
+    sources:
+      - genuki-howden-bap
+      - yprs-howden-48
   - type: Census
     text: "1851 Drummond: age 80, b. England, widowed, listed in John Imeson's family (family 11)."
     confidence: C
@@ -22,9 +33,15 @@ facts:
     confidence: U
     sources:
       - drum1822
+conflicts:
+  - "Census age 80 in Jan 1852 implies birth about 1771; the Howden baptism is 23 Feb 1772. Within a year is normal for census ages, but no single record yet links the Howden baptism to the Drummond man."
 open_questions:
   - Whether he is John's father (probable from the shared household and naming custom; no baptism, will or marriage proves it).
-  - Whether he is related to the Howden family of Richard Imeson (1780-1817) and Betty Fearn, who settled in Drummond; and the "Joseph Imeson and Elizabeth Alcock" said to have emigrated.
+  - No single record yet links the Howden baptism to the Joseph in Drummond, Ontario. A death/burial with age or birthplace, or a Joseph Imeson–Elizabeth Alcock marriage, would settle it.
+  - "Wife probably Elizabeth Alcock (U/P: secondary Howdenshire History note; marriage record not seen)."
+notes: Probable son of Matthew Imeson/Iveson and Margaret Brooks of Howden. His probable brother Richard (bap. 1774 Howden) also settled in Drummond.
 sources:
+  - yprs-howden-48
+  - genuki-howden-bap
   - howden
   - mcgill-atlas

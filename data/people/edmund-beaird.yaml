@@ -1,0 +1,46 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: edmund-beaird
+name: Edmund Beaird
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Edmond Beard
+birth:
+  date: "1761"
+  place: North Carolina
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+death:
+  date: "1852"
+  place: Autauga Co., Alabama
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+burial:
+  place: Mulberry Baptist Church Cemetery, Bibb Co., Alabama
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+spouses:
+  - person: sarah-walding
+    marriage:
+      date: about 1791
+      place: Wayne Co., North Carolina
+      confidence: P
+      sources:
+        - alagenealogy-edmund-beaird
+        - genforum-beard-301
+facts:
+  - type: Census
+    text: "1850 Autauga Co., Alabama: age 89, born North Carolina, living with daughter Sarah and her husband William Connell (compiled genealogy)."
+    confidence: P
+    sources:
+      - alagenealogy-edmund-beaird
+open_questions:
+  - Father named "John" Beaird on the compiled page only (U).
+notes: Probable father of Benjamin Beaird. Gandrud's Bibb County marriage note calls Benjamin's mother "the widow Giles"; that is probably Sarah Walding previously married to a Giles (P, not confirmed).
+sources:
+  - alagenealogy-edmund-beaird
+  - genforum-beard-301
