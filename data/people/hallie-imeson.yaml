@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hallie-imeson
+name: Hallie Therese (Imeson) Grubb
+sex: F
+living: true
+confidence: U
+also_known_as:
+  - Hallie Therese Imeson
+  - Hallie Grubb
+birth:
+  date: "1993"
+  confidence: U
+  sources: []
+parents:
+  father: david-imeson
+  mother: penny-bellon
+  confidence: U
+spouses:
+  - person: jacob-grubb
+notes: Sibling of Blake Wesley Imeson. Name, birth year, and marriage as given by Blake Imeson on 2026-12-10 (family-provided; unverified).
+sources: []

@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: morielle
+name: Morielle
+sex: F
+living: true
+confidence: U
+spouses:
+  - person: andrew-imeson
+notes: Wife of Andrew David Imeson. Given name only as stated by Blake Imeson on 2026-12-10; surname not provided (family-provided; unverified).
+sources: []
