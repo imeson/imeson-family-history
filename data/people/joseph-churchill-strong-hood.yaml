@@ -1,0 +1,55 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-churchill-strong-hood
+name: Joseph Churchill Strong Hood
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - J. C. S. Hood
+birth:
+  date: 16 Jan 1812
+  place: Knox Co., Tennessee
+  confidence: P
+  sources:
+    - genforum-hood-1539
+death:
+  date: 27 Sep 1853
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - genforum-hood-1539
+burial:
+  place: Oakwood Cemetery, Tyler, Smith Co., Texas
+  confidence: P
+  sources:
+    - genforum-hood-1539
+spouses:
+  - person: mary-polly-weir
+    marriage:
+      date: 15 Dec 1831
+      place: Tennessee
+      confidence: P
+      sources:
+        - genforum-hood-1539
+facts:
+  - type: Estate
+    text: "Tarrant County probate, estate of J. C. S. Hood: Feb 1860 partition names heirs including \"Isabel Bierd formerly Isabel Hood\" and \"Mary Olinger formerly Mary Hood\" as mother of a minor Mary Hood."
+    confidence: C
+    sources:
+      - txgenweb-hood-estate
+  - type: Occupation
+    text: With his brother, published the Hiwassean & Athens Gazette, Athens, Tennessee, about 1828–1830 ("S.M. & J.C.S. Hood"), per Tennessee Newspaper Project as quoted by descendants.
+    confidence: P
+    sources:
+      - genforum-hood-1539
+  - type: Migration
+    text: Moved to Texas in 1847 (descendant accounts).
+    confidence: P
+    sources:
+      - genforum-hood-1539
+open_questions:
+  - Parents claimed as John Bain Hood and Isabella Miller in descendant posts and WikiTree (U for this tree; not added as confirmed people).
+notes: Full name and dates are probable from descendant accounts citing a family Bible. The Tarrant County estate confirms he is the father of Isabelle Jane Hood (named Isabel Bierd formerly Isabel Hood) at C for the family link under the initials J. C. S. Hood.
+sources:
+  - txgenweb-hood-estate
+  - genforum-hood-1539

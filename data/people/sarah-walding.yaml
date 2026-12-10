@@ -1,0 +1,51 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sarah-walding
+name: Sarah (Walding) Beaird
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Sarah Giles
+  - the widow Giles
+birth:
+  date: about 1751
+  confidence: U
+  sources:
+    - alagenealogy-edmund-beaird
+death:
+  date: 13 Sep 1840
+  place: Bibb Co., Alabama
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+burial:
+  place: Mulberry Baptist Church Cemetery, Bibb Co., Alabama
+  confidence: P
+  sources:
+    - alagenealogy-edmund-beaird
+spouses:
+  - person: edmund-beaird
+    marriage:
+      date: about 1791
+      place: Wayne Co., North Carolina
+      confidence: P
+      sources:
+        - alagenealogy-edmund-beaird
+        - genforum-beard-301
+facts:
+  - type: Note
+    text: Gandrud's Bibb County marriage abstract calls Benjamin Beaird's mother "the widow Giles." A compiled account identifies her as Sarah Walding, previously married to a Giles; that identification is probable, not confirmed.
+    confidence: P
+    sources:
+      - gandrud-bibb-marr
+      - genforum-beard-301
+conflicts:
+  - Stated birth about 1751 is about ten years before Edmund's 1761 birth; unexplained if both dates are right.
+open_questions:
+  - Parents Benjamin Walding and Sarah (compiled only, U).
+  - Name and dates of any earlier Giles marriage.
+notes: Probable mother of Benjamin Beaird. John Walden Beaird's middle name echoes Walding.
+sources:
+  - alagenealogy-edmund-beaird
+  - gandrud-bibb-marr
+  - genforum-beard-301

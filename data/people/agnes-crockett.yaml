@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: agnes-crockett
+name: Agnes (Crockett) McCullers
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: william-mccullers
+    marriage:
+      date: about 1799
+      place: Georgia
+      confidence: P
+      sources:
+        - etfr-mccullers-472
+open_questions:
+  - Birth, death and parents not yet found in records checked for this tree.
+notes: Probable mother of Caroline C. (McCullers) Beaird (Gandrud note; East Texas Family Records query).
+sources:
+  - etfr-mccullers-472
+  - gandrud-bibb-marr

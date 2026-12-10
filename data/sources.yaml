@@ -1311,3 +1311,44 @@ sources:
     title: "Rzadkowski (Boris Clever) webtrees: Andreas Bellon of Schönenberg / Waterloo"
     url: https://web138.webgo24-server52.de/webtrees/index.php?route=%2Fwebtrees%2Ftree%2Ftree1%2Findividual%2FX49148%2FAndreas-Bellon
     type: compiled-tree
+
+  - id: yprs-howden-48
+    title: "The Parish Registers of Howden, 1725–1770 (baptisms/burials to 1775), Yorkshire Parish Register Society vol. 48 (1913), ed. G. E. Weddall"
+    url: https://archive.org/details/registersofparis48howd
+    type: book
+  - id: genuki-howden-bap
+    title: "GENUKI: Howden baptisms 1725–1775 (Colin Hinson transcription of YPRS vol. 48)"
+    url: https://www.genuki.org.uk/big/eng/YKS/ERY/Howden/HowdenBaptisms1725-1775
+    type: index
+  - id: genuki-howden-marr
+    title: "GENUKI: Howden marriages 1724–1770 (Colin Hinson transcription of YPRS vol. 48)"
+    url: https://www.genuki.org.uk/big/eng/YKS/ERY/Howden/HowdenMarriages1724-1770
+    type: index
+  - id: loughery-bb-beaird
+    title: "E. H. Loughery, Texas State Government (1897): sketch of Judge B. B. Beaird"
+    url: https://www.txgenwebcounties.org/smith/people/bios-b-b-beaird.html
+    type: book
+  - id: alagenealogy-edmund-beaird
+    title: '"Descendants of Edmund Beaird" compiled genealogy (alagenealogy.com)'
+    url: http://www.alagenealogy.com/Patriarchs/Beaird,%20Edmund.htm
+    type: compiled-tree
+  - id: gandrud-bibb-marr
+    title: "Pauline Jones Gandrud, Marriage Records of Bibb County, Alabama, 1820–1860, p. 8 (Beard–McCullers, 1820), as cited in Descendants of Edmund Beaird"
+    url: http://www.alagenealogy.com/Patriarchs/Beaird,%20Edmund.htm
+    type: book
+  - id: etfr-mccullers-472
+    title: "East Texas Family Records 9:1 (1985), p. 38, query 472: Wm. McCullers (b. 1777 GA) with Caroline and Benjamin Beaird"
+    url: https://texashistory.unt.edu/ark:/67531/metapth38038/m1/40/
+    type: article
+  - id: txgenweb-hood-estate
+    title: "TXGenWeb abstract: Estate of J. C. S. Hood, deceased (Tarrant County probate, 1859–1860 partition)"
+    url: https://www.txgenwebcounties.net/tarrant/probate/estate098.htm
+    type: record
+  - id: genforum-hood-1539
+    title: "Genealogy.com Hood forum: Joseph Churchill Strong Hood and Mary Wear/Weir (descendant posts citing family Bible)"
+    url: https://www.genforum.genealogy.com/forum/surnames/topics/hood/1539/
+    type: article
+  - id: genforum-beard-301
+    title: "Genealogy.com Beard forum: Edmond Beaird and Sarah Walding Giles"
+    url: https://www.genealogy.com/forum/surnames/topics/beard/301/
+    type: article

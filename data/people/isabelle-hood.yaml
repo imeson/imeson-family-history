@@ -6,11 +6,15 @@ living: false
 confidence: P
 also_known_as:
   - Isabelle Jane Beaird
+  - Isabel Bierd
+  - Isabel Hood
 birth:
   date: 10 May 1840
+  place: Polk Co., Tennessee
   confidence: P
   sources:
     - fag-13531952
+    - genforum-hood-1539
 death:
   date: 4 Nov 1879
   confidence: P
@@ -21,11 +25,25 @@ burial:
   confidence: P
   sources:
     - fag-13531952
+parents:
+  father: joseph-churchill-strong-hood
+  mother: mary-polly-weir
+  confidence: P
 spouses:
   - name: William Lewis Garner (1810-1886)
     note: second husband
     confidence: P
+facts:
+  - type: Estate
+    text: "Tarrant County estate of J. C. S. Hood (Feb 1860 partition) names \"Isabel Bierd formerly Isabel Hood\" among the heirs — confirming her father as J. C. S. Hood."
+    confidence: C
+    sources:
+      - txgenweb-hood-estate
 open_questions:
-  - Find a Grave names her parents as Joseph Churchill Strong Hood (1812-1853) and Mary "Polly" Weir Olinger (1813-1902) (U, not checked).
+  - Full names and dates for J. C. S. Hood and Mary Weir remain probable (descendant accounts / family Bible); the estate proves the father link under the initials.
+  - Next Hood generation (John Bain Hood and Isabella Miller; John Weir and Jane Beard) left as unverified leads only.
+notes: Mother Mary "Polly" Weir later remarried Sylvanus Olinger; Olinger is a second married name, not her maiden name.
 sources:
   - fag-13531952
+  - txgenweb-hood-estate
+  - genforum-hood-1539
