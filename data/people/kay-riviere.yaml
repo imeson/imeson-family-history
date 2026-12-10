@@ -5,7 +5,7 @@ sex: F
 living: true
 confidence: C
 also_known_as:
-  - Katherine Marie Riviere (full name per family, not yet seen in a record)
+  - Katherine Marie Riviere
   - Kay Riviere
 parents:
   father: roy-riviere-jr
@@ -14,10 +14,16 @@ parents:
 spouses:
   - person: tony-mohr
 open_questions:
-  - Blake gives her full name as Katherine Marie Riviere, with Kay as a nickname. No record seen yet gives Katherine Marie; find a birth or marriage record.
-  - Find Tony and Kay's marriage record (date and place).
-notes: Named "Kay (& Tony) Mohr" as the sister of Jeffrey Scott Riviere, son of Roy Riviere and Doris (Peterson) Riviere, in his 2021 obituary; and "Tony (Kay) Mohr of Orlando" in Dan Mohr's 2024 obituary.
+  - Find Tony and Kay's marriage record (year and place). Probably about 1980-81, possibly Washington State; the Washington Digital Archives marriage search sits behind a captcha and was not searched.
+notes: Named "Kay (& Tony) Mohr" as the sister of Jeffrey Scott Riviere, son of Roy Riviere and Doris (Peterson) Riviere, in his 2021 obituary; and "Tony (Kay) Mohr of Orlando" in Dan Mohr's 2024 obituary. Blake confirms (family knowledge, Dec 2026) that Kay is Katherine Marie Riviere.
 sources:
   - jeff-riviere-obit
   - jeff-riviere-obit-pi
   - dan-mohr-obit
+  - whitworth-1980
+facts:
+  - type: Education
+    text: Katherine Marie Riviere of McComb, Mississippi, graduated from Whitworth College in 1980 (Health Ministries), in the same commencement program as Tony Lynn Mohr.
+    confidence: C
+    sources:
+      - whitworth-1980

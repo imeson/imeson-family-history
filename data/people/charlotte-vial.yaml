@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charlotte-vial
+name: Charlotte Lucrèce Sophie (Vial) Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  date: 6 Jun 1743
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17734
+death:
+  date: 6 Oct 1794
+  place: Schönenberg, Württemberg
+  confidence: P
+  sources:
+    - sorensen-f17734
+spouses:
+  - person: david-bellon-grandfather
+notes: "Daughter of Georg Vial (d. 1783 Schönenberg) per Sorensen. Dates and parentage not checked against church books."
+sources:
+  - sorensen-f17734

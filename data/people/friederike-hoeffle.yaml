@@ -4,18 +4,29 @@ name: Friederike (Höffle) Bellon
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Friederika Katharina Höfele
 birth:
-  date: about 1808
+  date: 21 Oct 1815
+  place: Zaisersweiher, Württemberg
   confidence: P
   sources:
-    - eb-book
+    - webgo-andreas-bellon
 parents:
   father: johann-karl-friedrich-hoeffle
-  confidence: U
+  confidence: P
 spouses:
   - person: andreas-bellon
+facts:
+  - type: Emigration
+    text: Emigrated to Russia July 1832 (Rzadkowski).
+    confidence: P
+    sources:
+      - webgo-andreas-bellon
 conflicts:
-  - Zimbelmann's child list for Johann Karl Friedrich Höffle (married 1814) does not include a Friederike b. about 1808.
+  - "Earlier site notes used \"about 1808\" from the family book summary. Rzadkowski gives 21 Oct 1815 at Zaisersweiher, which also fits Johann Karl Friedrich Höffle's 1814 marriage and explains why Zimbelmann's child list seemed to lack an 1808 Friederike. Prefer 1815 (P) until a baptism is seen."
+notes: "Mother of Jakob (1834) and others with Andreas before their church marriage of 17 Oct 1846 at Rohrbach."
 sources:
   - o3-rohr183b
   - fs-VTSW-MV4
+  - webgo-andreas-bellon

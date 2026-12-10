@@ -14,4 +14,11 @@ parents:
   father: andreas-bellon
   mother: friederike-hoeffle
   confidence: C
-sources: []
+facts:
+  - type: Birth status
+    text: Marked illegitimate ("unehelich") in Rzadkowski's compiled notes; his parents' church marriage at Rohrbach was 17 Oct 1846. That fits children born from 1834 before the wedding.
+    confidence: P
+    sources:
+      - webgo-andreas-bellon
+sources:
+  - webgo-andreas-bellon

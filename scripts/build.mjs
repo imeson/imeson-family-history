@@ -205,11 +205,18 @@ const CONFTXT = { C: 'Confirmed', P: 'Probable', U: 'Unverified' };
 const badge = c => c ? '<span class="conf conf-' + esc(c) + '" title="' + esc(CONFTXT[c]) + '">' + esc(c) + '</span>' : '';
 const plink = id => { const p = people.get(id); return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>' + (lifespan(p) ? ' <span class="muted">(' + esc(lifespan(p)) + ')</span>' : ''); };
 const linkify = t => esc(t).replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" rel="noopener">$1</a>');
+const textSizeControls = '<div class="textsize" role="group" aria-labelledby="text-size-label">'
+  + '<span class="textsize-label" id="text-size-label">Text size</span>'
+  + '<button type="button" id="text-smaller" title="Decrease text size" aria-label="Decrease text size">A&minus;</button>'
+  + '<span class="textsize-status" id="text-size-status" aria-hidden="true">Default</span>'
+  + '<button type="button" id="text-larger" title="Increase text size" aria-label="Increase text size">A+</button>'
+  + '<span id="text-size-live" class="visually-hidden" aria-live="polite"></span></div>';
+const textSizeBoot = '<script>(function(){try{var s=localStorage.getItem("fh-text-size");if(s){var n=parseFloat(s);if(n>=1&&n<=1.5)document.documentElement.style.setProperty("--text-scale",String(n));}}catch(e){}})();<\/script>';
 function page({ title, body, desc = '', extraHead = '' }) {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-    + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + extraHead + '</head><body>'
-    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
-    + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
+    + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + textSizeBoot + extraHead + '</head><body>'
+    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a>' + textSizeControls + '</nav></header>'
+    + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer><script src="/assets/text-size.js"><\/script></body></html>';
 }
 const srcList = new Map(); // per page numbering
 function cite(list) { if (!list?.length) return ''; return '<span class="cites">' + list.map(s => { const src = sources.get(s); if (!srcList.has(s)) srcList.set(s, srcList.size + 1); return '<a href="' + esc(src.url) + '" rel="noopener" title="' + esc(src.title) + '">[' + srcList.get(s) + ']</a>'; }).join('') + '</span>'; }

@@ -3,7 +3,7 @@ id: marie-tiers
 name: Marie (Tiers) Bellon
 sex: F
 living: false
-confidence: P
+confidence: C
 birth:
   date: "1673"
   place: Les Meyriès
@@ -12,4 +12,12 @@ birth:
     - sorensen-f17747
 spouses:
   - person: blaise-bellon-serre
-sources: []
+facts:
+  - type: Residence
+    text: Of the Waldensian colony of Dürrmenz; named with Blaise Bellon of Abriès, Queyras, in Neu-Isenburg marriage notices for their children (1725, 1733).
+    confidence: C
+    sources:
+      - refuge-huguenot
+notes: Birth place and year remain P (Sorensen). Parentage as Jacques Tiers and Suzanne Puy is P from compiled trees and a Geneva relief entry for a widow Suzanne Puy of Jacques Tiers (Jan 1688); not treated as confirmed.
+sources:
+  - refuge-huguenot
