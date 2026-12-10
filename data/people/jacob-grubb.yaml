@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-grubb
+name: Jacob Grubb
+sex: M
+living: true
+confidence: U
+spouses:
+  - person: hallie-imeson
+notes: Husband of Hallie Therese (Imeson) Grubb. Name as given by Blake Imeson on 2026-12-10 (family-provided; unverified).
+sources: []

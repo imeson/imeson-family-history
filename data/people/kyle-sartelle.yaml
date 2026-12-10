@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kyle-sartelle
+name: Kyle Sartelle
+sex: M
+living: true
+confidence: U
+spouses:
+  - person: elizabeth-imeson
+notes: Husband of Elizabeth Marie (Imeson) Sartelle. Name as given by Blake Imeson on 2026-12-10 (family-provided; unverified).
+sources: []
