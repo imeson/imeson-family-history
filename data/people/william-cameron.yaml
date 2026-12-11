@@ -8,19 +8,33 @@ birth:
   date: "1840"
   place: Scotland
   confidence: C
-  sources:
-    - fag-233019696
+  sources: [fag-233019696, fs-L4QL-DT6]
 death:
   date: 26 Sep 1923
   place: Butler, Pennsylvania
   confidence: C
-  sources:
-    - fag-233019696
+  sources: [fag-233019696]
 burial:
   place: North Side Cemetery, Butler, Pennsylvania
   confidence: C
-  sources:
-    - fag-233019696
+  sources: [fag-233019696]
+parents:
+  father: david-cameron-1820
+  mother: jane-byres
+  confidence: U
 spouses:
-  - person: margaret-weir
-sources: []
+  - person: margaret-weir-cameron
+    marriage:
+      date: 13 Sep 1861
+      place: Hamilton, Lanarkshire, Scotland
+      confidence: P
+      sources: [fs-L4QL-DT6]
+facts:
+  - type: Residence
+    text: Family moved Dalziel (Motherwell) → Old Monkland (Coatbridge) → Hutchesontown (Glasgow) → Holytown; later Chicago (1910) and Butler, PA.
+    confidence: P
+    sources: [fs-L4QL-DT6]
+conflicts:
+  - "Do not merge with an Ancestry William Cameron b. 1840 Tough, Aberdeenshire, son of James Cameron and Sophia Skinner—no tie to Margaret Weir or Lanarkshire."
+notes: "Iron-district Scot who married Margaret Weir in 1861 and whose children include Elizabeth Smith Cameron (Eleanor Warke's mother). Daughter Jane Byres Cameron preserves the grandmother's surname."
+sources: [fag-233019696, fs-L4QL-DT6]

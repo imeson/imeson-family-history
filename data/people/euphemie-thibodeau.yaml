@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: euphemie-thibodeau
+name: Euphémie (Thibodeau) Paquin
+sex: F
+living: false
+confidence: P
+birth:
+  date: 12 Nov 1819
+  place: Maskinongé, Quebec
+  confidence: P
+  sources: [nosorigines-paquin-antoine]
+death:
+  date: 14 Jun 1880
+  place: Ste-Ursule, Quebec
+  confidence: P
+  sources: [nosorigines-paquin-antoine]
+spouses:
+  - person: antoine-paquin
+sources: [nosorigines-paquin-antoine]

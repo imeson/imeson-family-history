@@ -1,0 +1,39 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alvina-kanenwisher
+name: Alvina Mae (Kanenwisher) Roloff
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Elvina Roloff
+birth:
+  date: 7 Nov 1925
+  place: Brilliant, North Dakota
+  confidence: U
+  sources: [bertha-suko-descendants-2002, elmer-alvina-photo-sheet]
+death:
+  date: 8 Feb 2001
+  place: Ilwaco, Washington
+  confidence: U
+  sources: [bertha-suko-descendants-2002]
+spouses:
+  - person: elmer-roloff
+    marriage:
+      date: 22 Oct 1944
+      confidence: U
+      sources: [elmer-alvina-photo-sheet]
+conflicts:
+  - "Birth 5 Nov 1926 Othello (1990 printout) vs 7 Nov 1925 Brilliant ND (2002 register / collage). Prefer 1925 register/collage."
+notes: "Bonnie Roloff's sister-in-law, remembered on the family collage as Elvina. A childhood face in the 1931 Kanenwisher group photo, she married Elmer in 1944—the formal wedding portrait and a 1943 snapshot still travel together on one scanned sheet. Birth year and place conflict between the 1990 printout and the 2002 register/collage; we prefer the register's 1925 Brilliant, North Dakota reading as Unverified until a primary record settles it."
+images:
+  - file: photos/elmer-alvina-wedding-1944.jpg
+    caption: "Elmer and Elvina (Alvina) Roloff wedding portrait, 22 Oct 1944."
+    source: elmer-alvina-photo-sheet
+    portrait: true
+  - file: photos/elmer-alvina-1943.jpg
+    caption: "Elmer and Elvina snapshot, 1943 (collage sheet; red note Bonnie's Brother on the page)."
+    source: elmer-alvina-photo-sheet
+  - file: photos/kanenwisher-1931.jpg
+    caption: "Kanenwisher family group including Elvina, 1931 (Albert Kanenwisher collage)."
+    source: kanenwisher-collage-1986
+sources: [elmer-alvina-photo-sheet, bertha-suko-descendants-2002, kanenwisher-collage-1986]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-roloff-1894
+name: John Roloff
+sex: M
+living: false
+confidence: U
+birth:
+  date: 4 Jun 1894
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+death:
+  date: 30 Sep 1979
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: samuel-roloff-1863
+  mother: magdalena-rauther
+  confidence: U
+sources: [suko-roloff-1990-printouts]

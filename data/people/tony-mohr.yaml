@@ -6,26 +6,38 @@ living: true
 confidence: C
 also_known_as:
   - Tony Mohr
+birth:
+  date: "1958"
+  place: Othello, Washington
+  confidence: U
 parents:
   father: dan-mohr
   mother: bonnie-roloff
   confidence: C
 spouses:
   - person: kay-riviere
+    marriage:
+      date: "1981"
+      place: McComb, Mississippi
+      confidence: U
 facts:
   - type: Education
-    text: "Tony Lynn Mohr of Othello, Washington: B.S. in Biology, Whitworth College, 1980."
+    text: "Tony Lynn Mohr of Othello, Washington: B.S. in Biology, Whitworth College, 1980; Othello High School 1976 (family register)."
     confidence: P
     sources:
       - whitworth-1980
+      - bertha-suko-descendants-2002
   - type: Residence
     text: Of Orlando, Florida (2024), with wife Kay.
     confidence: C
     sources:
       - dan-mohr-obit
-notes: Blake first wrote "Tony, Lynne, Mohr" and then confirmed the full name Tony Lynn Mohr. The 1980 Whitworth commencement program lists a Tony Lynn Mohr from Othello, where Dan and Bonnie Mohr raised their three children, which fits.
+conflicts:
+  - "Family registers disagree on the exact day of birth in January 1958; site shows year only for living people."
+notes: "Married Kay (Katherine Marie) Riviere in 1981 at J. J. White Memorial Presbyterian Church, McComb, Mississippi (2002 register, U)."
 sources:
   - dan-mohr-obit
   - dan-mohr-obit-cbh
   - jeff-riviere-obit
   - whitworth-1980
+  - bertha-suko-descendants-2002

@@ -6,9 +6,11 @@ living: false
 confidence: P
 birth:
   date: 19 Aug 1849
-  confidence: P
+  place: Georgia
+  confidence: U
   sources:
     - fag-64383216
+    - gcom-riviere-ga
 death:
   date: 29 May 1903
   confidence: P
@@ -32,8 +34,16 @@ facts:
     confidence: P
     sources:
       - tylerpaper-riviere-house
+  - type: Census
+    text: "1880 Smith Co. index lists R. A. Reviere age 27 (about 1853), which conflicts with the Oakwood grave birth 19 Aug 1849."
+    confidence: U
+conflicts:
+  - "1880 age 27 vs grave birth 19 Aug 1849."
+  - "Mollie death 1945 (grave) vs 1954 in some forum titles."
 open_questions:
-  - "His parents remain unknown. Two Georgia leads (Upson/Pike counties) were examined and not confirmed: Francis Riviere and Elizebeth Bellah of Barnesville do not list a son Richard; Thomas W. Reviere of Upson had a son Richard living in Georgia in 1880 who is a different man from the Tyler Richard."
-  - "Birthplace sometimes given as Georgia in forum post titles only (U, pending a census record)."
+  - Parents unknown. Ruled out (P): Francis Riviere × Elizebeth Bellah; Thomas W. Reviere's son Richard of Upson (in Georgia in 1880). Open leads include Thomas W./Caroline Andrews's son Andrew and the wider Upson/Pike family of Richard Riviere (1771-1819) × Dicey Gresham.
+  - 1900 Tyler census image (parents' birthplaces) not yet seen in free indexes.
+notes: "Forum posts title him as born Georgia 1849 (U). Parents' birthplaces and exact Georgia county remain open; the surname line still ends with him."
 sources:
   - fag-64383216
+  - gcom-riviere-ga

@@ -1,0 +1,11 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: henrietta-schloegel
+name: Henrietta (Schloegel) Mohr
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Henreatta Schlogel
+spouses:
+  - person: christof-mohr
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

@@ -8,14 +8,29 @@ birth:
   date: 15 May 1781
   place: Channelkirk, Berwickshire, Scotland
   confidence: P
-  sources:
-    - rw145n
+  sources: [rw145n, lco-dodds-1578]
 death:
   date: 29 Aug 1843
   place: Bathurst Twp., Lanark Co., Ontario
-  confidence: P
-  sources:
-    - rw145n
+  confidence: C
+  sources: [fag-169145617, rw145n]
 spouses:
   - person: sarah-smith
-sources: []
+    marriage:
+      date: 9 Nov 1818
+      place: Carham, Northumberland, England
+      confidence: P
+      sources: [lco-dodds-1578]
+facts:
+  - type: Immigration
+    text: Removal certificate dated Coldstream, May 1831; family landed 1831 (family history / Sarah's 1875 obituary).
+    confidence: P
+    sources: [lco-dodds-1578, fag-169145617]
+  - type: Burial
+    text: "Old Burying Ground (Craig St), Perth stone: died Aug 29, 1843 Alexander Dodds æ 62 yrs."
+    confidence: C
+    sources: [fag-169145617]
+conflicts:
+  - "Birth: Channelkirk 15 May 1781 (Alexander Dods / Elizabeth White) fits age 62 in 1843, but a Norham 11 Nov 1789 candidate (John Dodds / Margaret Pearson) and a 'birth 1789 at Coldstream' claim also exist. Unresolved; Channelkirk is the better age fit but not proven."
+notes: "Berwickshire emigrant who brought his family from Coldstream to Bathurst Township in 1831. Gravestone age and the 1842 census 'married male over 60' support a birth about 1781."
+sources: [rw145n, fag-169145617]

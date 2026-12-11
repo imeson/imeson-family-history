@@ -3,7 +3,9 @@ id: joe-paquin
 name: Joe Paquin
 sex: M
 living: false
-confidence: C
-notes: Named as Edward Paquin's father on Edward's 1922 death record.
+confidence: U
+notes: "Named as Edward Paquin's father on Edward's 1922 Michigan death record. Quebec sources instead name Antoine Paquin (P). Edward also had an elder brother Joseph (1846-1900); the informant may have confused names. Kept as the conflicting claim—do not treat as confirmed father."
+conflicts:
+  - "Death-record father Joe vs Quebec father Antoine Paquin (preferred)."
 sources:
   - fs-KFQ6-41Q

@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-marie-garon
+name: Jean-Marie Garon
+sex: M
+living: false
+confidence: P
+birth:
+  date: 8 Nov 1761
+  place: L'Islet, Quebec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+death:
+  date: 11 Sep 1847
+  place: Rivière-Ouelle, Quebec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+parents:
+  father: jean-baptiste-garon
+  mother: francoise-boucher
+  confidence: P
+spouses:
+  - person: marie-louise-girardier
+    marriage:
+      date: 4 Nov 1788
+      place: Notre-Dame de Montréal, Quebec
+      confidence: P
+      sources: [nosorigines-garon-jb]
+facts:
+  - type: Occupation
+    text: Teacher in Beauce.
+    confidence: P
+    sources: [nosorigines-garon-jb]
+sources: [nosorigines-garon-jb]

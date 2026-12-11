@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katherine-wanderlich
+name: Katherine (Wanderlich) Mohr
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Kathrine Mohr
+  - Wunderlich (alternate spelling; unresolved)
+birth:
+  date: 26 Jun 1848
+  confidence: C
+  sources: [txgenweb-friedens]
+death:
+  date: 21 Feb 1915
+  confidence: C
+  sources: [txgenweb-friedens]
+spouses:
+  - person: henry-mohr
+conflicts:
+  - "Spelling Wanderlich (family charts) vs Wunderlich (some compiled trees)—unresolved."
+notes: "Mother of George E. Mohr. Friedens Cemetery confirms Kathrine 26 Jun 1848–21 Feb 1915, wife of Heinrich (C). Birth year 1848 settled."
+sources: [txgenweb-friedens, maydell-mohr-ancestor-chart, mohr-family-history-typed]

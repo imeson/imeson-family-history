@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-weir-forrest
+name: James Weir Forrest
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1913"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+death:
+  date: "2000"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: P
+sources: [fs-LZPL-DFF]

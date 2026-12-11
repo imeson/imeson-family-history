@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: henry-mohr
+name: Henry (Heinrich) Mohr
+sex: M
+living: false
+confidence: C
+birth:
+  date: 11 Sep 1847
+  place: Bien / Silbiz, Bavaria (spelling uncertain; U)
+  confidence: C
+  sources: [txgenweb-friedens, maydell-mohr-ancestor-chart]
+death:
+  date: 7 Dec 1920
+  place: Washington, Texas
+  confidence: C
+  sources: [txgenweb-friedens]
+parents:
+  father: christof-mohr
+  mother: henrietta-schloegel
+  confidence: U
+spouses:
+  - person: katherine-wanderlich
+facts:
+  - type: Immigration
+    text: Came to the US about 1875; settled Washington Co., Texas (George was 5-6). Marriage not in Washington Co. index—fits a marriage before emigrating.
+    confidence: U
+    sources: [mohr-family-history-typed]
+conflicts:
+  - "Birthplace Bien/Silbiz, Bavaria remains Unverified; no corroborating evidence found in the Dec 2026 verification round."
+notes: "Father of George E. Mohr. Friedens Cemetery confirms Heinrich 11 Sep 1847–7 Dec 1920 (C)."
+sources: [txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart]

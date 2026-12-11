@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gottliebe-kerner
+name: Gottliebe Kerner
+sex: F
+living: false
+confidence: C
+birth:
+  date: 6 Feb 1817
+  confidence: C
+  sources: [txgenweb-krueger-cem]
+death:
+  date: 7 Feb 1890
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
+spouses:
+  - person: jacob-kerner
+conflicts:
+  - "Chart once read 5 Feb 1817; Krueger Cemetery transcription confirms 6 Feb 1817."
+notes: "Stone dates Confirmed at Krueger Cemetery."
+sources: [txgenweb-krueger-cem, cj-krueger-booklet]

@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelm-bosse
+name: Wilhelm Bosse
+sex: M
+living: false
+confidence: C
+birth:
+  date: 5 Apr 1835
+  place: Germany
+  confidence: C
+  sources: [txgenweb-friedens]
+death:
+  date: 20 Dec 1923
+  place: Washington, Texas
+  confidence: C
+  sources: [txgenweb-friedens]
+spouses:
+  - person: henrietta-emsoff
+    marriage:
+      date: 30 Dec 1861
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-male-b]
+facts:
+  - type: Military
+    text: "Private, Co. B Waul's Texas Legion CSA (1st Inf. Bn.; Capt. Otto Nathusius)—Confirmed on his Friedens grave listing (not Co. C as the typed family abstract said). Family abstract (U for personal dates) adds: enlisted 16 Jun 1862 Camp Waul; captured and paroled Vicksburg 4 Jul 1863; consolidated into Timmons' Regiment; paroled Houston 28 Jun 1865. Co. B enlistment pattern matches Wendish Research Exchange summaries; his own NARA service file not yet pulled."
+    confidence: C
+    sources: [txgenweb-friedens, mohr-family-history-typed, wendish-wauls-legion]
+notes: "Father of Wilhelmine (Minnie) Bosse Mohr. Friedens Cemetery confirms his dates and Co. B of Waul's Texas Legion. Married Henriette Emshof 30 Dec 1861 (county index, C). The typed history's Co. C reading is corrected."
+sources: [txgenweb-friedens, txgenweb-wash-marr-male-b, mohr-family-history-typed, maydell-mohr-ancestor-chart, wendish-wauls-legion]

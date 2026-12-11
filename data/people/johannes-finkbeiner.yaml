@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-finkbeiner
+name: Johannes Finkbeiner
+sex: M
+living: false
+confidence: U
+birth:
+  date: 29 Jan 1822
+  place: Kulm, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: about 1902
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+spouses:
+  - person: katharina-hartmann
+sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]

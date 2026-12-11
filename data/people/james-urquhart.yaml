@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-urquhart
+name: James Urquhart
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: margaret-smith-urquhart
+notes: "Named in a 2002 GenForum descendant note quoted on WeRelate as father of Isabella Urquhart; both he and Alexander Ireland said to be weavers in Dundee (U)."
+sources: [werelate-alexander-ireland]

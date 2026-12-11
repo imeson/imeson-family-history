@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-lacroix
+name: Antoine Lacroix
+sex: M
+living: false
+confidence: P
+birth:
+  date: 7 Mar 1787
+  place: St-Charles-de-Bellechasse, Quebec
+  confidence: P
+  sources: [wikitree-lacroix-413]
+death:
+  date: 25 Feb 1843
+  place: Rimouski, Quebec
+  confidence: P
+  sources: [wikitree-lacroix-413]
+spouses:
+  - person: ursule-barbeau
+    marriage:
+      date: 30 Jul 1810
+      place: Ste-Marie-de-Beauce, Quebec
+      confidence: P
+      sources: [wikitree-lacroix-413]
+sources: [wikitree-lacroix-413]

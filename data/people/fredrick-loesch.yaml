@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: fredrick-loesch
+name: Fredrick Loesch
+sex: M
+living: false
+confidence: U
+birth:
+  date: 27 Nov 1838
+  place: Germany
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 15 Mar 1894
+  confidence: U
+  sources: [cj-krueger-booklet]
+spouses:
+  - person: hennrietta-schwettmann
+sources: [cj-krueger-booklet]

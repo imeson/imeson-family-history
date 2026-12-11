@@ -4,6 +4,8 @@ name: Ferdinand Suko
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Ferdinand Sucko
 birth:
   date: 26 Oct 1864
   place: Tarutino, Bessarabia, Russian Empire
@@ -11,11 +13,12 @@ birth:
   sources:
     - fag-141418056
 death:
-  date: 21 Dec 1940
+  date: 1 Dec 1940
   place: Warden, Grant Co., Washington
-  confidence: P
+  confidence: U
   sources:
-    - fag-141418056
+    - suko-roloff-1990-printouts
+    - bonnie-roloff-ancestor-chart
 burial:
   place: Sunset Memorial Gardens, Warden, Grant Co., Washington
   confidence: C
@@ -26,21 +29,27 @@ parents:
   mother: wilhelmine-uttecht
   confidence: P
 spouses:
+  - person: marie-gearman
+    confidence: U
   - person: anna-maria-widmer
     marriage:
-      date: 7 Nov 1892
-      place: Tarutino area, Bessarabia
+      date: 5 Nov 1892
+      place: Tarutino, Bessarabia
       confidence: P
       sources:
         - fag-141418056
-  - name: Maria Gierrmann
-    note: first wife, died June 1892 (Find a Grave biography)
-    confidence: P
+        - suko-roloff-1990-printouts
 facts:
   - type: Immigration
-    text: Emigrated with his family in 1902 via Ellis Island to Ritzville, Washington, then homesteaded at Warden.
-    confidence: P
-    sources:
-      - fag-141418056
+    text: Children born in Bessarabia through Oct 1900; Clara born Warden Jul 1902—arrival about 1901-02.
+    confidence: U
+    sources: [suko-roloff-1990-printouts]
+conflicts:
+  - "Death 1 Dec 1940 on every family scan/printout/chart vs 21 Dec 1940 on Find a Grave / Mostly Angels. OPEN pending WA death certificate."
+  - "Marriage to Anna Maria: Drefs Tarutino summary / search hits say 5 Nov 1892 (P; raw PDF row not seen) vs 7 Nov on Find a Grave family bio and some scans."
+  - "First wife Marie Gearman (printouts) vs Maria Gierrmann (Find a Grave); her death 1891 (scans) vs Jun 1892 (FG)."
+notes: "Bertha's father. After first wife Marie and an infant died he remarried Anna Maria Widmer at Tarutino and brought the family to Warden about 1901–02. Death day and exact marriage day remain open conflicts."
 sources:
   - fag-141418056
+  - suko-roloff-1990-printouts
+  - bonnie-roloff-ancestor-chart

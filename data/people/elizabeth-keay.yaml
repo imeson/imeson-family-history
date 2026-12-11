@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-keay
+name: Elizabeth (Keay) Ireland
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Elizabeth Key
+spouses:
+  - person: william-ireland-1764
+    marriage:
+      date: 7 Aug 1790
+      place: Forgan, Fife, Scotland
+      confidence: P
+      sources: [werelate-alexander-ireland]
+notes: "Daughter of William Keay (maltman/brewer) and Euphemia Terras per a descendant note (U for her parents). The Keay name reappears among Alexander's children (William Keay, Alexander Keay)."
+open_questions:
+  - Confirm parents William Keay and Euphemia Terras.
+sources: [werelate-alexander-ireland]

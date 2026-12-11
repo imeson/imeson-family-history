@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kristin-mohr
+name: Kristin Renee Mohr
+sex: F
+living: true
+confidence: U
+also_known_as:
+  - Kristi Mohr
+birth:
+  date: "1989"
+  place: Denver, Colorado
+  confidence: U
+parents:
+  father: tony-mohr
+  mother: kay-riviere
+  confidence: U
+conflicts:
+  - "Family registers disagree on the exact day of birth in August 1989; site shows year only."
+notes: "Sister of Katharine Lynn Mohr (family registers, U)."
+sources: [bertha-suko-descendants-2002, mohr-family-history-typed]

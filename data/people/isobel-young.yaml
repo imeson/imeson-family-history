@@ -1,0 +1,9 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isobel-young
+name: Isobel (Young) Ireland
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: alexander-ireland-forgan
+sources: [werelate-alexander-ireland]

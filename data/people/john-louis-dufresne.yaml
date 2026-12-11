@@ -11,23 +11,29 @@ birth:
   sources:
     - fs-MSM9-GM3
 death:
-  date: "1920"
+  date: 6 Mar 1920
+  place: Breen, Dickinson Co., Michigan
   confidence: C
   sources:
+    - mi-preservica-dufresne-1920
     - dcl-fc
 burial:
   place: Foster City Cemetery, Michigan
   confidence: C
   sources:
     - dcl-fc
+parents:
+  father: john-dufresne
+  confidence: C
 spouses:
   - person: delphine-bergeron
 facts:
   - type: Residence
-    text: Settled at Hylas, Breen Twp., about 1895; 15 children.
+    text: Brought his family to Hylas about 1895, ran a logging camp, and had 15 children with Delphine (Breen Township history).
     confidence: C
     sources:
       - dcl-breen
 open_questions:
-  - His parents and Quebec parish.
+  - Quebec baptism; marriage to Delphine Bergeron (likely Wisconsin ~1886-88); mother's name on the death certificate image.
+notes: "Michigan death index gives death 6 Mar 1920 at Breen, age 59, father John Dufresne."
 sources: []

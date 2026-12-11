@@ -31,22 +31,9 @@ facts:
     confidence: C
     sources:
       - fs-img-marr-1898
-  - type: Residence
-    text: Forsyth, Marquette Co., 1930; Little Lake, 1940.
-    confidence: C
-    sources:
-      - fs-XQ17-3RK
-      - fs-K4GK-PRN
-conflicts:
-  - "Birth: Dec 1878 (1900) vs about 1876 (1910, 1920 ages); age 20 in Mar 1898."
-  - Maiden name Kangas (birth record of Ione, 1898 marriage) vs Johnson (Ione's 1924 marriage, RootsWeb note).
-  - A Carl Mathew Katila (b. 1914 Fairport Harbor, Ohio) also has a mother "Amalia Kangas"; probably a different woman. Not merged.
 open_questions:
-  - "Her baptism and home parish: not found in Lohtaja (Jan 1877 - Mar 1880), Kaarlela or Kälviä (Dec 1878). Kokkola town and Himanka not searched; HisKi needs a browser."
-  - Her death record (after 1940).
+  - Home parish still unknown. Lapua is the best candidate (Kangas + Annala farms; Iisakki/Isak and Sanna Kangas passport clusters), but she was not in Lapua baptisms for Dec 1878. Emigrant Register passport hits for Amalia Kangas in Kurikka (2) and Laihia (1) need a login for dates.
+  - Michigan death certificate may name parents and birthplace.
 sources:
-  - sbn-katila
-images:
-  - file: records/1898-marriage-parents.jpg
-    caption: "1898 marriage register: bride's parents Isaac Kangas and Sanna Annala."
-    source: fs-img-marr-1898
+  - fs-img-marr-1898
+  - siirtolaisuus-kangas-amalia

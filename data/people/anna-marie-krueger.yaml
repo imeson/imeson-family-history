@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-marie-krueger
+name: Anna Marie Krueger
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Maria Krueger
+birth:
+  date: 15 Oct 1799
+  place: Prussia
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
+death:
+  date: 11 Jul 1887
+  place: Washington Co., Texas
+  confidence: C
+  sources: [txgenweb-krueger-cem]
+spouses:
+  - person: christian-krueger
+conflicts:
+  - "Handwritten chart once read 1886; Krueger Cemetery transcription confirms death 1887."
+notes: "Maiden name unknown. Buried in the Krueger family cemetery on the home place. Came on the Gaston from Bremen in 1860 with Christian and the children (family/GTHS; passenger names not seen)."
+sources: [txgenweb-krueger-cem, cj-krueger-booklet, maydell-mohr-ancestor-chart, bremen-gaston-1860, gths-gaston-1991]

@@ -1,16 +1,36 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: francois-raiche
-name: François Raiche
+name: François(-Xavier) Raiche
 sex: M
 living: false
-confidence: C
+confidence: P
+also_known_as:
+  - François-Xavier Raiche
+birth:
+  date: 3 Sep 1801
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [wikitree-resche-5, nosorigines-raiche-francois]
+death:
+  date: 7 May 1883
+  place: Sainte-Cécile-du-Bic, Quebec
+  confidence: P
+  sources: [wikitree-resche-5, nosorigines-raiche-francois]
+parents:
+  father: jean-baptiste-resche
+  mother: madeleine-voyer
+  confidence: P
 spouses:
   - person: adelaide-lavoie
+    marriage:
+      date: 20 Nov 1837
+      place: Rimouski (St-Germain), Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois]
 facts:
   - type: Occupation
-    text: Cultivateur (farmer), Le Bic; witness at his son's 1868 marriage.
+    text: Cultivateur (farmer) of Le Bic; witness at his son Joseph's 1868 marriage.
     confidence: C
-    sources:
-      - fs-img-bic-1868
-sources:
-  - gcom-rache
+    sources: [fs-img-bic-1868]
+notes: "Farmer of Le Bic whose son Joseph married Émilie Garon in 1868. His own parents reach back to a German schoolmaster who stayed in Quebec after the American Revolutionary War."
+sources: [gcom-rache, nosorigines-raiche-francois]

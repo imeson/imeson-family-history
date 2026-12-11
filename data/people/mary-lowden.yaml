@@ -8,8 +8,8 @@ birth:
   date: about 1801
   place: St Andrews, Fife, Scotland
   confidence: P
-  sources:
-    - rw145n
+  sources: [rw145n, werelate-alexander-ireland]
 spouses:
   - person: william-ireland
-sources: []
+notes: "Wife of William Ireland (1799). Not a direct ancestor of Bert Imeson once John Smith Ireland's parents are corrected to Alexander Ireland and Isobel Urquhart; she remains on the site as aunt-by-marriage."
+sources: [rw145n]

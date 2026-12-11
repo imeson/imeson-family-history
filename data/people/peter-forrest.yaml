@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-forrest
+name: Peter Forrest
+sex: M
+living: false
+confidence: U
+birth:
+  date: about 1817
+  confidence: U
+  sources: [fs-MDT7-SWY]
+death:
+  date: 10 Mar 1868
+  confidence: U
+  sources: [fs-MDT7-SWY]
+spouses:
+  - person: isabella-wilkie
+notes: "FS tree only (KZWB-3HT): probable parents of David Forrest (1840)."
+sources: [fs-MDT7-SWY]

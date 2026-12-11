@@ -7,23 +7,30 @@ confidence: C
 also_known_as:
   - Katherine Marie Riviere
   - Kay Riviere
+birth:
+  date: "1957"
+  place: Colorado Springs, Colorado
+  confidence: U
 parents:
   father: roy-riviere-jr
   mother: doris-peterson
   confidence: C
 spouses:
   - person: tony-mohr
-open_questions:
-  - Find Tony and Kay's marriage record (year and place). Probably about 1980-81, possibly Washington State; the Washington Digital Archives marriage search sits behind a captcha and was not searched.
-notes: Named "Kay (& Tony) Mohr" as the sister of Jeffrey Scott Riviere, son of Roy Riviere and Doris (Peterson) Riviere, in his 2021 obituary; and "Tony (Kay) Mohr of Orlando" in Dan Mohr's 2024 obituary. Blake confirms (family knowledge, Dec 2026) that Kay is Katherine Marie Riviere.
-sources:
-  - jeff-riviere-obit
-  - jeff-riviere-obit-pi
-  - dan-mohr-obit
-  - whitworth-1980
+    marriage:
+      date: "1981"
+      place: McComb, Mississippi
+      confidence: U
 facts:
   - type: Education
     text: Katherine Marie Riviere of McComb, Mississippi, graduated from Whitworth College in 1980 (Health Ministries), in the same commencement program as Tony Lynn Mohr.
     confidence: C
     sources:
       - whitworth-1980
+notes: "Named Kay (& Tony) Mohr as sister of Jeffrey Scott Riviere in his 2021 obituary. Blake confirms Kay is Katherine Marie Riviere. Marriage at J. J. White Memorial Presbyterian Church, McComb (2002 register, U)."
+sources:
+  - jeff-riviere-obit
+  - jeff-riviere-obit-pi
+  - dan-mohr-obit
+  - whitworth-1980
+  - bertha-suko-descendants-2002

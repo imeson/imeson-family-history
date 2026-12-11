@@ -1,37 +1,43 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: edward-paquin
-name: Edward Paquin
+name: Édouard "Edward" Paquin
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - Edouard Paquin
 birth:
-  date: 12 Apr 1850 (or Apr 1840)
-  place: Quebec, Canada
-  confidence: C
-  sources:
-    - fs-KFQ6-41Q
+  date: 11 Apr 1850
+  place: Maskinongé area, Quebec
+  confidence: P
+  sources: [nosorigines-paquin-antoine, fs-KFQ6-41Q]
 death:
   date: 15 Apr 1922
   place: Big Rapids, Michigan
   confidence: C
-  sources:
-    - fs-KFQ6-41Q
+  sources: [fs-KFQ6-41Q]
 burial:
   place: Meyer Township Cemetery, Michigan
   confidence: C
-  sources:
-    - fs-QV2W-P4MF
+  sources: [fs-QV2W-P4MF]
 parents:
-  father: joe-paquin
-  confidence: C
+  father: antoine-paquin
+  mother: euphemie-thibodeau
+  confidence: P
 spouses:
   - person: amelia-lafrance
+    marriage:
+      date: 18 Aug 1874
+      place: Sainte-Ursule, Maskinongé Co., Quebec
+      confidence: P
+      sources: [joachim-leblanc-n383]
 facts:
   - type: Census
-    text: "1900 Meyer: Ed 60 (b. Apr 1840), Armelia 44, married 26 years; children Edmond, Freddie, Alfred, Permelia, Albert, Laura. Alfreda was already married."
+    text: "1900 Meyer: Ed and Armelia married 26 years; family still in Quebec (Saint-Alexis-des-Monts) in 1891 indexes."
     confidence: C
-    sources:
-      - fs-MS9D-Z21
+    sources: [fs-MS9D-Z21]
 conflicts:
-  - "Birth: Apr 1840 (1900 census) vs 12 Apr 1850 (death record)."
+  - "Birth: Apr 1840 (1900 census) vs 11/12 Apr 1850 (NosOrigines / death record). Prefer 1850."
+  - "1922 Michigan death certificate names father Joe Paquin; Quebec sources say Antoine. Prefer Antoine (P) pending the 1874 marriage act; Joe Paquin kept as the conflicting death-record claim."
+notes: "Identified with Édouard Paquin who married Herméline Lefrançois at Sainte-Ursule in 1874—the date that matches the 1900 census. The family appears to have left Quebec after 1891."
 sources: []

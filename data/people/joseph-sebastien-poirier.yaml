@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-sebastien-poirier
+name: Joseph-Sébastien Poirier
+sex: M
+living: false
+confidence: P
+birth:
+  date: 21 Feb 1784
+  place: Rimouski area, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+death:
+  date: 2 Jan 1864
+  place: Rimouski, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+parents:
+  father: sebastien-poirier
+  mother: marie-anne-petit
+  confidence: P
+spouses:
+  - person: apolline-ruais
+    marriage:
+      date: 17 Feb 1806
+      place: St-Germain de Rimouski, Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois]
+sources: [nosorigines-raiche-francois]

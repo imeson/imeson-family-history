@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: malinda-loesch
+name: Malinda (Loesch) Krueger
+sex: F
+living: false
+confidence: P
+birth:
+  date: 22 Apr 1876
+  place: Prairie Hill, Texas
+  confidence: P
+  sources: [txgenweb-friedens, cj-krueger-booklet]
+death:
+  date: 6 Jan 1947
+  confidence: P
+  sources: [txgenweb-friedens, cj-krueger-booklet]
+parents:
+  father: fredrick-loesch
+  mother: hennrietta-schwettmann
+  confidence: U
+spouses:
+  - person: charlie-j-krueger
+    marriage:
+      date: 29 Jun 1903
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-male-k, mohr-family-history-typed]
+notes: "Charlie's second wife and mother of Hilda's half-siblings (including Ben). Not Hilda's mother—she married Charlie only after Lydia's 1902 death. Friedens cemetery supports her dates (P)."
+sources: [txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, mohr-family-history-typed]

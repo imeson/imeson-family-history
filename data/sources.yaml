@@ -1352,3 +1352,228 @@ sources:
     title: "Genealogy.com Beard forum: Edmond Beaird and Sarah Walding Giles"
     url: https://www.genealogy.com/forum/surnames/topics/beard/301/
     type: article
+  - id: gospelhall-mp3
+    title: "Gospel Hall Audio: William Warke testimony MP3 (9:25)"
+    url: https://gospelhallaudio.s3.amazonaws.com/wp-content/uploads/2019/08/18211011/William-Warke-Testimony-9.25.mp3
+    type: audio
+  - id: donegal-1901-stjohnston
+    title: "1901 Ireland census transcription: St Johnston town, Taughboyne, Donegal (Donegal Genealogy)"
+    url: http://www.donegalgenealogy.com/1901stjohnstontownt.htm
+    type: census
+  - id: sbn-warke-robert
+    title: "SortedByName: Robert Warke index abstracts"
+    url: https://sortedbyname.com/letter_w/warke/index_4.html
+    type: index
+  - id: sbn-warke-lizzie
+    title: "SortedByName: Lizzie Warke index abstracts"
+    url: https://sortedbyname.com/letter_w/warke/index_3.html
+    type: index
+  - id: sbn-warke-willie
+    title: "SortedByName: Willie / William Warke index abstracts"
+    url: https://sortedbyname.com/letter_w/warke/index_6.html
+    type: index
+  - id: fs-LZPL-DFF
+    title: "FamilySearch Family Tree: Andrew Gillespie Forrest (LZPL-DFF)"
+    url: https://ancestors.familysearch.org/en/LZPL-DFF/andrew-gillespie-forrest-1869-1931
+    type: tree
+  - id: fs-MDT7-SWY
+    title: "FamilySearch Family Tree: David Forrest (MDT7-SWY)"
+    url: https://ancestors.familysearch.org/en/MDT7-SWY/david-forrest-1840
+    type: tree
+  - id: fs-PMNZ-FCC
+    title: "FamilySearch Family Tree: Helen Blair Gillespie (PMNZ-FCC)"
+    url: https://ancestors.familysearch.org/en/PMNZ-FCC/helen-blair-gillespie-1845-1892
+    type: tree
+  - id: fs-L4QL-6MD
+    title: "FamilySearch Family Tree: Elizabeth Smith Cameron (L4QL-6MD)"
+    url: https://ancestors.familysearch.org/en/L4QL-6MD/elizabeth-smith-cameron-1873-1954
+    type: tree
+  - id: fs-L4QL-DT6
+    title: "FamilySearch Family Tree: William Cameron (L4QL-DT6)"
+    url: https://ancestors.familysearch.org/en/L4QL-DT6/william-cameron-1840-1923
+    type: tree
+  - id: nosorigines-raiche-francois
+    title: "NosOrigines: François Raiche and Adélaïde Lacroix"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1351928
+    type: tree
+  - id: wikitree-lacroix-413
+    title: "WikiTree: Adelaide Lacroix (Lacroix-413)"
+    url: https://www.wikitree.com/wiki/Lacroix-413
+    type: tree
+  - id: wikitree-resche-5
+    title: "WikiTree: Jean-Baptiste Resche (Resche-5)"
+    url: https://www.wikitree.com/wiki/Resche-5
+    type: tree
+  - id: nosorigines-resche
+    title: "NosOrigines: Jean-Baptiste Raiche / Resche"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Raiche_Jean-Baptiste&pid=1207303
+    type: tree
+  - id: wikitree-garon-30
+    title: "WikiTree: Jean-Baptiste Garon, surgeon (Garon-30)"
+    url: https://www.wikitree.com/wiki/Garon-30
+    type: tree
+  - id: nosorigines-garon-jb
+    title: "NosOrigines: Jean-Baptiste Garon"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Jean-Baptiste_Garon&pid=98553&lng=fr&partID=98554
+    type: tree
+  - id: nosorigines-paquin-antoine
+    title: "NosOrigines: Antoine Paquin family (Édouard)"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Paquin_Antoine&pid=826121
+    type: tree
+  - id: joachim-leblanc-n383
+    title: "Joachim Leblanc Maskinongé: Édouard Paquin & Herméline Lefrançois marriage 1874"
+    url: https://joachimleblanc.ca/html/n383.htm
+    type: tree
+  - id: mi-preservica-dufresne-1920
+    title: "Archives of Michigan death index: John L Dufresne d. 6 Mar 1920"
+    url: https://michigan.access.preservica.com/uncategorized/IO_614717a6-6818-4695-8802-a63e68d2468b/
+    type: index
+  - id: werelate-alexander-ireland
+    title: "WeRelate: Alexander Ireland (c.1802) and Isobel Urquhart"
+    url: https://www.werelate.org/wiki/Person:Alexander_Ireland_%283%29
+    type: tree
+  - id: lco-ireland-1590
+    title: "Lanark County Origins: John Smith Ireland baptism/marriage notes"
+    url: https://miller.familygenes.ca/getperson.php?personID=I1590&tree=T3
+    type: tree
+  - id: lco-dodds-1578
+    title: "Lanark County Origins: Alexander Dodds"
+    url: https://miller.familygenes.ca/getperson.php?personID=I1578&tree=T3
+    type: tree
+  - id: fag-169145617
+    title: "Find a Grave: Sarah (Smith) Dodds (with Alexander Dodds stone note)"
+    url: https://www.findagrave.com/memorial/169145617/sarah-dodds
+    type: grave
+  - id: perth-methodist-marriages
+    title: "Perth Methodist marriages 1858-1896 (Granny's Gardens transcription)"
+    url: https://ontariofamilyhistory.org/family_sites/grannysgardens/Granny1/marri1.html
+    type: index
+  - id: yprs-howden-brooks
+    title: "Parish Registers of Howden (YPRS): Joseph Brooks & Mary Brown / Margaret Brooks"
+    url: https://archive.org/details/registersofparis48howd
+    type: book
+  - id: sshy-kaarlela-raiha-1824
+    title: "SSHY: Kaarlela rippikirja 1824-1835 image 9, Räiha household"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/rippikirja_1824-1835_mko105-113/kuvat/9.jpg
+    type: image
+  - id: siirtolaisuus-kangas-amalia
+    title: "Finnish Migration Institute Emigrant Register: Amalia Kangas search"
+    url: https://siirtolaisrekisteri.siirtolaisuusinstituutti.fi/api/search/?last_name=Kangas&first_names=Amalia
+    type: index
+  - id: cj-krueger-booklet
+    title: "The C.J. Krueger Family booklet, compiled by Mrs. Herbert (Irene Krueger) Buck"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/krueger-cabin-cover.jpg
+    type: book
+  - id: mohr-family-history-typed
+    title: "Typed family history of Hilda Krueger Mohr and Walter A. Mohr (c.1989-90; family scan)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/krueger-cabin-cover.jpg
+    type: book
+  - id: maydell-mohr-ancestor-chart
+    title: "Maydell Mohr Lanham Ancestor Chart No. 1 (family scan IMG_1343)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/krueger-cabin-cover.jpg
+    type: tree
+  - id: tyler-courier-ben-krueger-1980
+    title: "Tyler Courier-Times-Telegraph, 15 Jun 1980: Ben Krueger and Bonnie & Clyde (Pat Record)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/ben-krueger-clipping-1980.jpg
+    type: article
+  - id: suko-roloff-1990-printouts
+    title: "Suko/Roloff/Widmer computer printouts, Oct 1990 (family scans IMG_1301-1313)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/elmer-alvina-sheet.jpg
+    type: tree
+  - id: bonnie-roloff-ancestor-chart
+    title: "Ancestors of Bonnie Jean Roloff chart from Richard Dick Suko (family scans IMG_1349-1350)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/elmer-alvina-sheet.jpg
+    type: tree
+  - id: bertha-suko-descendants-2002
+    title: "Descendants of Bertha Suko register, 13 Oct 2002 (family scans IMG_1355-1359)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/elmer-alvina-sheet.jpg
+    type: tree
+  - id: kanenwisher-collage-1986
+    title: "The Kanenwisher Family Tree 1912 to about 1936 (Albert Kanenwisher, 1986)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/kanenwisher-1912.jpg
+    type: image
+  - id: elmer-alvina-photo-sheet
+    title: "Elvina & Elmer Roloff photo collage sheet (family scan IMG_1348)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/elmer-alvina-sheet.jpg
+    type: image
+  - id: krueger-land-sheet
+    title: "History of Christian & Anna Marie Krueger land-record sheet (family scan IMG_1326)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/krueger-cabin-cover.jpg
+    type: record
+  - id: gcom-riviere-ga
+    title: "Genealogy.com forum user posts naming Richard A. Riviere 1849 GA"
+    url: https://www.genealogy.com/forum/users/918701162/pg-2/
+    type: article
+
+  - id: txgenweb-krueger-cem
+    title: "TXGenWeb/WCGS: Krueger Cemetery transcription, Washington Co., Texas"
+    url: https://www.txgenwebcounties.com/washington/Cemeteries/kruegercem.html
+    type: cemetery
+  - id: txgenweb-wash-marr-female-k
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), female K"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/femalek.txt
+    type: index
+  - id: txgenweb-wash-marr-male-k
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male K"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/malek.txt
+    type: index
+  - id: txgenweb-wash-marr-male-b
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male B"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/maleb.txt
+    type: index
+  - id: txgenweb-wash-marr-male-m
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male M"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/malem.txt
+    type: index
+  - id: txgenweb-wash-marr-female-h
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), female H"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/femaleh.txt
+    type: index
+  - id: bremen-gaston-1860
+    title: "Bremen Staatsarchiv/Handelskammer: ship Gaston departure 13 Oct 1860 to Galveston"
+    url: https://www.public-juling.de/auswanderung/abfahrtsdaten/passagen.php?lang=de&s=z&v=Galveston
+    type: index
+  - id: gths-gaston-1991
+    title: "GTHS Journal 13(3) Fall 1991 p.230 member query: Krueger on Gaston 1860"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1507414/m1/56/
+    type: article
+  - id: gths-emshoff-1996
+    title: "GTHS Journal 18(3) Fall 1996 p.208: Emshoff family Wehdem to Houston on Weser 1858"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1507429/m1/36/
+    type: article
+  - id: wendish-wauls-legion
+    title: "Wendish Research Exchange: Reluctant Confederates — Wends and the Civil War (Waul's Legion)"
+    url: https://wendishresearch.org/2012/03/20/reluctant-confederates-wends-and-the-civil-war/
+    type: article
+  - id: drefs-bess-185m
+    title: "R. Drefs, Bessarabian Village Marriage Records 185x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess185m.txt
+    type: index
+  - id: drefs-bess-184m
+    title: "R. Drefs, Bessarabian Village Marriage Records 184x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess184m.txt
+    type: index
+  - id: drefs-bess-187m
+    title: "R. Drefs, Bessarabian Village Marriage Records 187x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess187m.txt
+    type: index
+  - id: drefs-bess-183m
+    title: "R. Drefs, Bessarabian Village Marriage Records 183x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess183m.txt
+    type: index
+  - id: wikitree-sucko-2
+    title: "WikiTree: Joachim Sucko (Sucko-2) and Samuel Sucko"
+    url: https://www.wikitree.com/wiki/Sucko-2
+    type: compiled
+  - id: texas-ranger-hof-ben
+    title: "Texas Ranger Hall of Fame and Museum: Ben C. \"Bennie\" Krueger"
+    url: https://texasranger.pastperfectonline.com/byperson?keyword=Krueger%2C+Ben+C.+%22Bennie%22
+    type: record
+  - id: texas-ranger-dispatch-bonnie
+    title: "Texas Ranger Dispatch: Encounter with Clyde Barrow and Bonnie Parker"
+    url: https://www.ppolinks.com/texasranger/Cases-Encounter-with-Clyde-Barrrow-and-Bonnie-Parker.pdf
+    type: article
+  - id: zimbelmann-widmer
+    title: "Zimbelmann database: Andreas Widmer family (Württemberg)"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F41366&tree=tree1
+    type: compiled

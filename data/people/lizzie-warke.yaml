@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lizzie-warke
+name: Lizzie (Elizabeth?) Warke
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Elizabeth Warke
+birth:
+  date: about 1872
+  place: County Londonderry, Ireland
+  confidence: U
+  sources: [donegal-1901-stjohnston, sbn-warke-lizzie]
+spouses:
+  - person: robert-warke
+facts:
+  - type: Census
+    text: "1901 St Johnston: wife, Presbyterian, tailoress, age 28, born Londonderry."
+    confidence: P
+    sources: [donegal-1901-stjohnston]
+conflicts:
+  - "1911 index lists children as son/daughter of Kathlian Warke, with a daughter Kathlian ~1910 and no adult Lizzie indexed. Unresolved (indexing error, alternate name, or second wife)."
+open_questions:
+  - Maiden name and marriage record (~1893-94, Co. Londonderry).
+notes: "William's probable mother in the 1901 St Johnston household. Her maiden name is still unknown."
+sources: [donegal-1901-stjohnston, sbn-warke-lizzie]

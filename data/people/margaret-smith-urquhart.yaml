@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-smith-urquhart
+name: Margaret (Smith) Urquhart
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: james-urquhart
+notes: "Possible source of the family's Smith middle name (John Smith Ireland and later Bert Smith Imeson). U."
+sources: [werelate-alexander-ireland]

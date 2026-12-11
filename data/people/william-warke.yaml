@@ -22,6 +22,10 @@ burial:
   confidence: C
   sources:
     - fag-216545536
+parents:
+  father: robert-warke
+  mother: lizzie-warke
+  confidence: P
 spouses:
   - person: eleanor-forrest
     marriage:
@@ -40,11 +44,30 @@ facts:
       - bp-akron
       - bp-matoaca
       - bp-stark
+  - type: Census
+    text: "Matches Willie (age 2) in the 1901 Robert and Lizzie Warke household at St Johnston, the only Warke family there."
+    confidence: P
+    sources:
+      - donegal-1901-stjohnston
+      - sbn-warke-willie
+  - type: Social Security
+    text: SSDI William Warke, SSN issued Illinois, b. 23 Jun 1898, d. Sep 1974, last residence MI 48823.
+    confidence: C
+    sources:
+      - sbn-warke-willie
 conflicts:
   - A WikiTree William Warke b. 26 Dec 1898, Articlave, Co. Londonderry is probably a different man.
+  - Other Donegal Williams of similar age (Dromore; Pettigoe) are less likely because they were not in St Johnston.
 open_questions:
-  - Parents and townland in Ireland (Irish civil birth index 1898, Raphoe/Strabane district).
-  - Immigration record.
+  - Irish civil birth entry 1898 (Raphoe/Strabane) to confirm parents at C.
+  - Immigration record and full naturalization file images.
+  - Resolve Lizzie vs Kathlian on the 1911 form.
+notes: "William grew up Presbyterian in Saint Johnston, County Donegal—the tailor's son Willie of the 1901 census—and later told a nine-minute Gospel Hall testimony of conversion at nearby Sion Mills in 1916 and of preaching across North America. He married Eleanor Forrest in Cook County in 1930, named a son William Robert, and is buried at Lansing. The St Johnston link is strong but still Probable until the civil birth is seen."
+audio:
+  - title: William Warke testimony of salvation (about 9 minutes)
+    url: https://gospelhallaudio.s3.amazonaws.com/wp-content/uploads/2019/08/18211011/William-Warke-Testimony-9.25.mp3
+    source: gospelhall-mp3
 sources:
   - wikitree-warke
   - cotyrone-stj
+  - gospelhall

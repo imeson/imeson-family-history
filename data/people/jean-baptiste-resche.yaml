@@ -1,0 +1,44 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-resche
+name: Jean-Baptiste Resche (Raiche)
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johannes Resch
+  - Joannes Raesch
+birth:
+  date: 29 Apr 1754
+  place: Biederbach near Elzach, Freiburg im Breisgau, Germany (candidate)
+  confidence: U
+  sources: [wikitree-resche-5]
+death:
+  date: 4 Mar 1829
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [nosorigines-resche, wikitree-resche-5]
+burial:
+  date: 6 Mar 1829
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [nosorigines-resche]
+spouses:
+  - person: madeleine-voyer
+    marriage:
+      date: 10 Oct 1788
+      place: Notre-Dame-de-l'Annonciation, L'Ancienne-Lorette, Quebec
+      confidence: P
+      sources: [wikitree-resche-5]
+facts:
+  - type: Occupation
+    text: Schoolmaster (maître d'école) at L'Ancienne-Lorette.
+    confidence: P
+    sources: [nosorigines-resche]
+  - type: Origin
+    text: NosOrigines gives origin as Elzach, diocese of Freiburg im Breisgau. WikiTree links a 1754 Biederbach baptism and Hesse-Kassel Fusilier Regiment von Lossberg service (HETRINA), arriving Quebec 1780 and remaining after 1783.
+    confidence: U
+    sources: [wikitree-resche-5, nosorigines-resche]
+conflicts:
+  - "NosOrigines estimates birth ~1768 (age 20 at 1788 marriage). The 1754 Elzach baptism and HETRINA ca.1753 fit a 1776 recruit far better; a 1768 birth would make an 8-year-old soldier. Rate Hessian identification P- until the 1788 marriage text is read."
+notes: "The Raiche surname in Quebec begins with this German schoolmaster. Family tradition and compiled trees cast him as a Hessian soldier who stayed after the Revolutionary War—a story that fits the Elzach origin on his marriage but still needs the register image and HETRINA entry checked firsthand."
+sources: [wikitree-resche-5, nosorigines-resche]

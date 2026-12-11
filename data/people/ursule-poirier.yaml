@@ -1,12 +1,33 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: ursule-poirier
-name: Ursule (or Hazel) Poirier
+name: Ursule (Poirier) Garon
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Hazel Poirier (1932 death certificate garble)
+birth:
+  date: 9 Sep 1815
+  place: St-Germain de Rimouski, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+death:
+  date: 19 Oct 1900
+  place: Le Bic, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+parents:
+  father: joseph-sebastien-poirier
+  mother: apolline-ruais
+  confidence: P
 spouses:
   - person: regis-garon
+    marriage:
+      date: 15 Sep 1840
+      place: St-Germain de Rimouski, Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois]
 conflicts:
-  - Ursule (1868 register) vs Hazel (1932 death record).
-sources:
-  - fs-img-bic-1868
+  - "Do not confuse with another Ursule Poirier (b. 1812) who married Paquet/Perron/Parent."
+notes: "Mother of Émilie Garon. Through her father she carries Acadian Poirier ancestry (P)."
+sources: [fs-img-bic-1868]

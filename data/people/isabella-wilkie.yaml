@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabella-wilkie
+name: Isabella (Wilkie) Forrest
+sex: F
+living: false
+confidence: U
+birth:
+  date: about 1819
+  confidence: U
+  sources: [fs-MDT7-SWY]
+death:
+  date: 17 Sep 1862
+  confidence: U
+  sources: [fs-MDT7-SWY]
+spouses:
+  - person: peter-forrest
+notes: "FS tree only (K897-2MY)."
+sources: [fs-MDT7-SWY]

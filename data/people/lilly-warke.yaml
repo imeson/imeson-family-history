@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lilly-warke
+name: Lilly Warke
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1895
+  place: County Londonderry, Ireland
+  confidence: P
+  sources: [donegal-1901-stjohnston, sbn-warke-willie]
+parents:
+  father: robert-warke
+  mother: lizzie-warke
+  confidence: P
+sources: [donegal-1901-stjohnston]

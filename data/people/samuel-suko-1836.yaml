@@ -4,18 +4,37 @@ name: Samuel Suko
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Samuel Sucko
 birth:
-  date: "1836"
+  date: 5 Jul 1836
+  place: Tarutino, Bessarabia, Russian Empire
   confidence: P
-  sources:
-    - fag-141418056
+  sources: [wikitree-sucko-2, fag-141418056, bonnie-roloff-ancestor-chart]
 death:
   date: "1897"
+  place: Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
   confidence: P
-  sources:
-    - fag-141418056
-notes: Named as Ferdinand Suko's father in his Find a Grave biography and family links.
 spouses:
+  - name: Julianne Roloff
+    marriage:
+      date: 29 Oct 1855
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [drefs-bess-185m, wikitree-sucko-2]
+    note: "Earlier marriage (new Roloff–Suko link); a second Samuel is possible."
   - person: wilhelmine-uttecht
-sources:
-  - fag-141418056
+    marriage:
+      date: 27 Nov 1859
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [drefs-bess-185m]
+conflicts:
+  - "1990 printouts give birth 1835 and Justina dates 1837-1870; chart/site prefer 1836 and 1840-1871."
+notes: "Drefs Bessarabian marriage index confirms Samuel Sucko × Wilhelmine Uttecht, 27 Nov 1859, Tarutino (C). An earlier 1855 marriage to Julianne Roloff appears in the same files (P)."
+sources: [drefs-bess-185m, wikitree-sucko-2, fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

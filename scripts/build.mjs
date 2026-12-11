@@ -44,6 +44,7 @@ for (const p of people.values()) {
   for (const f of p.facts || []) { checkConf(w + '.facts', f.confidence); checkSrc(w + '.facts', f.sources); }
   checkSrc(w, p.sources);
   for (const im of p.images || []) { if (!fs.existsSync(path.join(ROOT, 'static', im.file))) errors.push(w + ': image not found static/' + im.file); if (im.source) checkSrc(w + '.images', [im.source]); }
+  for (const a of p.audio || []) { if (a.source) checkSrc(w + '.audio', [a.source]); if (!a.url) errors.push(w + ': audio entry missing url'); }
   if (p.origin && p.origin !== 'none' && typeof p.origin === 'object') {
     if (p.origin.flag && p.origin.flag !== 'none' && !FLAG_META[p.origin.flag]) errors.push(w + ': origin.flag "' + p.origin.flag + '" is not a known flag');
     checkConf(w + '.origin', p.origin.confidence);
@@ -201,6 +202,9 @@ const cardData = id => {
   const o = origins.get(id);
   const d = { n: p.name, l: lifespan(p), c: p.confidence || 'U', s: p.sex || 'U', v: p.living ? 1 : 0, b: branch.get(id) || null };
   if (o?.show && o.flag) { d.f = o.flag; d.ft = o.title; d.fc = o.confidence; }
+  const imgs = p.images || [];
+  const thumb = imgs.find(im => im.portrait) || imgs.find(im => im.file && String(im.file).startsWith('photos/')) || null;
+  if (thumb?.file) d.ph = thumb.file;
   return d;
 };
 const layouts = { full: layout(true, ROWH), compact: layout(false, 200) };
@@ -289,8 +293,19 @@ function personPage(id) {
   const asText = x => typeof x === 'string' ? x : Object.entries(x || {}).map(([k, v]) => k + (v != null && v !== '' ? ': ' + v : '')).join(' ');
   if (p.conflicts?.length) h += '<section class="warn"><h2>Conflicts</h2><ul>' + p.conflicts.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
   if (p.open_questions?.length) h += '<section class="open"><h2>Open questions</h2><ul>' + p.open_questions.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
-  if (p.notes) h += '<section><h2>Notes</h2><p>' + linkify(p.notes) + '</p></section>';
-  if (p.images?.length) h += '<section><h2>Records</h2>' + p.images.map(im => '<figure><a href="/' + esc(im.file) + '"><img loading="lazy" src="/' + esc(im.file) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' ' + cite([im.source]) + ' <a href="' + esc(sources.get(im.source).url) + '" rel="noopener">Full page image</a>' : '') + '</figcaption></figure>').join('') + '</section>';
+  if (p.notes) h += '<section><h2>Notes</h2><p class="story">' + linkify(p.notes) + '</p></section>';
+  if (p.audio?.length) {
+    h += '<section><h2>Audio</h2>' + p.audio.map(a => {
+      const title = a.title || 'Audio';
+      return '<div class="audio"><p><b>' + esc(title) + '</b>' + (a.source ? ' ' + cite([a.source]) : '') + '</p>'
+        + (a.url ? '<audio controls preload="none" src="' + esc(a.url) + '"></audio><p class="muted small"><a href="' + esc(a.url) + '" rel="noopener">Open audio file</a></p>' : '')
+        + '</div>';
+    }).join('') + '</section>';
+  }
+  if (p.images?.length) {
+    const hasPhoto = p.images.some(im => String(im.file || '').startsWith('photos/'));
+    h += '<section><h2>' + (hasPhoto ? 'Photos &amp; records' : 'Records') + '</h2>' + p.images.map(im => '<figure class="' + (String(im.file || '').startsWith('photos/') ? 'photo' : 'record') + '"><a href="/' + esc(im.file) + '"><img loading="lazy" src="/' + esc(im.file) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' ' + cite([im.source]) + ' <a href="' + esc(sources.get(im.source).url) + '" rel="noopener">Source</a>' : '') + '</figcaption></figure>').join('') + '</section>';
+  }
   // general sources (and number them)
   cite(p.sources);
   h += '<section><h2>Sources</h2><ol class="srclist">' + [...srcList.entries()].sort((a, b) => a[1] - b[1]).map(([s]) => { const src = sources.get(s); return '<li><a href="' + esc(src.url) + '" rel="noopener">' + esc(src.title) + '</a> <span class="muted">[' + esc(s) + ']</span></li>'; }).join('') + '</ol>' + (srcList.size ? '' : '<p class="muted">No sources yet.</p>') + '</section>';

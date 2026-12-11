@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-anne-petit
+name: Marie-Anne (Petit) Poirier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1754"
+  place: Louisbourg area, Île Royale
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+spouses:
+  - person: sebastien-poirier
+sources: [nosorigines-raiche-francois]

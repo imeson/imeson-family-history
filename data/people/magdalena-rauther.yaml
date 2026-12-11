@@ -16,10 +16,11 @@ birth:
     - brp-i16017
 death:
   date: 4 Mar 1950
-  place: Walla Walla Co., Washington (of Freewater, Oregon)
-  confidence: C
+  place: Walla Walla, Washington
+  confidence: P
   sources:
     - fag-14812973
+    - brp-i16017
 burial:
   place: Sunset Memorial Gardens, Warden, Grant Co., Washington
   confidence: C
@@ -29,8 +30,14 @@ parents:
   father: gottlieb-rauther
   mother: justine-struemske
   confidence: P
+facts:
+  - type: Immigration
+    text: Family arrived on the Fürst Bismarck, 3 May 1901 (compiled tree, P).
+    confidence: P
+    sources: [brp-i16017]
 conflicts:
-  - 'Death date: 4 Mar 1950 (obituary transcription on Find a Grave, "died Saturday, March 4") vs 6 Mar 1950 (compiled tree; 6 March was her service in Walla Walla). 4 March used.'
+  - "Death day: 4 Mar 1950 (Find a Grave obituary transcription / 2002 chart) vs 6 Mar 1950 (1990 printout and brpedersen compiled tree). Both remain open pending an obituary image; burial is in Washington, not Oregon."
+notes: "Ewald's mother. Place of death and burial are Washington (Walla Walla / Warden). The March 1950 death-day conflict is still unresolved."
 sources:
   - fag-14812973
   - brp-i16017

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: herbert-krueger-1900
+name: Herbert Krueger
+sex: M
+living: false
+confidence: U
+birth:
+  date: 3 Aug 1900
+  confidence: U
+  sources: [mohr-family-history-typed]
+death:
+  date: 4 Sep 1900
+  confidence: U
+  sources: [mohr-family-history-typed]
+parents:
+  father: charlie-j-krueger
+  mother: lydia-weiss
+  confidence: U
+sources: [cj-krueger-booklet, mohr-family-history-typed]

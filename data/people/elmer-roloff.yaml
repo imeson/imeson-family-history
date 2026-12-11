@@ -1,0 +1,45 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elmer-roloff
+name: Elmer Eugene Roloff
+sex: M
+living: false
+confidence: U
+birth:
+  date: 11 Apr 1924
+  confidence: U
+  sources: [suko-roloff-1990-printouts, bertha-suko-descendants-2002]
+death:
+  date: 8 Sep 1988
+  place: Ilwaco, Washington
+  confidence: U
+  sources: [bertha-suko-descendants-2002]
+parents:
+  father: ewald-roloff
+  mother: bertha-suko
+  confidence: U
+spouses:
+  - person: alvina-kanenwisher
+    marriage:
+      date: 22 Oct 1944
+      confidence: U
+      sources: [elmer-alvina-photo-sheet]
+facts:
+  - type: Occupation
+    text: Washington State Patrolman 14 years, then farmer (2002 register).
+    confidence: U
+    sources: [bertha-suko-descendants-2002]
+conflicts:
+  - "Death 9 Sep 1988 (1990) vs 8 Sep 1988 (2002)."
+notes: "Bonnie's brother—hand-labeled in red on the Elvina & Elmer collage sheet. Confirmed 1941 and graduated Othello High in 1942 (U), married Alvina (Elvina) Kanenwisher in October 1944, served fourteen years with the Washington State Patrol, then farmed. The wedding portrait and 1943 snapshot sit on the same family sheet; death-day conflict between the 1990 and 2002 compilations is flagged below."
+images:
+  - file: photos/elmer-alvina-wedding-1944.jpg
+    caption: "Elmer and Elvina Roloff wedding portrait, 22 Oct 1944."
+    source: elmer-alvina-photo-sheet
+    portrait: true
+  - file: photos/elmer-alvina-1943.jpg
+    caption: "Elmer and Elvina, 1943."
+    source: elmer-alvina-photo-sheet
+  - file: photos/elmer-alvina-sheet.jpg
+    caption: "Full Elvina & Elmer Roloff collage sheet (family scan)."
+    source: elmer-alvina-photo-sheet
+sources: [elmer-alvina-photo-sheet, bertha-suko-descendants-2002, suko-roloff-1990-printouts]

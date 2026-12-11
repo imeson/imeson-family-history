@@ -3,7 +3,9 @@ id: wilhelmine-bosse
 name: Wilhelmine (Bosse) Mohr
 sex: F
 living: false
-confidence: P
+confidence: C
+also_known_as:
+  - Minnie Mohr
 birth:
   date: 18 Feb 1872
   confidence: C
@@ -21,7 +23,20 @@ burial:
   confidence: C
   sources:
     - fag-70989778
-notes: '"Wife of George E. Mohr" (cemetery transcription).'
+parents:
+  father: wilhelm-bosse
+  mother: henrietta-emsoff
+  confidence: P
+spouses:
+  - person: george-e-mohr
+    marriage:
+      date: 14 Nov 1893
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-male-m]
+notes: "Wife of George E. Mohr. Mother died when she was a baby; later remembered for flowers, Pitch, and curly hair that grew back after typhoid (typed history, U). Marriage day conflict 14 vs 16 Nov remains open."
 sources:
   - fag-70989778
   - txgenweb-friedens
+  - txgenweb-wash-marr-male-m
+  - mohr-family-history-typed

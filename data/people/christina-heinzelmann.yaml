@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-heinzelmann
+name: Christina (Heinzelmann) Widmer
+sex: F
+living: false
+confidence: U
+birth:
+  date: 27 Aug 1683
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 30 Sep 1747
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+spouses:
+  - person: bartholomaeus-widmer
+sources: [bonnie-roloff-ancestor-chart]

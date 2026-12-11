@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-roloff-1908
+name: Daniel Roloff
+sex: M
+living: false
+confidence: U
+birth:
+  date: 20 Sep 1908
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+death:
+  date: 10 Jul 1988
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: samuel-roloff-1863
+  mother: magdalena-rauther
+  confidence: U
+sources: [suko-roloff-1990-printouts]

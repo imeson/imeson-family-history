@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-ireland-1764
+name: William Ireland
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1764
+  place: Forgan, Fife, Scotland
+  confidence: U
+  sources: [werelate-alexander-ireland]
+death:
+  date: 11 Jan 1840
+  place: Dundee, Scotland
+  confidence: P
+  sources: [werelate-alexander-ireland]
+parents:
+  father: alexander-ireland-forgan
+  mother: isobel-young
+  confidence: U
+spouses:
+  - person: elizabeth-keay
+    marriage:
+      date: 7 Aug 1790
+      place: Forgan, Fife, Scotland
+      confidence: P
+      sources: [werelate-alexander-ireland]
+facts:
+  - type: Occupation
+    text: Brewer in 1793; warehouseman at death (age 76). Son Alexander's death certificate also calls the father a warehouseman.
+    confidence: P
+    sources: [werelate-alexander-ireland]
+conflicts:
+  - "One compiled tree gives death 1805; WeRelate's 1840 burial at age 76 fits a man born ~1764."
+notes: "Probable father of both Alexander Ireland (1802) and William Ireland (1799) who married Mary Lowden."
+sources: [werelate-alexander-ireland]

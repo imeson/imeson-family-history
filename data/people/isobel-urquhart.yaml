@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isobel-urquhart
+name: Isobel (Urquhart) Ireland
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Isabella Urquhart
+  - Sarah Urquhart (1861 marriage index slip)
+birth:
+  date: about 1804
+  place: Midlothian / Edinburgh, Scotland
+  confidence: U
+  sources: [werelate-alexander-ireland]
+parents:
+  father: james-urquhart
+  mother: margaret-smith-urquhart
+  confidence: U
+spouses:
+  - person: alexander-ireland-1802
+    marriage:
+      date: 2 Dec 1823
+      place: Dundee, Scotland
+      confidence: P
+      sources: [werelate-alexander-ireland]
+notes: "John Smith Ireland named a daughter Isabella Urquhart Ireland—matching this grandmother. A descendant note says her parents were James and Margaret Smith Urquhart (U); three of Alexander and Isobel's children carried the middle name Smith, which likely comes from this Urquhart/Smith side rather than only from Sarah Smith Dodds."
+sources: [werelate-alexander-ireland, lco-ireland-1590]

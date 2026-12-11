@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-cameron-1820
+name: David Cameron
+sex: M
+living: false
+confidence: U
+birth:
+  date: about 1820
+  confidence: U
+  sources: [fs-L4QL-DT6]
+spouses:
+  - person: jane-byres
+notes: "FS tree only. Naming support: granddaughter Jane Byres Cameron."
+sources: [fs-L4QL-DT6]

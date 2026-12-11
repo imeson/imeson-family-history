@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-louise-girardier
+name: Marie-Louise (Girardier) Garon
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Marie-Louise Blais
+birth:
+  date: 25 Sep 1763
+  place: Notre-Dame de Québec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+death:
+  date: 11 Jan 1816
+  place: Rivière-Ouelle, Quebec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+spouses:
+  - person: jean-marie-garon
+notes: "Buried as Marie-Louise Blais; daughter of Julien Girardier of Arras, Artois."
+sources: [nosorigines-garon-jb]

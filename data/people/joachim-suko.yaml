@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joachim-suko
+name: Joachim Suko
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Joachim Sucko
+birth:
+  date: 8 Aug 1808
+  place: Wilhelmsdorf / Ostrolenka area
+  confidence: P
+  sources: [wikitree-sucko-2]
+death:
+  date: 12 Dec 1849
+  confidence: P
+  sources: [wikitree-sucko-2, bonnie-roloff-ancestor-chart]
+parents:
+  father: yakum-suko
+  confidence: U
+spouses:
+  - person: friedricka-brunsch
+    marriage:
+      date: 23 Feb 1831
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [wikitree-sucko-2, bonnie-roloff-ancestor-chart]
+conflicts:
+  - "Birth year: family scans 1809 vs WikiTree/Flegel secondary 1808—prefer 1808 as P."
+  - "Father Yakum b. 1791 on the chart is chronologically implausible (about age 17 at Joachim's birth) and is flagged Unverified/probably wrong; WikiTree names Joachim Sucko × Maria Dorothea Rominger instead."
+notes: "Samuel's father. Secondary sources (WikiTree citing Drefs/Flegel) give b. 8 Aug 1808, m. Wilhelmine Friederike Brunsch 23 Feb 1831 Tarutino, d. 12 Dec 1849 (P)."
+sources: [wikitree-sucko-2, bonnie-roloff-ancestor-chart]

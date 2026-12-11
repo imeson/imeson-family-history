@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-widmer-1703
+name: Jakob Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: 30 Aug 1703
+  place: Boll, Württemberg
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 18 Jan 1773
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: bartholomaeus-widmer
+  mother: christina-heinzelmann
+  confidence: U
+facts:
+  - type: Marriage
+    text: Married 28 Feb 1751 per Dick Suko ancestor chart.
+    confidence: U
+    sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart]

@@ -5,18 +5,32 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: about 1794
-  place: Northumberland, England
+  date: about 1793
+  place: Berwick-upon-Tweed / Tweedmouth, Northumberland, England
   confidence: P
-  sources:
-    - rw145n
+  sources: [fag-169145617, rw145n]
 death:
-  date: "1875"
-  place: Bathurst Twp., Lanark Co., Ontario
-  confidence: P
-  sources:
-    - rw145n
+  date: 15 Jun 1875
+  place: Glen Tay, Bathurst Twp., Lanark Co., Ontario
+  confidence: C
+  sources: [fag-169145617]
+parents:
+  father: ralph-smith
+  mother: isobel-curry
+  confidence: U
 spouses:
   - person: alexander-dodds
-notes: Possibly the origin of the family's "Smith" middle name (Sarah Smith > John Smith Ireland > Bert Smith Imeson > Dave Smith Imeson). Speculative.
-sources: []
+    marriage:
+      date: 9 Nov 1818
+      place: Carham, Northumberland, England
+      confidence: P
+      sources: [lco-dodds-1578]
+facts:
+  - type: Obituary
+    text: "Perth Courier 18 Jun 1875: native of Berwick-on-Tweed; came to Canada in 1831; aged 82."
+    confidence: C
+    sources: [fag-169145617]
+conflicts:
+  - "Exact birth 15 Jun 1794 (same day/month as death) looks copied from the death date; year ~1793-94 is P."
+notes: "A second Smith ancestor for Bert Imeson. The family's Smith middle name was already used by John Smith Ireland in 1832, so it is not solely from this Sarah—though she remains on the direct Dodds line."
+sources: [rw145n, fag-169145617]

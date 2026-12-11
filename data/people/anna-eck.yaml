@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-eck
+name: Anna (Eck) Widmer
+sex: F
+living: false
+confidence: U
+birth:
+  date: "1658"
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 22 Jun 1732
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+spouses:
+  - person: jakob-widmer-1646
+sources: [bonnie-roloff-ancestor-chart]

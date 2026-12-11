@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hennrietta-schwettmann
+name: Hennrietta (Schwettmann) Loesch
+sex: F
+living: false
+confidence: U
+birth:
+  date: 28 Apr 1849
+  place: Germany
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 12 Oct 1906
+  confidence: U
+  sources: [cj-krueger-booklet]
+spouses:
+  - person: fredrick-loesch
+sources: [cj-krueger-booklet]

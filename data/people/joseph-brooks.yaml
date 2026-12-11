@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-brooks
+name: Joseph Brooks
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: mary-brown-brooks
+    marriage:
+      date: "1735"
+      place: Howden, East Riding of Yorkshire, England
+      confidence: C
+      sources: [yprs-howden-brooks]
+notes: "Father of Margaret Brooks (P): Howden registers show Margaret dau. of Joseph Brooks baptised 1739; Joseph Brooks witnessed her 1759 marriage to Matthew Iveson; only one Margaret Brooks baptism in the period."
+open_questions:
+  - Possible link to Joseph Brooks of Asselby (fl. 1717-1720) and Alice (U).
+sources: [yprs-howden-brooks]

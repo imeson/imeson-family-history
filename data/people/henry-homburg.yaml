@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: henry-homburg
+name: Henry Homburg
+sex: M
+living: false
+confidence: U
+also_known_as:
+  - Henry Hombarg
+spouses:
+  - person: williamine-homburg
+notes: "Pencil addition on Maydell Mohr's chart: Henry Homburg(?) of Wehdem."
+sources: [maydell-mohr-ancestor-chart]

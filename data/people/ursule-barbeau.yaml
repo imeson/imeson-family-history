@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ursule-barbeau
+name: Ursule (Barbeau) Lacroix
+sex: F
+living: false
+confidence: P
+birth:
+  date: 8 Feb 1793
+  confidence: P
+  sources: [wikitree-lacroix-413]
+death:
+  date: 10 Dec 1853
+  place: Le Bic, Quebec
+  confidence: P
+  sources: [wikitree-lacroix-413]
+spouses:
+  - person: antoine-lacroix
+sources: [wikitree-lacroix-413]
