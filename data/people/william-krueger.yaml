@@ -3,15 +3,17 @@ id: william-krueger
 name: William Krueger
 sex: M
 living: false
-confidence: U
+confidence: C
+also_known_as:
+  - Wilhelm Kruger
 birth:
   date: 3 Jul 1836
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 death:
   date: 3 Aug 1908
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 parents:
   father: christian-krueger
   mother: anna-marie-krueger
@@ -20,8 +22,9 @@ spouses:
   - person: friedricka-kerner
     marriage:
       date: 5 Jan 1861
-      confidence: U
-      sources: [maydell-mohr-ancestor-chart]
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-female-k]
 facts:
   - type: Residence
     text: Moved from Cole Creek / Berlin area to Washington, Texas, about 1881-82 with Friedricka and mother Anna Marie.
@@ -29,5 +32,5 @@ facts:
     sources: [cj-krueger-booklet, krueger-land-sheet]
 conflicts:
   - "Move to Washington TX 1881 (land sheet) vs 1882 (booklet)."
-notes: "Father of Charlie J. Krueger. Came as a child on the Gaston (family account)."
-sources: [cj-krueger-booklet]
+notes: "Father of Charlie J. Krueger. Cemetery stone dates Confirmed (C). Married Fredericke Karner 5 Jan 1861 per Washington County marriage index (C). Came as a child on the Gaston from Bremen in 1860 (family/GTHS account; passenger names not seen)."
+sources: [txgenweb-krueger-cem, txgenweb-wash-marr-female-k, cj-krueger-booklet, bremen-gaston-1860, gths-gaston-1991]

@@ -1504,3 +1504,76 @@ sources:
     title: "Genealogy.com forum user posts naming Richard A. Riviere 1849 GA"
     url: https://www.genealogy.com/forum/users/918701162/pg-2/
     type: article
+
+  - id: txgenweb-krueger-cem
+    title: "TXGenWeb/WCGS: Krueger Cemetery transcription, Washington Co., Texas"
+    url: https://www.txgenwebcounties.com/washington/Cemeteries/kruegercem.html
+    type: cemetery
+  - id: txgenweb-wash-marr-female-k
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), female K"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/femalek.txt
+    type: index
+  - id: txgenweb-wash-marr-male-k
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male K"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/malek.txt
+    type: index
+  - id: txgenweb-wash-marr-male-b
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male B"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/maleb.txt
+    type: index
+  - id: txgenweb-wash-marr-male-m
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), male M"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/malem.txt
+    type: index
+  - id: txgenweb-wash-marr-female-h
+    title: "Washington Co. TX Marriage Index 1836-1909 (WCGS), female H"
+    url: https://www.txgenwebcounties.net/archives/washington/vitals/marriages/1836-1909/femaleh.txt
+    type: index
+  - id: bremen-gaston-1860
+    title: "Bremen Staatsarchiv/Handelskammer: ship Gaston departure 13 Oct 1860 to Galveston"
+    url: https://www.public-juling.de/auswanderung/abfahrtsdaten/passagen.php?lang=de&s=z&v=Galveston
+    type: index
+  - id: gths-gaston-1991
+    title: "GTHS Journal 13(3) Fall 1991 p.230 member query: Krueger on Gaston 1860"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1507414/m1/56/
+    type: article
+  - id: gths-emshoff-1996
+    title: "GTHS Journal 18(3) Fall 1996 p.208: Emshoff family Wehdem to Houston on Weser 1858"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1507429/m1/36/
+    type: article
+  - id: wendish-wauls-legion
+    title: "Wendish Research Exchange: Reluctant Confederates — Wends and the Civil War (Waul's Legion)"
+    url: https://wendishresearch.org/2012/03/20/reluctant-confederates-wends-and-the-civil-war/
+    type: article
+  - id: drefs-bess-185m
+    title: "R. Drefs, Bessarabian Village Marriage Records 185x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess185m.txt
+    type: index
+  - id: drefs-bess-184m
+    title: "R. Drefs, Bessarabian Village Marriage Records 184x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess184m.txt
+    type: index
+  - id: drefs-bess-187m
+    title: "R. Drefs, Bessarabian Village Marriage Records 187x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess187m.txt
+    type: index
+  - id: drefs-bess-183m
+    title: "R. Drefs, Bessarabian Village Marriage Records 183x (Odessa3)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bess183m.txt
+    type: index
+  - id: wikitree-sucko-2
+    title: "WikiTree: Joachim Sucko (Sucko-2) and Samuel Sucko"
+    url: https://www.wikitree.com/wiki/Sucko-2
+    type: compiled
+  - id: texas-ranger-hof-ben
+    title: "Texas Ranger Hall of Fame and Museum: Ben C. \"Bennie\" Krueger"
+    url: https://texasranger.pastperfectonline.com/byperson?keyword=Krueger%2C+Ben+C.+%22Bennie%22
+    type: record
+  - id: texas-ranger-dispatch-bonnie
+    title: "Texas Ranger Dispatch: Encounter with Clyde Barrow and Bonnie Parker"
+    url: https://www.ppolinks.com/texasranger/Cases-Encounter-with-Clyde-Barrrow-and-Bonnie-Parker.pdf
+    type: article
+  - id: zimbelmann-widmer
+    title: "Zimbelmann database: Andreas Widmer family (Württemberg)"
+    url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F41366&tree=tree1
+    type: compiled

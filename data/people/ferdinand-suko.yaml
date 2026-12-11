@@ -4,6 +4,8 @@ name: Ferdinand Suko
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Ferdinand Sucko
 birth:
   date: 26 Oct 1864
   place: Tarutino, Bessarabia, Russian Empire
@@ -31,10 +33,11 @@ spouses:
     confidence: U
   - person: anna-maria-widmer
     marriage:
-      date: 7 Nov 1892
-      place: Tarutino area, Bessarabia
-      confidence: U
+      date: 5 Nov 1892
+      place: Tarutino, Bessarabia
+      confidence: P
       sources:
+        - fag-141418056
         - suko-roloff-1990-printouts
 facts:
   - type: Immigration
@@ -42,10 +45,10 @@ facts:
     confidence: U
     sources: [suko-roloff-1990-printouts]
 conflicts:
-  - "Death 1 Dec 1940 on every family scan/printout/chart vs 21 Dec 1940 on Find a Grave. Prefer scan date as U pending a death certificate; FG date flagged."
-  - "Marriage to Anna Maria 7 Nov 1892 (1990 printouts, prior site) vs 5 Nov 1892 (chart IMG_1349)."
-  - "First wife Marie Gearman (printouts) vs Maria Gierrmann (Find a Grave)."
-notes: "Bertha's father. After first wife Marie and an infant died in 1891 he remarried Anna Maria Widmer in the Tarutino area and brought the family to Warden, Washington about 1901–02—children still born in Bessarabia through 1900, Clara born at Warden in 1902 (U). Family scans agree he died 1 Dec 1940; Find a Grave says 21 Dec—both flagged until a death certificate decides."
+  - "Death 1 Dec 1940 on every family scan/printout/chart vs 21 Dec 1940 on Find a Grave / Mostly Angels. OPEN pending WA death certificate."
+  - "Marriage to Anna Maria: Drefs Tarutino summary / search hits say 5 Nov 1892 (P; raw PDF row not seen) vs 7 Nov on Find a Grave family bio and some scans."
+  - "First wife Marie Gearman (printouts) vs Maria Gierrmann (Find a Grave); her death 1891 (scans) vs Jun 1892 (FG)."
+notes: "Bertha's father. After first wife Marie and an infant died he remarried Anna Maria Widmer at Tarutino and brought the family to Warden about 1901–02. Death day and exact marriage day remain open conflicts."
 sources:
   - fag-141418056
   - suko-roloff-1990-printouts

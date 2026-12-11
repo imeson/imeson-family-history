@@ -3,15 +3,27 @@ id: henrietta-emsoff
 name: Henrietta (Emsoff) Bosse
 sex: F
 living: false
-confidence: U
+confidence: P
 also_known_as:
   - Henreatta Emsoff
+  - Henriette Emshof
+  - Charlotte Wilhelmine Henriette Emshoff
 birth:
-  date: "1842"
-  place: Germany
-  confidence: U
-  sources: [mohr-family-history-typed]
+  date: 23 Apr 1842
+  place: Wehdem, Germany
+  confidence: P
+  sources: [gths-emshoff-1996, mohr-family-history-typed]
 spouses:
   - person: wilhelm-bosse
-notes: "Mother of Wilhelmine; died when Wilhelmina was a baby (typed history)."
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+    marriage:
+      date: 30 Dec 1861
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-male-b]
+facts:
+  - type: Immigration
+    text: "Family emigrated Wehdem to Houston on the Weser, 1858 (parents Friedrich Wilhelm Emshoff and Maria Charlotte Loesche)—GTHS emigrant database extract (P)."
+    confidence: P
+    sources: [gths-emshoff-1996]
+notes: "Mother of Wilhelmine; died when Wilhelmina was a baby (typed history, U). Birth and Weser voyage Probable from the GTHS Emshoff extract; marriage Confirmed."
+sources: [txgenweb-wash-marr-male-b, gths-emshoff-1996, mohr-family-history-typed, maydell-mohr-ancestor-chart]

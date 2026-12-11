@@ -26,7 +26,7 @@ burial:
 parents:
   father: charlie-j-krueger
   mother: lydia-weiss
-  confidence: U
+  confidence: P
 spouses:
   - person: walter-mohr-sr
     marriage:
@@ -44,7 +44,7 @@ facts:
     confidence: U
     sources: [mohr-family-history-typed]
 conflicts:
-  - "Earlier site guess that Malinda Loesch was her mother is corrected: booklet and narrative name Lydia Weiss; Malinda was Charlie's second wife (1903) and stepmother."
+  - "Earlier site guess that Malinda Loesch was her mother is corrected: Lydia Weiss married Charlie in 1890 and lived until Nov 1902; Malinda married Charlie only in Jun 1903. Strong Probable (P) pending Hilda's death certificate or 1910 household."
 notes: "Born on the Krueger farm two miles west of Friedens Church, Hilda lost her mother Lydia at fifteen months and grew up with stepmother Malinda and a houseful of half-siblings—including Ben, the future Ranger. She married Walter Mohr at Friedens in 1922, raised seven children in a house George Mohr built a mile south of the church in 1924, and died of cancer in 1987. Family-compiled details (U) sit beside confirmed grave dates (C)."
 sources:
   - fag-96151620
@@ -54,3 +54,5 @@ sources:
   - sbn-mohr-walter-g
   - cj-krueger-booklet
   - mohr-family-history-typed
+  - txgenweb-wash-marr-male-k
+  - txgenweb-krueger-cem

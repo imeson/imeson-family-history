@@ -4,6 +4,9 @@ name: John Frederick Weiss
 sex: M
 living: false
 confidence: U
+also_known_as:
+  - Johann Friedrich Weiss
+  - W. Fredrich Fritz Weiss
 birth:
   date: 29 Sep 1816
   place: Germany (Posen in Prussia? per chart)
@@ -16,7 +19,10 @@ death:
   sources: [maydell-mohr-ancestor-chart]
 spouses:
   - person: charlotte-homburg
-    note: second wife
+    note: "Probable second wife; county index has Frederick Weip/Weiss + Loise Homburg 14 Apr 1858 and August Weiss + Caroline Homburg 8 Jul 1861. Which marriage is John Frederick's, and whether Charlotte = Loise/Wilhelmine, remains unresolved (P-)."
     confidence: U
-notes: "Father of Lydia Weiss. Narrative says he was from Wehdem; chart suggests Posen—both U."
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+    sources: [txgenweb-wash-marr-female-h]
+conflicts:
+  - "Wife's given name unresolved: Charlotte (family charts) vs Loise / Wilhelmine Homburg in county index and compiled trees."
+notes: "Father of Lydia Weiss. Narrative says he was from Wehdem; chart suggests Posen—both U. Weiss–Homburg marriages appear in the Washington County index but identity matching is still Probable at best."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, txgenweb-wash-marr-female-h]

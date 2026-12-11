@@ -24,7 +24,8 @@ spouses:
   - person: dorothea-finkbeiner
     marriage:
       date: 20 Nov 1870
-      confidence: U
-      sources: [bonnie-roloff-ancestor-chart]
-notes: "Named as Anna Maria Suko's father; emigrated to the U.S. about 1901."
-sources: [suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [drefs-bess-187m, bonnie-roloff-ancestor-chart]
+notes: "Named as Anna Maria Suko's father; emigrated to the U.S. about 1901. Drefs confirms Jacob Widmer × Dorothea Finkbeiner, 20 Nov 1870, Tarutino (C)."
+sources: [drefs-bess-187m, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

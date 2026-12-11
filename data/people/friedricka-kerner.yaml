@@ -3,22 +3,28 @@ id: friedricka-kerner
 name: Friedricka (Kerner) Krueger
 sex: F
 living: false
-confidence: U
+confidence: C
 also_known_as:
   - Fredericka Kerner
+  - Fredericke Karner
 birth:
   date: 24 Aug 1840
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 death:
   date: 8 Dec 1924
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 parents:
   father: jacob-kerner
   mother: gottliebe-kerner
   confidence: U
 spouses:
   - person: william-krueger
-notes: "Hilda's paternal grandmother; the typed narrative says young Hilda spent time in the log cabin with her Krueger grandmother."
-sources: [cj-krueger-booklet, mohr-family-history-typed]
+    marriage:
+      date: 5 Jan 1861
+      place: Washington Co., Texas
+      confidence: C
+      sources: [txgenweb-wash-marr-female-k]
+notes: "Hilda's paternal grandmother. Stone dates Confirmed at Krueger Cemetery; 1861 marriage Confirmed in the county index. The typed narrative says young Hilda spent time in the log cabin with her Krueger grandmother."
+sources: [txgenweb-krueger-cem, txgenweb-wash-marr-female-k, cj-krueger-booklet, mohr-family-history-typed]

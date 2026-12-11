@@ -3,17 +3,18 @@ id: gottliebe-kerner
 name: Gottliebe Kerner
 sex: F
 living: false
-confidence: U
+confidence: C
 birth:
   date: 6 Feb 1817
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem]
 death:
   date: 7 Feb 1890
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 spouses:
   - person: jacob-kerner
 conflicts:
-  - "Birth 5 Feb (chart) vs 6 Feb 1817 (typed)."
-sources: [cj-krueger-booklet]
+  - "Chart once read 5 Feb 1817; Krueger Cemetery transcription confirms 6 Feb 1817."
+notes: "Stone dates Confirmed at Krueger Cemetery."
+sources: [txgenweb-krueger-cem, cj-krueger-booklet]

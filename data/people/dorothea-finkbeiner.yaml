@@ -20,6 +20,12 @@ parents:
   confidence: U
 spouses:
   - person: jacob-widmer
+    marriage:
+      date: 20 Nov 1870
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [drefs-bess-187m]
 conflicts:
-  - "Birth 12 Jan 1856 (1990 printouts) vs 12 Jan 1851 (2002 chart). Prefer chart pending a record."
-sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]
+  - "Birth 12 Jan 1856 (1990 printouts) vs 12 Jan 1851 (2002 chart). Prefer chart pending a record. Johannes Finkbeiner × Katharina Hartmann marriage not found in Drefs 1830s–1880s files."
+notes: "Drefs confirms Jacob Widmer × Dorothea Finkbeiner, 20 Nov 1870, Tarutino (C)."
+sources: [drefs-bess-187m, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]

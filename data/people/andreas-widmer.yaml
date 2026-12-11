@@ -3,12 +3,12 @@ id: andreas-widmer
 name: Andreas Widmer
 sex: M
 living: false
-confidence: U
+confidence: P
 birth:
   date: 15 Jan 1755
-  place: Boll, Württemberg
-  confidence: U
-  sources: [bonnie-roloff-ancestor-chart]
+  place: Bad Boll, Württemberg
+  confidence: P
+  sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]
 death:
   date: 10 Mar 1826
   place: Wittenburg, Bessarabia
@@ -17,9 +17,18 @@ death:
 parents:
   father: jakob-widmer-1703
   confidence: U
+spouses:
+  - name: Christine Baesch
+    marriage:
+      date: 18 Nov 1777
+      confidence: P
+      sources: [zimbelmann-widmer]
 facts:
   - type: Marriage
-    text: Married 18 Nov 1777 per Dick Suko ancestor chart (spouse name uncertain across taped seam).
-    confidence: U
-    sources: [bonnie-roloff-ancestor-chart]
-sources: [bonnie-roloff-ancestor-chart]
+    text: Married Christine Baesch (b. 11 Oct 1752 Marschalkenzimmern) 18 Nov 1777 per Zimbelmann database (P; cites H. Peters / S. Mogck). Chart date matches.
+    confidence: P
+    sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]
+conflicts:
+  - "Death 10 Mar 1826 (chart) vs 9 Feb 1827 in one compiled tree."
+notes: "Württemberg Widmer line; chart dates match Zimbelmann compiled tree (P)."
+sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]

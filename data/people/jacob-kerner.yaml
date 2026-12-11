@@ -3,17 +3,18 @@ id: jacob-kerner
 name: Jacob Kerner
 sex: M
 living: false
-confidence: U
+confidence: C
 birth:
   date: 15 Nov 1809
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem, cj-krueger-booklet]
 death:
   date: 27 Nov 1886
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: C
+  sources: [txgenweb-krueger-cem]
 spouses:
   - person: gottliebe-kerner
 conflicts:
-  - "Death 17 Nov (handwritten chart) vs 27 Nov 1886 (typed)."
-sources: [cj-krueger-booklet, maydell-mohr-ancestor-chart]
+  - "Handwritten chart once read 17 Nov 1886; Krueger Cemetery transcription confirms 27 Nov 1886."
+notes: "Buried in the Krueger family cemetery; stone transcription settles the November death day at 27."
+sources: [txgenweb-krueger-cem, cj-krueger-booklet, maydell-mohr-ancestor-chart]

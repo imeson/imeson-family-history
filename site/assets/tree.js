@@ -211,14 +211,30 @@
   res.addEventListener('mousedown', function (e) { var li = e.target.closest('li[data-i]'); if (li) { e.preventDefault(); choose(+li.dataset.i); } });
   document.addEventListener('click', function (e) { if (!e.target.closest('.searchbox')) res.hidden = true; });
   var tt; function toast(h) { var t = document.getElementById('toast'); t.innerHTML = h; t.hidden = false; clearTimeout(tt); tt = setTimeout(function () { t.hidden = true; }, 6000); }
-  // start
-  render();
-  var focus = params.get('focus');
-  if (focus && !D.layouts[mode].nodes.some(function (n) { return n.id === focus; }) && D.layouts.full.nodes.some(function (n) { return n.id === focus; })) { mode = 'full'; sibs.checked = true; render(); }
-  if (!(focus && center(focus, 1, false))) {
+  // start — always fit/center after layout so the first paint is not stuck at origin
+  function initialView() {
+    var focus = params.get('focus');
+    if (focus && !D.layouts[mode].nodes.some(function (n) { return n.id === focus; }) && D.layouts.full.nodes.some(function (n) { return n.id === focus; })) {
+      mode = 'full'; sibs.checked = true; render();
+    }
+    if (focus && center(focus, 1, false)) return;
+    // Fit whole tree to the viewport (same as the Fit control). Retry once after layout
+    // in case the flex viewport still reports a zero/partial size on the first tick.
     fit(false);
-    try { if (!sessionStorage.getItem('fh-hint')) { sessionStorage.setItem('fh-hint', '1'); toast(matchMedia('(pointer: coarse)').matches ? 'Pinch or tap + to zoom, drag to move, tap a person to open their page.' : 'Scroll or use + / &minus; to zoom, drag to move, click a person to open their page.'); } } catch (e) {}
+    requestAnimationFrame(function () {
+      if (!highlighted) fit(false);
+      requestAnimationFrame(function () { if (!highlighted) fit(false); });
+    });
   }
+  render();
+  initialView();
+  try {
+    if (!params.get('focus') && !sessionStorage.getItem('fh-hint')) {
+      sessionStorage.setItem('fh-hint', '1');
+      toast(matchMedia('(pointer: coarse)').matches ? 'Pinch or tap + to zoom, drag to move, tap a person to open their page.' : 'Scroll or use + / &minus; to zoom, drag to move, click a person to open their page.');
+    }
+  } catch (e) {}
+  window.addEventListener('pageshow', function () { if (!highlighted && !params.get('focus')) fit(false); });
   window.addEventListener('resize', function () { if (!highlighted) fit(false); });
   window.__tree = { fit: fit, center: center, T: function () { return T; } };
 })();

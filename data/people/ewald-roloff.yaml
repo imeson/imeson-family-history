@@ -7,8 +7,9 @@ confidence: C
 birth:
   date: 21 Mar 1896
   place: Kulm, Bessarabia, Russian Empire
-  confidence: U
+  confidence: P
   sources:
+    - brp-f11412
     - bonnie-roloff-ancestor-chart
     - bertha-suko-descendants-2002
 death:
@@ -32,8 +33,9 @@ spouses:
     marriage:
       date: 20 Oct 1918
       place: Freudenfeld Congregational Church, Warden, Washington
-      confidence: U
+      confidence: P
       sources:
+        - brp-f11412
         - bertha-suko-descendants-2002
 facts:
   - type: Divorce and remarriage
@@ -41,10 +43,11 @@ facts:
     confidence: U
     sources: [bertha-suko-descendants-2002]
 conflicts:
-  - "Birthplace: Tarutino (Find a Grave) vs Kulm (2002 register / chart). Prefer Kulm as U from family register; both are nearby Bessarabian colonies."
-notes: "Bonnie's father, a Bessarabian-born farmer whose life in the Columbia Basin is told most fully in the 2002 Bertha Suko descendant register (U). He married Bertha at Freudenfeld in 1918, separated and divorced in 1943 while living in Milton-Freewater, Oregon, then remarried her at the Roloff farmhouse between Othello and Warden in September 1945 and rejoined the church in 1952. After retiring from farming in 1965 he was remembered as a fisherman, bowler, and hunter. Birthplace still conflicts between Tarutino (Find a Grave) and Kulm (family register)."
+  - "Birthplace: Tarutino (Find a Grave) vs Kulm (2002 register / chart / brpedersen). Prefer Kulm as Probable (P)."
+notes: "Bonnie's father. Compiled trees favor Kulm, Bessarabia, for his 1896 birth (P). He married Bertha at Freudenfeld in 1918, divorced in 1943 while in Milton-Freewater, remarried her at the farmhouse in 1945, and rejoined the church in 1952. After retiring from farming in 1965 he was remembered as a fisherman, bowler, and hunter."
 sources:
   - fag-14812967
   - brp-i16077
+  - brp-f11412
   - bertha-suko-descendants-2002
   - suko-roloff-1990-printouts

@@ -3,19 +3,19 @@ id: charlie-j-krueger
 name: Charlie J. Krueger
 sex: M
 living: false
-confidence: U
+confidence: P
 also_known_as:
   - Charles J. Krueger
   - Papa Krueger
 birth:
-  date: 28 Jul 1870
+  date: 29 Jul 1870
   place: Berlin, Washington Co., Texas
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: P
+  sources: [txgenweb-friedens, cj-krueger-booklet]
 death:
   date: 8 Mar 1941
-  confidence: U
-  sources: [cj-krueger-booklet]
+  confidence: P
+  sources: [txgenweb-friedens, cj-krueger-booklet]
 parents:
   father: william-krueger
   mother: friedricka-kerner
@@ -23,22 +23,23 @@ parents:
 spouses:
   - person: lydia-weiss
     marriage:
-      date: 9 Oct 1890
-      place: Salem Church, Washington Co., Texas
-      confidence: U
-      sources: [cj-krueger-booklet]
+      date: 6 Oct 1890
+      place: Washington Co., Texas (county index; family booklet says Salem Church 9 Oct)
+      confidence: C
+      sources: [txgenweb-wash-marr-male-k, cj-krueger-booklet]
   - person: malinda-loesch
     marriage:
       date: 29 Jun 1903
-      place: Salem Lutheran Church, Washington Co., Texas
-      confidence: U
-      sources: [mohr-family-history-typed]
+      place: Washington Co., Texas (Salem Lutheran per family narrative)
+      confidence: C
+      sources: [txgenweb-wash-marr-male-k, mohr-family-history-typed]
 facts:
   - type: Occupation
     text: Farmer (corn, cotton, cattle) and storekeeper with brother Albert; home built 1899.
     confidence: U
     sources: [cj-krueger-booklet, mohr-family-history-typed]
 conflicts:
-  - "Birth 28 Jul 1870 (booklet p.3) vs 29 Jul 1870 (booklet p.6 / chart) vs 29 Jun 1870 (narrative p.1)."
-notes: "Father of Hilda by first wife Lydia Weiss, and of Ben and other half-siblings by second wife Malinda Loesch."
-sources: [cj-krueger-booklet, mohr-family-history-typed]
+  - "Birth day: Friedens cemetery transcription supports 29 Jul 1870 (P); booklet variants 28 Jul / 29 Jun rejected."
+  - "Lydia marriage: county index 6 Oct 1890 vs booklet Salem Church 9 Oct 1890—likely license vs ceremony; leave open."
+notes: "Father of Hilda by first wife Lydia Weiss (married 1890), and of Ben and other half-siblings by second wife Malinda Loesch (married 1903). Both marriages Confirmed in the Washington County index."
+sources: [txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, mohr-family-history-typed]

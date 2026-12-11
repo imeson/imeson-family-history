@@ -3,9 +3,10 @@ id: friederika-irion
 name: Friederika (Irion) Widmer
 sex: F
 living: false
-confidence: U
+confidence: P
 also_known_as:
   - Fredericka Iroen
+  - Friedrika Irion
 birth:
   date: 7 Feb 1831
   confidence: U
@@ -17,4 +18,10 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 spouses:
   - person: jacob-widmer-1826
-sources: [bonnie-roloff-ancestor-chart]
+    marriage:
+      date: 28 Oct 1848
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [drefs-bess-184m]
+notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)."
+sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart]

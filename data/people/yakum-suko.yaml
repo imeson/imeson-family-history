@@ -13,5 +13,7 @@ death:
   place: Tarutino, Bessarabia
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
-notes: "Furthest Suko named on Dick Suko's Bonnie Roloff ancestor chart (U)."
-sources: [bonnie-roloff-ancestor-chart, bertha-suko-descendants-2002]
+conflicts:
+  - "Birth 1791 would make him about 17 at Joachim's 1808 birth—chronologically implausible as Joachim's father. WikiTree instead names Joachim Sucko and Maria Dorothea Rominger. Keep as chart-only Unverified lead."
+notes: "Furthest Suko named on Dick Suko's Bonnie Roloff ancestor chart. The 1791 date is probably wrong; do not treat as confirmed parentage."
+sources: [bonnie-roloff-ancestor-chart, bertha-suko-descendants-2002, wikitree-sucko-2]
