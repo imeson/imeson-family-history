@@ -7,11 +7,14 @@ confidence: P
 also_known_as:
   - Margaret Iveson
 birth:
+  date: 9 Apr 1739
   place: Howden, East Riding of Yorkshire, England
   confidence: P
-  sources:
-    - genuki-howden-marr
-    - yprs-howden-48
+  sources: [yprs-howden-brooks, genuki-howden-marr]
+parents:
+  father: joseph-brooks
+  mother: mary-brown-brooks
+  confidence: P
 spouses:
   - person: matthew-imeson
     marriage:
@@ -28,10 +31,5 @@ facts:
     sources:
       - genuki-howden-marr
       - yprs-howden-48
-open_questions:
-  - Candidate baptism (U, not added as confirmed parentage): 9 Apr 1739, "Margaret, D. to Joseph Brooks, of Howden." A Joseph Brooks witnessed the 1759 marriage. Do not treat Joseph Brooks as a proven father without more evidence.
-notes: Probable mother of Joseph Imeson of Drummond, Ontario. The Brooks surname later appears among Drummond Imeson descendants (e.g. Brookes Imeson), supporting the Howden link at P.
-sources:
-  - yprs-howden-48
-  - genuki-howden-marr
-  - howden
+notes: "Probable mother of Joseph Imeson of Drummond, Ontario. Parentage upgraded U→P: one Margaret Brooks baptism at Howden 1739 (Joseph Brooks), Joseph witnessed the 1759 marriage, and the Amelia Brooks sibling name reappears among Drummond Imesons."
+sources: [yprs-howden-brooks]

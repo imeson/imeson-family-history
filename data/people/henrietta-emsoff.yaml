@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: henrietta-emsoff
+name: Henrietta (Emsoff) Bosse
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Henreatta Emsoff
+birth:
+  date: "1842"
+  place: Germany
+  confidence: U
+  sources: [mohr-family-history-typed]
+spouses:
+  - person: wilhelm-bosse
+notes: "Mother of Wilhelmine; died when Wilhelmina was a baby (typed history)."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

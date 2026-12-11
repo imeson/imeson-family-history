@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-hartmann
+name: Katharina (Hartmann) Finkbeiner
+sex: F
+living: false
+confidence: U
+birth:
+  date: about 1825
+  place: Beresina, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: about 1909
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+spouses:
+  - person: johannes-finkbeiner
+sources: [bonnie-roloff-ancestor-chart]

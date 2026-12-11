@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lydia-weiss
+name: Lydia (Weiss) Krueger
+sex: F
+living: false
+confidence: U
+birth:
+  date: 1 May 1871
+  place: Salem area, Texas
+  confidence: U
+  sources: [cj-krueger-booklet, mohr-family-history-typed]
+death:
+  date: 19 Nov 1902
+  confidence: U
+  sources: [cj-krueger-booklet, mohr-family-history-typed]
+parents:
+  father: john-frederick-weiss
+  mother: charlotte-homburg
+  confidence: U
+spouses:
+  - person: charlie-j-krueger
+    marriage:
+      date: 9 Oct 1890
+      place: Salem Church, Washington Co., Texas
+      confidence: U
+      sources: [cj-krueger-booklet]
+notes: "Hilda's mother—not Malinda Loesch. She died at 31 when Hilda was about 15 months old and is buried in the Krueger family cemetery with William, Friedricka, and the Kerners."
+sources: [cj-krueger-booklet, mohr-family-history-typed]

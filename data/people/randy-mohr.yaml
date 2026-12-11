@@ -1,13 +1,15 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: randy-mohr
-name: Randy Mohr
+name: Randy Ewald Mohr
 sex: M
 living: true
-confidence: C
+confidence: U
+birth:
+  date: "1955"
+  place: Othello, Washington
+  confidence: U
 parents:
   father: dan-mohr
   mother: bonnie-roloff
-  confidence: C
-notes: One of Dan and Bonnie Mohr's three children.
-sources:
-  - dan-mohr-obit
+  confidence: U
+sources: [bertha-suko-descendants-2002, suko-roloff-1990-printouts]

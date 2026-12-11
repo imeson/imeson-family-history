@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-kerner
+name: Jacob Kerner
+sex: M
+living: false
+confidence: U
+birth:
+  date: 15 Nov 1809
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 27 Nov 1886
+  confidence: U
+  sources: [cj-krueger-booklet]
+spouses:
+  - person: gottliebe-kerner
+conflicts:
+  - "Death 17 Nov (handwritten chart) vs 27 Nov 1886 (typed)."
+sources: [cj-krueger-booklet, maydell-mohr-ancestor-chart]

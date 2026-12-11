@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ralph-smith
+name: Ralph Smith
+sex: M
+living: false
+confidence: U
+birth:
+  date: about 1766
+  place: Norham parish, Northumberland
+  confidence: U
+  sources: [lco-dodds-1578]
+spouses:
+  - person: isobel-curry
+    marriage:
+      date: 7 Jun 1782
+      place: Ford, Northumberland (Dissenters)
+      confidence: U
+      sources: [lco-dodds-1578]
+notes: "Candidate father of Sarah Smith Dodds (naming pattern and sibling migration to Ontario). P-/U."
+sources: [lco-dodds-1578]

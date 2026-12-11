@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francois-regis-garon-sr
+name: François-Régis Garon Sr.
+sex: M
+living: false
+confidence: P
+death:
+  date: 6 May 1861
+  place: Baie-des-Sables, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+parents:
+  father: jean-marie-garon
+  mother: marie-louise-girardier
+  confidence: P
+spouses:
+  - person: marie-angelique-fortin
+    marriage:
+      date: 18 Nov 1811
+      place: St-François-d'Assise, Beauceville, Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois]
+sources: [nosorigines-raiche-francois]

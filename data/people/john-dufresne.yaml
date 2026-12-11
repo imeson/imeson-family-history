@@ -1,17 +1,9 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: john-dufresne
-name: John DuFresne
+name: John Dufresne
 sex: M
 living: false
 confidence: C
-birth:
-  date: about 1893
-  place: Canada
-  confidence: C
-  sources: []
-parents:
-  father: john-louis-dufresne
-  mother: delphine-bergeron
-  confidence: C
+notes: "Named as father of John L. Dufresne on the 1920 Michigan death index."
 sources:
-  - fs-MSM9-GM3
+  - mi-preservica-dufresne-1920

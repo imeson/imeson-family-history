@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-frederick-weiss
+name: John Frederick Weiss
+sex: M
+living: false
+confidence: U
+birth:
+  date: 29 Sep 1816
+  place: Germany (Posen in Prussia? per chart)
+  confidence: U
+  sources: [maydell-mohr-ancestor-chart, mohr-family-history-typed]
+death:
+  date: 2 Mar 1900
+  place: Salem, Texas
+  confidence: U
+  sources: [maydell-mohr-ancestor-chart]
+spouses:
+  - person: charlotte-homburg
+    note: second wife
+    confidence: U
+notes: "Father of Lydia Weiss. Narrative says he was from Wehdem; chart suggests Posen—both U."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

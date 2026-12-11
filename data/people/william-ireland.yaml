@@ -8,20 +8,22 @@ birth:
   date: 17 May 1799
   place: Dundee, Scotland
   confidence: P
-  sources:
-    - rw145n
+  sources: [rw145n, werelate-alexander-ireland]
 death:
   date: 4 Sep 1870
   place: Dundee, Scotland
   confidence: P
-  sources:
-    - rw145n
+  sources: [rw145n]
+parents:
+  father: william-ireland-1764
+  mother: elizabeth-keay
+  confidence: P
 spouses:
   - person: mary-lowden
 facts:
   - type: Occupation
-    text: Jute weaver.
+    text: Jute weaver; later keeper of a cemetery at 98 Ferry Road (WeRelate).
     confidence: P
-    sources:
-      - rw145n
-sources: []
+    sources: [rw145n, werelate-alexander-ireland]
+notes: "NOT the father of John Smith Ireland. Under the corrected tree he is John's uncle (brother of Alexander Ireland, 1802). The RootsWeb page layout had made William and Mary look like John's parents; John's own [Parents] link and baptism point to Alexander and Isobel Urquhart."
+sources: [rw145n]

@@ -27,6 +27,15 @@ parents:
   father: ferdinand-suko
   mother: anna-maria-widmer
   confidence: P
+spouses:
+  - person: ewald-roloff
+    marriage:
+      date: 20 Oct 1918
+      place: Freudenfeld Congregational Church, Warden, Washington
+      confidence: U
+      sources: [bertha-suko-descendants-2002]
+notes: "Born in Tarutino, Bessarabia, Bertha crossed into Washington State life with the Suko migration and married Ewald Roloff at Freudenfeld Congregational in 1918 (U). The 2002 descendant register preserves both a hard middle chapter—divorce in 1943, remarriage at the farmhouse in 1945—and her long membership with Ewald at Warden Congregational after they rejoined the church. She died of Alzheimer's in Othello in 1995; grave dates are Confirmed."
 sources:
   - fag-14812964
   - brp-i16132
+  - bertha-suko-descendants-2002

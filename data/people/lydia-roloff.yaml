@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lydia-roloff
+name: Lydia Roloff
+sex: F
+living: false
+confidence: U
+birth:
+  date: 18 Oct 1890
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+death:
+  date: 25 Jan 1983
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: samuel-roloff-1863
+  mother: magdalena-rauther
+  confidence: U
+sources: [suko-roloff-1990-printouts]

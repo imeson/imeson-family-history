@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-lefrancois
+name: Joseph Lefrançois
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: rose-boucher
+notes: "Named as Herméline's father in Maskinongé compiled databases (U until the 1874 act is read)."
+sources: [joachim-leblanc-n383]

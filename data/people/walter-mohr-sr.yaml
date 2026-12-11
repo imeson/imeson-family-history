@@ -1,43 +1,38 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: walter-mohr-sr
-name: Walter Adolph Fritz Mohr Sr.
+name: Walter A. Mohr
 sex: M
 living: false
 confidence: C
 also_known_as:
-  - Walter A. Mohr
+  - Walter Adolph Fritz Mohr
 birth:
   date: 10 Jan 1900
   confidence: C
-  sources:
-    - fag-96151675
+  sources: [fag-96151620, mohr-family-history-typed]
 death:
   date: 16 Sep 1985
   confidence: C
-  sources:
-    - fag-96151675
+  sources: [mohr-family-history-typed]
 burial:
   place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
   confidence: C
-  sources:
-    - fag-96151675
+  sources: [fag-96151620]
 parents:
   father: george-e-mohr
   mother: wilhelmine-bosse
-  confidence: P
+  confidence: C
 spouses:
   - person: hilda-krueger
     marriage:
-      date: Nov 1922
-      place: Washington Co., Texas
-      confidence: C
-      sources:
-        - genlookups-washtx-m
-conflicts:
-  - An index entry for a Walter A. Mohr born 21 Nov 1889, died 16 May 1977 (WWI service) is a different man and is not merged here.
-notes: "Children's obituaries name their parents as Walter A. and Hilda (Krueger) Mohr of Washington, Texas; seven children: Lydia (Rust), May Dell (Lanham), Walter G. \"Jack\", Daniel, Roger, Virginia (Layton) and Jerry."
-sources:
-  - fag-96151675
-  - dan-mohr-obit
-  - lydia-rust-obit
-  - roger-mohr-obit
+      date: 9 Nov 1922
+      place: Friedens UCC, Washington, Texas
+      confidence: U
+      sources: [mohr-family-history-typed]
+facts:
+  - type: Baptism
+    text: Baptized 25 Mar 1900 as Walter Adolph Fritz Mohr (Pastor Schlundt); confirmed 5 Apr 1914 (Pastor J. Werkenthin).
+    confidence: U
+    sources: [mohr-family-history-typed]
+notes: "Church pianist/organist who courted Hilda on a white horse, raised seven children through beef clubs and Model Ts, and died of a massive stroke in 1985 (typed history, U beside confirmed relationships)."
+sources: [fag-96151620, dan-mohr-obit, mohr-family-history-typed]

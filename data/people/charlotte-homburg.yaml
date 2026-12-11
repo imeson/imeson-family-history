@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charlotte-homburg
+name: Charlotte (Homburg) Weiss
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Charlotte Hamburg
+birth:
+  date: 1 Oct 1831
+  place: Wehdem, Germany
+  confidence: U
+  sources: [maydell-mohr-ancestor-chart, mohr-family-history-typed]
+parents:
+  father: henry-homburg
+  mother: williamine-homburg
+  confidence: U
+spouses:
+  - person: john-frederick-weiss
+facts:
+  - type: Immigration
+    text: One of nine children; voyage to Texas took 13 weeks (typed family history).
+    confidence: U
+    sources: [mohr-family-history-typed]
+notes: "Lydia Weiss's mother. The thirteen-week crossing and Wehdem origin are family-compiled memories (U), waiting on church books and passenger lists."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

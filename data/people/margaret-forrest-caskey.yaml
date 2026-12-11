@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-forrest-caskey
+name: Margaret (Forrest) Caskey
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about Aug 1896"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+death:
+  date: "1979"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: P
+sources: [fs-LZPL-DFF]

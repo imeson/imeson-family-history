@@ -1,0 +1,41 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ben-krueger
+name: Ben "Bennie" Krueger
+sex: M
+living: false
+confidence: U
+also_known_as:
+  - Bennie Krueger
+birth:
+  date: 9 Nov 1904
+  confidence: U
+  sources: [cj-krueger-booklet, mohr-family-history-typed]
+parents:
+  father: charlie-j-krueger
+  mother: malinda-loesch
+  confidence: U
+spouses:
+  - name: Anna Bosse
+    confidence: U
+  - name: Eula Mae Trammell Pettiette
+    note: second wife
+    confidence: U
+facts:
+  - type: Occupation
+    text: Brenham police officer ($80/month) in 1933; later Texas Ranger; bailiff in Athens, Texas, at age 75 in 1980.
+    confidence: U
+    sources: [tyler-courier-ben-krueger-1980, mohr-family-history-typed]
+  - type: Encounter
+    text: "Fall 1933: with Officer Arthur Sternberg told occupants of a parked black Chevy on the Houston Highway near Brenham to move on; next morning learned Bonnie and Clyde had slipped through police set-ups. A jailer later said Bonnie nearly shot him (machine gun under a blanket) but held fire for fear of hitting Clyde or the driver. Family booklet and 1980 Tyler Courier-Times-Telegraph article (U until cross-checked against 1930s papers and Ranger rosters)."
+    confidence: U
+    sources: [tyler-courier-ben-krueger-1980, mohr-family-history-typed]
+notes: "Hilda's half-brother. The 1980 Athens interview paints a Depression-era night on the Houston Highway: two local officers, a black Chevy, buggy-eyed silence from a woman in the front seat—and only later the realization that Bonnie Parker had a machine gun under the blanket. Treat the story as family- and newspaper-reported (U) until primary 1933 coverage and Ranger service files are checked."
+images:
+  - file: photos/ben-krueger-1980.jpg
+    caption: "Former Texas Ranger Ben Krueger, staff photo by John Harrison, Tyler Courier-Times-Telegraph, 15 Jun 1980."
+    source: tyler-courier-ben-krueger-1980
+    portrait: true
+  - file: photos/ben-krueger-clipping-1980.jpg
+    caption: "Full clipping: ETexan Recalls Danger With Bonnie, Clyde (Pat Record), 15 Jun 1980."
+    source: tyler-courier-ben-krueger-1980
+sources: [tyler-courier-ben-krueger-1980, cj-krueger-booklet, mohr-family-history-typed]

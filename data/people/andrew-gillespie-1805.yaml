@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andrew-gillespie-1805
+name: Andrew Gillespie
+sex: M
+living: false
+confidence: U
+birth:
+  date: "1805"
+  confidence: U
+  sources: [fs-PMNZ-FCC]
+death:
+  date: 24 Oct 1876
+  confidence: U
+  sources: [fs-PMNZ-FCC]
+spouses:
+  - person: marion-blair
+notes: "FS tree only. Names fit Helen Blair Gillespie and grandson Andrew Gillespie Forrest. Sibling list on the FS page may merge two families (two Margarets; an Andrew born the same year as Helen)."
+sources: [fs-PMNZ-FCC]

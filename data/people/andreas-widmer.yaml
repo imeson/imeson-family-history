@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-widmer
+name: Andreas Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: 15 Jan 1755
+  place: Boll, Württemberg
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 10 Mar 1826
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: jakob-widmer-1703
+  confidence: U
+facts:
+  - type: Marriage
+    text: Married 18 Nov 1777 per Dick Suko ancestor chart (spouse name uncertain across taped seam).
+    confidence: U
+    sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart]

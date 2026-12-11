@@ -5,25 +5,31 @@ sex: F
 living: false
 confidence: C
 birth:
-  date: Jun 1873
+  date: 2 Jul 1873
   place: Glasgow, Scotland
-  confidence: C
-  sources:
-    - fag-187633065
+  confidence: P
+  sources: [fs-L4QL-6MD, fag-187633065]
 death:
-  date: "1954"
-  confidence: C
-  sources:
-    - fag-187633065
+  date: 2 Nov 1954
+  place: Chicago, Illinois
+  confidence: P
+  sources: [fs-L4QL-6MD, fag-187633065]
 burial:
   place: Mount Hope Cemetery, Chicago, Illinois
   confidence: C
-  sources:
-    - fag-187633065
+  sources: [fag-187633065]
 parents:
   father: william-cameron
-  mother: margaret-weir
+  mother: margaret-weir-cameron
   confidence: P
 spouses:
   - person: andrew-forrest
-sources: []
+    marriage:
+      date: 6 Aug 1895
+      place: Pittsburgh, Allegheny Co., Pennsylvania
+      confidence: P
+      sources: [fs-L4QL-6MD]
+conflicts:
+  - "Birth: Jun 1873 (Find a Grave) vs 2 Jul 1873 (FS tree)."
+notes: "Daughter of William Cameron and Margaret Weir of the Lanarkshire mining towns. Her Cook County death entry naming daughter Eleanor Forrest Warke helps lock the mother–daughter link."
+sources: [fag-187633065, fs-L4QL-6MD]

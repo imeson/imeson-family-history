@@ -1,21 +1,30 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: jacob-widmer
-name: Jacob J. Widmer Sr.
+name: Jakob Widmer
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Jacob Widmer #2
 birth:
-  date: "1849"
-  confidence: P
-  sources:
-    - fag-141418097
+  date: 8 May 1849
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]
 death:
-  date: "1917"
+  date: 17 Apr 1917
+  place: Warden, Grant Co., Washington
   confidence: P
-  sources:
-    - fag-141418097
-notes: Named as Anna Maria Suko's father in her Find a Grave biography; he emigrated to the U.S. about 1901.
+  sources: [fag-141418056]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: U
 spouses:
   - person: dorothea-finkbeiner
-sources:
-  - fag-141418097
+    marriage:
+      date: 20 Nov 1870
+      confidence: U
+      sources: [bonnie-roloff-ancestor-chart]
+notes: "Named as Anna Maria Suko's father; emigrated to the U.S. about 1901."
+sources: [suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

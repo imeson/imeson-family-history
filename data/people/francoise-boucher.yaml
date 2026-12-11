@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francoise-boucher
+name: Françoise (Boucher) Garon
+sex: F
+living: false
+confidence: P
+birth:
+  date: 7 Aug 1728
+  place: Québec
+  confidence: P
+  sources: [wikitree-garon-30]
+spouses:
+  - person: jean-baptiste-garon
+sources: [wikitree-garon-30]

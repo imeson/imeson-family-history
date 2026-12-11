@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-widmer
+name: Johann Georg Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: 21 Jan 1790
+  place: Marschalkenzimmern, Württemberg
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 28 Jul 1841
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: andreas-widmer
+  confidence: U
+facts:
+  - type: Marriage
+    text: Married 5 Nov 1818 per Dick Suko ancestor chart (spouse name uncertain across taped seam).
+    confidence: U
+    sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart]

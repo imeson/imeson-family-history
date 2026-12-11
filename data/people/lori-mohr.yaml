@@ -1,13 +1,16 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: lori-mohr
-name: Lori (Mohr) Young
+name: Lori Jean (Mohr) Sharp
 sex: F
 living: true
-confidence: C
+confidence: U
+also_known_as:
+  - Lori (Mohr) Young
+birth:
+  date: "1964"
+  confidence: U
 parents:
   father: dan-mohr
   mother: bonnie-roloff
-  confidence: C
-notes: One of Dan and Bonnie Mohr's three children.
-sources:
-  - dan-mohr-obit
+  confidence: U
+sources: [bertha-suko-descendants-2002, suko-roloff-1990-printouts]

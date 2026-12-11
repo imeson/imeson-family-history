@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-widmer-1826
+name: Jakob Widmer
+sex: M
+living: false
+confidence: U
+also_known_as:
+  - Jacob Widmer #1
+birth:
+  date: 28 Feb 1826
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 13 Oct 1892
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: johann-georg-widmer
+  confidence: U
+spouses:
+  - person: friederika-irion
+    marriage:
+      date: 28 Oct 1848
+      confidence: U
+      sources: [bonnie-roloff-ancestor-chart]
+conflicts:
+  - "1990 printouts give birth c.1820; chart gives 28 Feb 1826."
+sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]

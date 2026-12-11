@@ -6,11 +6,11 @@ living: false
 confidence: C
 birth:
   date: 21 Mar 1896
-  place: Bessarabia, Russian Empire (Kulm or Tarutino)
-  confidence: C
+  place: Kulm, Bessarabia, Russian Empire
+  confidence: U
   sources:
-    - fag-14812967
-    - brp-i16077
+    - bonnie-roloff-ancestor-chart
+    - bertha-suko-descendants-2002
 death:
   date: 18 Nov 1980
   place: Othello, Adams Co., Washington
@@ -31,19 +31,20 @@ spouses:
   - person: bertha-suko
     marriage:
       date: 20 Oct 1918
-      place: Warden, Grant Co., Washington
-      confidence: P
+      place: Freudenfeld Congregational Church, Warden, Washington
+      confidence: U
       sources:
-        - brp-f11412
-conflicts:
-  - "Birthplace: Tarutino (Find a Grave) vs Kulm, Akkerman district (compiled tree). Both are German colonies in Bessarabia a few miles apart."
+        - bertha-suko-descendants-2002
 facts:
-  - type: Military
-    text: Veteran (Find a Grave).
-    confidence: P
-    sources:
-      - fag-14812967
+  - type: Divorce and remarriage
+    text: Separated then divorced in 1943 (Ewald lived in Milton-Freewater, OR); remarried Bertha 6 Sep 1945 at the Roloff farmhouse between Othello and Warden; rejoined the church in 1952. Retired from farming 1965; fisherman, bowler, hunter.
+    confidence: U
+    sources: [bertha-suko-descendants-2002]
+conflicts:
+  - "Birthplace: Tarutino (Find a Grave) vs Kulm (2002 register / chart). Prefer Kulm as U from family register; both are nearby Bessarabian colonies."
+notes: "Bonnie's father, a Bessarabian-born farmer whose life in the Columbia Basin is told most fully in the 2002 Bertha Suko descendant register (U). He married Bertha at Freudenfeld in 1918, separated and divorced in 1943 while living in Milton-Freewater, Oregon, then remarried her at the Roloff farmhouse between Othello and Warden in September 1945 and rejoined the church in 1952. After retiring from farming in 1965 he was remembered as a fisherman, bowler, and hunter. Birthplace still conflicts between Tarutino (Find a Grave) and Kulm (family register)."
 sources:
   - fag-14812967
   - brp-i16077
-  - brp-f11412
+  - bertha-suko-descendants-2002
+  - suko-roloff-1990-printouts

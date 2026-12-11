@@ -63,7 +63,9 @@
       if (p.f) {
         flag = '<img class="origin-flag" src="/flags/' + esc(p.f) + '.svg" width="18" height="12" alt="' + esc(p.ft || 'Historical origin') + '" title="' + esc(p.ft || 'Historical origin') + '" loading="lazy" decoding="async">';
       }
-      html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + (p.f ? ' has-flag' : '') + '" data-id="' + esc(n.id) + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
+      var photo = (showPhotos && p.ph) ? '<img class="card-photo" src="/' + esc(p.ph) + '" alt="" loading="lazy" decoding="async">' : '';
+      html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + (p.f ? ' has-flag' : '') + (showPhotos && p.ph ? ' has-photo' : '') + '" data-id="' + esc(n.id) + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
+        + photo
         + flag
         + '<span class="conf conf-' + esc(p.c) + '" title="' + ({ C: 'Confirmed', P: 'Probable', U: 'Unverified' }[p.c]) + '">' + esc(p.c) + '</span>'
         + '<span class="nm">' + esc(p.n) + '</span><span class="ls">' + esc(p.l || (p.v ? 'Living' : '')) + (n.kind === 'sibling' ? ' <i>' + (n.half ? 'half-' : '') + 'sibling</i>' : '') + '</span></a>';
@@ -77,6 +79,8 @@
   }
   function labelPx() { return window.innerWidth < 600 ? 11 : 14; }
   function ordinal(n) { return (n % 10 === 1 && n !== 11) ? 'st' : (n % 10 === 2 && n !== 12) ? 'nd' : (n % 10 === 3 && n !== 13) ? 'rd' : 'th'; }
+  // Text-size controls were removed; keep a fixed scale so fit/center math stays consistent.
+  function textScale() { return 1; }
   // Leave clear space for the fixed zoom stack (right) and legend (bottom-left).
   function viewPad() { return { l: 24, r: 78, t: 24, b: 230 }; }
   function fit(animate) {
@@ -168,6 +172,18 @@
   // legend
   var sibs = document.getElementById('sibs'); sibs.checked = mode === 'full';
   sibs.onchange = function () { mode = sibs.checked ? 'full' : 'compact'; localStorage.setItem('fh-mode', mode); render(); if (highlighted && D.layouts[mode].nodes.some(function (n) { return n.id === highlighted; })) center(highlighted, T.k, false); else fit(false); };
+  // Photos on cards: default OFF. Only turn on when localStorage explicitly stores '1'.
+  var showPhotos = localStorage.getItem('fh-photos') === '1';
+  var photos = document.getElementById('photos');
+  if (photos) {
+    photos.checked = showPhotos;
+    photos.onchange = function () {
+      showPhotos = !!photos.checked;
+      localStorage.setItem('fh-photos', showPhotos ? '1' : '0');
+      render();
+      if (highlighted && D.layouts[mode].nodes.some(function (n) { return n.id === highlighted; })) center(highlighted, T.k, false);
+    };
+  }
   document.getElementById('branchlist').innerHTML = D.branches.map(function (b) { return '<a class="bl" href="/people/' + esc(b.person) + '/" style="--bc:' + b.color + '"><i></i>' + esc(b.label) + '<small>' + esc(b.origin || '') + '</small></a>'; }).join('');
   // search
   var q = document.getElementById('q'), res = document.getElementById('results'), items = [], sel = -1;

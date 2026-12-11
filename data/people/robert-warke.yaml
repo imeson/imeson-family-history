@@ -2,11 +2,27 @@
 id: robert-warke
 name: Robert Warke
 sex: M
-living: true
-confidence: C
-parents:
-  father: bill-warke
-  mother: corrine-mizener
-  confidence: C
-sources:
-  - corrine-obit
+living: false
+confidence: P
+birth:
+  date: about 1872
+  place: County Londonderry or County Donegal, Ireland
+  confidence: U
+  sources: [donegal-1901-stjohnston, sbn-warke-robert]
+spouses:
+  - person: lizzie-warke
+facts:
+  - type: Census
+    text: "1901 St Johnston town, Taughboyne, Donegal, house 31: head, Presbyterian, tailor & clothier, age 28, born Londonderry; wife Lizzie; children Lilly, Robert, Willie (2), James."
+    confidence: P
+    sources: [donegal-1901-stjohnston]
+  - type: Census
+    text: Indexed again at St Johnstown in 1911 with children including Willie ~1899.
+    confidence: P
+    sources: [sbn-warke-robert, sbn-warke-willie]
+conflicts:
+  - "Birthplace: Londonderry (1901) vs Co. Donegal (1911 index)."
+open_questions:
+  - Marriage to Lizzie ~1893-94 (likely GRONI, Co. Londonderry) and his own parents.
+notes: "Probable father of evangelist William Warke of Saint Johnston. The 1901 household is the only Warke family in St Johnston, and Willie's age matches a June 1898 birth. Robert worked as a tailor and clothier in a Presbyterian household a short walk from Sion Mills, where William later said he was converted."
+sources: [donegal-1901-stjohnston, sbn-warke-robert]

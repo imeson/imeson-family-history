@@ -1,16 +1,29 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: amelia-lafrance
-name: Amelia (LaFrance?) Paquin
+name: Herméline (Lefrançois) Paquin
 sex: F
 living: false
-confidence: C
+confidence: P
+also_known_as:
+  - Armelia Paquin
+  - Amelia LaFrance
+  - Hermeline Lefrancois
 birth:
   date: Mar 1856
   confidence: C
-  sources:
-    - fs-MS9D-Z21
+  sources: [fs-MS9D-Z21]
+parents:
+  father: joseph-lefrancois
+  mother: rose-boucher
+  confidence: U
 spouses:
   - person: edward-paquin
+    marriage:
+      date: 18 Aug 1874
+      place: Sainte-Ursule, Maskinongé Co., Quebec
+      confidence: P
+      sources: [joachim-leblanc-n383, nosorigines-paquin-antoine]
 conflicts:
-  - Maiden name indexed as Lafrancman / La Francewan (1901), la Francin (1900). A partly fictional blog names her Hermeline LaFrancois (U).
+  - "Maiden name indexed as Lafrancman / La Francewan / la Francin in US records; Quebec sources identify Herméline Lefrançois (P)."
+notes: "Alfreda Paquin's mother. The 1900 census says she and Ed had been married 26 years (i.e. 1874), matching the Sainte-Ursule marriage."
 sources: []

@@ -4,28 +4,20 @@ name: Anna Maria (Widmer) Suko
 sex: F
 living: false
 confidence: P
-also_known_as:
-  - Marie Suko
 birth:
   date: 22 Dec 1871
-  place: Wittenberg (Vittenberg), Bessarabia, Russian Empire
-  confidence: P
-  sources:
-    - fag-141418097
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
 death:
   date: 9 Jul 1960
-  place: Othello, Adams Co., Washington
+  place: Warden, Grant Co., Washington
   confidence: P
-  sources:
-    - fag-141418097
-burial:
-  place: Sunset Memorial Gardens, Warden, Grant Co., Washington
-  confidence: C
-  sources:
-    - fag-141418097
+  sources: [fag-141418056]
 parents:
   father: jacob-widmer
   mother: dorothea-finkbeiner
-  confidence: P
-sources:
-  - fag-141418097
+  confidence: U
+spouses:
+  - person: ferdinand-suko
+sources: [suko-roloff-1990-printouts, fag-141418056]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-widmer-1646
+name: Jakob "The Younger" Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: "1646"
+  place: Boll, Württemberg
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 25 May 1727
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+spouses:
+  - person: anna-eck
+notes: "Furthest Widmer on Dick Suko's chart (~11 generations above Katharine). Generation links read from taped chart layout (U)."
+sources: [bonnie-roloff-ancestor-chart]

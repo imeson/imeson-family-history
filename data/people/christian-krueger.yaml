@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-krueger
+name: Christian Krueger
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: anna-marie-krueger
+facts:
+  - type: Immigration
+    text: Family booklet says he came from Germany with wife Anna Marie and four children (Marie, Dorothia, William, Frederick) on the liner Gaston, Hamburg to Galveston, 1860; settled Cole Creek Branch / Berlin, Washington Co., Texas.
+    confidence: U
+    sources: [cj-krueger-booklet, mohr-family-history-typed]
+  - type: Death
+    text: Dead by 29 Aug 1863 (Anna Marie sold land as widow); grave never found (booklet).
+    confidence: U
+    sources: [krueger-land-sheet, cj-krueger-booklet]
+notes: "The C.J. Krueger Family booklet opens the Texas Krueger story with Christian and Anna Marie crossing on the Gaston in 1860—four children, a new life on Cole Creek Branch, and a father whose grave the family never found. Land notes show him deceased by August 1863. All of this is family-compiled (U) until passenger lists and deeds are checked."
+images:
+  - file: photos/krueger-cabin-cover.jpg
+    caption: "Uncaptioned log cabin on the cover of The C.J. Krueger Family booklet (Irene Krueger Buck). Possibly the Krueger cabin where Hilda stayed with her grandmother—unconfirmed."
+    source: cj-krueger-booklet
+    portrait: true
+sources: [cj-krueger-booklet, mohr-family-history-typed, krueger-land-sheet]

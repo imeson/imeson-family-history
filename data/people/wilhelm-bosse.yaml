@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelm-bosse
+name: Wilhelm Bosse
+sex: M
+living: false
+confidence: U
+birth:
+  date: 5 Apr 1835
+  place: Germany
+  confidence: U
+  sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+death:
+  date: 20 Dec 1923
+  place: Washington, Texas
+  confidence: U
+  sources: [maydell-mohr-ancestor-chart]
+spouses:
+  - person: henrietta-emsoff
+    marriage:
+      date: "1861"
+      place: New Wehdem Church, Washington Co., Texas
+      confidence: U
+      sources: [mohr-family-history-typed]
+facts:
+  - type: Military
+    text: "Confederate service (family abstract, U): Private, Co. C Waul's Legion (Capt. Otto Nathusius), enlisted 16 Jun 1862 Camp Waul; captured and paroled Vicksburg 4 Jul 1863; AWOL since Nov 1863; consolidated into Timmons' Regiment Texas Infantry Mar 1864; paroled Houston 28 Jun 1865. Lead for NARA/Texas State Archives files."
+    confidence: U
+    sources: [mohr-family-history-typed]
+notes: "Father of Wilhelmine (Minnie) Bosse Mohr. The typed history reads like a service-record abstract of a young German Texan swept into Waul's Legion, paroled at Vicksburg, and finally paroled again at Houston in June 1865—family-compiled until the compiled service record is pulled."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

@@ -11,11 +11,12 @@ birth:
   sources:
     - fag-141418056
 death:
-  date: 21 Dec 1940
+  date: 1 Dec 1940
   place: Warden, Grant Co., Washington
-  confidence: P
+  confidence: U
   sources:
-    - fag-141418056
+    - suko-roloff-1990-printouts
+    - bonnie-roloff-ancestor-chart
 burial:
   place: Sunset Memorial Gardens, Warden, Grant Co., Washington
   confidence: C
@@ -26,21 +27,26 @@ parents:
   mother: wilhelmine-uttecht
   confidence: P
 spouses:
+  - person: marie-gearman
+    confidence: U
   - person: anna-maria-widmer
     marriage:
       date: 7 Nov 1892
       place: Tarutino area, Bessarabia
-      confidence: P
+      confidence: U
       sources:
-        - fag-141418056
-  - name: Maria Gierrmann
-    note: first wife, died June 1892 (Find a Grave biography)
-    confidence: P
+        - suko-roloff-1990-printouts
 facts:
   - type: Immigration
-    text: Emigrated with his family in 1902 via Ellis Island to Ritzville, Washington, then homesteaded at Warden.
-    confidence: P
-    sources:
-      - fag-141418056
+    text: Children born in Bessarabia through Oct 1900; Clara born Warden Jul 1902—arrival about 1901-02.
+    confidence: U
+    sources: [suko-roloff-1990-printouts]
+conflicts:
+  - "Death 1 Dec 1940 on every family scan/printout/chart vs 21 Dec 1940 on Find a Grave. Prefer scan date as U pending a death certificate; FG date flagged."
+  - "Marriage to Anna Maria 7 Nov 1892 (1990 printouts, prior site) vs 5 Nov 1892 (chart IMG_1349)."
+  - "First wife Marie Gearman (printouts) vs Maria Gierrmann (Find a Grave)."
+notes: "Bertha's father. After first wife Marie and an infant died in 1891 he remarried Anna Maria Widmer in the Tarutino area and brought the family to Warden, Washington about 1901–02—children still born in Bessarabia through 1900, Clara born at Warden in 1902 (U). Family scans agree he died 1 Dec 1940; Find a Grave says 21 Dec—both flagged until a death certificate decides."
 sources:
   - fag-141418056
+  - suko-roloff-1990-printouts
+  - bonnie-roloff-ancestor-chart

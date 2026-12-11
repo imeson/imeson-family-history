@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joachim-suko
+name: Joachim Suko
+sex: M
+living: false
+confidence: U
+birth:
+  date: 8 Aug 1809
+  place: Kol. Wilhelmsdorf / Ostrolenka / Lomza, Duchy of Warsaw (Poland)
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 12 Dec 1849
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: yakum-suko
+  confidence: U
+spouses:
+  - person: friedricka-brunsch
+    marriage:
+      date: 23 Feb 1831
+      place: Tarutino, Bessarabia
+      confidence: U
+      sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart]

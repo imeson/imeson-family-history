@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedricka-kerner
+name: Friedricka (Kerner) Krueger
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Fredericka Kerner
+birth:
+  date: 24 Aug 1840
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 8 Dec 1924
+  confidence: U
+  sources: [cj-krueger-booklet]
+parents:
+  father: jacob-kerner
+  mother: gottliebe-kerner
+  confidence: U
+spouses:
+  - person: william-krueger
+notes: "Hilda's paternal grandmother; the typed narrative says young Hilda spent time in the log cabin with her Krueger grandmother."
+sources: [cj-krueger-booklet, mohr-family-history-typed]

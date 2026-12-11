@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christof-mohr
+name: Christof Mohr
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: henrietta-schloegel
+notes: "Family originally from Silbiz, Bavaria (typed spelling, unverified). Parents or grandparents of Henry Mohr per the typed history."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]

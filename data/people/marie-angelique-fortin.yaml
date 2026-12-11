@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-angelique-fortin
+name: Marie-Angélique (Fortin) Garon
+sex: F
+living: false
+confidence: P
+birth:
+  date: 9 Oct 1791
+  place: St-François-de-Beauce, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+spouses:
+  - person: francois-regis-garon-sr
+sources: [nosorigines-raiche-francois]

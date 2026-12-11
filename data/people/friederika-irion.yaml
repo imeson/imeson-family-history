@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friederika-irion
+name: Friederika (Irion) Widmer
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Fredericka Iroen
+birth:
+  date: 7 Feb 1831
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 11 Jun 1906
+  place: Wittenburg, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+spouses:
+  - person: jacob-widmer-1826
+sources: [bonnie-roloff-ancestor-chart]

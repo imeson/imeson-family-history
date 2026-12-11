@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jane-byres
+name: Jane (Byres) Cameron
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: david-cameron-1820
+notes: "FS tree only. Surname preserved in granddaughter Jane Byres Cameron."
+sources: [fs-L4QL-DT6]

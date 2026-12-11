@@ -3,17 +3,23 @@ id: dorothea-finkbeiner
 name: Dorothea (Finkbeiner) Widmer
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
-  date: "1851"
-  confidence: P
-  sources:
-    - fag-141418097
+  date: 12 Jan 1851
+  place: Kulm, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
 death:
-  date: "1931"
-  confidence: P
-  sources:
-    - fag-141418097
-notes: Named as Anna Maria Suko's mother in her Find a Grave biography.
-sources:
-  - fag-141418097
+  date: 24 Jan 1931
+  place: near Ralston, Washington
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: U
+spouses:
+  - person: jacob-widmer
+conflicts:
+  - "Birth 12 Jan 1856 (1990 printouts) vs 12 Jan 1851 (2002 chart). Prefer chart pending a record."
+sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]

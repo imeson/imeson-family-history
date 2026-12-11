@@ -1,17 +1,39 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: regis-garon
-name: Régis (or Richard) Garon
+name: François-Régis Garon
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Régis Garon
+  - Richard Garon (1932 death certificate garble)
+birth:
+  date: 14 Oct 1817
+  place: Nicolet area, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+death:
+  date: 15 Nov 1876
+  place: Le Bic, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+parents:
+  father: francois-regis-garon-sr
+  mother: marie-angelique-fortin
+  confidence: P
 spouses:
   - person: ursule-poirier
+    marriage:
+      date: 15 Sep 1840
+      place: St-Germain de Rimouski, Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois]
 facts:
   - type: Occupation
-    text: Cultivateur; witness at his daughter's 1868 marriage.
-    confidence: P
-    sources:
-      - fs-img-bic-1868
+    text: Cultivateur; named on daughter Émilie's 1868 marriage.
+    confidence: C
+    sources: [fs-img-bic-1868]
 conflicts:
-  - First name read as Régis (1868 register, uncertain) vs Richard (1932 death record).
-sources: []
+  - "First name Régis (1868 register) vs Richard (1932 death record of daughter)—treat Richard/Hazel as informant garbles."
+notes: "Father of Émilie Garon Raiche. Three Garon sisters married three Raiche brothers at Le Bic."
+sources: [fs-img-bic-1868]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gottliebe-kerner
+name: Gottliebe Kerner
+sex: F
+living: false
+confidence: U
+birth:
+  date: 6 Feb 1817
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 7 Feb 1890
+  confidence: U
+  sources: [cj-krueger-booklet]
+spouses:
+  - person: jacob-kerner
+conflicts:
+  - "Birth 5 Feb (chart) vs 6 Feb 1817 (typed)."
+sources: [cj-krueger-booklet]

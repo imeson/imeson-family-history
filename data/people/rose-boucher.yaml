@@ -1,0 +1,9 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rose-boucher
+name: Rose (Boucher) Lefrançois
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: joseph-lefrancois
+sources: [joachim-leblanc-n383]

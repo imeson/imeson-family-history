@@ -6,12 +6,23 @@ living: true
 confidence: C
 also_known_as:
   - B.J. Roloff
+birth:
+  date: "1934"
+  place: Odessa, Washington
+  confidence: U
 parents:
   father: ewald-roloff
   mother: bertha-suko
   confidence: C
-notes: '"Miss Bonnie Jean Roloff ... daughter of Mr. and Mrs. Ewald Roloff" (Othello Outlook, 1953 wedding notice). Survived her husband Dan in 2024; treated as living. A compiled tree lists "B.J. Roloff", wife of Daniel Mohr, as the youngest child of Ewald Roloff and Bertha Suko.'
+spouses:
+  - person: dan-mohr
+    marriage:
+      date: "1953"
+      place: Warden, Washington
+      confidence: U
+notes: "Miss Bonnie Jean Roloff ... daughter of Mr. and Mrs. Ewald Roloff (Othello Outlook, 1953). Survived Dan in 2024; treated as living."
 sources:
   - outlook-1953-wedding
   - dan-mohr-obit
   - brp-f11412
+  - bertha-suko-descendants-2002

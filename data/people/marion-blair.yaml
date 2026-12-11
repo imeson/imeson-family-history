@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marion-blair
+name: Marion (Blair) Gillespie
+sex: F
+living: false
+confidence: U
+birth:
+  date: 4 Apr 1809
+  confidence: U
+  sources: [fs-PMNZ-FCC]
+death:
+  date: 5 Dec 1885
+  confidence: U
+  sources: [fs-PMNZ-FCC]
+spouses:
+  - person: andrew-gillespie-1805
+notes: "FS tree only (KH4S-8R3)."
+sources: [fs-PMNZ-FCC]

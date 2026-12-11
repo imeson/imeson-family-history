@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-brown-brooks
+name: Mary (Brown) Brooks
+sex: F
+living: false
+confidence: P
+death:
+  date: 29 Mar 1773
+  place: Howden, East Riding of Yorkshire, England
+  confidence: C
+  sources: [yprs-howden-brooks]
+spouses:
+  - person: joseph-brooks
+    marriage:
+      date: "1735"
+      place: Howden, East Riding of Yorkshire, England
+      confidence: C
+      sources: [yprs-howden-brooks]
+sources: [yprs-howden-brooks]

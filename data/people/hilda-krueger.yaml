@@ -4,11 +4,15 @@ name: Hilda (Krueger) Mohr
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Hilda L. Krueger
 birth:
   date: 5 Aug 1901
+  place: Whitman Community, Washington Co., Texas
   confidence: C
   sources:
     - fag-96151620
+    - mohr-family-history-typed
 death:
   date: 9 Feb 1987
   confidence: C
@@ -19,19 +23,34 @@ burial:
   confidence: C
   sources:
     - fag-96151620
-open_questions:
-  - 'Parents probably Charlie (Charles J.) Krueger (1870-1941) and Malinda Loesch Krueger (1876-1947) of Washington, Texas, both buried in Frieden Cemetery beside George E. and Wilhelmine Mohr. Evidence is circumstantial (P): her daughter Lydia was baptized "Lydia Wilhelmine Malinde Mohr" (Wilhelmine for the paternal grandmother, Malinde matching Malinda); Charlie and Malinda had eleven children, ten of them girls, at Washington and Friedens Church; Hilda (born 1901) fits the gap after their son Herbert (born and died 1900). No record yet names Hilda as their daughter.'
+parents:
+  father: charlie-j-krueger
+  mother: lydia-weiss
+  confidence: U
+spouses:
+  - person: walter-mohr-sr
+    marriage:
+      date: 9 Nov 1922
+      place: Friedens UCC, Washington, Texas
+      confidence: U
+      sources: [mohr-family-history-typed]
+facts:
+  - type: Name
+    text: "Middle initial L: her son Walter George Mohr Jr.'s Social Security record names his mother HILDA L KRUEGER."
+    confidence: C
+    sources: [sbn-mohr-walter-g]
+  - type: Baptism
+    text: Baptized Friedens Evangelical 13 Mar 1902 (Pastor Schlundt); confirmed 4 Apr 1915 (Pastor F. Piepenbrok).
+    confidence: U
+    sources: [mohr-family-history-typed]
+conflicts:
+  - "Earlier site guess that Malinda Loesch was her mother is corrected: booklet and narrative name Lydia Weiss; Malinda was Charlie's second wife (1903) and stepmother."
+notes: "Born on the Krueger farm two miles west of Friedens Church, Hilda lost her mother Lydia at fifteen months and grew up with stepmother Malinda and a houseful of half-siblings—including Ben, the future Ranger. She married Walter Mohr at Friedens in 1922, raised seven children in a house George Mohr built a mile south of the church in 1924, and died of cancer in 1987. Family-compiled details (U) sit beside confirmed grave dates (C)."
 sources:
   - fag-96151620
   - dan-mohr-obit
   - lydia-rust-obit
   - roger-mohr-obit
   - sbn-mohr-walter-g
-also_known_as:
-  - Hilda L. Krueger
-facts:
-  - type: Name
-    text: "Middle initial L: her son Walter George Mohr Jr.'s Social Security record names his mother \"HILDA L KRUEGER\"."
-    confidence: C
-    sources:
-      - sbn-mohr-walter-g
+  - cj-krueger-booklet
+  - mohr-family-history-typed

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bartholomaeus-widmer
+name: Bartholomäus Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: 6 Aug 1679
+  place: Boll, Württemberg
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 5 Mar 1752
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: jakob-widmer-1646
+  mother: anna-eck
+  confidence: U
+spouses:
+  - person: christina-heinzelmann
+sources: [bonnie-roloff-ancestor-chart]

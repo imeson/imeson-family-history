@@ -1,13 +1,34 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: adelaide-lavoie
-name: Adélaïde (Lavoie or Lacroix) Raiche
+name: Adélaïde (Lacroix) Raiche
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Adelaide Lacroix
+  - Adélaïde Lavoie (uncertain 1868 reading)
+birth:
+  date: 27 Sep 1812
+  place: Ste-Marie-de-Beauce, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois, wikitree-lacroix-413]
+death:
+  date: 3 Mar 1910
+  place: Le Bic, Quebec
+  confidence: P
+  sources: [nosorigines-raiche-francois, wikitree-lacroix-413]
+parents:
+  father: antoine-lacroix
+  mother: ursule-barbeau
+  confidence: P
 spouses:
   - person: francois-raiche
+    marriage:
+      date: 20 Nov 1837
+      place: Rimouski (St-Germain), Quebec
+      confidence: P
+      sources: [nosorigines-raiche-francois, wikitree-lacroix-413]
 conflicts:
-  - Surname read as Lavoie on the 1868 register (uncertain reading); a 2000 genealogy.com post gives Lacroix.
-sources:
-  - fs-img-bic-1868
-  - gcom-rache
+  - "Surname once read as Lavoie on the 1868 register (uncertain); NosOrigines, WikiTree, and a son's Massachusetts marriage name her Lacroix (P)."
+notes: "Lived nearly a century at Le Bic. Three of her Raiche sons married three Garon sisters."
+sources: [fs-img-bic-1868, gcom-rache, nosorigines-raiche-francois]

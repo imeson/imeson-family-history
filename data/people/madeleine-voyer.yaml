@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: madeleine-voyer
+name: Madeleine (Voyer) Resche
+sex: F
+living: false
+confidence: P
+birth:
+  date: 24 Aug 1764
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [wikitree-resche-5]
+death:
+  date: 5 Aug 1834
+  place: St-Roch, Québec
+  confidence: P
+  sources: [wikitree-resche-5]
+spouses:
+  - person: jean-baptiste-resche
+sources: [wikitree-resche-5]

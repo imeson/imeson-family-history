@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alexander-ireland-forgan
+name: Alexander Ireland
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: isobel-young
+notes: "WeRelate: William (c.1764) was probably christened 3 Jun 1764 Forgan, parents Alexander Ireland and Isobel Young (compiler's own probably)."
+sources: [werelate-alexander-ireland]

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-marie-krueger
+name: Anna Marie Krueger
+sex: F
+living: false
+confidence: U
+birth:
+  date: 15 Oct 1799
+  place: Prussia
+  confidence: U
+  sources: [cj-krueger-booklet, maydell-mohr-ancestor-chart]
+death:
+  date: 11 Jul 1887
+  place: Washington Co., Texas
+  confidence: U
+  sources: [cj-krueger-booklet]
+spouses:
+  - person: christian-krueger
+conflicts:
+  - "Death 11 Jul 1886 (handwritten chart) vs 1887 (typed booklet, twice)."
+notes: "Maiden name unknown. Buried in the Krueger family cemetery on the home place (booklet)."
+sources: [cj-krueger-booklet, maydell-mohr-ancestor-chart]

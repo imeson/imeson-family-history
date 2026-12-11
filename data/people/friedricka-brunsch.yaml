@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedricka-brunsch
+name: Friedricka (Brunsch) Suko
+sex: F
+living: false
+confidence: U
+birth:
+  date: "1813"
+  place: Poland
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  date: 15 May 1896
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+spouses:
+  - person: joachim-suko
+sources: [bonnie-roloff-ancestor-chart]

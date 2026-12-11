@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sebastien-poirier
+name: Sébastien Poirier
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1744
+  confidence: P
+  sources: [nosorigines-raiche-francois]
+spouses:
+  - person: marie-anne-petit
+notes: "Acadian, son of Jean-Baptiste Poirier and Marie-Josèphe Savoie (PRDH cited on WikiTree). Married ~1775 at Rimouski (no act survives)."
+sources: [nosorigines-raiche-francois]

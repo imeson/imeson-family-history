@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alexander-ireland-1802
+name: Alexander Ireland
+sex: M
+living: false
+confidence: P
+birth:
+  date: 28 Jun 1802
+  place: Dundee, Angus, Scotland
+  confidence: P
+  sources: [werelate-alexander-ireland]
+death:
+  date: 31 Oct 1858
+  place: Dundee, Scotland
+  confidence: U
+  sources: [werelate-alexander-ireland]
+parents:
+  father: william-ireland-1764
+  mother: elizabeth-keay
+  confidence: P
+spouses:
+  - person: isobel-urquhart
+    marriage:
+      date: 2 Dec 1823
+      place: Dundee, Scotland
+      confidence: P
+      sources: [werelate-alexander-ireland]
+facts:
+  - type: Occupation
+    text: Handloom weaver at Dundee (1841 Peters Building; 1851 Ferry Road, Carolina Port).
+    confidence: P
+    sources: [werelate-alexander-ireland]
+notes: "Father of John Smith Ireland (P, strong): John's 1832 Dundee baptism index and 1861 Ontario marriage both name Alexander Ireland and Isobel/Isabella Urquhart. He is not the same man as William Ireland (1799) who married Mary Lowden—that William was probably Alexander's older brother."
+sources: [werelate-alexander-ireland, lco-ireland-1590]

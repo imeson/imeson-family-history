@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isobel-curry
+name: Isobel (Curry) Smith
+sex: F
+living: false
+confidence: U
+spouses:
+  - person: ralph-smith
+notes: "Candidate mother of Sarah Smith Dodds; Sarah's eldest daughter was Isabella."
+sources: [lco-dodds-1578]

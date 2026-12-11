@@ -5,17 +5,25 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1836"
+  date: 5 Jul 1836
+  place: Tarutino, Bessarabia, Russian Empire
   confidence: P
-  sources:
-    - fag-141418056
+  sources: [fag-141418056, bonnie-roloff-ancestor-chart]
 death:
   date: "1897"
-  confidence: P
-  sources:
-    - fag-141418056
-notes: Named as Ferdinand Suko's father in his Find a Grave biography and family links.
+  place: Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: U
 spouses:
   - person: wilhelmine-uttecht
-sources:
-  - fag-141418056
+    marriage:
+      date: 27 Nov 1859
+      confidence: U
+      sources: [bonnie-roloff-ancestor-chart]
+conflicts:
+  - "1990 printouts give birth 1835 and Justina dates 1837-1870; chart/site prefer 1836 and 1840-1871."
+sources: [fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-garon
+name: Jean-Baptiste Garon
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 Jun 1721
+  place: St-Laurent-du-Lamentin, Martinique (claimed)
+  confidence: U
+  sources: [nosorigines-garon-jb, wikitree-garon-30]
+death:
+  date: 13 Mar 1781
+  place: Kamouraska, Quebec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+spouses:
+  - person: francoise-boucher
+    marriage:
+      date: 17 Jul 1747
+      place: Notre-Dame de Québec
+      confidence: P
+      sources: [wikitree-garon-30]
+facts:
+  - type: Occupation
+    text: Surgeon and militia major in Quebec.
+    confidence: P
+    sources: [nosorigines-garon-jb, wikitree-garon-30]
+notes: "The Garon line's colourful ancestor: a surgeon said to have been baptised in Martinique in 1721 (PRDH / Luce Jean Haffner; the act itself is introuvable, so birthplace stays U) who married at Notre-Dame de Québec in 1747 and died at Kamouraska. His Quebec life is Probable; the Caribbean birth remains Unverified."
+sources: [nosorigines-garon-jb, wikitree-garon-30]

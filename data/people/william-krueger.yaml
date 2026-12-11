@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-krueger
+name: William Krueger
+sex: M
+living: false
+confidence: U
+birth:
+  date: 3 Jul 1836
+  confidence: U
+  sources: [cj-krueger-booklet]
+death:
+  date: 3 Aug 1908
+  confidence: U
+  sources: [cj-krueger-booklet]
+parents:
+  father: christian-krueger
+  mother: anna-marie-krueger
+  confidence: U
+spouses:
+  - person: friedricka-kerner
+    marriage:
+      date: 5 Jan 1861
+      confidence: U
+      sources: [maydell-mohr-ancestor-chart]
+facts:
+  - type: Residence
+    text: Moved from Cole Creek / Berlin area to Washington, Texas, about 1881-82 with Friedricka and mother Anna Marie.
+    confidence: U
+    sources: [cj-krueger-booklet, krueger-land-sheet]
+conflicts:
+  - "Move to Washington TX 1881 (land sheet) vs 1882 (booklet)."
+notes: "Father of Charlie J. Krueger. Came as a child on the Gaston (family account)."
+sources: [cj-krueger-booklet]

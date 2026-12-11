@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-weir-cameron
+name: Margaret (Weir) Cameron
+sex: F
+living: false
+confidence: P
+birth:
+  date: 10 Jan 1831
+  confidence: U
+  sources: [fs-L4QL-DT6]
+spouses:
+  - person: william-cameron
+    marriage:
+      date: 13 Sep 1861
+      place: Hamilton, Lanarkshire, Scotland
+      confidence: P
+      sources: [fs-L4QL-DT6]
+open_questions:
+  - Death in Scotland in the 1890s (Find a Grave note on William); parents unknown (Thomson grandmother is only a hypothesis).
+notes: "Mother of Elizabeth Smith Cameron. Distinct from Mary Polly Weir of Katharine's Hood line."
+sources: [fs-L4QL-DT6]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andrew-gillespie-forrest-jr
+name: Andrew Gillespie Forrest Jr.
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1905"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+death:
+  date: "1976"
+  confidence: P
+  sources: [fs-LZPL-DFF]
+parents:
+  father: andrew-forrest
+  mother: elizabeth-cameron
+  confidence: P
+sources: [fs-LZPL-DFF]

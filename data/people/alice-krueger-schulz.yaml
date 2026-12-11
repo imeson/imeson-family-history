@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alice-krueger-schulz
+name: Alice (Krueger) Schulz
+sex: F
+living: false
+confidence: U
+birth:
+  date: 23 Aug 1891
+  confidence: U
+  sources: [mohr-family-history-typed]
+death:
+  date: 11 May 1936
+  confidence: U
+  sources: [mohr-family-history-typed]
+parents:
+  father: charlie-j-krueger
+  mother: lydia-weiss
+  confidence: U
+sources: [cj-krueger-booklet, mohr-family-history-typed]

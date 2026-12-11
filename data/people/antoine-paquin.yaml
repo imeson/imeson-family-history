@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-paquin
+name: Antoine Paquin
+sex: M
+living: false
+confidence: P
+birth:
+  date: 1 Oct 1808
+  place: Louiseville / Maskinongé, Quebec
+  confidence: P
+  sources: [nosorigines-paquin-antoine]
+death:
+  date: 12 May 1888
+  place: Ste-Ursule, Quebec
+  confidence: P
+  sources: [nosorigines-paquin-antoine]
+spouses:
+  - person: euphemie-thibodeau
+    marriage:
+      date: 14 Jan 1840
+      place: St-Joseph de Maskinongé, Quebec
+      confidence: P
+      sources: [nosorigines-paquin-antoine]
+notes: "Preferred father of Edward Paquin despite the 1922 death record naming Joe."
+sources: [nosorigines-paquin-antoine]

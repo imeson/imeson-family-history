@@ -1,12 +1,17 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: isaac-kangas
-name: Isaac (Iisakki) Kangas
+name: Isaac Kangas
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Iisakki Kangas
+  - Isak Kangas
 spouses:
   - person: sanna-annala
-notes: Named as the bride's father in the 1898 Ishpeming marriage register. An "Iisakki Ollinpoika Kangas" went to the United States in 1891 as a Laestadian minister; the name is the only link (U).
+notes: Named as the bride's father in the 1898 Ishpeming marriage register. An "Iisakki Ollinpoika Kangas" went to the United States in 1891 as a Laestadian minister; the name is the only link (U). Lapua is the best parish to test (Kangas and Annala farms; passport clusters) but unproven.
+open_questions:
+  - Confirm parish (Lapua / Kurikka / Laihia leads) and whether he emigrated.
 sources:
   - fs-img-marr-1898
-  - fahc-laest
+  - siirtolaisuus-kangas-amalia

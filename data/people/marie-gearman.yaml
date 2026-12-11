@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-gearman
+name: Marie (Gearman) Suko
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Maria Gierrmann
+birth:
+  date: about 1864
+  place: Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+death:
+  date: "1891"
+  place: Bessarabia
+  confidence: U
+  sources: [suko-roloff-1990-printouts]
+spouses:
+  - person: ferdinand-suko
+notes: "Ferdinand's first wife; she and infant Mathilda died 1891 in Bessarabia (1990 printouts). Site earlier used Maria Gierrmann from Find a Grave."
+conflicts:
+  - "Name Gearman (printouts) vs Gierrmann (Find a Grave biography)."
+sources: [suko-roloff-1990-printouts]

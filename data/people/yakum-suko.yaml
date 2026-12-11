@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: yakum-suko
+name: Yakum (Joachim?) Suko
+sex: M
+living: false
+confidence: U
+birth:
+  date: "1791"
+  place: Prussia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+death:
+  place: Tarutino, Bessarabia
+  confidence: U
+  sources: [bonnie-roloff-ancestor-chart]
+notes: "Furthest Suko named on Dick Suko's Bonnie Roloff ancestor chart (U)."
+sources: [bonnie-roloff-ancestor-chart, bertha-suko-descendants-2002]

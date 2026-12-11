@@ -22,11 +22,27 @@ burial:
   sources:
     - fag-70989555
     - txgenweb-friedens
+parents:
+  father: henry-mohr
+  mother: katherine-wanderlich
+  confidence: U
 spouses:
   - person: wilhelmine-bosse
-open_questions:
-  - His parents. A Heinrich (1847-1920) and Kathrine (1848-1915) Mohr buried in the same cemetery are a possible but unproven lead.
-notes: Linked as Walter Sr.'s father on Find a Grave (user-contributed family links).
+    marriage:
+      date: 16 Nov 1893
+      confidence: U
+      sources: [maydell-mohr-ancestor-chart]
+facts:
+  - type: Occupation
+    text: Farmer and carpenter; played the church organ (typed history).
+    confidence: U
+    sources: [mohr-family-history-typed]
+  - type: Residence
+    text: Built a four-room house for Walter and Hilda a mile south of Friedens Church in 1924.
+    confidence: U
+    sources: [mohr-family-history-typed]
+notes: "Walter Sr.'s father. Family charts now name Henry Mohr and Katherine Wanderlich—the Friedens couple once listed only as an open lead. Eight children with Minnie; Pitch games and curly hair after typhoid are the small domestic details the typed history preserved (U)."
 sources:
   - fag-70989555
   - txgenweb-friedens
+  - mohr-family-history-typed

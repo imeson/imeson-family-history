@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-forrest-1840
+name: David Forrest
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Feb 1840
+  place: Eastwood, Renfrewshire, Scotland
+  confidence: P
+  sources: [fs-MDT7-SWY]
+parents:
+  father: peter-forrest
+  mother: isabella-wilkie
+  confidence: U
+spouses:
+  - person: helen-gillespie
+    marriage:
+      date: 4 Oct 1864
+      place: Bothwell, Lanarkshire, Scotland
+      confidence: P
+      sources: [fs-MDT7-SWY, fs-PMNZ-FCC]
+conflicts:
+  - "An Ancestry public summary names Andrew's father William Forrest instead of David. Prefer David (P) from the FS tree, 1864 marriage, 1871 census household, and naming pattern (son David; Andrew's middle name Gillespie from the mother)."
+notes: "Probable father of Andrew Gillespie Forrest. The FamilySearch compiled tree attaches the 1851 census in Peter Forrest's household and the 1864 Bothwell marriage to Helen Blair Gillespie."
+sources: [fs-MDT7-SWY]

@@ -5,6 +5,10 @@ sex: M
 living: false
 confidence: U
 spouses:
-  - person: helen-gillespie
-notes: Named as Andrew's father only in an Ancestry public summary (unverified).
+  - name: Helen Gillespie
+    note: Ancestry public summary only; superseded as Andrew's father by David Forrest (P, conflicting)
+    confidence: U
+conflicts:
+  - "Named as Andrew Gillespie Forrest's father only in an Ancestry public summary. The preferred identification is David Forrest (david-forrest-1840), with this William retained as the conflicting claim."
+notes: "Not linked as Andrew's father. Kept so the Ancestry conflict remains visible."
 sources: []
