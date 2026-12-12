@@ -6,23 +6,28 @@ living: false
 confidence: C
 birth:
   date: 25 Jun 1862
-  place: Crimea, Neusatz Lutheran parish, South Russia
+  place: Worms / Crimea, Odessa region, South Russia
   confidence: C
   sources:
     - o3-neus186b
     - lehr48
     - eb-book
+    - bellon-family-book
 death:
   date: 11 Jan 1939
-  place: Lehr, North Dakota
+  place: Lehr, McIntosh Co., North Dakota
   confidence: C
   sources:
     - fag-58851667
+    - wishek-news-1939-john-bellon
+    - bellon-family-book
 burial:
+  date: 15 Jan 1939
   place: Lehr City Cemetery, North Dakota
   confidence: C
   sources:
     - fag-58851667
+    - bellon-family-book
 parents:
   father: johann-georg-bellon
   mother: karolina-vaatz
@@ -36,6 +41,14 @@ spouses:
       sources:
         - fag-58851670
         - hild
+        - bellon-family-book
+  - person: anna-marie-schaal
+    marriage:
+      date: "1935"
+      place: North Dakota
+      confidence: P
+      sources:
+        - bellon-family-book
 facts:
   - type: Baptism
     text: '"Bellon, Johann Fredrich, 25 Jun 1862, Neusatz, father Johann Georg" (late entry, film 1884123-4, p. 421, reg. 57).'
@@ -48,13 +61,40 @@ facts:
     sources:
       - lehr48
       - eb-book
+      - bellon-family-book
   - type: Homestead
-    text: Sod house on NE1/4 Sec. 27-132-69, McIntosh Co.; later NW1/4 Sec. 26-133-69, Logan Co. Cream buyer, Logan Co. assessor, school clerk. 15 children, the first 5 born in Russia.
+    text: Sod house on NE1/4 Sec. 27-132-69, McIntosh Co.; later NW1/4 Sec. 26-133-69, Logan Co. Cream buyer, Logan Co. assessor, school clerk. Fifteen children with Maria Hildenbrand (first five born in Russia).
     confidence: C
     sources:
       - lehr48
+      - bellon-family-book
+  - type: Languages and music
+    text: "LaVern Stump memories (family book): played accordion in a South Russian marching band; spoke five languages (Turkish, Russian, German, Polish, English); translated letters for neighbors."
+    confidence: P
+    sources:
+      - bellon-family-book
+  - type: Lehr creamery
+    text: "Ran the Lehr creamery with floors scoured white; walked at the side of the road pulling his express wagon. Maria watched by the window facing the creamery road until he came in view, then boiled water on the gas stove."
+    confidence: P
+    sources:
+      - bellon-family-book
+  - type: Obituary
+    text: "Wishek News, 19 Jan 1939, p. 8, cited in The Bellon Family binder."
+    confidence: P
+    sources:
+      - wishek-news-1939-john-bellon
+      - bellon-family-book
 conflicts:
-  - "Birthplace: Worms, Beresan (Hildenbrand tree, Zimbelmann) vs Crimea (Neusatz record, Lehr 1948 history, family book). Crimea wins."
+  - "Birthplace: Worms, Beresan / Chersson (Hildenbrand tree, Zimbelmann, Bellon binder) vs Crimea Neusatz baptism parish (Lehr 1948 history, family book). Neusatz record is primary for the baptism place; binder also says Worms, Chersson, Odessa."
+images:
+  - file: photos/john-bellon-sr-portrait.jpg
+    caption: "John Bellon Sr., studio portrait from The Bellon Family binder."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/chersson-black-sea-colonies-map.jpg
+    caption: "Map of the Chersson / Black Sea German colonies (binder p. xi)."
+    source: bellon-binder-photos
 sources:
   - zim-johann
   - hild
+  - bellon-family-book

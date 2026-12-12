@@ -33,7 +33,12 @@ spouses:
 conflicts:
   - Birth year 1880 (SSDI, Find a Grave, AHSGR) vs 8 Feb 1879 (Zimbelmann); her sister Rosina was born 30 May 1880, so 1879 fits better.
   - Birthplace Columbus, Nebraska vs South Dakota (1900 census, probably residence).
-notes: Called Katie (Weisenberger) Weixel in her son Harold's obituary.
+notes: "Called Katie (Weisenberger) Weixel in her son Harold's obituary. Handwritten Bellon-binder chart: Franz Weisenburger + Maria (Pfeifle) (1 boy, 10 girls) → Katherina Weisenburger; with Jacob Weixel, 7 children (1 boy Harold; 6 girls including Maria Weixel Bellon)."
+images:
+  - file: photos/weixel-weisenburger-handwritten-chart.jpg
+    caption: "Handwritten Weixel / Weisenburger family chart from the Bellon binder."
+    source: bellon-binder-photos
 sources:
   - zim-i89897
   - harold-obit
+  - bellon-family-book

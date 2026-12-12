@@ -28,17 +28,18 @@ spouses:
       date: 10 Oct 1788
       place: Notre-Dame-de-l'Annonciation, L'Ancienne-Lorette, Quebec
       confidence: P
-      sources: [wikitree-resche-5]
+      sources: [wikitree-resche-5, nosorigines-resche]
 facts:
   - type: Occupation
     text: Schoolmaster (maître d'école) at L'Ancienne-Lorette.
     confidence: P
     sources: [nosorigines-resche]
   - type: Origin
-    text: NosOrigines gives origin as Elzach, diocese of Freiburg im Breisgau. WikiTree links a 1754 Biederbach baptism and Hesse-Kassel Fusilier Regiment von Lossberg service (HETRINA), arriving Quebec 1780 and remaining after 1783.
-    confidence: U
-    sources: [wikitree-resche-5, nosorigines-resche]
+    text: NosOrigines gives origin as Elzach, diocese of Freiburg im Breisgau, and parents Mathias Resche and Agathe Bourgrine (= Agatha Burger) — matching the 1754 Elzach/Biederbach family independently of HETRINA. WikiTree links Hesse-Kassel Fusilier Regiment von Lossberg service (HETRINA), arriving Quebec 1780 and remaining after 1783.
+    confidence: P
+    sources: [nosorigines-resche, wikitree-resche-5]
 conflicts:
-  - "NosOrigines estimates birth ~1768 (age 20 at 1788 marriage). The 1754 Elzach baptism and HETRINA ca.1753 fit a 1776 recruit far better; a 1768 birth would make an 8-year-old soldier. Rate Hessian identification P- until the 1788 marriage text is read."
-notes: "The Raiche surname in Quebec begins with this German schoolmaster. Family tradition and compiled trees cast him as a Hessian soldier who stayed after the Revolutionary War—a story that fits the Elzach origin on his marriage but still needs the register image and HETRINA entry checked firsthand."
+  - "NosOrigines marriage ages give groom \"20 ans\" (implies ~1768) vs 1754 Elzach/Biederbach baptism (age ~34 in 1788). Mathias (b. 1713) and Agatha (b. 1718) could not have had a child in 1768, so the stated age is probably wrong — but that is inference. Keep the Hessian soldier identification as P (weak) until the 1788 marriage act and HETRINA ids 17104/17105 are read firsthand."
+  - "Marriage day: 6 Oct (WikiTree) vs 10 Oct (NosOrigines)."
+notes: "The Raiche surname in Quebec begins with this German schoolmaster. NosOrigines parents Mathias Resche & Agathe Bourgrine/Burger match the Elzach/Biederbach family; the Hessian link remains P until HETRINA and the marriage register image are checked."
 sources: [wikitree-resche-5, nosorigines-resche]

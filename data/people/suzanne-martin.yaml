@@ -3,12 +3,13 @@ id: suzanne-martin
 name: Suzanne (Martin) Bellon-Serre
 sex: F
 living: false
-confidence: U
+confidence: P
 birth:
   date: about 1640
-  place: Abriès, Queyras, Dauphiné, France
-  confidence: U
+  place: Abriès, Queyras Valley, Dauphiné, France
+  confidence: P
   sources:
+    - bellon-family-book
     - sorensen-f17751
 death:
   date: 17 Mar 1730
@@ -18,6 +19,7 @@ death:
     - sorensen-f17751
 spouses:
   - person: david-bellon-serre
-notes: "Compiled-tree only as Blaise's mother. Refuge huguenot has several Suzanne Martins of Abriès in exile; none can be tied to Blaise. Do not merge with those exile entries, and do not confuse with Suzanne (Bellon) Martin, Blaise's documented daughter."
+notes: "The Bellon Family binder names Suzanne Martin as wife of David Bellon Sere and mother of Blaise (P). Refuge huguenot has several Suzanne Martins of Abriès in exile; none can be tied to Blaise. Do not merge with those exile entries, and do not confuse with Suzanne (Bellon) Martin, Blaise's documented daughter."
 sources:
   - sorensen-f17751
+  - bellon-family-book

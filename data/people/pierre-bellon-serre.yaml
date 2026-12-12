@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-bellon-serre
+name: Pierre Bellon Serre
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1620
+  place: Abriès, Queyras Valley, Dauphiné, France
+  confidence: P
+  sources: [bellon-family-book]
+notes: "Earliest named Bellon in The Bellon Family binder (citing Eugen Bellon). The binder notes a Bellon tax record in Abriès as early as 1260; this Pierre is the compiled starting point of the Waldensian/Queyras line (~1620)."
+sources: [bellon-family-book, eb-book]

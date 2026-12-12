@@ -45,8 +45,13 @@ conflicts:
   - "A different Jacob Weixel married Katherine Lang (children Alvin, Ella, Theodore, Adelia, Ireene); do not merge. Also distinct: Jacob J. Weixel, mayor of Eureka SD (1932)."
 open_questions:
   - His 1932 ND death certificate (may name parents) and the 1921/1929 obituaries of Jacob (b. 1826) and Eva.
-notes: 'Weixel is the American spelling of Weichsel. Census: 1910 Hillsberg, Logan Co. ("Weiysel"); 1920; 1930.'
+notes: 'Weixel is the American spelling of Weichsel. Census: 1910 Hillsberg, Logan Co. ("Weiysel"); 1920; 1930. Handwritten Bellon-binder chart: Jacob Weixel + Eva (Ross) → Jacob Weixel.'
+images:
+  - file: photos/weixel-weisenburger-handwritten-chart.jpg
+    caption: "Handwritten Weixel / Weisenburger family chart from the Bellon binder."
+    source: bellon-binder-photos
 sources:
   - fs-MLGN-QDD
   - fs-MC8T-WXC
   - fs-XKV7-2P2
+  - bellon-family-book

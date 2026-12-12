@@ -3,7 +3,7 @@ id: ferdinand-suko
 name: Ferdinand Suko
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Ferdinand Sucko
 birth:
@@ -13,12 +13,12 @@ birth:
   sources:
     - fag-141418056
 death:
-  date: 1 Dec 1940
+  date: 21 Dec 1940
   place: Warden, Grant Co., Washington
-  confidence: U
+  confidence: C
   sources:
-    - suko-roloff-1990-printouts
-    - bonnie-roloff-ancestor-chart
+    - wa-death-ferdinand-suko
+    - fag-141418056
 burial:
   place: Sunset Memorial Gardens, Warden, Grant Co., Washington
   confidence: C
@@ -27,7 +27,7 @@ burial:
 parents:
   father: samuel-suko-1836
   mother: wilhelmine-uttecht
-  confidence: P
+  confidence: C
 spouses:
   - person: marie-gearman
     confidence: U
@@ -44,12 +44,17 @@ facts:
     text: Children born in Bessarabia through Oct 1900; Clara born Warden Jul 1902—arrival about 1901-02.
     confidence: U
     sources: [suko-roloff-1990-printouts]
+  - type: Death certificate
+    text: "WA State Digital Archives death certificate cn 72: died 21 Dec 1940, Warden, Grant Co., age 76; spouse Marie Suko; parents Samuel Suko and Justina Utecht."
+    confidence: C
+    sources: [wa-death-ferdinand-suko]
 conflicts:
-  - "Death 1 Dec 1940 on every family scan/printout/chart vs 21 Dec 1940 on Find a Grave / Mostly Angels. OPEN pending WA death certificate."
-  - "Marriage to Anna Maria: Drefs Tarutino summary / search hits say 5 Nov 1892 (P; raw PDF row not seen) vs 7 Nov on Find a Grave family bio and some scans."
+  - "Mother's given name: death certificate Justina Utecht vs 1859 Bessarabian marriage Wilhelmine Uttecht — likely two given names or informant variation; keep both (see wilhelmine-uttecht)."
+  - "Marriage to Anna Maria: Drefs Tarutino summary says 5 Nov 1892 (P) vs 7 Nov on Find a Grave family bio and some scans."
   - "First wife Marie Gearman (printouts) vs Maria Gierrmann (Find a Grave); her death 1891 (scans) vs Jun 1892 (FG)."
-notes: "Bertha's father. After first wife Marie and an infant died he remarried Anna Maria Widmer at Tarutino and brought the family to Warden about 1901–02. Death day and exact marriage day remain open conflicts."
+notes: "Bertha's father. Death day settled to 21 Dec 1940 by the Washington State death certificate (was open Dec 1 vs Dec 21). After first wife Marie and an infant died he remarried Anna Maria Widmer at Tarutino and brought the family to Warden about 1901–02."
 sources:
   - fag-141418056
   - suko-roloff-1990-printouts
   - bonnie-roloff-ancestor-chart
+  - wa-death-ferdinand-suko

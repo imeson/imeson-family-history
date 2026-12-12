@@ -4,20 +4,25 @@ name: Johann Georg "Hansjörg" Bellon
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - Hansjorg Bellon
+  - Joh Georg Bellon
 birth:
-  date: 1839 or 1840
-  place: Crimea or Waterloo (near Odessa)
+  date: about 1839
+  place: Waterloo, Odessa Province, South Russia
   confidence: P
   sources:
     - stumpp
     - eb-book
     - zim-f71930
+    - bellon-family-book
 death:
-  date: about 1907 or 1911
-  place: Hoffnungsfeld, Dagestan (at son Heinrich's)
+  date: "1911"
+  place: Hoffnungfeld, Dagestan (at son Heinrich's house)
   confidence: P
   sources:
     - eb-book
+    - bellon-family-book
 parents:
   father: andreas-bellon
   mother: friederike-hoeffle
@@ -26,15 +31,33 @@ spouses:
   - person: karolina-vaatz
 facts:
   - type: Occupation
-    text: Estate manager in Crimea; from 1885 leased land near Odessa (Zhukovo, Dubovo, Rosmaritz); later went with sons to the North Caucasus.
+    text: Estate Administrator in Rayon Evpatoria, Crimea; spoke German, Russian, and Tatar; employed Russians and Armenians. From 1885 also leased land near Odessa (Zhukovo, Dubovo, Rosmaritz).
     confidence: P
     sources:
       - eb-book
+      - bellon-family-book
+  - type: Migration
+    text: Moved 1902 north of the Caucasus to Hoffnungfeld, Dagestan; visited brothers in Bellon-Agai in 1906. Died 1911 at son Heinrich's house in Hoffnungfeld.
+    confidence: P
+    sources:
+      - bellon-family-book
+      - eb-book
+  - type: Children
+    text: "Family book lists: Karoline Maria (26 Mar 1861 Worms, m. Christian Eberhardt); John (25 Jun 1862); Andrew (1865–1930 Crimea); Frederich (1867–1929 Crimea); August (1868–1917 Crimea); Heinrich/Henry (25 Dec 1870–1920 Hoffnungfeld); Julie (1870–1930); Luise Marie (25 Dec 1875 Worms, d. 1936 Crimea)."
+    confidence: P
+    sources:
+      - bellon-family-book
 conflicts:
-  - Birth year 1839 (Stumpp, family book) vs 1840 (Zimbelmann). Death about 1907 (text) vs 1911 (heading) in the family book.
-  - "Rzadkowski: the 2 Mar 1839 birth date \"is wrong, not in the church book, probably taken from a family tree; a child of the same name in Enzberg died.\" The Andreas → Johann Georg link still has no baptism (P, unchanged)."
+  - Birth year 1839 (Stumpp, family book) vs 1840 (Zimbelmann). Death about 1907 (older text) vs 1911 (binder heading / family book).
+  - "Rzadkowski: the 2 Mar 1839 birth date \"is wrong, not in the church book, probably taken from a family tree; a child of the same name in Enzberg died.\" The Andreas → Johann Georg link still has no baptism (P)."
 open_questions:
   - "His baptism: not in the Rohrbach/Waterloo 183x index."
-notes: Father of Johann (C, baptism record). Son of Andreas Bellon and Friederike Höffle is P-strong (Stumpp's child list, Zimbelmann, the family book; no baptism).
+notes: Father of Johann/John Bellon Sr. (C, baptism record). Son of Andreas Bellon and Friederike Höffle is P-strong (Stumpp, Zimbelmann, Eugen Bellon / binder; no baptism yet).
+images:
+  - file: photos/chersson-black-sea-colonies-map.jpg
+    caption: "Map of the Chersson / Black Sea German colonies (binder p. xi)."
+    source: bellon-binder-photos
 sources:
   - webgo-andreas-bellon
+  - bellon-family-book
+  - eb-book

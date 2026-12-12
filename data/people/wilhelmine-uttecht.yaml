@@ -9,6 +9,9 @@ birth:
   confidence: P
   sources:
     - fag-141418056
-notes: Named as Ferdinand Suko's mother in his Find a Grave biography.
+conflicts:
+  - "Ferdinand's 1940 WA death certificate names mother Justina Utecht; the 1859 Bessarabian marriage lists Wilhelmine Uttecht. Likely two given names (Wilhelmine Justina) or informant variation — keep both forms."
+notes: Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both.
 sources:
   - fag-141418056
+  - wa-death-ferdinand-suko

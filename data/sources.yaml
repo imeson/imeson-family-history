@@ -1577,3 +1577,40 @@ sources:
     title: "Zimbelmann database: Andreas Widmer family (Württemberg)"
     url: https://www.uwe-zimbelmann.de/familygroup.php?familyID=F41366&tree=tree1
     type: compiled
+
+  - id: bellon-family-book
+    title: "The Bellon Family: The Descendants of John Bellon Sr. (25 Jun 1862 – 11 Jan 1939); family binder photographed by Blake Imeson, 2026 (citing Eugen Bellon, Scattered to Winds, and Dr. Werner H. Schloch)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/john-bellon-sr-portrait.jpg
+    type: book
+  - id: bellon-binder-photos
+    title: "Bellon family binder portraits, map, funeral cards, and handwritten Weixel/Weisenburger chart (photographed 2026)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/victor-mary-bellon-portrait.jpg
+    type: image
+  - id: wishek-news-1939-john-bellon
+    title: "Wishek News, 19 Jan 1939, p. 8: John Bellon Sr. obituary (as cited in The Bellon Family binder)"
+    url: https://github.com/imeson/imeson-family-history/blob/main/static/photos/john-bellon-sr-portrait.jpg
+    type: obituary
+  - id: sshy-kaarlela-syntyneet_1808-1841-58
+    title: "Finnish church book (SSHY): Kaarlela baptisms 1808-41, image 58 (Anna Brita, 4/6 Oct 1816, Korplax)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kaarlela/syntyneet_1808-1841_mko65-73/kuvat/58.jpg
+    type: church-book-image
+  - id: wa-death-ferdinand-suko
+    title: "Washington State Digital Archives: Death Certificate of Ferdinand Suko, 21 Dec 1940, Warden, Grant Co. (cn 72)"
+    url: https://digitalarchives.wa.gov/Record/View/E35161DAEED9C523A544EF5AFF285CF1
+    type: record
+  - id: nps-bosse-wauls
+    title: "NPS Civil War Soldiers and Sailors: Bosse, William — Pvt., Co. B, Waul's Texas Legion (NARA M227 Roll 4; also Timmons' Regt Tex Inf)"
+    url: https://www.nps.gov/civilwar/search-soldiers-detail.htm?soldierId=940B2884-DC7A-DF11-BF36-B8AC6F5D926A
+    type: record
+  - id: pike-ms-mohr-riviere-1981
+    title: "Pike County, Mississippi marriage index: Tony Lynn Mohr & Katherine Marie Riviere, 5 Sep 1981 (Book ZZZ p. 203, File #0005185)"
+    url: https://www.deltacomputersystems.com/cgi-mcR4/MCMMCGI4?HTMCNTY=MS5D&HTMBASE=C&HTMKEY=0005185&&
+    type: index
+  - id: ontario-perth-methodist-marriages-imeson
+    title: "Perth Methodist marriages 1858–1896 transcription: Joseph Imeson (age 29, mother Dorinda Smith) & Margaret Stewart, 29 Nov 1889"
+    url: https://ontariofamilyhistory.org/family_sites/grannysgardens/Granny1/marri1.html
+    type: index
+  - id: normagillespie-lanark-marriages-1864
+    title: "Norma Gillespie Lanarkshire marriage index: Helen Gillespie married David Forrest, 4 Oct 1864, Bothwell, Lanark"
+    url: https://normagillespie.ca/scotland-lanark-marriages/
+    type: index

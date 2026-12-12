@@ -4,12 +4,25 @@ name: Blake Wesley Imeson
 sex: M
 living: true
 confidence: C
+birth:
+  date: "1987"
+  place: Lansing, Michigan
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: david-imeson
   mother: penny-bellon
   confidence: C
 spouses:
   - person: katie-imeson
-notes: Root of this tree. Named as a grandchild ("Blake (Katie) Imeson") in Dr. Elizabeth Imeson's 2018 obituary.
+notes: Root of this tree. Named as a grandchild ("Blake (Katie) Imeson") in Dr. Elizabeth Imeson's 2018 obituary. Birth year and Lansing birthplace from The Bellon Family binder; day/month withheld under the living-person privacy rule.
+images:
+  - file: photos/david-penny-imeson-family.jpg
+    caption: "David and Penny Imeson family portrait including Blake (cropped photo only)."
+    source: bellon-binder-photos
+  - file: photos/david-penny-imeson-children.jpg
+    caption: "Blake with siblings Elizabeth, Hallie, and Andrew (cropped photo only)."
+    source: bellon-binder-photos
 sources:
   - ei-obit
+  - bellon-family-book

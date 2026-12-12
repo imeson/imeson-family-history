@@ -6,13 +6,14 @@ living: true
 confidence: U
 birth:
   date: "1996"
-  confidence: U
-  sources: []
+  place: Kissimmee, Florida
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: david-imeson
   mother: penny-bellon
   confidence: U
 spouses:
   - person: morielle
-notes: Sibling of Blake Wesley Imeson. Name, birth year, and marriage as given by Blake Imeson on 2026-12-10 (family-provided; unverified).
-sources: []
+notes: Sibling of Blake Wesley Imeson. Birth year and Kissimmee birthplace from The Bellon Family binder; day/month withheld under the living-person privacy rule.
+sources: [bellon-family-book]

@@ -1,22 +1,38 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: anna-brita-jacobsdotter
-name: Anna Brita Jacobsdotter (Räiha)
+name: Anna Brita Larsdotter (Räiha)
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Anna Brita Jacobsdotter
+  - Anna Brita Räiha
 birth:
-  date: "1816"
-  place: Räiha village, Kaarlela, Finland
+  date: 4 Oct 1816
+  place: Korplax, Kaarlela, Finland
   confidence: P
   sources:
+    - sshy-kaarlela-syntyneet_1808-1841-58
     - sshy-kaarlela-rippikirja_1836-1842-15
+parents:
+  father: lars-isaacsson-raiha
+  mother: maja-lisa-raiha
+  confidence: P
 spouses:
   - person: erik-johansson-witik
-conflicts:
-  - "Patronymic Jacobsdotter in our files vs a candidate Räiha household (Kaarlela rippikirja 1824-35 image 9) headed by Lars Isaksson (b. 1779) and Maja Lisa (b. 1789) with Dr Anna Brita 1816—which would make her Larsdotter. Do not change parents yet; check her 1836-42 line and 1816 baptism."
-open_questions:
-  - Her baptism (about 1816, Räiha) and whether father is Jacob or Lars of Räiha.
-notes: "Anna Brita Räiha in the 1835 banns; came from Räiha (1836-42 book). A compiled tree names the candidate household Lars Friis-Räihä × Maria Elisabeth Härmälä (U)."
+facts:
+  - type: Baptism
+    text: "Born 4 Oct 1816, baptised 6 Oct 1816, Korplax. Kaarlela syntyneet 1808–1841 image 58: Lars Isaacsson, Hu. Maja Lisa, Dr. Anna Brita."
+    confidence: P
+    sources:
+      - sshy-kaarlela-syntyneet_1808-1841-58
+  - type: Communion book
+    text: "Witik household, Kaarlela rippikirja 1836–1842 image 15: H. Anna Brita L…d, b. 1816, from Räiha — patronymic reads as Larsd (not Jacobsd)."
+    confidence: P
+    sources:
+      - sshy-kaarlela-rippikirja_1836-1842-15
+notes: "RESOLVED (2026-12-11 archive reading): patronymic is Larsdotter, not Jacobsdotter. Jacobsdotter was a misread of the 1836–42 line (and may have been confused with sponsors named Jacob at the 1838 baptism). Härmälä for mother Maja Lisa remains U (compiled tree only). Upgrade toward C after a HisKi cross-check."
 sources:
   - sshy-kaarlela-kuulutetut_1824-1854-30
   - sshy-kaarlela-raiha-1824
+  - sshy-kaarlela-syntyneet_1808-1841-58

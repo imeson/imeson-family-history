@@ -11,6 +11,7 @@ birth:
   sources:
     - wb-obit
     - hild
+    - bellon-family-book
 death:
   date: 18 Mar 2022
   confidence: C
@@ -35,15 +36,31 @@ spouses:
       sources:
         - hild
         - wb-obit
+        - bellon-family-book
 facts:
   - type: Occupation
-    text: Worked in groceries from age 11 in Hardin, Montana; family moved to Michigan when he was 15; meat cutter; owned Bellon's Grocery, Laingsburg, Michigan.
+    text: Worked in a Hardin, Montana grocery from age 11; about 20 years in a Michigan grocery; in 1972 bought Bellon's Grocery in Laingsburg, Michigan, where Gay and all six children worked; trained son Joe to cut meat.
     confidence: C
     sources:
       - wb-obit
       - ai-blog
-notes: "Fifth child of Victor and Marie Bellon. Six children: Joseph, Peggy, Patsy, Penny, Pamela, Polly."
+      - bellon-family-book
+  - type: Farm
+    text: Bought 25 acres, built a house and barn, raised and butchered cattle, and tended hay with a John Deere 60.
+    confidence: P
+    sources:
+      - bellon-family-book
+notes: "Fifth child of Victor and Marie Bellon. Six children (birth years only on living pages): Joseph (1955), Peggy (1957), Patsy (1959), Penny (1960), Pamela (1964), Polly (1967)."
+images:
+  - file: photos/wesley-gay-bellon-portrait.jpg
+    caption: "Wesley and Gay Bellon, portrait cropped from The Bellon Family binder (photo only)."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/wesley-gay-bellon-children.jpg
+    caption: "Wesley and Gay Bellon's children, group photo cropped from the binder (photo only; no page text)."
+    source: bellon-binder-photos
 sources:
   - wb-obit
   - ai-blog
   - hild
+  - bellon-family-book

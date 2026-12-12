@@ -61,6 +61,11 @@ conflicts:
   - Death 1880 (family book text, Zimbelmann) vs 1890 (family book heading).
   - Marriage to Friederike Höffle indexed 17 Oct 1846 at Rohrbach, but children were born to the couple from 1834.
 notes: "The Huguenot/Waldensian claim: the family book by Eugen Bellon traces Andreas to Blasius Bellon, who reached Dürrmenz in 1699 from Abriès in the Queyras (Dauphiné). Schönenberg was a Waldensian-Huguenot colony (C); the unbroken chain rests on Eugen Bellon's work (P)."
+images:
+  - file: photos/chersson-black-sea-colonies-map.jpg
+    caption: "Map of the Chersson / Black Sea German colonies (binder p. xi)."
+    source: bellon-binder-photos
 sources:
   - eb-biblio
   - waldenser-schoenenberg
+  - bellon-family-book

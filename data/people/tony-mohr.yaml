@@ -19,7 +19,10 @@ spouses:
     marriage:
       date: "1981"
       place: McComb, Mississippi
-      confidence: U
+      confidence: C
+      sources:
+        - pike-ms-mohr-riviere-1981
+        - bertha-suko-descendants-2002
 facts:
   - type: Education
     text: "Tony Lynn Mohr of Othello, Washington: B.S. in Biology, Whitworth College, 1980; Othello High School 1976 (family register)."
@@ -34,10 +37,11 @@ facts:
       - dan-mohr-obit
 conflicts:
   - "Family registers disagree on the exact day of birth in January 1958; site shows year only for living people."
-notes: "Married Kay (Katherine Marie) Riviere in 1981 at J. J. White Memorial Presbyterian Church, McComb, Mississippi (2002 register, U)."
+notes: "Married Katherine Marie Riviere in 1981 (Pike Co., MS marriage index, Book ZZZ p. 203, File #0005185 — C for year/place; exact day withheld under the living-person privacy rule). Family register adds J. J. White Memorial Presbyterian Church, McComb."
 sources:
   - dan-mohr-obit
   - dan-mohr-obit-cbh
   - jeff-riviere-obit
   - whitworth-1980
   - bertha-suko-descendants-2002
+  - pike-ms-mohr-riviere-1981

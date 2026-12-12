@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-marie-schaal
+name: Anna Marie (Schaal) Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  date: 18 Dec 1859
+  place: Teplitz, Bessarabia
+  confidence: P
+  sources: [bellon-family-book]
+death:
+  date: 1 Jan 1942
+  place: Lehr, North Dakota
+  confidence: P
+  sources: [bellon-family-book]
+spouses:
+  - person: johann-bellon
+    marriage:
+      date: "1935"
+      place: North Dakota
+      confidence: P
+      sources: [bellon-family-book]
+facts:
+  - type: Parents
+    text: Daughter of Jacob Schaal and Marie Vetter (The Bellon Family binder). Lehr News January 1942 obituary cited in the binder.
+    confidence: P
+    sources: [bellon-family-book]
+notes: "Second wife of John Bellon Sr. after Maria Hildenbrand's death. Dates and parentage from The Bellon Family binder (P)."
+sources: [bellon-family-book]
