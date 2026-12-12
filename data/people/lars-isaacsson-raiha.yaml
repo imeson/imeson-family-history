@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lars-isaacsson-raiha
+name: Lars Isaacsson (Räiha)
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Lars Isaksson
+birth:
+  date: "1779"
+  place: Räiha, Kaarlela, Finland
+  confidence: P
+  sources: [sshy-kaarlela-raiha-1824]
+spouses:
+  - person: maja-lisa-raiha
+notes: "Head of the Räiha household in Kaarlela rippikirja 1824–35 with wife Maja Lisa and daughter Anna Brita (b. 1816). Named Lars Isaacsson on the 1816 Korplax baptism."
+sources: [sshy-kaarlela-raiha-1824, sshy-kaarlela-syntyneet_1808-1841-58]

@@ -34,9 +34,14 @@ facts:
     text: Homestead, PA in 1900; Chicago for about 21 years (FS tree / attached records).
     confidence: P
     sources: [fs-LZPL-DFF]
+  - type: Parents' marriage index
+    text: "Lanarkshire marriage index (Norma Gillespie transcription): Helen Gillespie married David Forrest, 4 Oct 1864, Bothwell, Lanark — supports the David × Helen couple; does not by itself prove Andrew's paternity."
+    confidence: P
+    sources: [normagillespie-lanark-marriages-1864]
 conflicts:
-  - "Birth year Aug 1868 (Find a Grave) vs 25 Aug 1869 (FS tree). Leaning 1869 (P)."
+  - "Birth year Aug 1868 (Find a Grave memorial 187633056) vs 25 Aug 1869 (FS tree). Treat as 1868 or 1869 (U/P)."
   - "Birthplace Glasgow (FS) vs Dundee (Ancestry summary). Do not attach a Dundee birth without a record."
-  - "Father: David Forrest (FS tree, P) vs William Forrest (Ancestry summary, U)."
-notes: "A Scotsman who married Elizabeth Smith Cameron in Pittsburgh in 1895, raised a large family that included Eleanor (later Warke), and died at Oak Forest in 1931. His middle name Gillespie and his eldest son's name David support the David Forrest × Helen Blair Gillespie parents over the conflicting Ancestry claim of a father William."
-sources: [fag-187633056, fs-LZPL-DFF]
+  - "Father: David Forrest (FS tree + 1864 Bothwell marriage index, P) vs William Forrest (Ancestry summary, U)."
+  - "Death/burial place: Find a Grave memorial 187633056 gives Mount Hope Cemetery, Chicago (section 13); some earlier notes said Oak Forest for burial — death at Oak Forest, Cook Co., is C; burial is Mount Hope per FG."
+notes: "A Scotsman who married Elizabeth Smith Cameron in Pittsburgh in 1895, raised a large family that included Eleanor (later Warke), and died at Oak Forest in 1931 (buried Mount Hope, Chicago, per Find a Grave). His middle name Gillespie and his eldest son's name David support the David Forrest × Helen Blair Gillespie parents over the conflicting Ancestry claim of a father William."
+sources: [fag-187633056, fs-LZPL-DFF, normagillespie-lanark-marriages-1864]

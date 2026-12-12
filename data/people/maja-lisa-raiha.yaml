@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-lisa-raiha
+name: Maja Lisa (Räiha)
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maria Elisabeth Härmälä
+birth:
+  date: "1789"
+  place: Kaarlela, Finland
+  confidence: P
+  sources: [sshy-kaarlela-raiha-1824]
+spouses:
+  - person: lars-isaacsson-raiha
+conflicts:
+  - "Compiled tree (unsourced) gives surname Härmälä and marriage 1809; keep Härmälä as U until a primary record confirms it."
+notes: "Named Maja Lisa on the 1816 Korplax baptism of daughter Anna Brita and in the Räiha household book. Härmälä is U."
+sources: [sshy-kaarlela-raiha-1824, sshy-kaarlela-syntyneet_1808-1841-58]

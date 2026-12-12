@@ -1,17 +1,25 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: david-bellon-serre
-name: David Bellon-Serre
+name: David Bellon Sere
 sex: M
 living: false
-confidence: U
+confidence: P
+also_known_as:
+  - David Bellon-Serre
 birth:
-  date: "1630"
-  place: Abriès, Queyras, Dauphiné, France
-  confidence: U
+  date: about 1640
+  place: Abriès, Queyras Valley, Dauphiné, France
+  confidence: P
   sources:
+    - bellon-family-book
     - sorensen-f17751
+parents:
+  father: pierre-bellon-serre
+  confidence: P
 spouses:
   - person: suzanne-martin
-notes: "Appears only in Sorensen's compiled tree as Blaise's father. Eugen Bellon's family book (as summarized) does not name Blaise's parents. No contemporary record found. Kept as U; do not treat as confirmed."
+notes: "The Bellon Family binder (citing Eugen Bellon) places David Bellon Sere (~1640) as son of Pierre Bellon Serre (~1620) and husband of Suzanne Martin; father of Blaise. Earlier Sorensen-only stub kept at U; upgraded to P as a compiled family-book generation pending parish verification."
 sources:
+  - bellon-family-book
   - sorensen-f17751
+  - eb-book

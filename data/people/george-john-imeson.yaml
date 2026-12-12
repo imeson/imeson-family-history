@@ -57,9 +57,15 @@ facts:
     sources:
       - fs-M4W3-6Q7
       - lac-1881-george
+  - type: Collateral son-side record
+    text: "Perth Methodist marriages transcription (29 Nov 1889): Joseph Imeson, age 29, father Joseph, mother Smith, Dorinda — a third son-side record naming Smith/Dorinda (alongside George's 1888 marriage 'Donnda Smith' and 1950 death certificate 'Mary Smith'). Willis appears only in compiled sources."
+    confidence: C
+    sources:
+      - ontario-perth-methodist-marriages-imeson
 conflicts:
   - "Birthplace: Drummond vs Perth (both Lanark Co.)."
-  - 'Parents: John Imeson and Mary Smith (1950 death certificate KF4P-W47); John Imeson and "Donnda Smith" (1888 marriage); Joseph Imeson and Dorinda Smith (an online tree); the censuses show him with John and Mary Ann. Father John is probable; mother unresolved.'
-notes: "From Lanark County woolen-mill life to Alpena, Michigan: George John managed—and later led—a mill after the 1914 move, having married Isabella Ireland at Smiths Falls in 1888. The paper trail is Confirmed for dates and places, but his mother's name still fractures across records—'Donnda Smith' on the marriage, Mary Smith on the 1950 death certificate, Mary Ann in the censuses—so that conflict stays openly flagged."
+  - 'Parents: John Imeson and Mary Smith (1950 death certificate KF4P-W47); John Imeson and "Donnda Smith" (1888 marriage); three son-side records name Smith/Dorinda; Willis only in compiled sources (Find a Grave / Lanark Origins). Father John is probable (P); mother unresolved (U).'
+notes: "From Lanark County woolen-mill life to Alpena, Michigan: George John managed—and later led—a mill after the 1914 move, having married Isabella Ireland at Smiths Falls in 1888. The paper trail is Confirmed for dates and places, but his mother's name still fractures across records—'Donnda Smith' on the marriage, Mary Smith on the 1950 death certificate, Mary Ann in the censuses, with Willis only in compiled sources—so that conflict stays openly flagged."
 sources:
   - fs-KF4P-W47
+  - ontario-perth-methodist-marriages-imeson

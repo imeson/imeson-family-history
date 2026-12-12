@@ -4,11 +4,16 @@ name: Harvey Victor Bellon
 sex: M
 living: true
 confidence: C
+birth:
+  date: "1925"
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: victor-bellon
   mother: marie-weixel
   confidence: C
-notes: Child of Victor and Marie Bellon. No dates recorded in the research; living status unknown, so treated as living.
+notes: "Child of Victor and Marie Bellon. Birth year from The Bellon Family binder; day/month withheld. Living status unknown, so treated as living."
 sources:
   - hild
   - wb-obit
+  - bellon-family-book

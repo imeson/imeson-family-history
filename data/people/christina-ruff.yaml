@@ -17,13 +17,17 @@ death:
   confidence: P
   sources:
     - hild
+    - bellon-family-book
 parents:
   father: jacob-friedrich-ruff
   mother: rosina-ochner
   confidence: P
 spouses:
   - person: johannes-hildenbrand-1789
-notes: '"Tobel" in the Hildenbrand tree is Dobel. Her brother Johann Philipp (b. 1 Jan 1801, d. 10 Feb 1836 Borodino) also came to Borodino in 1814.'
+conflicts:
+  - "Birth: 1 Mar 1794 Dobel, Württemberg (Zimbelmann / Hildenbrand tree) vs 1 Mar 1792 Neuburg, Bessarabia (The Bellon Family binder). Death 19 Aug 1855 Borodino agrees."
+notes: '"Tobel" in the Hildenbrand tree is Dobel. Her brother Johann Philipp (b. 1 Jan 1801, d. 10 Feb 1836 Borodino) also came to Borodino in 1814. Grandmother of Maria (Hildenbrand) Bellon per the binder.'
 sources:
   - o3-bes183xb
   - stumpp
+  - bellon-family-book

@@ -5,10 +5,11 @@ sex: M
 living: false
 confidence: C
 birth:
-  date: "1663"
-  place: Abriès, Queyras, Dauphiné, France
+  date: about 1667
+  place: Abriès, Queyras Valley, Dauphiné, France
   confidence: P
   sources:
+    - bellon-family-book
     - sorensen-f17747
 death:
   date: before 14 Oct 1725
@@ -19,7 +20,7 @@ death:
 parents:
   father: david-bellon-serre
   mother: suzanne-martin
-  confidence: U
+  confidence: P
 spouses:
   - person: marie-tiers
     marriage:
@@ -35,13 +36,15 @@ facts:
     sources:
       - refuge-huguenot
   - type: Migration
-    text: Huguenot/Waldensian refugee from Abriès, Queyras. Settled in the Dürrmenz colony (communauté de Lucerne et Queyras). Arrival in May 1699 is from the family book (P); Abriès origin and Dürrmenz residence are confirmed by the Neu-Isenburg register.
+    text: "Huguenot/Waldensian refugee from Abriès, Queyras. The Bellon Family binder: fled over the Alps; Registrar of St. Gall & Frankfurt 1689; wintered in Wilchingen helping build a church; arrived Dürrmenz 1704 (binder) / May 1699 (older family-book summary). Abriès origin and Dürrmenz residence are confirmed by the Neu-Isenburg register."
     confidence: C
     sources:
       - refuge-huguenot
       - eb-book
+      - bellon-family-book
       - waldenser-duerrmenz
 conflicts:
+  - "Arrival year at Dürrmenz: 1699 (older Eugen Bellon summary) vs 1704 (The Bellon Family binder). Birth about 1663 (Sorensen) vs about 1667 (binder)."
   - "Death place: Sorensen's compiled tree says 1718 at Kirchfembach, Franconia. The Neu-Isenburg register (Refuge huguenot notice 118790) says he died at Dürrmenz (\"Durmuntz\"). Prefer the contemporary register. A different Bellon-Serre branch did go to Franconia (Wilhelmsdorf); the Kirchfembach death likely belongs to someone else."
 notes: "Neu-Isenburg entries for his children call the family simply \"Bellon\". Whether he belonged to the Abriès \"Bellon-Serre\" branch is unverified (U); the compound surname is kept from older compiled trees. Documented children Jacques (about 1701) and Suzanne (about 1702) married through Neu-Isenburg in 1725 and 1733; Samuel (1708) is P as a son of the same Dürrmenz household. The Dürrmenz French Reformed register starts in 1724."
 sources:

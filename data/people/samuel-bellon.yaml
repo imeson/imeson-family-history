@@ -16,21 +16,34 @@ parents:
   mother: marie-tiers
   confidence: P
 spouses:
-  - name: Susanne Armand
+  - person: susanne-eckert
     marriage:
       date: 25 Oct 1736
-      place: Dürrmenz (family notes say Sengach, a branch of Dürrmenz)
+      place: Dürrmenz / Sengach (family notes)
       confidence: P
       sources:
         - sorensen-f17736
         - eb-book
+        - bellon-family-book
+  - name: Susanne Armand
+    marriage:
+      date: 25 Oct 1736
+      place: Dürrmenz (Sorensen)
+      confidence: P
+      sources:
+        - sorensen-f17736
+    note: Same marriage date as Eckert entry — surname conflict, not a second wife.
 facts:
   - type: Occupation
-    text: Stocking maker (Strumpfwirker); married at Sengach (family book).
+    text: Stocking maker (Strumpfwirker); married at Sengach; lived Schönenberg (family book).
     confidence: P
     sources:
       - eb-book
+      - bellon-family-book
+conflicts:
+  - "Wife's surname: Susanne Eckert (The Bellon Family binder / Eugen Bellon line) vs Susanne Armand (Sorensen). Same 25 Oct 1736 marriage date — resolve with the Dürrmenz register."
 notes: "Not in the Neu-Isenburg register (which covers marriages at or notified to Neu-Isenburg). Parentage as a son of Blaise is P: Jacques and Suzanne are proven children of Blaise and Marie Tiers at Dürrmenz, and Samuel (1708) fits the same household. The Dürrmenz French register begins in 1724."
 sources:
   - eb-book
   - sorensen-f17736
+  - bellon-family-book

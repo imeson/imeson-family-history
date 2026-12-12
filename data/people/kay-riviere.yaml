@@ -20,17 +20,21 @@ spouses:
     marriage:
       date: "1981"
       place: McComb, Mississippi
-      confidence: U
+      confidence: C
+      sources:
+        - pike-ms-mohr-riviere-1981
+        - bertha-suko-descendants-2002
 facts:
   - type: Education
     text: Katherine Marie Riviere of McComb, Mississippi, graduated from Whitworth College in 1980 (Health Ministries), in the same commencement program as Tony Lynn Mohr.
     confidence: C
     sources:
       - whitworth-1980
-notes: "Named Kay (& Tony) Mohr as sister of Jeffrey Scott Riviere in his 2021 obituary. Blake confirms Kay is Katherine Marie Riviere. Marriage at J. J. White Memorial Presbyterian Church, McComb (2002 register, U)."
+notes: "Named Kay (& Tony) Mohr as sister of Jeffrey Scott Riviere in his 2021 obituary. Blake confirms Kay is Katherine Marie Riviere. Pike Co., MS marriage index confirms Tony Lynn Mohr & Katherine Marie Riviere, 1981 (Book ZZZ p. 203); day withheld from public living display."
 sources:
   - jeff-riviere-obit
   - jeff-riviere-obit-pi
   - dan-mohr-obit
   - whitworth-1980
   - bertha-suko-descendants-2002
+  - pike-ms-mohr-riviere-1981

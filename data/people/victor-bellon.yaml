@@ -6,22 +6,26 @@ living: false
 confidence: C
 birth:
   date: 23 May 1899
-  place: Lehr, North Dakota
+  place: Lehr, Logan Co., North Dakota
   confidence: C
   sources:
     - hild
     - fag-184945538
+    - bellon-family-book
 death:
   date: 10 Jan 1990
   place: Lansing, Michigan
   confidence: C
   sources:
     - fag-184945538
+    - bellon-family-book
 burial:
+  date: 13 Jan 1990
   place: Chapel Hill Memorial Gardens, Michigan
   confidence: C
   sources:
     - fag-184945538
+    - bellon-family-book
 parents:
   father: johann-bellon
   mother: maria-hildenbrand
@@ -34,5 +38,31 @@ spouses:
       confidence: C
       sources:
         - hild
+        - bellon-family-book
+facts:
+  - type: Farm and barn dances
+    text: "First home was a sod house; later bought a 640-acre (one section) farm in Lehr. Built a 1932 barn with a hardwood floor and hosted weekend barn dances where Lawrence Welk played."
+    confidence: P
+    sources:
+      - bellon-family-book
+  - type: Depression move
+    text: Lost the Lehr farm in 1940 during the Depression; moved to Hardin, Montana, then to Lansing, Michigan.
+    confidence: P
+    sources:
+      - bellon-family-book
+  - type: Character
+    text: "Quiet hard worker; played the piano; fussy about his garden; played Santa Claus at Christmas and gave grandchildren goodie bags. Funeral services 13 Jan 1990, Rev. William Barber, Miller Road Bible Church; Palmer-Bush Funeral Homes."
+    confidence: P
+    sources:
+      - bellon-family-book
+images:
+  - file: photos/victor-mary-bellon-portrait.jpg
+    caption: "Victor and Mary (Weixel) Bellon, portrait from The Bellon Family binder."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/victor-bellon-funeral-card.jpg
+    caption: "Victor Bellon funeral/memorial card (binder p. 358)."
+    source: bellon-binder-photos
 sources:
   - wb-obit
+  - bellon-family-book

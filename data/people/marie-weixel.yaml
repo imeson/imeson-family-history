@@ -4,6 +4,9 @@ name: Mary "Marie" (Weixel) Bellon
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Mary Weixel
+  - Marie Bellon
 birth:
   date: 9 May 1903
   place: Lehr, North Dakota
@@ -11,20 +14,47 @@ birth:
   sources:
     - fag-184945494
     - sbn-bellon-11
+    - bellon-family-book
 death:
   date: 21 Apr 1989
   place: Lansing, Michigan
   confidence: C
   sources:
     - fag-184945494
+    - bellon-family-book
+burial:
+  date: 24 Apr 1989
+  place: Chapel Hill Memorial Gardens, Michigan
+  confidence: C
+  sources:
+    - fag-184945494
+    - bellon-family-book
 parents:
   father: jacob-weixel-1872
   mother: katherine-weisenburger
   confidence: C
 spouses:
   - person: victor-bellon
+facts:
+  - type: Cooking and crafts
+    text: "Famous for dill pickles, kuga, strudels, and molasses cookies; made lamby cakes, monkey sock dolls, and quilts for grandchildren. Loved to cook and host company."
+    confidence: P
+    sources:
+      - bellon-family-book
 conflicts:
-  - "Birth: 9 May 1903 (Find a Grave and SSA) vs 9 Mar 1903 (Hildenbrand tree). SSA is likely right."
+  - "Birth date: binder chapter header says 9 Mar 1903; Napoleon newspaper obituary and binder p. 358 funeral card say 9 May 1903 (also Find a Grave / SSA). Prefer May 9 pending a primary birth record; conflict remains explicit."
+images:
+  - file: photos/victor-mary-bellon-portrait.jpg
+    caption: "Victor and Mary (Weixel) Bellon, portrait from The Bellon Family binder."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/marie-bellon-funeral-card.jpg
+    caption: "Marie Bellon funeral/memorial card (binder p. 358; born May 9, 1903)."
+    source: bellon-binder-photos
+  - file: photos/weixel-weisenburger-handwritten-chart.jpg
+    caption: "Handwritten Weixel / Weisenburger family chart from the Bellon binder."
+    source: bellon-binder-photos
 sources:
   - fag-152700321
   - hild
+  - bellon-family-book

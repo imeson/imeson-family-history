@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: susanne-eckert
+name: Susanne (Eckert) Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  place: lived Schönenberg (per family book)
+  confidence: P
+  sources: [bellon-family-book]
+spouses:
+  - person: samuel-bellon
+conflicts:
+  - "Family book names Susanne Eckert as wife of Samuel Bellon; Sorensen compiled tree names Susanne Armand (married 25 Oct 1736). Keep both until the Dürrmenz register is read."
+notes: "Named in The Bellon Family binder as wife of Samuel Bellon of Dürrmenz/Schönenberg. Confidence P until parish records confirm; see conflict with Armand."
+sources: [bellon-family-book]

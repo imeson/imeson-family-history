@@ -1,13 +1,18 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: joseph-bellon
-name: Joseph Bellon
+name: Joseph Eugene Bellon
 sex: M
 living: true
 confidence: C
+birth:
+  date: "1955"
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: wesley-bellon
   mother: gaynal-raiche
   confidence: C
-notes: One of Wesley and Gaynal Bellon's six children named in Wesley's obituary (married surnames not recorded here).
+notes: "Child of Wesley and Gaynal Bellon. Birth year from The Bellon Family binder; day/month withheld under the living-person privacy rule."
 sources:
   - wb-obit
+  - bellon-family-book

@@ -6,15 +6,30 @@ living: true
 confidence: C
 birth:
   date: "1960"
-  confidence: U
-  sources: []
+  place: Lansing, Michigan
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: wesley-bellon
   mother: gaynal-raiche
   confidence: C
 spouses:
   - person: david-imeson
-notes: Birth year is family-provided.
+    marriage:
+      date: "1983"
+      place: Lansing, Michigan
+      confidence: P
+      sources: [bellon-family-book]
+notes: Birth year and Lansing birthplace from The Bellon Family binder; day/month withheld under the living-person privacy rule.
+images:
+  - file: photos/david-penny-imeson-family.jpg
+    caption: "David and Penny Imeson family portrait (cropped photo only; no surrounding page text)."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/david-penny-imeson-children.jpg
+    caption: "Blake, Elizabeth, Hallie, and Andrew Imeson (cropped photo only)."
+    source: bellon-binder-photos
 sources:
   - wb-obit
   - fag-300027462
+  - bellon-family-book

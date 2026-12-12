@@ -1,14 +1,22 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: marilyn-bellon
-name: Marilyn (Bellon) Pitsch/Oliver
+name: Marilyn Bellon
 sex: F
 living: true
 confidence: C
+also_known_as:
+  - Marilyn (Bellon) Pitsch
+  - Marilyn Oliver
+birth:
+  date: "1932"
+  confidence: P
+  sources: [bellon-family-book]
 parents:
   father: victor-bellon
   mother: marie-weixel
   confidence: C
-notes: Child of Victor and Marie Bellon. No dates recorded in the research; living status unknown, so treated as living.
+notes: "Child of Victor and Marie Bellon. Birth year from The Bellon Family binder; day/month withheld. Living status unknown, so treated as living."
 sources:
   - hild
   - wb-obit
+  - bellon-family-book

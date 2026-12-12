@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: edwin-bellon-1907
+name: Edwin Bellon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1907"
+  confidence: P
+  sources: [bellon-family-book]
+death:
+  date: "1976"
+  confidence: P
+  sources: [bellon-family-book]
+parents:
+  father: johann-bellon
+  mother: maria-hildenbrand
+  confidence: P
+notes: "Child of John Bellon Sr. and Maria Hildenbrand; dates from The Bellon Family binder (P until primary records confirm)."
+sources: [bellon-family-book]

@@ -11,17 +11,41 @@ birth:
   sources:
     - fag-58851670
     - hild
+    - bellon-family-book
 death:
   date: 9 Sep 1929
   place: Lehr, North Dakota
   confidence: C
   sources:
     - fag-58851670
+    - bellon-family-book
+burial:
+  date: 12 Sep 1929
+  place: Lehr City Cemetery, North Dakota
+  confidence: P
+  sources:
+    - bellon-family-book
 parents:
   father: johannes-gottfried-hildenbrand
   mother: barbara-wiedmaier
   confidence: P
 spouses:
   - person: johann-bellon
-notes: Children born in Crimea until 1893, then in Lehr from 1895.
-sources: []
+facts:
+  - type: Family memory
+    text: "LaVern Stump memories (family book): waited by the window facing the creamery road, twiddling her thumbs until John came in view, then boiled water on the gas stove. Found in a diabetic coma and died shortly afterward."
+    confidence: P
+    sources:
+      - bellon-family-book
+notes: "Children born in Crimea until 1893, then in Lehr from 1895. Parents Johann Gottfried Hildebrandt (1826–1877) and Barbara Wittmaier (b. 1842); grandparents Johannes Hildebrandt (1789 Gutach/Wolfach–1854 Borodino) and Christina Ruff (binder: 1792 Neuburg–1855 Borodino)."
+images:
+  - file: photos/maria-hildenbrand-bellon-portrait.jpg
+    caption: "Maria (Hildenbrand) Bellon, portrait from The Bellon Family binder."
+    source: bellon-binder-photos
+    portrait: true
+  - file: photos/chersson-black-sea-colonies-map.jpg
+    caption: "Map of the Chersson / Black Sea German colonies (binder p. xi)."
+    source: bellon-binder-photos
+sources:
+  - hild
+  - bellon-family-book
