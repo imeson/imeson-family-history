@@ -12,6 +12,7 @@ birth:
   confidence: P
   sources:
     - sorensen-f17734
+    - eb-scattered
 death:
   date: 8 Apr 1810
   confidence: P
@@ -28,9 +29,16 @@ spouses:
       confidence: P
       sources:
         - sorensen-f17734
+facts:
+  - type: Birth year and place
+    text: "Eugen Bellon: 'David, born 1737 in Sengach, married Charlotte Vial, Schönenberg' (Scattered, p. 126, image 145). This gives 1737 as the birth year."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - "Sorensen gives birth 3 May 1732 but baptism 5 May 1737, and the parents married 25 Oct 1736. Prefer birth 3 May 1737 (1732 as a slip). Check the Dürrmenz register."
+  - "Sorensen gives birth 3 May 1732 but baptism 5 May 1737, and the parents married 25 Oct 1736. Eugen Bellon's 1737 (p. 126) agrees with the baptism, so 1732 was a slip. The exact day (3 May) still rests on Sorensen and the binder; check the Dürrmenz register."
 notes: "Moved the family to Schönenberg (family book). Children born at Schönenberg from about 1764 (Sorensen)."
 sources:
   - eb-book
+  - eb-scattered
   - sorensen-f17734

@@ -13,6 +13,7 @@ birth:
   sources:
     - sorensen-f17739
     - webgo-andreas-bellon
+    - eb-scattered
 death:
   date: 28 Nov 1828
   place: Schönenberg, Württemberg
@@ -31,10 +32,17 @@ spouses:
       confidence: P
       sources:
         - sorensen-f17739
+facts:
+  - type: In Eugen Bellon's line
+    text: "Eugen Bellon lists 'David, born 1776, married Anna Maria Scheible, Schönenberg', then 'Andreas, born 1806' (Scattered, p. 126, image 145). He thus agrees with Sorensen and Rzadkowski on the father of Andreas."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
   - "Sorensen also shows a second marriage 18 Nov 1802 to Susanne Granchet at Dürrmenz — the same day and place as his brother Jean's marriage to Susanne Granget. Treat as a duplicate in the compiled tree; Anna Maria Scheible lived until 1837."
 notes: "Of Schönenberg; 12 children from 1798 named in the family book. Father of Andreas Bellon (1806) and of Johann David (b. 24 Jan 1801, to America) per Eugen Bellon and Rzadkowski."
 sources:
   - eb-book
+  - eb-scattered
   - sorensen-f17739
   - webgo-andreas-bellon

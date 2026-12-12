@@ -1,0 +1,61 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-david-bellon-1696
+name: Jean David Bellon
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johann David Bellon
+  - "'David', son of Blaise Bellon"
+birth:
+  date: about 1696
+  place: Piedmont or Switzerland (Eugen Bellon)
+  confidence: P
+  sources:
+    - eb-scattered
+death:
+  date: 10 Oct 1775
+  place: Ötisheim, Württemberg
+  confidence: P
+  sources:
+    - eb-scattered
+parents:
+  father: blaise-bellon-serre
+  confidence: P
+spouses:
+  - name: Isabeau Martin
+    marriage:
+      confidence: P
+      sources:
+        - eb-scattered
+    note: Daughter of François Martin of Arvieux (a participant in the Glorious Return); sister of Catharine Martin, the wife of Jacques Bellon.
+  - name: Jeanne Giraud
+    marriage:
+      confidence: P
+      sources:
+        - eb-scattered
+    note: Second wife.
+  - name: Regina Margarete Kuohn
+    marriage:
+      confidence: P
+      sources:
+        - eb-scattered
+    note: Third wife, 'a woman from Germany'.
+facts:
+  - type: Life
+    text: "Eugen Bellon: Jean David, born around 1696 (in Piedmont or in Switzerland), was a hosier at Dürrmenz and afterwards a shopkeeper at Schönenberg; he died at Ötisheim on 10 Oct 1775. Two daughters of his first marriage lived at Gross-Villars: Jeanne, who married Jean Servay, and Catharine, who married Jacques Gautier (Scattered, p. 124, image 143)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Wilchingen 1698-99
+    text: "Probably the 'son David' who is listed with Blaise Bellon and Marie Thiers at Wilchingen in the winter of 1698-99 (Scattered, p. 80, image 99). The book does not say so outright."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Sorensen has his birth at Bobbio; the book says only 'in Piedmont or in Switzerland'."
+open_questions:
+  - "Was Marie Thiers his mother? The book asks whether she was Blaise's second wife (p. 124)."
+notes: "Not the same as Johan David Bellon (b. 1737 at Sengach), his nephew by the book's line. His first wife's family came from Arvieux, a different village from Abriès; do not merge the two Queyras families."
+sources:
+  - eb-scattered

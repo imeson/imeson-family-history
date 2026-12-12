@@ -7,7 +7,16 @@ confidence: P
 birth:
   date: about 1620
   place: Abriès, Queyras Valley, Dauphiné, France
-  confidence: P
+  confidence: U
   sources: [bellon-family-book]
-notes: "Earliest named Bellon in The Bellon Family binder (citing Eugen Bellon). The binder notes a Bellon tax record in Abriès as early as 1260; this Pierre is the compiled starting point of the Waldensian/Queyras line (~1620)."
-sources: [bellon-family-book, eb-book]
+facts:
+  - type: Place in the line
+    text: "Eugen Bellon names him only as the grandfather of Blasius: Blasius was 'the son of David Bellon, called Serre, and of Susanne, born Martin; he was also the grandson of one Pierre Bellon, called Serre. All came from Abriès.' The book gives Pierre no dates and no wife (Scattered, p. 126, image 145)."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "The binder's 'about 1620' is not in Eugen Bellon's book, so the birth date is now marked U. The binder's 'first Bellon tax record in Abriès in 1260' is a misreading: the book says only that a Jacques Bellon is mentioned at Abriès in 1260, a 'P. Bellon' at Château-Queyras in 1261 and a Guillaume Bellon at La Monta in 1265 (p. 112, image 131). None of those 13th-century men can be tied to this Pierre."
+  - "Do not merge with other Pierres in the book: Pierre Bellon-Serre (I) of Langenzell, who was about 40 in 1698 and is probably Blaise's brother (see his own page); Pierre Bellon-Ferrier, a cousin of the Bellon-Serres, named at the 1676-78 renunciations (p. 15); the Pierre Bellon who became a citizen of Gland near Nyon about 1660 (p. 112); and Pierre Bellon, son of François Bellon and Marguerite Martin, d. Schöneberg near Hofgeismar 1742 (p. 89)."
+notes: "Earliest named Bellon in The Bellon Family binder (citing Eugen Bellon). He is the compiled starting point of the Waldensian/Queyras line. Eugen Bellon says the Bellon-Serres lived in the remote Abriès hamlets of Malrif and Le Tirail and moved down to L'Adroit only toward 1800 (p. 112)."
+sources: [bellon-family-book, eb-book, eb-scattered]

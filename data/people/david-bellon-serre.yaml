@@ -18,8 +18,23 @@ parents:
   confidence: P
 spouses:
   - person: suzanne-martin
-notes: "The Bellon Family binder (citing Eugen Bellon) places David Bellon Sere (~1640) as son of Pierre Bellon Serre (~1620) and husband of Suzanne Martin; father of Blaise. Earlier Sorensen-only stub kept at U; upgraded to P as a compiled family-book generation pending parish verification."
+facts:
+  - type: Dispossessed refugee
+    text: "Eugen Bellon says David Bellon-Serre was dispossessed (his property at Abriès was confiscated). He was at Schaffhausen on 9 Apr 1687 in the inn 'Raven' with his wife and one son, and again on 15 May 1687; in Nov 1688 at Schaffhausen with four of his children; in Jan 1689 at St. Gall with three of his sons, and on 22 Jan 1689 with four children; on 11 Apr 1689 he drew travel money at Schaffhausen with his son Daniel, and 'the brothers Samuel and Blaize Bellon' are named right after him, on a separate church certificate, so they were fleeing separately. On 6 Apr 1694 he passed through St. Gall with 'eight persons from the Palatinate', his last mention. His daughters are never named, and Daniel is never mentioned again (Scattered, p. 125, image 144)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Children (Eugen Bellon's inference)
+    text: "'Errors excepted', Pierre, Samuel and Blaise Bellon are his sons, besides Daniel (Scattered, p. 125, image 144). The book bases this on the Sengach tradition of three Bellon brothers and on the eldest sons of Samuel of Wurmberg and of Blaise of Dürrmenz both being named David. It is an inference, not a baptism record."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Birth: about 1640 (binder) vs about 1630 (Sorensen). Eugen Bellon gives no birth year for David. His son Pierre was about 40 in 1698, so about 1630 fits better than 1640, but neither is documented."
+  - "Do not confuse with a younger David, one of the children of the late Claude Bellon-Serre who were brought into the Catholic church in the Pragela after 1676 (Scattered, p. 15). That is a different family."
+notes: "The Bellon Family binder (citing Eugen Bellon) places David Bellon Sere as son of Pierre Bellon Serre and husband of Suzanne Martin; father of Blaise. Eugen Bellon's own wording is in Scattered to All the Winds, pp. 125-126. Sorensen-only stub kept at P pending parish verification."
 sources:
   - bellon-family-book
   - sorensen-f17751
   - eb-book
+  - eb-scattered

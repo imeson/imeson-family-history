@@ -4,6 +4,10 @@ name: Blasius (Blaise) Bellon-Serre
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - Blaise Bellon-Serre (the younger)
+  - Blasius Bellon
+  - Blaize Bellon
 birth:
   date: about 1667
   place: Abriès, Queyras Valley, Dauphiné, France
@@ -12,10 +16,11 @@ birth:
     - bellon-family-book
     - sorensen-f17747
 death:
-  date: before 14 Oct 1725
-  place: Dürrmenz, Württemberg
-  confidence: C
+  date: "1718 (by 14 Oct 1725 at the latest)"
+  place: "Kirchfembach, Franconia (Eugen Bellon); the Neu-Isenburg register says Dürrmenz"
+  confidence: P
   sources:
+    - eb-scattered
     - refuge-huguenot
 parents:
   father: david-bellon-serre
@@ -31,21 +36,94 @@ spouses:
         - sorensen-f17747
 facts:
   - type: Occupation
-    text: Baker (boulanger), as named in the Neu-Isenburg French Reformed marriage register.
+    text: Baker (boulanger), as named in the Neu-Isenburg French Reformed marriage register. Eugen Bellon adds that he and his wife baked white bread at Dürrmenz, ran into a dispute with the German bakers' guild there, and had his bakery utensils confiscated; letters of complaint to the Waldensian deputation survive (Scattered, p. 123, image 142; notes 212 and p. 226, State Archives Stuttgart A 240, no. 218).
     confidence: C
     sources:
       - refuge-huguenot
+      - eb-scattered
   - type: Migration
-    text: "Huguenot/Waldensian refugee from Abriès, Queyras. The Bellon Family binder: fled over the Alps; Registrar of St. Gall & Frankfurt 1689; wintered in Wilchingen helping build a church; arrived Dürrmenz 1704 (binder) / May 1699 (older family-book summary). Abriès origin and Dürrmenz residence are confirmed by the Neu-Isenburg register."
+    text: "Huguenot/Waldensian refugee from Abriès, Queyras, living in the Waldensian colony of Dürrmenz. His Abriès origin and Dürrmenz residence are confirmed by the Neu-Isenburg register; the stages of his flight are below, from Eugen Bellon's book."
     confidence: C
     sources:
       - refuge-huguenot
-      - eb-book
-      - bellon-family-book
       - waldenser-duerrmenz
+  - type: Origin and identity
+    text: "Eugen Bellon names him Blaise Bellon-Serre 'the younger'. He says the Bellon families of the Dakotas descend from Blasius and his wife Marie Thiers, and that Blasius was a son of David Bellon, called Serre, and Suzanne Martin, and a grandson of Pierre Bellon, called Serre, all of Abriès (Scattered, pp. 123 and 126, images 142 and 145). The father-son link is the author's own inference ('errors excepted', p. 125, image 144): the custom of naming the eldest son David after his father's father, and the Sengach oral tradition that three Bellon brothers came."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Not to be confused with
+    text: "The book also has a Blaise Bellon 'the older' of Abriès, already dead by 1698, whose daughters were Madelaine (married Durand Martin at Hofgeismar, 13 Jul 1698) and Marie (one of the last at Abriès to renounce) (Scattered, p. 140, image 159). He belongs to an older generation and is not our Blaise."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Flight 1689
+    text: "Eugen Bellon says Blaise registered at St. Gall and Frankfurt in 1689 (Scattered, p. 123, image 142). The book's Frankfurt entry of 9 Apr 1689 (a St. Gall certificate of 28 Jan 1689, going to the landgraviate of Kassel) names Samuel Bellon with his brother 'Blaise Bellon (the older)' (p. 122, image 141), and the book says the elder Blaise also appears several times at Zurich and St. Gall that year (p. 140, image 159). The book is not clear about which Blaise is meant, so treat these 1689 entries as probable at best."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Flight 1694
+    text: "Came, 'barring any errors', from the Palatinate to St. Gall in 1694 with David Bellon (Scattered, p. 123, image 142). A David Bellon-Serre passed through St. Gall on 6 Apr 1694 with 'eight persons from the Palatinate', his last mention (p. 125, image 144)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Winter at Wilchingen
+    text: "Spent the unusually cold winter of 1698-99 at Wilchingen in the canton of Schaffhausen, after the Duke of Savoy's edict of 1 Jul 1698 expelled French-born Protestants from his lands. A clothing-relief list of 43 refugees there (25 named) has 'Blaise Bellon, with Marie, born Thiers, and son David', 3 persons (Scattered, pp. 79-80, images 98-99; also p. 123). The book says nothing about helping to build a church there."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Arrival at Dürrmenz
+    text: "Came via Stuttgart to Dürrmenz in 1699, after Wilchingen, and built a house on what is now Waldensian Lane (Scattered, p. 123, image 142). The first Queyras group of 43 people reached Dürrmenz on 5 May 1699; the book lists 'Blaize Bellon and family' among the only Abriès people found in the Dürrmenz parish, with Pierre Aviény's family and Sara Bellon, wife of Daniel Roux (p. 82, image 101). The book does not give Blaise's own arrival day."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Trip to Piedmont 1704
+    text: "In May 1704 about 150 men from the Württemberg colonies, under the pastor and colonel Henri Arnaud, left to support Duke Victor Amadeus II of Savoy. 'Also Blasius Bellon joined the others to go south', and the book supposes they saw their home valley for the last time (Scattered, pp. 92-93, images 111-112). He is registered at Dürrmenz again in 1708 (p. 123, image 142)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Last years
+    text: "Moved away alone in 1716 to look for a new home, but still appears in the 1717 property register at Dürrmenz: a house (renovated in 1707) and a field, plus two acres of fields and meadows at Schönenberg (Württemberg) and a cow. He died 'a sudden death' at Kirchfembach in 1718 (Scattered, pp. 123-124, images 142-143). The book's list of Queyras colonists in the Wilhelmsdorf / Emskirchen parish in Franconia repeats 'Blaise Bellon, died in Kirchfembach in 1718' (p. 76, image 95)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Dead by 1725
+    text: "Dead by 14 Oct 1725: the Neu-Isenburg marriage notice for his son Jacques calls him 'feu BELLON Blaise' of Abriès, Queyras, and the 1733 notice for his daughter Suzanne says the same."
+    confidence: C
+    sources:
+      - refuge-huguenot
+  - type: Children (Eugen Bellon's list)
+    text: "Jean David (about 1696), Suzanne (1702), Marie (unmarried), Jacques (hosier and shopkeeper), Samuel (1708) and Elisabeth (1717) (Scattered, pp. 124-125, images 143-144). Jacques and Suzanne are documented in the Neu-Isenburg register (C). The others rest on the book alone (P)."
+    confidence: P
+    sources:
+      - eb-scattered
+      - refuge-huguenot
+  - type: Line to Blake
+    text: "Eugen Bellon himself gives the line from Blasius: Samuel (b. 1708 Dürrmenz), David (b. 1737 Sengach), David (b. 1776), Andreas (b. 1806, to the Ukraine in 1832-33), Hansjörg (b. 1839), and Johann (b. 1862), who emigrated to North Dakota in 1893-94 with Marie Hildenbrand and five children (Scattered, p. 126, image 145)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Name 'Serre'
+    text: "The immigrant did not have a different name; he had the added surname Serre, which was dropped in Germany (Scattered, pp. 125-126). The book separates two Abriès branches from about 1650, the plain Bellons ('Bellon-feya') and the Bellon-Serres, who lived in the hamlets of Malrif and Le Tirail (p. 112, image 131). At Schönenberg the saying 'you are a true Serre' survived until about 1950. This upgrades the Serre branch from U to P: the specialist himself calls Blaise a Bellon-Serre."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - "Arrival year at Dürrmenz: 1699 (older Eugen Bellon summary) vs 1704 (The Bellon Family binder). Birth about 1663 (Sorensen) vs about 1667 (binder)."
-  - "Death place: Sorensen's compiled tree says 1718 at Kirchfembach, Franconia. The Neu-Isenburg register (Refuge huguenot notice 118790) says he died at Dürrmenz (\"Durmuntz\"). Prefer the contemporary register. A different Bellon-Serre branch did go to Franconia (Wilhelmsdorf); the Kirchfembach death likely belongs to someone else."
-notes: "Neu-Isenburg entries for his children call the family simply \"Bellon\". Whether he belonged to the Abriès \"Bellon-Serre\" branch is unverified (U); the compound surname is kept from older compiled trees. Documented children Jacques (about 1701) and Suzanne (about 1702) married through Neu-Isenburg in 1725 and 1733; Samuel (1708) is P as a son of the same Dürrmenz household. The Dürrmenz French Reformed register starts in 1724."
+  - "Death place and date: Eugen Bellon says he died at Kirchfembach in 1718 (Scattered, pp. 76 and 124). The Neu-Isenburg register (Refuge huguenot notice 118790) calls him a baker 'décédé à Durmuntz'. The earlier version of this page dismissed Kirchfembach as another Bellon's death, but the book ties it explicitly to Blaise Bellon-Serre, who left Dürrmenz alone in 1716. Both sources agree he was dead by 1725. The place stays open; the register entry may simply mean 'late of Dürrmenz'."
+  - "Arrival at Dürrmenz: The Bellon Family binder says 1704. Eugen Bellon places the arrival in 1699, straight after the winter at Wilchingen; 1704 is the year he went to Piedmont with Arnaud's men (pp. 92-93, 123). The binder probably mixed the two."
+  - "The binder calls him 'Registrar of St. Gall & Frankfurt 1689'. The book says only that he registered there (p. 123), as a refugee drawing relief; the book itself is unclear which of two Blaises the 1689 entries name (see above)."
+  - "Birth: the book gives no birth year. About 1667 (binder) and about 1663 (Sorensen) remain compiled guesses."
+  - "Marriage place: Sorensen has the marriage about 1695 at Bobbio Pellice. The book never puts Blaise at Bobbio. It says his son Jean David was born around 1696 'in Piedmont or in Switzerland' (p. 124), and it mentions Bobbio only for other Bellons (Claude Bellon's family, pp. 114-115)."
+open_questions:
+  - "Did Blaise have an earlier wife? The book asks whether Marie Thiers was his second wife (p. 124) and, in another place, notes a Blaise Bellon 'the younger' at Dürrmenz 'as a widower' while the elder Blaise was in Zurich and St. Gall in 1689 (p. 140). The date there cannot be right for Dürrmenz (the colony began in 1699), so the note is unexplained."
+  - "Find the Kirchfembach (Franconia) church book entry for 1718, and the Dürrmenz French Reformed register (from 1724) for Marie Thiers's death in 1734."
+  - "Read the Stuttgart State Archives file A 240, no. 218 on the bakers' dispute (Eugen Bellon's note 212)."
+notes: |-
+  The flight in Eugen Bellon's book, in brief (page numbers are the printed pages of Scattered to All the Winds). The Bellons are among the oldest families of the Queyras: a Jacques Bellon is named at Abriès in 1260 and another was consul in 1427 (p. 112). The Protestant temples of the valley were pulled down in January 1685 (p. 16), and some 300 people left Abriès in the years 1685-90 (p. 94); about 70 of them were named Bellon (p. 112). That is general history of the Abriès Bellons, not a record of Blaise himself. The route that the book gives for Blaise: Switzerland and the Palatinate by 1689-94 (p. 123, partly unclear), the winter of 1698-99 at Wilchingen, Dürrmenz in 1699, a trip to Piedmont in 1704, and his death in 1718 after leaving Dürrmenz alone. Huguenot by French origin, he and the other refugees expelled from Savoy in 1698 were from then on 'almost without exception called Waldensians' (p. 80), and the Württemberg colonies of Dürrmenz and Schönenberg are Waldensian colonies. Schönenberg here is the Württemberg village near Dürrmenz, not Schöneberg near Hofgeismar in Hesse, where other Abriès Bellons settled (pp. 88-89).
+
+  Neu-Isenburg entries for his children call the family simply 'Bellon'. Documented children Jacques (about 1701) and Suzanne (about 1702) married through Neu-Isenburg in 1725 and 1733. The Dürrmenz French Reformed register starts in 1724.
 sources:
   - refuge-huguenot
+  - eb-scattered
+  - eb-book
+  - bellon-family-book

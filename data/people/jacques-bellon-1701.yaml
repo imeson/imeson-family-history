@@ -28,8 +28,19 @@ facts:
     confidence: C
     sources:
       - refuge-huguenot
+  - type: Trade
+    text: "Eugen Bellon: hosier and shopkeeper at Dürrmenz who sold stockings on his own account and for others (for Fantin). He was often on the road carrying his wares on his back, visiting the fairs of Frankfurt and Holland, and died on his travels about 1751 (Scattered, p. 124, image 143)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Wife and sons
+    text: "His wife Catharine Martin, a sister of Isabeau Martin (the first wife of his brother Jean David), sold the Bellon house at Dürrmenz for 282 florins to Jacob Albrecht (the book gives the day as 15 March, year left blank) and died in 1775. Of their two sons, Jacques Mathieu is last mentioned at Dürrmenz in 1734; Henry married, moved to Landau in the Palatinate, became a Catholic and commander of the town militia (Scattered, p. 124, image 143)."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - "Sorensen gives birth 1706; the Neu-Isenburg register age 24 in Oct 1725 implies about 1701. Prefer the register."
+  - "Sorensen gives birth 1706; the Neu-Isenburg register age 24 in Oct 1725 implies about 1701. Prefer the register. Eugen Bellon gives no birth year for him."
 notes: "Son of \"feu BELLON Blaise et de TIERS Marie\", origin Queyras, Abriès, of the Dürrmenz colony."
 sources:
   - refuge-huguenot
+  - eb-scattered

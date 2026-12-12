@@ -22,5 +22,8 @@ spouses:
       confidence: C
       sources:
         - o3-rohr185m
+conflicts:
+  - "Eugen Bellon says the son Andreas (b. about 1835) married Emilie (Scattered, p. 126). The Rohrbach marriage of 2 Nov 1854 is to Magdalene Frank. Either a different Andreas Bellon, a second marriage, or a different name for the same wife; unresolved."
 notes: Probably the Andreas Bellon who married Magdalene Frank 2 Nov 1854 at Rohrbach.
-sources: []
+sources:
+  - eb-scattered

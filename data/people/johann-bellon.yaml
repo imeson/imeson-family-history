@@ -84,7 +84,18 @@ facts:
     sources:
       - wishek-news-1939-john-bellon
       - bellon-family-book
+  - type: In Eugen Bellon's book
+    text: "'Johann Bellon, born 1862 in the Crimea, who emigrated to the U.S. in 1893-94 with his wife Marie Hildenbrand and their five children. He first settled in McIntosh County in North Dakota, where he died on January 11, 1939.' As of 1970 his descendants lived at Lehr, Napoleon, Jamestown and 'Pittsburg [Pillsbury?]' in North Dakota, with others at Pablo and Derby, Montana, and Aberdeen, South Dakota (Scattered, p. 126, image 145). The book names him as the oldest son of Hansjörg."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Family left behind
+    text: "The many descendants of the old Andreas, Fritz and Karl, and of John's brothers and sisters, stayed in Russia. In 1929, 1930, 1941 and 1945 they were deported to the regions beyond the Urals; only two families escaped to West Germany in 1941-45 (Scattered, p. 127, image 146)."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
+  - "Emigration year: the book gives 1893-94 on p. 126 (as on the Lehr history and the binder) but says on p. 113 that he came in 1896 to Lehr. Prefer 1893-94; the 1896 looks like a slip in the book."
   - "Birthplace: Worms, Beresan / Chersson (Hildenbrand tree, Zimbelmann, Bellon binder) vs Crimea Neusatz baptism parish (Lehr 1948 history, family book). Neusatz record is primary for the baptism place; binder also says Worms, Chersson, Odessa."
 images:
   - file: photos/john-bellon-sr-portrait.jpg
@@ -98,3 +109,4 @@ sources:
   - zim-johann
   - hild
   - bellon-family-book
+  - eb-scattered

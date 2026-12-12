@@ -47,7 +47,13 @@ facts:
     confidence: P
     sources:
       - bellon-family-book
+  - type: In Eugen Bellon's book
+    text: "'Hansjörg Bellon, born 1839 in the Crimea, died in 1911 in Hoffnungsfeld (northern Caucasus Mountains); he had married Karoline Vaats. The oldest son of Hansjörg was Johann Bellon, born 1862' (Scattered, p. 126, image 145). The book also lists him as a son of Andreas."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
+  - "Birthplace: Eugen Bellon says born in the Crimea (p. 126); Stumpp and the family book say Waterloo, Odessa Province. The Rohrbach/Waterloo baptism is still missing."
   - Birth year 1839 (Stumpp, family book) vs 1840 (Zimbelmann). Death about 1907 (older text) vs 1911 (binder heading / family book).
   - "Rzadkowski: the 2 Mar 1839 birth date \"is wrong, not in the church book, probably taken from a family tree; a child of the same name in Enzberg died.\" The Andreas → Johann Georg link still has no baptism (P)."
 open_questions:
@@ -61,3 +67,4 @@ sources:
   - webgo-andreas-bellon
   - bellon-family-book
   - eb-book
+  - eb-scattered

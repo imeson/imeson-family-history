@@ -4,13 +4,22 @@ name: Susanne (Eckert) Bellon
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Susanne Armand
+  - Suzanne Armand, born Eckert
 birth:
-  place: lived Schönenberg (per family book)
+  place: lived Schönenberg (per family book); a woman from Württemberg (Eugen Bellon)
   confidence: P
-  sources: [bellon-family-book]
+  sources: [bellon-family-book, eb-scattered]
 spouses:
   - person: samuel-bellon
+facts:
+  - type: Earlier marriage
+    text: "Eugen Bellon calls her 'Suzanne Armand, born Eckert, the widow of David Armand in Sengach' (Scattered, p. 125, image 144), so she was apparently a widow when she married Samuel Bellon (Sorensen: 25 Oct 1736)."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - "Family book names Susanne Eckert as wife of Samuel Bellon; Sorensen compiled tree names Susanne Armand (married 25 Oct 1736). Keep both until the Dürrmenz register is read."
-notes: "Named in The Bellon Family binder as wife of Samuel Bellon of Dürrmenz/Schönenberg. Confidence P until parish records confirm; see conflict with Armand."
-sources: [bellon-family-book]
+  - "Family book names Susanne Eckert as wife of Samuel Bellon; the Sorensen compiled tree names Susanne Armand. Eugen Bellon uses both names, in opposite order on pp. 125 and 126; the p. 125 wording (Armand as her first husband's name, Eckert as her birth name) is the one that makes sense. Treated as one woman; confirm in the Dürrmenz or Sengach church book."
+notes: "Named in The Bellon Family binder as wife of Samuel Bellon of Dürrmenz/Schönenberg. Confidence P until parish records confirm."
+sources: [bellon-family-book, eb-scattered]

@@ -18,6 +18,18 @@ death:
     - sorensen-f17734
 spouses:
   - person: david-bellon-grandfather
+facts:
+  - type: Marriage
+    text: "Eugen Bellon names her as the wife of David Bellon (b. 1737 at Sengach): 'Charlotte Vial, Schönenberg' (Scattered, p. 126, image 145)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Vial family origin
+    text: "In a passage on the Vials of Mariendorf in Hesse, Eugen Bellon says the Vials there, 'and also certainly those from Württemberg', came originally from Vars near Guillestre in the Dauphiné, according to French oral information (Scattered, p. 134, image 153). The book does not link Charlotte to a particular Vial family, so this is background only."
+    confidence: U
+    sources:
+      - eb-scattered
 notes: "Daughter of Georg Vial (d. 1783 Schönenberg) per Sorensen. Dates and parentage not checked against church books."
 sources:
   - sorensen-f17734
+  - eb-scattered

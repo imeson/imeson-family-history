@@ -4,12 +4,20 @@ name: Marie (Tiers) Bellon
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Marie Thiers
 birth:
   date: "1673"
   place: Les Meyriès
   confidence: P
   sources:
     - sorensen-f17747
+death:
+  date: "1734"
+  place: Dürrmenz, Württemberg
+  confidence: P
+  sources:
+    - eb-scattered
 spouses:
   - person: blaise-bellon-serre
 facts:
@@ -18,6 +26,24 @@ facts:
     confidence: C
     sources:
       - refuge-huguenot
-notes: Birth place and year remain P (Sorensen). Parentage as Jacques Tiers and Suzanne Puy is P from compiled trees and a Geneva relief entry for a widow Suzanne Puy of Jacques Tiers (Jan 1688); not treated as confirmed.
+  - type: Origin
+    text: "Eugen Bellon says she came from Les Meyriès, in the community of Ville-Vieille in the Queyras, and died as a widow at Dürrmenz in 1734 (Scattered, p. 124, image 143). Refugees named Thiers were already at Nyon in 1697, and their Queyras (Ville-Vieille) origin is 'perfectly evident, based on many Swiss sources' (p. 81, image 100)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Family
+    text: "Her brothers Jean, Simon, Daniel and Jacques also settled in the Dürrmenz parish, at Schönenberg. Their mother Suzanne, born Puy, lived with Jacques (Scattered, p. 124, image 143). This agrees with the Geneva relief entry of Jan 1688 for 'Puy Susanne, veuve de Tiers Jacques'."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Winter at Wilchingen 1698-99
+    text: "Named with Blaise Bellon and 'son David' (3 persons) on the Wilchingen clothing-relief list. The same list names Daniel, Jean, Pierre and Simon Thiers and their families; the book does not say how they were related to Marie (Scattered, pp. 80-81, images 99-100)."
+    confidence: P
+    sources:
+      - eb-scattered
+open_questions:
+  - "Was Marie Thiers Blaise's second wife? Eugen Bellon asks the question (Scattered, p. 124) without answering it, so the mother of his eldest son Jean David (about 1696) is not certain."
+notes: Birth year and place remain P (Sorensen only; the book gives neither). Parentage as Jacques Tiers and Suzanne Puy is P from compiled trees, a Geneva relief entry for a widow Suzanne Puy of Jacques Tiers (Jan 1688), and the book's statement that her mother was Suzanne, born Puy; the father's name is not given by Eugen Bellon.
 sources:
   - refuge-huguenot
+  - eb-scattered

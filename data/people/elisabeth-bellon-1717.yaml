@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabeth-bellon-1717
+name: Elisabeth Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1717"
+  place: Dürrmenz, Württemberg
+  confidence: P
+  sources:
+    - eb-scattered
+parents:
+  father: blaise-bellon-serre
+  mother: marie-tiers
+  confidence: P
+facts:
+  - type: Service
+    text: In service (employed) at Heidelberg in 1751.
+    confidence: P
+    sources:
+      - eb-scattered
+notes: "Eugen Bellon: 'Elisabeth, born in Dürrmenz in 1717, employed in service in Heidelberg in 1751' (Scattered, p. 125, image 144). Born the year after her father left Dürrmenz alone to look for a new home, and the year before his death in 1718 (see his page)."
+sources:
+  - eb-scattered

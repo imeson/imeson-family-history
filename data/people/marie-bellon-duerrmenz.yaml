@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-bellon-duerrmenz
+name: Marie Bellon
+sex: F
+living: false
+confidence: P
+birth:
+  place: Dürrmenz, Württemberg
+  confidence: P
+  sources:
+    - eb-scattered
+death:
+  date: before 1752
+  place: Dürrmenz, Württemberg (presumably)
+  confidence: P
+  sources:
+    - eb-scattered
+parents:
+  father: blaise-bellon-serre
+  mother: marie-tiers
+  confidence: P
+notes: "Eugen Bellon: 'Marie, born in Dürrmenz, unmarried, died before 1752, presumably in Dürrmenz' (Scattered, p. 124, image 143). Do not confuse with Marie Bellon, daughter of the elder Blaise Bellon (renounced at Abriès), or with the other Marie Bellons of the Queyras refugee lists."
+sources:
+  - eb-scattered
