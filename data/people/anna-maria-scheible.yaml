@@ -23,8 +23,15 @@ spouses:
   - person: david-bellon-father
 conflicts:
   - "Family book and Sorensen use Anna Maria; Rzadkowski uses Regina Maria Scheiblin with the same birth date (25 Mar 1777). Treat as one woman with a variant first name; check the Ötisheim Lutheran baptism."
+facts:
+  - type: In Eugen Bellon's line
+    text: "Named 'Anna Maria Scheible, Schönenberg' as the wife of David (b. 1776) in the line down to Andreas (Scattered, p. 126, image 145)."
+    confidence: P
+    sources:
+      - eb-scattered
 notes: Mother of Andreas Bellon of Waterloo / Crimea (P-strong across Eugen Bellon, Sorensen, and Rzadkowski).
 sources:
   - eb-book
   - sorensen-f17739
   - webgo-andreas-bellon
+  - eb-scattered

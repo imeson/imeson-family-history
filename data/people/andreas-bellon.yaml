@@ -33,9 +33,10 @@ spouses:
         - o3-rohr184m
   - name: Henrike Höffle (second wife, 1860)
     marriage:
-      confidence: U
+      confidence: P
       sources:
         - eb-book
+        - eb-scattered
 facts:
   - type: Emigration
     text: To Russia 1832, settled Waterloo near Odessa (Stumpp).
@@ -57,8 +58,24 @@ facts:
     confidence: P
     sources:
       - eb-book
+  - type: Crimea and Agai-Bellon
+    text: "Eugen Bellon: Andreas 'emigrated to the Ukraine in 1832-33' and was a sheep breeder in the Crimea. In 1879 he bought an abandoned sheep farm north of Eupatoria and was from then on called Agai-Bellon; he died after 1880. He married Friederike Höfle and, as a widower, Heinrike Höfle (Scattered, p. 126, image 145). Elsewhere the book has him leaving about 1834, working for decades on one of the Tsar's properties in the Crimea, and buying the Agai farm (4,200 acres) with three of his sons in 1879 (p. 113, image 132)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Children (Eugen Bellon's list)
+    text: "Andreas (b. about 1835, m. Emilie); Fritz (b. about 1836-38, d. after 1910, m. a Gross from Djelal, then Barbara Kübler, widow of Lüssi); Hansjörg (b. 1839 in the Crimea, d. 1911 at Hoffnungsfeld, m. Karoline Vaats); Wilhelm (b. 9 Aug 1852, to North Dakota in 1903); Elisabeth (m. a Gross of Djelal, also to the U.S.); Karl (stayed in the Crimea) (Scattered, pp. 126-127, images 145-146)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Chain to Dürrmenz
+    text: "Eugen Bellon himself traces Andreas to Blasius Bellon through Samuel (b. 1708), David (b. 1737) and David (b. 1776) (Scattered, p. 126). That makes the Huguenot descent a statement by the specialist who wrote the book, not only a family claim; it is still not backed by a baptism record for each generation (P)."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - Death 1880 (family book text, Zimbelmann) vs 1890 (family book heading).
+  - Death 1880 (family book text, Zimbelmann) vs 1890 (family book heading). Eugen Bellon says only that he 'died after 1880' (p. 126), which fits 1890 and does not support a death in 1880 itself.
+  - "Emigration year: 1832 (Stumpp, Rzadkowski) vs 1832-33 (Scattered, p. 126) vs about 1834 (Scattered, p. 113)."
   - Marriage to Friederike Höffle indexed 17 Oct 1846 at Rohrbach, but children were born to the couple from 1834.
 notes: "The Huguenot/Waldensian claim: the family book by Eugen Bellon traces Andreas to Blasius Bellon, who reached Dürrmenz in 1699 from Abriès in the Queyras (Dauphiné). Schönenberg was a Waldensian-Huguenot colony (C); the unbroken chain rests on Eugen Bellon's work (P)."
 images:
@@ -67,5 +84,6 @@ images:
     source: bellon-binder-photos
 sources:
   - eb-biblio
+  - eb-scattered
   - waldenser-schoenenberg
   - bellon-family-book

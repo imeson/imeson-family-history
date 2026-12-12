@@ -15,4 +15,14 @@ parents:
   father: andreas-bellon
   mother: friederike-hoeffle
   confidence: C
-sources: []
+facts:
+  - type: Emigration and marriages
+    text: "Eugen Bellon: Wilhelm Bellon, 'born on August 9, 1852, in the Crimea, emigrated to the U.S. in 1903, became a homesteader near Heil in North Dakota'. He married three times: Julia Gross of Djelal (Crimea); then Anne Magdalene Gross, also of Djelal (d. 27 May 1910); then Anna Marie Strohmaier. As of 1970 his descendants lived at Heil, Elgin, Mandan, Carson and Bismarck, North Dakota, and further afield (Scattered, pp. 126-127, images 145-146)."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Birth year: the Rohrbach record index gives 9 Aug 1854; Stumpp and Eugen Bellon (p. 126) give 1852, with the same day and month. Check the church book."
+  - "Emigration year: 1903 on p. 126, but on p. 113 the book says Andreas's third son emigrated in 1904 and was a pioneer of Heil, North Dakota (Grant County)."
+sources:
+  - eb-scattered

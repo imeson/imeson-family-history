@@ -18,6 +18,11 @@ parents:
 spouses:
   - person: andreas-bellon
 facts:
+  - type: Marriage to Andreas
+    text: "Eugen Bellon says Andreas Bellon 'had married Friederike Hofle' and, as a widower, Heinrike Hofle (Scattered, p. 126, image 145). He does not date either marriage."
+    confidence: P
+    sources:
+      - eb-scattered
   - type: Emigration
     text: Emigrated to Russia July 1832 (Rzadkowski).
     confidence: P
@@ -30,3 +35,4 @@ sources:
   - o3-rohr183b
   - fs-VTSW-MV4
   - webgo-andreas-bellon
+  - eb-scattered

@@ -11,6 +11,12 @@ birth:
   sources:
     - sorensen-f17736
     - eb-book
+    - eb-scattered
+death:
+  date: "1760"
+  confidence: P
+  sources:
+    - eb-scattered
 parents:
   father: blaise-bellon-serre
   mother: marie-tiers
@@ -25,14 +31,6 @@ spouses:
         - sorensen-f17736
         - eb-book
         - bellon-family-book
-  - name: Susanne Armand
-    marriage:
-      date: 25 Oct 1736
-      place: Dürrmenz (Sorensen)
-      confidence: P
-      sources:
-        - sorensen-f17736
-    note: Same marriage date as Eckert entry — surname conflict, not a second wife.
 facts:
   - type: Occupation
     text: Stocking maker (Strumpfwirker); married at Sengach; lived Schönenberg (family book).
@@ -40,10 +38,26 @@ facts:
     sources:
       - eb-book
       - bellon-family-book
+  - type: Life
+    text: "Eugen Bellon: Samuel, born at Dürrmenz in 1708, was a 'journeyman hosier who moved around in his trade'. He was put under compulsory military service at Sengach in 1728 and died in 1760. His wife was a woman from Württemberg, Suzanne Armand, born Eckert, widow of David Armand at Sengach (Scattered, pp. 124-125, images 143-144)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Descendants
+    text: "Samuel and Suzanne are the ancestors of the Bellon families of Württemberg and Baden, but not of the Bellons who came from Danzig and West Prussia in 1947 (Scattered, p. 125, image 144)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Same name, different men
+    text: "Do not confuse with Samuel Bellon of Langenzell and Wurmberg (d. 14 Mar 1740), who is probably this Samuel's uncle; with Samuel Bellon (I), the old deacon of Carlsdorf (d. 1698); or with Samuel Bellon of Carlsdorf, son of Claude (Scattered, pp. 121-123). See samuel-bellon-wurmberg."
+    confidence: P
+    sources:
+      - eb-scattered
 conflicts:
-  - "Wife's surname: Susanne Eckert (The Bellon Family binder / Eugen Bellon line) vs Susanne Armand (Sorensen). Same 25 Oct 1736 marriage date — resolve with the Dürrmenz register."
-notes: "Not in the Neu-Isenburg register (which covers marriages at or notified to Neu-Isenburg). Parentage as a son of Blaise is P: Jacques and Suzanne are proven children of Blaise and Marie Tiers at Dürrmenz, and Samuel (1708) fits the same household. The Dürrmenz French register begins in 1724."
+  - "Wife's surname: Susanne Eckert (The Bellon Family binder / Eugen Bellon line) vs Susanne Armand (Sorensen). Eugen Bellon gives both in one sentence: 'Suzanne Armand, born Eckert, the widow of David Armand' (p. 125), and on p. 126 the other way round ('Susanne Eckert, born Armand'). The wording on p. 125 reads as one woman, Eckert by birth and widow of a David Armand, which would explain both names. The earlier second spouse entry 'Susanne Armand' has been merged into Susanne Eckert for that reason; check the Dürrmenz or Sengach register."
+notes: "Not in the Neu-Isenburg register (which covers marriages at or notified to Neu-Isenburg). Parentage as a son of Blaise is P: Jacques and Suzanne are proven children of Blaise and Marie Tiers at Dürrmenz, Eugen Bellon lists Samuel (born 1708) among Blaise's children, and the Dürrmenz French register begins only in 1724."
 sources:
+  - eb-scattered
   - eb-book
   - sorensen-f17736
   - bellon-family-book

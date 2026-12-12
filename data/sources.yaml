@@ -752,6 +752,10 @@ sources:
     title: RootsWeb notes page pafn281 (archived)
     url: https://web.archive.org/web/2020/https://freepages.rootsweb.com/~wlonie/history/pafn281.htm
     type: compiled-tree
+  - id: eb-scattered
+    title: "Eugen Bellon, Scattered to All the Winds (1685-1720): Migrations of the Dauphiné French Huguenots into Italy, Switzerland and Germany. English edition translated by Erika Gautschi, edited by Willis L. Schalliol (West Lafayette, Indiana: Belle Publications, 1983; German original 'Zerstreut in alle Winde', Geschichtsblätter des Deutschen Hugenotten-Vereins XVII/3-6, 1977). FamilySearch Digital Library item 273935 (287 images, full text). Page numbers cited on this site are the printed book pages; the FamilySearch image number is the printed page plus 19 (for example p. 123 = image 142). The PDF itself is not in this repository."
+    url: https://www.familysearch.org/library/books/records/item/273935-scattered-to-all-the-winds-1685-1720-migrations-of-the-dauphine-french-huguenots-into-italy-switzerland-and-germany
+    type: book
   - id: sbn-bellon-11
     title: SSA NUMIDENT transcriptions, Bellon (sortedbyname)
     url: https://sortedbyname.com/letter_b/bellon/index_11.html

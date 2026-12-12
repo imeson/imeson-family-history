@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-bellon-wurmberg
+name: Samuel Bellon (of Langenzell and Wurmberg)
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Samuel Bellon (called Serre)
+death:
+  date: 14 Mar 1740
+  place: Wurmberg, Württemberg
+  confidence: P
+  sources:
+    - eb-scattered
+parents:
+  father: david-bellon-serre
+  mother: suzanne-martin
+  confidence: P
+spouses:
+  - name: Anthoinette Queyrin
+    marriage:
+      confidence: P
+      sources:
+        - eb-scattered
+    note: Of Aiguilles; daughter of David Queyrin (later of Wurmberg) and Marie Colomb of Aiguilles.
+facts:
+  - type: Flight and exile
+    text: "Eugen Bellon: came via Graubünden, Schaffhausen, Frankfurt and a short stay in the Hofgeismar district to Langenzell, and moved south in 1694. He reached Lausanne from Morges with his wife on 5 Apr 1698 and was registered at Zurich on 15 Apr 1698; via Gochsheim he came to Dürrmenz and worshipped as one from Wurmberg. He went to Piedmont in 1704, fled to Frankfurt in 1707 and was back at Wurmberg in 1708; in 1714 he took part in the Waldensian synod at Pinache (Scattered, pp. 122-123, images 141-142)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Life at Wurmberg
+    text: "Lived first in an earthen home, later in a two-room house; owned fields and meadows, five sheep and a goat; earned money as a baker of white bread; was community secretary for years, very often a godfather, and a church elder until his death on 14 Mar 1740 (Scattered, p. 123, image 142)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Children
+    text: "David (b. 1698, registered at Zurich by name; died on the way); Suzanne (d. at Wurmberg 8 Mar 1779, m. François Aymar); Judith (d. at Wurmberg 28 Feb 1776, m. Etienne Jourdan) (Scattered, p. 123, image 142)."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Identity: Eugen Bellon separates this Samuel from Samuel Bellon (I), the old deacon of Carlsdorf (d. 7 May 1698), from Samuel Bellon of Carlsdorf, son of Claude, and from the Samuel who passed Frankfurt on 9 Apr 1689 with his brother Blaise 'the older'. That Samuel could not be found afterwards, and the book supposes he died on the way or at Dürrmenz about 1700 (pp. 121-122). Which of these men the 1689 entries belong to is the book's own puzzle; treat them as P at best."
+  - "Not the same man as Samuel Bellon, b. 1708 at Dürrmenz, son of Blaise, who is Blake's ancestor."
+notes: "The book's inference is that this Samuel is a brother of Blaise Bellon-Serre ('Samuel's brother, Blaise Bellon-Serre (the younger)', p. 123) and a son of David Bellon-Serre (p. 125). Kept as a separate page so that his life is not mixed up with that of the nephew Samuel (b. 1708). His Wurmberg (Lucerne) colony was a Waldensian colony of Württemberg like Dürrmenz."
+sources:
+  - eb-scattered

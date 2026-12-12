@@ -19,7 +19,17 @@ death:
     - sorensen-f17751
 spouses:
   - person: david-bellon-serre
+facts:
+  - type: Renunciation
+    text: "Eugen Bellon says David Bellon-Serre's wife Suzanne Martin renounced the Reformed faith at Abriès together with her son Daniel, while her husband was dispossessed and fled (Scattered, p. 125, image 144). The passage gives no date. Daniel is never mentioned again after 1689."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Sorensen's death in 1730 at Schönenberg is not supported by the book. The book has her converting at Abriès, and nothing says she ever left France. A woman born about 1640 dying at about 90 in Württemberg is possible but unsupported (U)."
+  - "Do not merge with Suzanne Martin, daughter of the late Durand, aged 60 and widow of Daniel Bellon-Ferrier, who renounced at Abriès on 2 Jul 1678 (Scattered, p. 15, image 34). That Suzanne belongs to the Bellon-Ferrier family and was born about 1618."
 notes: "The Bellon Family binder names Suzanne Martin as wife of David Bellon Sere and mother of Blaise (P). Refuge huguenot has several Suzanne Martins of Abriès in exile; none can be tied to Blaise. Do not merge with those exile entries, and do not confuse with Suzanne (Bellon) Martin, Blaise's documented daughter."
 sources:
   - sorensen-f17751
   - bellon-family-book
+  - eb-scattered

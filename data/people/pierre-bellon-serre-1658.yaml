@@ -1,0 +1,52 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-bellon-serre-1658
+name: Pierre Bellon-Serre (of Langenzell)
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Pierre Bellon-Serre (I)
+birth:
+  date: about 1658
+  place: Abriès, Queyras Valley, Dauphiné, France
+  confidence: P
+  sources:
+    - eb-scattered
+death:
+  date: before 1710
+  place: New Schauerberg or Wilhelmsdorf, Franconia
+  confidence: P
+  sources:
+    - eb-scattered
+parents:
+  father: david-bellon-serre
+  mother: suzanne-martin
+  confidence: P
+spouses:
+  - name: Sara Martin
+    marriage:
+      confidence: P
+      sources:
+        - eb-scattered
+    note: Died at Wilhelmsdorf on 3 Jun 1699.
+facts:
+  - type: Flight and exile
+    text: "Eugen Bellon: Pierre Bellon-Serre (I) of Abriès did not renounce. He registered at Zurich in Nov 1686 with wife and child, signed the Reverend Jordan's letter of thanks and travelled to Hofgeismar; passed Frankfurt on 23 Apr 1687 with a church certificate, 'wanting to go to Heidelberg'; was at St. Gall on 21 and 25 Mar 1689 with wife and one child; and in June 1689 received the property of his uncle Jean Bellon-Serre at Biedersbach. He left Langenzell by 1693 at the latest for the south and arrived at Erlangen in 1698, aged forty, a farmer from Abriès, with his daughter Madelaine and son Jean. He was registered at Schauerberg in 1698-99, was godfather at Wilhelmsdorf on 1 Feb 1706, and died before 1710 (Scattered, pp. 120-121, images 139-140)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Children
+    text: "Madelaine (b. about 1682, d. before the summer of 1731; m. 1st Anthoine Martin, 2nd on 2 Dec 1710 André Dubou, a hosier from Trilport) and Jean (about four years old in 1698, no later trace) (Scattered, p. 121, image 140)."
+    confidence: P
+    sources:
+      - eb-scattered
+  - type: Brother of Blaise
+    text: "Eugen Bellon calls him 'another brother of Samuel' of Langenzell, 'certainly', and says that 'errors excepted' Pierre, Samuel and Blaise are the sons of David Bellon-Serre (Scattered, p. 125, image 144)."
+    confidence: P
+    sources:
+      - eb-scattered
+conflicts:
+  - "Not the grandfather Pierre Bellon Serre (about 1620), and not Pierre Bellon (I), son of the late Daniel and brother of Abel, who died at Hombressen on 17 Feb 1688 (Scattered, p. 121)."
+notes: "A different branch of the same Bellon-Serre family from our direct line, which went to Franconia (Wilhelmsdorf near Erlangen) while Blaise went to Württemberg. His sibling relationship to Blaise is the book's own inference, not a record."
+sources:
+  - eb-scattered

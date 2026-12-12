@@ -14,4 +14,11 @@ parents:
   father: andreas-bellon
   mother: friederike-hoeffle
   confidence: C
-sources: []
+facts:
+  - type: In Eugen Bellon's book
+    text: "Fritz Bellon, born about 1836-38, died after 1910. He married a Gross from Djelal (Crimea) and, as a widower, Barbara Kübler, the widow of one Lüssi (Scattered, p. 126, image 145)."
+    confidence: P
+    sources:
+      - eb-scattered
+sources:
+  - eb-scattered
