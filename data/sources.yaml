@@ -1748,3 +1748,120 @@ sources:
     title: "FamilySearch Family Tree: Stina Kajsa Håkansdotter (LX77-L4M)"
     url: https://ancestors.familysearch.org/en/LX77-L4M/stina-kajsa-hakansdotter-1818-1863
     type: tree
+
+  - id: fs-QLGV-H2J9
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Karl Johan Rudolf Björklund in entry for Peter Svensson"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGV-H2J9
+    type: familysearch
+  - id: fs-QLGK-3KZH
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Peter Svensson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGK-3KZH
+    type: familysearch
+  - id: fs-QLGK-KHP6
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Maja Stina Björklund"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGK-KHP6
+    type: familysearch
+  - id: fs-QLGJ-1XRF
+    title: "FamilySearch: Sweden Household Examination 1881-1895, Ölmstad, Maja Stina Björklund household"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGJ-1XRF
+    type: familysearch
+  - id: fs-QLGV-M81G
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Anna Sofia Svensdr. in entry for Peter August Mörk"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGV-M81G
+    type: familysearch
+  - id: fs-QLGV-5SRG
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Peter August Mörk household"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGV-5SRG
+    type: familysearch
+  - id: fs-QLGF-FQCF
+    title: "FamilySearch: Sweden Household Examination 1876-1881, Ölmstad, Johanna Svensdr."
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGF-FQCF
+    type: familysearch
+  - id: fs-QLGK-515S
+    title: "FamilySearch: Sweden Household Examination 1895, Ölmstad, Peter Svensson"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGK-515S
+    type: familysearch
+  - id: fs-QLGK-N6ZD
+    title: "FamilySearch: Sweden Household Examination 1895, Ölmstad, Peter August Mörk"
+    url: https://www.familysearch.org/ark:/61903/1:1:QLGK-N6ZD
+    type: familysearch
+  - id: fs-Q292-HMTJ
+    title: "FamilySearch: Illinois County Marriages, Chas J Peterson and Anna S Peterson, Paxton, 8 Jun 1889"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q292-HMTJ
+    type: familysearch
+  - id: fs-QVL5-N4HX
+    title: "FamilySearch: Find a Grave Index, Maja Stina Peterson, Glen Cemetery, Paxton"
+    url: https://www.familysearch.org/ark:/61903/1:1:QVL5-N4HX
+    type: familysearch
+  - id: fs-FHNP-58D
+    title: "FamilySearch: Michigan Deaths and Burials, Charles John Rudolph Peterson, 13 Oct 1932"
+    url: https://www.familysearch.org/ark:/61903/1:1:FHNP-58D
+    type: familysearch
+  - id: fs-MXJF-LCM
+    title: "FamilySearch: 1880 census, Patton Township, Ford Co., Illinois, Gust Hackerson"
+    url: https://www.familysearch.org/ark:/61903/1:1:MXJF-LCM
+    type: familysearch
+  - id: fs-MGM1-39W
+    title: "FamilySearch: 1910 census, Swan Lake, Pocahontas Co., Iowa, Gust Hackerson"
+    url: https://www.familysearch.org/ark:/61903/1:1:MGM1-39W
+    type: familysearch
+  - id: fs-M8B3-FJ7
+    title: "FamilySearch: 1920 census, Fairfield Township, Buena Vista Co., Iowa, Gust Hackerson (arrival 1868)"
+    url: https://www.familysearch.org/ark:/61903/1:1:M8B3-FJ7
+    type: familysearch
+  - id: fs-Q292-4XB8
+    title: "FamilySearch: Illinois County Marriages, Gust Hackerson and Matilda Peterson, Paxton, 24 Apr 1878"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q292-4XB8
+    type: familysearch
+  - id: fs-MNWJ-CH8
+    title: "FamilySearch: 1880 census, Red Hill, Ouachita Co., Arkansas, James Thomas Sailes household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MNWJ-CH8
+    type: familysearch
+  - id: fs-MV7L-RX8
+    title: "FamilySearch: 1920 census, Monroe, Ouachita Co., Louisiana, James T Sailes"
+    url: https://www.familysearch.org/ark:/61903/1:1:MV7L-RX8
+    type: familysearch
+  - id: fs-H1WM-16Z
+    title: "FamilySearch: 1930 census, Houston, Harris Co., Texas, James T Sailes with Marie Booth"
+    url: https://www.familysearch.org/ark:/61903/1:1:H1WM-16Z
+    type: familysearch
+  - id: fs-K7DX-3FS
+    title: "FamilySearch: Texas Deaths, J T Sailes, 3 Apr 1931, Houston"
+    url: https://www.familysearch.org/ark:/61903/1:1:K7DX-3FS
+    type: familysearch
+  - id: fs-Q5S1-LKWW
+    title: "FamilySearch / GenealogyBank: Houston Chronicle obituary, Rev J T Sales, 5 Apr 1931"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q5S1-LKWW
+    type: familysearch
+  - id: fs-7QMW-2W6Z
+    title: "FamilySearch: Find a Grave Index, Rev James Thomas Sailes, Riverview Cemetery, Monroe, Louisiana"
+    url: https://www.familysearch.org/ark:/61903/1:1:7QMW-2W6Z
+    type: familysearch
+  - id: fs-Q2WN-CRSP
+    title: "FamilySearch: Pennsylvania Marriages, James Thomas Sales and Mary Watson Davidson, Philadelphia, 15 Jun 1867"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q2WN-CRSP
+    type: familysearch
+  - id: fs-QGV8-53HH
+    title: "FamilySearch: Ireland Civil Registration, James Thomas Sailes and Ellen Simons, Ballycarry, 6 May 1864"
+    url: https://www.familysearch.org/ark:/61903/1:1:QGV8-53HH
+    type: familysearch
+  - id: fs-L5X6-Y5X
+    title: "FamilySearch Family Tree: Rev. James Thomas Sailes (L5X6-Y5X)"
+    url: https://ancestors.familysearch.org/en/L5X6-Y5X/rev.-james-thomas-sailes-1840-1931
+    type: tree
+  - id: sailes-baptism-1907
+    title: "James Thomas Sailes, Baptism, its doctrine and mode (Presbyterian Committee of Publication, Richmond, 1907)"
+    url: https://archive.org/stream/baptismitsdoctri00sail/baptismitsdoctri00sail_djvu.txt
+    type: book
+  - id: bell-presbyterianism-nla
+    title: "Horace L. Bell, Presbyterianism in North Louisiana to 1929 (1930): Rev. J. T. Sailes periods of service"
+    url: https://archive.org/details/presbyterianismi00bell
+    type: book
+  - id: history-presbytery-central-texas
+    title: "History of the Presbytery of Central Texas: Rev. J. T. Sailes at Cameron church"
+    url: https://archive.org/details/historyofpresbyt00tennrich
+    type: book
+  - id: la-mason-1921-sailes
+    title: "Louisiana Grand Lodge of Masons proceedings: Rev. James Thomas Sailes as Grand Chaplain (1921) and related lodge returns"
+    url: https://library.la-mason.com/PastProceedings/
+    type: web

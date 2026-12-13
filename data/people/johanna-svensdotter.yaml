@@ -3,14 +3,16 @@ id: johanna-svensdotter
 name: Johanna Svensdotter
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Johanna Svendotter
+  - Johanna Svensdr.
+  - Johanna Svenson (1889 Paxton marriage)
 birth:
-  date: 19 Jun 1829
-  place: Udderyd (as given in tree; parish name unverified), Jönköping, Sweden
-  confidence: U
-  sources: [fs-9ZWV-RVV]
+  date: 29 Jul 1829
+  place: Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [fs-QLGF-FQCF]
 death:
   date: 1 Sep 1906
   place: Ölmstad, Jönköping, Sweden
@@ -21,7 +23,7 @@ spouses:
     marriage:
       date: 27 Oct 1860
       place: Ölmstad, Jönköping, Sweden
-      confidence: U
-      sources: [fs-9ZWV-RVJ]
-notes: "Mother of Anna Sophia (Mörk) Peterson per FamilySearch Family Tree (9ZWV-RVV). Stayed in Sweden. FamilySearch Family Tree only; parish records not yet checked."
-sources: [fs-9ZWV-RVV]
+      confidence: C
+      sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G]
+notes: "Mother of Anna Sophia (Mörk) Peterson. Household examination QLGF-FQCF gives birth 29 Jul 1829 at Ölmstad (C), correcting the tree's \"Udderyd\" and 19 Jun. Named Johanna Svenson on Anna's 1889 Paxton marriage. Stayed in Sweden; 1906 death still tree-only."
+sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-Q292-HMTJ, fs-9ZWV-RVV]

@@ -3,12 +3,15 @@ id: peter-svensson
 name: Peter Svensson
 sex: M
 living: false
-confidence: P
+confidence: C
+also_known_as:
+  - Peter Swenson
+  - Peter Peterson (Michigan death of his son)
 birth:
   date: 30 Apr 1832
   place: Ölmstad, Jönköping, Sweden
-  confidence: U
-  sources: [fs-LZVY-W87]
+  confidence: C
+  sources: [fs-QLGK-3KZH, fs-QLGK-515S, fs-QLGV-H2J9]
 death:
   date: 8 Mar 1912
   place: Perdueville, Ford Co., Illinois
@@ -23,7 +26,7 @@ spouses:
     marriage:
       date: 7 Nov 1858
       place: Ölmstad, Jönköping, Sweden
-      confidence: U
-      sources: [fs-LZVY-W87]
-notes: "Father of Carl Johan Rudolf Petersson per FamilySearch Family Tree (LZVY-W87). FamilySearch Family Tree only; parish records not yet checked."
-sources: [fs-LZVY-W87]
+      confidence: C
+      sources: [fs-QLGK-515S, fs-QLGJ-1XRF, fs-Q292-HMTJ]
+notes: "Father of Carl Johan Rudolf Petersson. Sweden Household Examination Books name him head at Ölmstad with wife Maja Stina Björklund and son Karl Johan Rudolf (C). Named Peter Swenson / Maja S Bjorklund on his son's 1889 Paxton marriage. The 1912 Perdueville, Illinois, death remains FamilySearch Family Tree only (no indexed US death record opened)."
+sources: [fs-QLGK-3KZH, fs-QLGK-515S, fs-QLGV-H2J9, fs-Q292-HMTJ, fs-FHNP-58D, fs-LZVY-W87]

@@ -3,14 +3,16 @@ id: mary-wd-sailes
 name: Mary Watson (Davidson) Sailes
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Mary W. D. Sailes
   - Mary Watson Davidson Sailes
+  - Mary W. Sailes
 birth:
   date: 27 Nov 1842
+  place: Ireland
   confidence: C
-  sources: [dallas-journal-2008-oakland]
+  sources: [fs-Q2WN-CRSP, fs-MNWJ-CH8, dallas-journal-2008-oakland]
 death:
   date: 1 Mar 1909
   place: Dallas, Texas
@@ -22,7 +24,17 @@ burial:
   sources: [dallas-journal-2008-oakland]
 spouses:
   - person: james-thomas-sailes
+    marriage:
+      date: 15 Jun 1867
+      place: Philadelphia, Pennsylvania
+      confidence: C
+      sources: [fs-Q2WN-CRSP]
+facts:
+  - type: Census
+    text: '1880 census, Red Hill, Ouachita Co., Arkansas: "Mary W.", wife of James Thomas Sailes, 36, born Ireland; daughters Elizabeth and Mary.'
+    confidence: C
+    sources: [fs-MNWJ-CH8]
+notes: "Mother of Elizabeth (Sailes) Hill. Born Ireland (1867 Philadelphia marriage and 1880 census, C). Oakland Cemetery reading: \"SAILES, Mary W. D., 27 Nov 1842 - 1 Mar 1909, Wife of Rev. Jas. Thos. Sailes\"."
 open_questions:
-  - Whether Davidson is her maiden name and Watson a middle name (Find a Grave styles her "Mary Watson Davidson Sailes"). Birthplace not found.
-notes: "Mother of Elizabeth (Sailes) Hill per Find a Grave family links. The Dallas Genealogical Society's Oakland Cemetery reading gives \"SAILES, Mary W. D., 27 Nov 1842 - 1 Mar 1909, Wife of Rev. Jas. Thos. Sailes\"."
-sources: [fag-35949253, dallas-journal-2008-oakland]
+  - Whether Davidson is her maiden name and Watson a middle name (marriage and stone style her Mary Watson Davidson / Mary W. D.).
+sources: [fs-Q2WN-CRSP, fs-MNWJ-CH8, dallas-journal-2008-oakland, fag-35949253]

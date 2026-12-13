@@ -3,12 +3,14 @@ id: peter-august-mork
 name: Peter August Mörk
 sex: M
 living: false
-confidence: P
+confidence: C
+also_known_as:
+  - Peter Mork
 birth:
-  date: 27 Aug 1823
+  date: 7 Aug 1823
   place: Ölmstad, Jönköping, Sweden
-  confidence: U
-  sources: [fs-9ZWV-RVJ]
+  confidence: C
+  sources: [fs-QLGV-5SRG, fs-QLGV-M81G]
 death:
   date: 12 Nov 1899
   place: Jönköping, Sweden
@@ -19,7 +21,9 @@ spouses:
     marriage:
       date: 27 Oct 1860
       place: Ölmstad, Jönköping, Sweden
-      confidence: U
-      sources: [fs-9ZWV-RVJ]
-notes: "Father of Anna Sophia (Mörk) Peterson per FamilySearch Family Tree (9ZWV-RVJ). Stayed in Sweden. FamilySearch Family Tree only; parish records not yet checked."
-sources: [fs-9ZWV-RVJ]
+      confidence: C
+      sources: [fs-QLGV-5SRG, fs-QLGF-FQCF, fs-QLGV-M81G]
+conflicts:
+  - "Birth day 7 Aug 1823 (1876-1881 household examination) vs 27 Aug 1823 (1895 household examination QLGK-N6ZD). Earlier books used here."
+notes: "Father of Anna Sophia (Mörk) Peterson. Sweden Household Examination Books name him head at Tokeryd, Ölmstad, with wife Johanna Svensdr. and daughter Anna Sofia (C). Stayed in Sweden. Named Peter Mork on Anna's 1889 Paxton marriage."
+sources: [fs-QLGV-5SRG, fs-QLGV-M81G, fs-QLGK-N6ZD, fs-Q292-HMTJ, fs-9ZWV-RVJ]

@@ -6,12 +6,12 @@ living: false
 confidence: C
 also_known_as:
   - Gust Hackerson
-  - Gust Hackerson (marriage registers)
+  - Gus Hackerson
 birth:
   date: 6 Nov 1851
   place: Sweden
-  confidence: P
-  sources: [fs-LZVY-QP6]
+  confidence: C
+  sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7]
 death:
   date: 12 Oct 1928
   place: Albert City, Buena Vista Co., Iowa
@@ -24,12 +24,12 @@ burial:
 parents:
   father: hakan-johannesson
   mother: stina-kajsa-hakansdotter
-  confidence: U
+  confidence: P
 spouses:
   - name: Mathilda Mari Malinda Peterson
-    note: First wife (1858-1885) per FamilySearch tree; married 24 Apr 1878 in Paxton, Illinois; children Minnie and Martin.
-    confidence: P
-    sources: [fs-LZVY-QP6]
+    note: First wife; married 24 Apr 1878 in Paxton, Illinois (Illinois County Marriages); children Minnie and Martin. She was born Indiana per the 1880 census.
+    confidence: C
+    sources: [fs-Q292-4XB8, fs-MXJF-LCM]
   - person: maria-christina-carlson
     marriage:
       date: 7 Jan 1893
@@ -38,11 +38,26 @@ spouses:
       sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
 facts:
   - type: Census
+    text: '1880 census, Patton Township, Ford Co., Illinois: "Gust Hackerson", 29, born Sweden, farmer; wife Tilda, 22, Indiana; daughter Minnie, 1 month.'
+    confidence: C
+    sources: [fs-MXJF-LCM]
+  - type: Census
+    text: '1910 census, Swan Lake, Pocahontas Co., Iowa: age 58, born Sweden; wife Mary C.'
+    confidence: C
+    sources: [fs-MGM1-39W]
+  - type: Census
+    text: '1920 census, Fairfield Township, Buena Vista Co., Iowa: age 68, born Sweden, arrival 1868.'
+    confidence: C
+    sources: [fs-M8B3-FJ7]
+  - type: Immigration
+    text: Arrived 1868 per the 1920 census.
+    confidence: C
+    sources: [fs-M8B3-FJ7]
+  - type: Census
     text: 'Iowa state census 1895, Pocahontas Co.: "Gust Hackerson", 43, with Marry, Minnie, Mortin and Albert.'
     confidence: C
     sources: [fs-VTQC-CLH]
-notes: "Olga's father. Named on her 1915 marriage as Gust Hackerson. Albert City / Laurens Swedish community; second marriage to Maria Christina Carlson produced Albert and Olga. Sweden birth and exact date rest on the FamilySearch tree and attached censuses that were not opened in Dec 2026, so the Swedish flag is P only."
+notes: "Olga's father. Sweden birth confirmed by the 1880, 1910 and 1920 censuses (C). Parents named only on the 1878 Paxton marriage to Matilda Peterson (\"Haken Johanson\" and \"Stina K. Hakansdotter\")—P, and no Swedish record yet names Gustaf as their son. Second marriage to Maria Christina Carlson produced Albert and Olga of the Albert City / Laurens community."
 open_questions:
-  - Open an 1880/1900/1910 census image that states his birthplace as Sweden.
-  - Parents Håkan Johannesson and Stina Kajsa Håkansdotter are FamilySearch Family Tree only (U).
-sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
+  - A Swedish baptism or household book naming Gustaf (b. 6 Nov 1851) under Håkan and Stina (no 1851 entry found in opened Tofteryd sources).
+sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7, fs-Q292-4XB8, fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
