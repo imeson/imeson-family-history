@@ -26,5 +26,8 @@ facts:
     text: Surgeon and militia major in Quebec.
     confidence: P
     sources: [nosorigines-garon-jb, wikitree-garon-30]
+military:
+  possible: true
+  conflict: surgeon and militia major in Quebec
 notes: "The Garon line's colourful ancestor: a surgeon said to have been baptised in Martinique in 1721 (PRDH / Luce Jean Haffner; the act itself is introuvable, so birthplace stays U) who married at Notre-Dame de Québec in 1747 and died at Kamouraska. His Quebec life is Probable; the Caribbean birth remains Unverified."
 sources: [nosorigines-garon-jb, wikitree-garon-30]

@@ -54,6 +54,8 @@ facts:
     confidence: C
     sources:
       - census1950-riviere
+military:
+  conflict: World War II era — US Navy 1945–46
 conflicts:
   - 'Middle name: Blake gives "Reeves". Records for the son give only the initial: "ROY R JR" (VA BIRLS), "Roy R" (1950 census), "Roy R Riviere" (Florida death notice index). The BIRLS "JR" confirms he was named for his father, whose grave and the USGenWeb Rose Hill transcription read "Reaves". No source found reads "Reeves" for either man. The full spelling for the son himself is still unseen, so "Reaves" for him is P (inferred from Jr.).'
 open_questions:

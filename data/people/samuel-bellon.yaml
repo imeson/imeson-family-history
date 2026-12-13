@@ -53,6 +53,9 @@ facts:
     confidence: P
     sources:
       - eb-scattered
+military:
+  possible: true
+  conflict: compulsory military service at Sengach in 1728
 conflicts:
   - "Wife's surname: Susanne Eckert (The Bellon Family binder / Eugen Bellon line) vs Susanne Armand (Sorensen). Eugen Bellon gives both in one sentence: 'Suzanne Armand, born Eckert, the widow of David Armand' (p. 125), and on p. 126 the other way round ('Susanne Eckert, born Armand'). The wording on p. 125 reads as one woman, Eckert by birth and widow of a David Armand, which would explain both names. The earlier second spouse entry 'Susanne Armand' has been merged into Susanne Eckert for that reason; check the Dürrmenz or Sengach register."
 notes: "Not in the Neu-Isenburg register (which covers marriages at or notified to Neu-Isenburg). Parentage as a son of Blaise is P: Jacques and Suzanne are proven children of Blaise and Marie Tiers at Dürrmenz, Eugen Bellon lists Samuel (born 1708) among Blaise's children, and the Dürrmenz French register begins only in 1724."

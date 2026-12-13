@@ -38,6 +38,8 @@ facts:
     confidence: C
     sources:
       - gbuff-george
+military:
+  conflict: World War II — US Navy
 sources:
   - gbuff-ruthie
   - gbuff-george

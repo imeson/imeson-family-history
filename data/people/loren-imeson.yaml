@@ -39,6 +39,8 @@ facts:
     confidence: C
     sources:
       - loren-obit
+military:
+  conflict: Korean War — US Army
 conflicts:
   - Death year 2013 (DMF, obituary) vs 2011 (Army file).
   - RootsWeb pafg281 omits Loren from Bert and Ione's children, but its own 1930 census note lists "Loren, 1" (indexed as Iverson).
