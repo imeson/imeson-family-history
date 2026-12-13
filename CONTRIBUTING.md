@@ -105,6 +105,35 @@ Use a short, stable id. Common types are `record`, `image`, `index`, `census`, `
 `obituary`, `tree`, `book`, `article` and `web`. Every source should have a URL that
 anyone can open.
 
+## Military service (optional)
+
+People with a `facts` entry of `type: Military` appear automatically on the Insights
+page under Military & conflicts. Add a short `military.conflict` label for the
+parentheses on that page (otherwise the fact text is used):
+
+```yaml
+facts:
+  - type: Military
+    text: US Navy, WWII.
+    confidence: C
+    sources: [gbuff-george]
+military:
+  conflict: World War II — US Navy
+```
+
+For possible or historical service that is not a `Military` fact (militia, compulsory
+service, a weak identification):
+
+```yaml
+military:
+  possible: true
+  conflict: surgeon and militia major in Quebec
+  note: identification is weak/probable   # optional
+```
+
+`possible: true` puts the person in the Possible / historical list. Do not add a
+`military` block for living people: the Insights page omits them.
+
 ## Living people (privacy rule)
 
 Set `living: true` for anyone who is or may still be alive. For living people the site

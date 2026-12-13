@@ -1,7 +1,8 @@
 # Imeson & Bellon Family History
 
 A family-history website built from plain YAML files: an interactive zoomable tree (home page),
-a page per person, a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
+a page per person, an Insights page (first names, surnames, ancestry by nation, military service),
+a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
 
 * **Data:** `data/people/*.yaml` (one per person) and `data/sources.yaml`
 * **Build:** `npm ci && npm run build` writes static files to `dist/`
@@ -14,4 +15,5 @@ How to add or correct a person, the confidence labels (C/P/U), the living-people
 deploy steps are all in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Layout: `scripts/build.mjs` (validation, privacy scrub, tree layout, pages, GEDCOM),
+`scripts/insights.mjs` (Insights page stats), `scripts/origin.mjs` (origin flags),
 `site/` (tree page template, about page, CSS/JS), `static/` (copied as is: record crops, favicon).

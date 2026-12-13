@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
+import { computeInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -49,16 +50,23 @@ for (const p of people.values()) {
     if (p.origin.flag && p.origin.flag !== 'none' && !FLAG_META[p.origin.flag]) errors.push(w + ': origin.flag "' + p.origin.flag + '" is not a known flag');
     checkConf(w + '.origin', p.origin.confidence);
   }
+  validateMilitary(p, w, errors);
   if (p.living && JSON.stringify(p).match(/\b\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}\b/)) warnings.push(w + ': living person has a full date in the file; the site shows only the year');
 }
 if (!people.has(config.rootPerson)) errors.push('site.config.json: rootPerson "' + config.rootPerson + '" not found');
+const origins = computeOrigins(people);
+{
+  const anc = computeInsights(people, origins, config.rootPerson).ancestry;
+  if (Math.abs(anc.sum - 1) > 1e-9) {
+    errors.push('insights: Blake\'s ancestry shares sum to ' + (anc.sum * 100).toFixed(4) + '% (should be 100)');
+  }
+}
 for (const w of warnings) console.warn('warning: ' + w);
 if (errors.length) { for (const e of errors) console.error('error: ' + e); console.error(errors.length + ' error(s).'); process.exit(1); }
 console.log('Data OK: ' + people.size + ' people, ' + sources.size + ' sources.');
 if (CHECK_ONLY) process.exit(0);
 
 // ---------- origin flags (before living scrub; living people are later suppressed) ----------
-const origins = computeOrigins(people);
 {
   const counts = {};
   let shown = 0;
@@ -236,9 +244,104 @@ const linkify = t => esc(t).replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" rel=
 function page({ title, body, desc = '', extraHead = '' }) {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + extraHead + '</head><body>'
-    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
+    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/insights/">Insights</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
     + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
 }
+function insightsPage() {
+  const { firstNames, surnames, ancestry, military } = computeInsights(people, origins, ROOTID);
+  const nameLink = (id) => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>';
+  let h = '<main class="list insights"><h1>Insights</h1>';
+  h += '<p>Names, origins and service drawn from the people in this tree. Living relatives appear in name counts only.</p>';
+
+  h += '<section id="first-names" data-sort="alpha">';
+  h += '<h2>First names</h2>';
+  h += '<p>Every first given name in the dataset, A to Z. Spelling variants such as Johann, Johan and John are counted separately.</p>';
+  h += '<div class="insight-tools">';
+  h += '<button type="button" class="btn-small" id="copy-names">Copy names</button>';
+  h += '<span id="copy-status" class="visually-hidden" aria-live="polite"></span>';
+  h += '</div>';
+  h += '<p class="muted small">Copies the names only, one per line &mdash; handy for brainstorming baby names.</p>';
+  h += '<ul class="insight-names" id="first-names-list">';
+  for (const n of firstNames.list) {
+    const href = '/people/?first=' + encodeURIComponent(n.name);
+    const slug = behindTheNameSlug(n.name);
+    const bth = slug ? ' <a class="etym" href="https://www.behindthename.com/name/' + esc(slug) + '" target="_blank" rel="noopener" title="Meaning and popularity of ' + esc(n.name) + ' on Behind the Name">info</a>' : '';
+    h += '<li data-name="' + esc(n.name) + '" data-count="' + n.count + '"><a href="' + esc(href) + '">' + esc(n.name) + '</a> (' + n.count + ')' + bth + '</li>';
+  }
+  h += '</ul>';
+  if (firstNames.unnamed) {
+    h += '<p class="muted small">' + firstNames.unnamed + ' person with no recorded given name is omitted.</p>';
+  }
+  h += '</section>';
+
+  h += '<section id="surnames">';
+  h += '<h2>Last names</h2>';
+  h += '<p>Birth surnames: the maiden name in parentheses when a married name is written that way, otherwise the surname as recorded. Sorted by how often they appear.</p>';
+  h += '<ul class="insight-names">';
+  for (const n of surnames.list) {
+    h += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
+  }
+  h += '</ul>';
+  h += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
+  h += '</section>';
+
+  h += '<section id="ancestry">';
+  h += '<h2>Ancestry by nation</h2>';
+  h += '<p>' + esc(rootFirst) + '\'s direct-ancestor pedigree: each parent is half, down to the deepest ancestor on that line with a documented origin.</p>';
+  h += '<div class="nations">';
+  for (const n of ancestry.nations) {
+    const flag = n.untraced ? '' : flagImgHtml({ show: true, flag: n.flag, title: n.label, label: n.label }, { size: 'page' });
+    const summary = '<span class="nation-line"><span class="nation-name">' + esc(n.label) + '</span>'
+      + (flag ? ' ' + flag : '')
+      + ' <span class="nation-pct">' + n.pct.toFixed(2) + '%</span></span>'
+      + ((n.flag === 'de' && n.gfrShare > 0)
+        ? '<span class="nation-sub">of which Germans from Russia ' + n.gfrPct.toFixed(2) + '%</span>'
+        : '');
+    const anc = n.people.length
+      ? '<ul class="insight-anc">' + n.people.map(r => {
+        const gfrNote = n.flag === 'de' && r.gfr ? ' <span class="muted">Germans from Russia</span>' : '';
+        return '<li>' + nameLink(r.id) + gfrNote + '</li>';
+      }).join('') + '</ul>'
+      : '';
+    if (anc) {
+      h += '<details class="nation"><summary>' + summary + '</summary>' + anc + '</details>';
+    } else {
+      h += '<div class="nation nation-static">' + summary + '</div>';
+    }
+  }
+  h += '</div>';
+  h += '<p class="muted small">Based on documented origins in ' + esc(rootFirst) + '\'s direct ancestry, not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
+  h += '</section>';
+
+  h += '<section id="military">';
+  h += '<h2>Military &amp; conflicts</h2>';
+  if (military.confirmed.length) {
+    h += '<ul class="insight-mil">';
+    for (const r of military.confirmed) {
+      h += '<li>' + nameLink(r.id) + (r.conflict ? ' (' + esc(r.conflict) + ')' : '') + '</li>';
+    }
+    h += '</ul>';
+  } else {
+    h += '<p class="muted">No confirmed military service recorded yet.</p>';
+  }
+  if (military.possible.length) {
+    h += '<h3>Possible / historical</h3>';
+    h += '<ul class="insight-mil">';
+    for (const r of military.possible) {
+      h += '<li>' + nameLink(r.id)
+        + (r.conflict ? ' \u2014 ' + esc(r.conflict) : '')
+        + (r.note ? ' (' + esc(r.note) + ')' : '')
+        + '</li>';
+    }
+    h += '</ul>';
+  }
+  h += '</section>';
+
+  h += '<script>(function(){const btn=document.getElementById("copy-names");const status=document.getElementById("copy-status");if(!btn)return;btn.addEventListener("click",async()=>{const text=[...document.querySelectorAll("#first-names-list [data-name]")].map(li=>li.dataset.name).join("\\n");try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)})})()<\/script>';
+  h += '</main>';
+  return h;
+}
+
 const srcList = new Map(); // per page numbering
 function cite(list) { if (!list?.length) return ''; return '<span class="cites">' + list.map(s => { const src = sources.get(s); if (!srcList.has(s)) srcList.set(s, srcList.size + 1); return '<a href="' + esc(src.url) + '" rel="noopener" title="' + esc(src.title) + '">[' + srcList.get(s) + ']</a>'; }).join('') + '</span>'; }
 function evRow(label, e) {
@@ -380,9 +483,36 @@ const renderTree = (td, subtitle, nav, heading) => treeTpl
 write('index.html', renderTree(treeData, config.subtitle, EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join(''), ''));
 for (const t of EXTRA) write(t.path.replace(/^\/|\/$/g, '') + '/index.html', renderTree(t.T.treeData, t.subtitle, '<a href="/">' + esc(config.treeLabel || rootFirst + "'s tree") + '</a>', t.label));
 for (const id of people.keys()) write('people/' + id + '/index.html', personPage(id));
-// people index
+// people index (honours ?first= from Insights)
 const sorted = [...people.values()].sort((a, b) => a.name.localeCompare(b.name));
-write('people/index.html', page({ title: 'People | ' + config.title, body: '<main class="list"><h1>People (' + people.size + ')</h1><input id="filter" type="search" placeholder="Filter by name" aria-label="Filter people"><ul class="plist">' + sorted.map(p => '<li data-n="' + esc((p.name + ' ' + (p.also_known_as || []).join(' ')).toLowerCase()) + '">' + plink(p.id) + ' ' + badge(p.confidence) + (gen.get(p.id) ? ' <span class="muted">' + esc(relName(gen.get(p.id), p.sex)) + '</span>' : '') + '</li>').join('') + '</ul></main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".plist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>' }));
+const peopleLis = sorted.map(p => {
+  const fn = firstGivenName(p.name);
+  return '<li data-n="' + esc((p.name + ' ' + (p.also_known_as || []).join(' ')).toLowerCase()) + '"'
+    + (fn ? ' data-first="' + esc(fn) + '"' : '') + '>'
+    + plink(p.id) + ' ' + badge(p.confidence)
+    + (gen.get(p.id) ? ' <span class="muted">' + esc(relName(gen.get(p.id), p.sex)) + '</span>' : '')
+    + '</li>';
+}).join('');
+write('people/index.html', page({
+  title: 'People | ' + config.title,
+  body: '<main class="list"><h1>People (' + people.size + ')</h1>'
+    + '<p id="first-note" class="filter-note" hidden></p>'
+    + '<input id="filter" type="search" placeholder="Filter by name" aria-label="Filter people">'
+    + '<ul class="plist">' + peopleLis + '</ul></main>'
+    + '<script>(function(){'
+    + 'const f=document.getElementById("filter");'
+    + 'const note=document.getElementById("first-note");'
+    + 'const first=new URLSearchParams(location.search).get("first");'
+    + 'const lis=[...document.querySelectorAll(".plist li")];'
+    + 'const same=(a,b)=>(a||"").toLocaleLowerCase()===(b||"").toLocaleLowerCase();'
+    + 'function apply(){const q=f.value.toLowerCase();for(const li of lis){const okQ=!q||li.dataset.n.includes(q);const okF=!first||same(li.dataset.first,first);li.hidden=!(okQ&&okF)}}'
+    + 'if(first){const match=lis.filter(li=>same(li.dataset.first,first));const canon=(match[0]&&match[0].dataset.first)||first;'
+    + 'const h1=document.querySelector("h1");if(h1)h1.textContent="People named "+canon+" ("+match.length+")";'
+    + 'note.hidden=false;note.textContent="";'
+    + 'const a=document.createElement("a");a.href="/people/";a.textContent="Show all people";note.append(a);}'
+    + 'f.addEventListener("input",apply);apply();'
+    + '})()<\/script>',
+}));
 // sources page
 const citedBy = new Map();
 const note = (s, id) => { if (!citedBy.has(s)) citedBy.set(s, new Set()); citedBy.get(s).add(id); };
@@ -392,6 +522,7 @@ let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every sou
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ title: 'Sources | ' + config.title, body: sb }));
+write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: 'First names, surnames, ancestry by nation, and military service in this family history.', body: insightsPage() }));
 const about = fs.readFileSync(path.join(ROOT, 'site', 'about.html'), 'utf8');
 write('about/index.html', page({ title: 'About | ' + config.title, body: '<main class="list">' + about + '</main>' }));
 write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the tree</a></p></main>' }));
@@ -399,7 +530,8 @@ write('family.ged', gedcom());
 write('data/people.json', JSON.stringify([...people.values()], null, 1));
 write('robots.txt', config.allowIndexing ? 'User-agent: *\nAllow: /\n' : 'User-agent: *\nDisallow: /\n');
 const maxG = Math.max(...gen.values());
-console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Output: dist/');
+const insightStats = computeInsights(people, origins, ROOTID);
+console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Insights: ' + insightStats.firstNames.list.length + ' first names, ' + insightStats.surnames.list.length + ' surnames. Output: dist/');
 
 // "Mary (Weixel) Bellon" (female) -> birth name "Mary /Weixel/" plus married name "Mary /Bellon/".
 function gedNames(p) {
