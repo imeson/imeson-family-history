@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabella-miller
+name: Isabella (Miller) Hood
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Ezabella Miller
+birth:
+  date: about 1790
+  place: Ireland (descendant claim)
+  confidence: U
+  sources: [genforum-hood-1539]
+spouses:
+  - person: john-bain-hood
+open_questions:
+  - Irish birth rests on one descendant post (U). Relationship to Samuel Miller, her husband's newspaper partner, unknown. Her son was named Samuel Miller Hood.
+notes: "Married John Bain Hood on 4 Oct 1804 in Knox Co., Tennessee (FamilySearch marriage index as cited on WikiTree). Mother of J. C. S. Hood. Her granddaughter Isabelle Jane Hood was probably named for her."
+sources: [wikitree-hood-5328, genforum-hood-1539]

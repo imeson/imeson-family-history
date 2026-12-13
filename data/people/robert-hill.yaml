@@ -7,9 +7,10 @@ confidence: C
 birth:
   date: 9 Apr 1868
   place: Belfast, Ireland
-  confidence: P
+  confidence: C
   sources:
     - fag-35949254
+    - ministerial-directory-1898
 death:
   date: 25 Jul 1962
   place: Tyler, Smith Co., Texas
@@ -30,9 +31,19 @@ facts:
     sources:
       - fpc-tyler
       - marie-gibson-obit
+  - type: Education
+    text: Southwestern Presbyterian University (Clarksville, Tenn.), M.A. 1893, and its divinity school 1895; licensed and ordained June 1895 by Nashville Presbytery; pastor of Cottage Church, Nashville, 1895-97; Westminster Church, Dallas, from 1897 (1898 Ministerial Directory, which also gives "Born, Belfast, Ireland").
+    confidence: C
+    sources:
+      - ministerial-directory-1898
 open_questions:
-  - Find a Grave's biography names his parents as John Hill and Sarah Sailes (U, not checked).
+  - A Belfast baptism record naming John Hill and Sarah Sailes; his arrival year (Find a Grave lists an 1870 US census record for him, which would mean he came as a small child).
 sources:
   - fag-35949254
   - fpc-tyler
   - marie-gibson-obit
+  - ministerial-directory-1898
+parents:
+  father: john-hill-belfast
+  mother: sarah-sailes
+  confidence: P

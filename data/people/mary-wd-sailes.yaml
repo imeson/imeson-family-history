@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-wd-sailes
+name: Mary Watson (Davidson) Sailes
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Mary W. D. Sailes
+  - Mary Watson Davidson Sailes
+birth:
+  date: 27 Nov 1842
+  confidence: C
+  sources: [dallas-journal-2008-oakland]
+death:
+  date: 1 Mar 1909
+  place: Dallas, Texas
+  confidence: C
+  sources: [dallas-journal-2008-oakland]
+burial:
+  place: Oakland Cemetery, Dallas, Texas (Section 1, Block 91)
+  confidence: C
+  sources: [dallas-journal-2008-oakland]
+spouses:
+  - person: james-thomas-sailes
+open_questions:
+  - Whether Davidson is her maiden name and Watson a middle name (Find a Grave styles her "Mary Watson Davidson Sailes"). Birthplace not found.
+notes: "Mother of Elizabeth (Sailes) Hill per Find a Grave family links. The Dallas Genealogical Society's Oakland Cemetery reading gives \"SAILES, Mary W. D., 27 Nov 1842 - 1 Mar 1909, Wife of Rev. Jas. Thos. Sailes\"."
+sources: [fag-35949253, dallas-journal-2008-oakland]

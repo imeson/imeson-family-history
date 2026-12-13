@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-thomas-sailes
+name: Rev. James Thomas Sailes
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - J. T. Sailes
+  - Jas. Thos. Sailes
+spouses:
+  - person: mary-wd-sailes
+facts:
+  - type: Occupation
+    text: "Presbyterian minister. The 1898 Ministerial Directory lists \"SAILES, J. T., Belton, Tex.\", member of the Presbytery of Central Texas and pastor at Belton."
+    confidence: C
+    sources: [ministerial-directory-1898]
+  - type: Occupation
+    text: "Author of \"Baptism: Its Doctrine and Mode Scripturally Presented in a Conversation Between a Baptist and a Presbyterian\" (still reprinted)."
+    confidence: P
+    sources: [sailes-baptism-book]
+open_questions:
+  - Birthplace and parents. His daughter Elizabeth was born in Pennsylvania in 1868, and his son-in-law Robert Hill's mother was also a Sailes from Belfast, so an Ulster origin is likely but unproven (U).
+  - "Lead only (U): a James T. Sailes was head teacher of Donaghmore No. 2 school, County Donegal, Ireland, in 1862 (https://www.cotyroneireland.com/schools/donegal.html). Same man? Not checked."
+  - "Lead only (U): a Rev. J. T. Sailes later served Cumberland/Presbyterian churches around Arcadia and Ruston, Louisiana (1899-1919 mentions). Not yet tied to this man."
+  - His own death date and grave.
+notes: "Elizabeth (Sailes) Hill's father. Find a Grave names him \"J. T. Sailes\"; his wife's grave in Oakland Cemetery, Dallas, reads \"Wife of Rev. Jas. Thos. Sailes\". The 1898 directory places a Rev. J. T. Sailes at Belton, Texas, the same Central Texas presbytery his son-in-law Robert Hill joined."
+sources: [fag-35949253, dallas-journal-2008-oakland, ministerial-directory-1898]

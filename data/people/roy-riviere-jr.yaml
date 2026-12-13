@@ -54,6 +54,11 @@ facts:
     confidence: C
     sources:
       - census1950-riviere
+  - type: Funeral
+    text: Arrangements by Woodlawn Memorial Park & Funeral Home, Gotha, Florida (Dignity Memorial notice for "Roy R Riviere", 8 Sep 1926 - 12 Mar 2011).
+    confidence: C
+    sources:
+      - dignity-roy-riviere
 military:
   conflict: World War II era — US Navy 1945–46
 conflicts:
@@ -70,6 +75,7 @@ sources:
   - legacy-roy-riviere
   - census1950-riviere
   - whitworth-1980
+  - dignity-roy-riviere
 birth:
   date: 8 Sep 1926
   place: Texas

@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johanna-svensdotter
+name: Johanna Svensdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Johanna Svendotter
+birth:
+  date: 19 Jun 1829
+  place: Udderyd (as given in tree; parish name unverified), Jönköping, Sweden
+  confidence: U
+  sources: [fs-9ZWV-RVV]
+death:
+  date: 1 Sep 1906
+  place: Ölmstad, Jönköping, Sweden
+  confidence: U
+  sources: [fs-9ZWV-RVV]
+spouses:
+  - person: peter-august-mork
+    marriage:
+      date: 27 Oct 1860
+      place: Ölmstad, Jönköping, Sweden
+      confidence: U
+      sources: [fs-9ZWV-RVJ]
+notes: "Mother of Anna Sophia (Mörk) Peterson per FamilySearch Family Tree (9ZWV-RVV). Stayed in Sweden. FamilySearch Family Tree only; parish records not yet checked."
+sources: [fs-9ZWV-RVV]

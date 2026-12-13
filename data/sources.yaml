@@ -1618,3 +1618,133 @@ sources:
     title: "Norma Gillespie Lanarkshire marriage index: Helen Gillespie married David Forrest, 4 Oct 1864, Bothwell, Lanark"
     url: https://normagillespie.ca/scotland-lanark-marriages/
     type: index
+
+  - id: dallas-journal-2008-oakland
+    title: "The Dallas Journal, vol. 54 (2008), p. 41: Oakland Cemetery, Section 1 (Dallas Genealogical Society)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth186867/m1/43/
+    type: index
+  - id: ministerial-directory-1898
+    title: "E. C. Scott/Robinson, The Ministerial Directory of the Presbyterian Church U.S. and U.S.A. (1898): entries Hill, Robert and Sailes, J. T."
+    url: https://archive.org/stream/ministerialdirec00robi/ministerialdirec00robi_djvu.txt
+    type: book
+  - id: sailes-baptism-book
+    title: "James Thomas Sailes, Baptism: Its Doctrine and Mode Scripturally Presented (reprint listing)"
+    url: https://www.amazon.com/Baptism-Doctrine-James-Thomas-Sailes/dp/1360512128
+    type: book
+  - id: wikitree-hood-5328
+    title: "WikiTree: John Bain Hood (abt.1776-abt.1863), Hood-5328"
+    url: https://www.wikitree.com/wiki/Hood-5328
+    type: tree
+  - id: wikitree-weir-945
+    title: "WikiTree: John Weir (1772-1850), Weir-945 (GEDCOM import)"
+    url: https://www.wikitree.com/wiki/Weir-945
+    type: tree
+  - id: wikitree-weiss-2256
+    title: "WikiTree: Pauline (Weiss) Zernial (1837-1884), daughter of Johann Friedrich Weiss (1816-1900) of Dembau, Posen"
+    url: https://www.wikitree.com/wiki/Weiss-2256
+    type: tree
+  - id: ancestry-gus-mohr-hof
+    title: "Ancestry public-tree record summaries: Gustav (Gus) Mohr, b. 24 May 1873 Hof, Bavaria, son of Johann Heinrich Mohr and Anna Katharina Wunderlich (seen as search-engine summaries only)"
+    url: https://www.ancestry.com/genealogy/records/results?firstName=gustav&lastName=mohr
+    type: tree
+  - id: dignity-roy-riviere
+    title: "Dignity Memorial: Roy R Riviere (8 Sep 1926 - 12 Mar 2011), Woodlawn Funeral Home & Memorial Park, Gotha, FL"
+    url: https://www.dignitymemorial.com/obituaries/gotha-fl/roy-riviere-4601503
+    type: obituary
+
+  - id: fs-QPCQ-3Q4N
+    title: "FamilySearch: Iowa Births and Stillbirths, Doris Irene Peterson, 14 Jan 1929, Fort Dodge"
+    url: https://www.familysearch.org/ark:/61903/1:1:QPCQ-3Q4N
+    type: familysearch
+  - id: fs-XMK8-8GS
+    title: "FamilySearch: 1930 census, Fort Dodge, Webster Co., Iowa, Albin Peterson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:XMK8-8GS
+    type: familysearch
+  - id: fs-KMY2-GNM
+    title: "FamilySearch: 1940 census, Cedar Rapids, Linn Co., Iowa, Albin W Peterson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:KMY2-GNM
+    type: familysearch
+  - id: fs-JGB4-CZG
+    title: "FamilySearch: SSDI, Doris Irene Peterson / Riviere"
+    url: https://www.familysearch.org/ark:/61903/1:1:JGB4-CZG
+    type: familysearch
+  - id: fs-KLHB-Y1F
+    title: "FamilySearch: U.S. Public Records, Doris Irene Peterson / Riviere"
+    url: https://www.familysearch.org/ark:/61903/1:1:KLHB-Y1F
+    type: familysearch
+  - id: fs-XJL8-11D
+    title: "FamilySearch: Iowa Marriages 1809-1992, Albin W. Peterson and Olga M. Hackerson, 3 Mar 1915"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJL8-11D
+    type: familysearch
+  - id: fs-XJDG-8LZ
+    title: "FamilySearch: Iowa County Marriages, Albin W. Peterson and Olga M. Hackerson, Albert City, 3 Mar 1915"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJDG-8LZ
+    type: familysearch
+  - id: fs-XJ6Q-BWS
+    title: "FamilySearch: Iowa County Marriages, Albin W. Peterson and Olga M. Hackerson, Buena Vista Co., 3 Mar 1915"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJ6Q-BWS
+    type: familysearch
+  - id: fs-MS71-KDB
+    title: "FamilySearch: 1900 census, Wall Township, Ford Co., Illinois, C J R Peterson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS71-KDB
+    type: familysearch
+  - id: fs-MS71-KD1
+    title: "FamilySearch: 1900 census, Wall Township, Ford Co., Illinois, Annie S Peterson"
+    url: https://www.familysearch.org/ark:/61903/1:1:MS71-KD1
+    type: familysearch
+  - id: fs-VTQC-CLH
+    title: "FamilySearch: Iowa State Census 1895, Pocahontas Co., Gust / Marry Hackerson household"
+    url: https://www.familysearch.org/ark:/61903/1:1:VTQC-CLH
+    type: familysearch
+  - id: fs-LZ5B-2BS
+    title: "FamilySearch Family Tree: Doris Irene Peterson (LZ5B-2BS)"
+    url: https://ancestors.familysearch.org/en/LZ5B-2BS/doris-irene-peterson-1929-2010
+    type: tree
+  - id: fs-LZVY-Q7F
+    title: "FamilySearch Family Tree: Albin Waldrun Peterson (LZVY-Q7F)"
+    url: https://ancestors.familysearch.org/en/LZVY-Q7F/albin-waldrun-peterson-1892-1963
+    type: tree
+  - id: fs-LZPV-3GD
+    title: "FamilySearch Family Tree: Olga Matilda Hackerson (LZPV-3GD)"
+    url: https://ancestors.familysearch.org/en/LZPV-3GD/olga-matilda-hackerson-1896-1979
+    type: tree
+  - id: fs-LZVY-7ZX
+    title: "FamilySearch Family Tree: Carl Johan Rudolf Petersson / Charles J. Peterson (LZVY-7ZX)"
+    url: https://ancestors.familysearch.org/en/LZVY-7ZX/carl-johan-rudolf-petersson-1860-1932
+    type: tree
+  - id: fs-LZVY-7G5
+    title: "FamilySearch Family Tree: Anna Sophia Mörk Peterson (LZVY-7G5)"
+    url: https://ancestors.familysearch.org/en/LZVY-7G5/anna-sophia-peterson-mork-1863-1934
+    type: tree
+  - id: fs-LZVY-QP6
+    title: "FamilySearch Family Tree: Gustaf Hackerson (LZVY-QP6)"
+    url: https://ancestors.familysearch.org/en/LZVY-QP6/gustaf-hackerson-1851-1928
+    type: tree
+  - id: fs-LZVY-QRK
+    title: "FamilySearch Family Tree: Maria Christina Carlson (LZVY-QRK)"
+    url: https://ancestors.familysearch.org/en/LZVY-QRK/maria-christina-carlson-1853-1930
+    type: tree
+  - id: fs-LZVY-W87
+    title: "FamilySearch Family Tree: Peter Svensson (LZVY-W87)"
+    url: https://ancestors.familysearch.org/en/LZVY-W87/peter-svensson-1832-1912
+    type: tree
+  - id: fs-LZVY-4CC
+    title: "FamilySearch Family Tree: Maja Stina Johannesdotter Björklund (LZVY-4CC)"
+    url: https://ancestors.familysearch.org/en/LZVY-4CC/maja-stina-johannesdotter-bjorklund-1828-1902
+    type: tree
+  - id: fs-9ZWV-RVJ
+    title: "FamilySearch Family Tree: Peter August Mörk (9ZWV-RVJ)"
+    url: https://ancestors.familysearch.org/en/9ZWV-RVJ/peter-august-mork-1823-1899
+    type: tree
+  - id: fs-9ZWV-RVV
+    title: "FamilySearch Family Tree: Johanna Svensdotter (9ZWV-RVV)"
+    url: https://ancestors.familysearch.org/en/9ZWV-RVV/johanna-svensdotter-1829-1906
+    type: tree
+  - id: fs-LX77-2PS
+    title: "FamilySearch Family Tree: Håkan Johannesson (LX77-2PS)"
+    url: https://ancestors.familysearch.org/en/LX77-2PS/hakan-johannesson-1809-1892
+    type: tree
+  - id: fs-LX77-L4M
+    title: "FamilySearch Family Tree: Stina Kajsa Håkansdotter (LX77-L4M)"
+    url: https://ancestors.familysearch.org/en/LX77-L4M/stina-kajsa-hakansdotter-1818-1863
+    type: tree

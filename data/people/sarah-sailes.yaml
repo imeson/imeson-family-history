@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sarah-sailes
+name: Sarah (Sailes) Hill
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: john-hill-belfast
+open_questions:
+  - How she is related to Rev. James Thomas Sailes, whose daughter Elizabeth married her son Robert. Cousins are likely but unproven.
+notes: "Mother of Dr. Robert Hill per his Find a Grave memorial. Her son later married Elizabeth Sailes, so the Hill and Sailes families were probably already kin. One source only."
+sources: [fag-35949254]

@@ -17,4 +17,10 @@ spouses:
 conflicts:
   - "Chart once read 5 Feb 1817; Krueger Cemetery transcription confirms 6 Feb 1817."
 notes: "Stone dates Confirmed at Krueger Cemetery."
-sources: [txgenweb-krueger-cem, cj-krueger-booklet]
+sources: [txgenweb-krueger-cem, cj-krueger-booklet, gths-gaston-1991]
+origin:
+  flag: de
+  confidence: P
+  reason: "Strong circumstantial: born 1809/1817 abroad and died in Washington Co., Texas; their daughter Friedericke came from Bremen in 1860 with the Krueger family (GTHS 1991 member query). The family also recalls a Jaissle connection, a Württemberg surname (U)."
+open_questions:
+  - Birthplace in Germany. The Galveston arrival list for the Gaston (Bremen, 13 Oct 1860; NARA M575 / GHF database) should name the Kerners. The Jaissle tradition hints at Württemberg (U).

@@ -1,0 +1,48 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-johan-rudolf-petersson
+name: Carl Johan Rudolf Petersson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Charles J. Peterson
+  - C. J. R. Peterson
+  - C J R Peterson
+birth:
+  date: 30 Mar 1860
+  place: Sweden
+  confidence: C
+  sources: [fs-MS71-KDB]
+death:
+  date: 13 Oct 1932
+  place: Bethany Township, Gratiot Co., Michigan
+  confidence: P
+  sources: [fs-LZVY-7ZX]
+burial:
+  place: Paxton, Ford Co., Illinois
+  confidence: P
+  sources: [fs-LZVY-7ZX]
+parents:
+  father: peter-svensson
+  mother: maja-stina-bjorklund
+  confidence: P
+spouses:
+  - person: anna-sophia-mork
+    marriage:
+      date: 8 Jun 1889
+      place: Paxton, Ford Co., Illinois
+      confidence: P
+      sources: [fs-LZVY-7ZX]
+facts:
+  - type: Census
+    text: '1900 census, Wall Township, Ford Co., Illinois: "C J R Peterson", head, age 40, born March 1860 in Sweden, arrived 1881, married 11 years; wife Annie S; sons including Alvin C W (8).'
+    confidence: C
+    sources: [fs-MS71-KDB]
+  - type: Immigration
+    text: Arrived 1881 per the 1900 census.
+    confidence: C
+    sources: [fs-MS71-KDB]
+notes: "Albin Peterson's father. Swedish immigrant who farmed in Ford County, Illinois, around Paxton; the 1900 census settles Sweden as birthplace (C) and 1881 as arrival. FamilySearch tree gives Ölmstad, Jönköping, as the parish (U until household examination books are checked) and a 1932 Michigan death (P)."
+open_questions:
+  - Open the Sweden Household Examination Books attached on FamilySearch for the Ölmstad parish birth.
+sources: [fs-MS71-KDB, fs-XJL8-11D, fs-LZVY-7ZX]

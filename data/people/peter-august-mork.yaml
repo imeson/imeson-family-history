@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-august-mork
+name: Peter August Mörk
+sex: M
+living: false
+confidence: P
+birth:
+  date: 27 Aug 1823
+  place: Ölmstad, Jönköping, Sweden
+  confidence: U
+  sources: [fs-9ZWV-RVJ]
+death:
+  date: 12 Nov 1899
+  place: Jönköping, Sweden
+  confidence: U
+  sources: [fs-9ZWV-RVJ]
+spouses:
+  - person: johanna-svensdotter
+    marriage:
+      date: 27 Oct 1860
+      place: Ölmstad, Jönköping, Sweden
+      confidence: U
+      sources: [fs-9ZWV-RVJ]
+notes: "Father of Anna Sophia (Mörk) Peterson per FamilySearch Family Tree (9ZWV-RVJ). Stayed in Sweden. FamilySearch Family Tree only; parish records not yet checked."
+sources: [fs-9ZWV-RVJ]

@@ -1,0 +1,45 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-christina-carlson
+name: Maria Christina (Carlson) Hackerson
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Mary C. Carlson
+  - Mary Hackerson
+  - Marry Hackerson (1895 Iowa census)
+birth:
+  date: 10 Nov 1853
+  place: Sweden
+  confidence: C
+  sources: [fs-XMK8-8GS]
+death:
+  date: 10 May 1930
+  place: Albert City, Buena Vista Co., Iowa
+  confidence: P
+  sources: [fs-LZVY-QRK]
+burial:
+  place: Fairfield Cemetery, Albert City, Iowa
+  confidence: P
+  sources: [fs-LZVY-QRK]
+spouses:
+  - person: gustaf-hackerson
+    marriage:
+      date: 7 Jan 1893
+      place: Laurens, Pocahontas Co., Iowa
+      confidence: C
+      sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QRK]
+facts:
+  - type: Census
+    text: 'Iowa state census 1895, Pocahontas Co.: "Marry Hackerson", 41, in Gust Hackerson''s household with Minnie, Mortin and Albert.'
+    confidence: C
+    sources: [fs-VTQC-CLH]
+  - type: Census
+    text: '1930 census, Fort Dodge, in daughter Olga Peterson''s household: "Mary Hackerson", maternal grandmother, age 76, born Sweden.'
+    confidence: C
+    sources: [fs-XMK8-8GS]
+
+notes: "Olga's mother, named Mary C. Carlson on the 1915 marriage. Swedish-born per the 1930 census in Doris's Fort Dodge household (C). The FamilySearch tree lists parents Charles Carlson and Catherina Swanson with no dates or marriage; not added as people—unverified tree-only names. Immigration years on the tree conflict (1855 vs 1881–1892)."
+open_questions:
+  - Resolve immigration year against the New York passenger list attached on the tree (not opened).
+sources: [fs-XMK8-8GS, fs-VTQC-CLH, fs-XJL8-11D, fs-LZVY-QRK]

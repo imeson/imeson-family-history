@@ -1,0 +1,48 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gustaf-hackerson
+name: Gustaf Hackerson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Gust Hackerson
+  - Gust Hackerson (marriage registers)
+birth:
+  date: 6 Nov 1851
+  place: Sweden
+  confidence: P
+  sources: [fs-LZVY-QP6]
+death:
+  date: 12 Oct 1928
+  place: Albert City, Buena Vista Co., Iowa
+  confidence: P
+  sources: [fs-LZVY-QP6]
+burial:
+  place: Fairfield Cemetery, Albert City, Iowa
+  confidence: P
+  sources: [fs-LZVY-QP6]
+parents:
+  father: hakan-johannesson
+  mother: stina-kajsa-hakansdotter
+  confidence: U
+spouses:
+  - name: Mathilda Mari Malinda Peterson
+    note: First wife (1858-1885) per FamilySearch tree; married 24 Apr 1878 in Paxton, Illinois; children Minnie and Martin.
+    confidence: P
+    sources: [fs-LZVY-QP6]
+  - person: maria-christina-carlson
+    marriage:
+      date: 7 Jan 1893
+      place: Laurens, Pocahontas Co., Iowa
+      confidence: C
+      sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
+facts:
+  - type: Census
+    text: 'Iowa state census 1895, Pocahontas Co.: "Gust Hackerson", 43, with Marry, Minnie, Mortin and Albert.'
+    confidence: C
+    sources: [fs-VTQC-CLH]
+notes: "Olga's father. Named on her 1915 marriage as Gust Hackerson. Albert City / Laurens Swedish community; second marriage to Maria Christina Carlson produced Albert and Olga. Sweden birth and exact date rest on the FamilySearch tree and attached censuses that were not opened in Dec 2026, so the Swedish flag is P only."
+open_questions:
+  - Open an 1880/1900/1910 census image that states his birthplace as Sweden.
+  - Parents Håkan Johannesson and Stina Kajsa Håkansdotter are FamilySearch Family Tree only (U).
+sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]

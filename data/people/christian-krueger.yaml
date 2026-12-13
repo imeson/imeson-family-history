@@ -22,3 +22,7 @@ images:
     source: cj-krueger-booklet
     portrait: true
 sources: [cj-krueger-booklet, mohr-family-history-typed, krueger-land-sheet, bremen-gaston-1860, gths-gaston-1991]
+origin:
+  flag: de
+  confidence: P
+  reason: Emigrated from Germany via Bremen on the Gaston in 1860 per family booklet and GTHS query; wife Anna Marie born in Prussia (stone transcription, C).
