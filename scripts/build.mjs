@@ -250,40 +250,16 @@ function page({ title, body, desc = '', extraHead = '' }) {
 function insightsPage() {
   const { firstNames, surnames, ancestry, military } = computeInsights(people, origins, ROOTID);
   const nameLink = (id) => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>';
+  const firstCount = firstNames.list.length;
+  const surnameCount = surnames.list.length;
   let h = '<main class="list insights"><h1>Insights</h1>';
   h += '<p>Names, origins and service drawn from the people in this tree. Living relatives appear in name counts only.</p>';
-
-  h += '<section id="first-names" data-sort="alpha">';
-  h += '<h2>First names</h2>';
-  h += '<p>Every first given name in the dataset, A to Z. Spelling variants such as Johann, Johan and John are counted separately.</p>';
-  h += '<div class="insight-tools">';
-  h += '<button type="button" class="btn-small" id="copy-names">Copy names</button>';
-  h += '<span id="copy-status" class="visually-hidden" aria-live="polite"></span>';
-  h += '</div>';
-  h += '<p class="muted small">Copies the names only, one per line &mdash; handy for brainstorming baby names.</p>';
-  h += '<ul class="insight-names" id="first-names-list">';
-  for (const n of firstNames.list) {
-    const href = '/people/?first=' + encodeURIComponent(n.name);
-    const slug = behindTheNameSlug(n.name);
-    const bth = slug ? ' <a class="etym" href="https://www.behindthename.com/name/' + esc(slug) + '" target="_blank" rel="noopener" title="Meaning and popularity of ' + esc(n.name) + ' on Behind the Name">info</a>' : '';
-    h += '<li data-name="' + esc(n.name) + '" data-count="' + n.count + '"><a href="' + esc(href) + '">' + esc(n.name) + '</a> (' + n.count + ')' + bth + '</li>';
-  }
-  h += '</ul>';
-  if (firstNames.unnamed) {
-    h += '<p class="muted small">' + firstNames.unnamed + ' person with no recorded given name is omitted.</p>';
-  }
-  h += '</section>';
-
-  h += '<section id="surnames">';
-  h += '<h2>Last names</h2>';
-  h += '<p>Birth surnames: the maiden name in parentheses when a married name is written that way, otherwise the surname as recorded. Sorted by how often they appear.</p>';
-  h += '<ul class="insight-names">';
-  for (const n of surnames.list) {
-    h += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
-  }
-  h += '</ul>';
-  h += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
-  h += '</section>';
+  h += '<nav class="insight-toc" aria-label="On this page"><ul>';
+  h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
+  h += '<li><a href="#military">Military &amp; conflicts</a></li>';
+  h += '<li><a href="#surnames">Last names (' + surnameCount + ')</a></li>';
+  h += '<li><a href="#first-names">First names (' + firstCount + ')</a></li>';
+  h += '</ul></nav>';
 
   h += '<section id="ancestry">';
   h += '<h2>Ancestry by nation</h2>';
@@ -337,7 +313,55 @@ function insightsPage() {
   }
   h += '</section>';
 
-  h += '<script>(function(){const btn=document.getElementById("copy-names");const status=document.getElementById("copy-status");if(!btn)return;btn.addEventListener("click",async()=>{const text=[...document.querySelectorAll("#first-names-list [data-name]")].map(li=>li.dataset.name).join("\\n");try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)})})()<\/script>';
+  h += '<section id="surnames">';
+  h += '<details class="insight-fold">';
+  h += '<summary><span class="insight-fold-title">Last names (' + surnameCount + ')</span></summary>';
+  h += '<p>Birth surnames: the maiden name in parentheses when a married name is written that way, otherwise the surname as recorded. Sorted by how often they appear.</p>';
+  h += '<ul class="insight-names">';
+  for (const n of surnames.list) {
+    h += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
+  }
+  h += '</ul>';
+  h += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
+  h += '</details></section>';
+
+  h += '<section id="first-names" data-sort="alpha">';
+  h += '<details class="insight-fold">';
+  h += '<summary><span class="insight-fold-title">First names (' + firstCount + ')</span></summary>';
+  h += '<p>Every first given name in the dataset, A to Z. Spelling variants such as Johann, Johan and John are counted separately.</p>';
+  h += '<div class="insight-tools">';
+  h += '<button type="button" class="btn-small" id="copy-names">Copy names</button>';
+  h += '<span id="copy-status" class="visually-hidden" aria-live="polite"></span>';
+  h += '</div>';
+  h += '<p class="muted small">Copies the names only, one per line &mdash; handy for brainstorming baby names.</p>';
+  h += '<ul class="insight-names" id="first-names-list">';
+  for (const n of firstNames.list) {
+    const href = '/people/?first=' + encodeURIComponent(n.name);
+    const slug = behindTheNameSlug(n.name);
+    const bth = slug ? ' <a class="etym" href="https://www.behindthename.com/name/' + esc(slug) + '" target="_blank" rel="noopener" title="Meaning and popularity of ' + esc(n.name) + ' on Behind the Name">info</a>' : '';
+    h += '<li data-name="' + esc(n.name) + '" data-count="' + n.count + '"><a href="' + esc(href) + '">' + esc(n.name) + '</a> (' + n.count + ')' + bth + '</li>';
+  }
+  h += '</ul>';
+  if (firstNames.unnamed) {
+    h += '<p class="muted small">' + firstNames.unnamed + ' person with no recorded given name is omitted.</p>';
+  }
+  h += '</details></section>';
+
+  h += '<script>(function(){'
+    + 'function openTarget(id){if(!id)return;const el=document.getElementById(id);if(!el)return;'
+    + 'const fold=el.matches("details.insight-fold")?el:el.querySelector(":scope > details.insight-fold");'
+    + 'if(fold)fold.open=true;el.scrollIntoView({behavior:"smooth",block:"start"})}'
+    + 'function fromHash(){openTarget(location.hash.slice(1))}'
+    + 'window.addEventListener("hashchange",fromHash);'
+    + 'document.querySelectorAll(".insight-toc a[href^=\'#\']").forEach(a=>a.addEventListener("click",e=>{'
+    + 'const id=(a.getAttribute("href")||"").slice(1);if(!id)return;e.preventDefault();'
+    + 'if(location.hash.slice(1)===id)openTarget(id);else{history.pushState(null,"","#"+id);openTarget(id)}}));'
+    + 'if(location.hash)fromHash();'
+    + 'const btn=document.getElementById("copy-names");const status=document.getElementById("copy-status");'
+    + 'if(btn)btn.addEventListener("click",async()=>{const text=[...document.querySelectorAll("#first-names-list [data-name]")].map(li=>li.dataset.name).join("\\n");'
+    + 'try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}'
+    + 'btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)});'
+    + '})()<\/script>';
   h += '</main>';
   return h;
 }
