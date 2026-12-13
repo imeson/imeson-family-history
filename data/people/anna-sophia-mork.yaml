@@ -1,0 +1,48 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-sophia-mork
+name: Anna Sophia (Mörk) Peterson
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Annie S. Peterson
+  - Anna Sophia Peterson Mork
+  - Anna Sophia Mork
+birth:
+  date: 26 Dec 1863
+  place: Sweden
+  confidence: C
+  sources: [fs-MS71-KD1]
+death:
+  date: 30 Oct 1934
+  place: Saint Louis, Gratiot Co., Michigan
+  confidence: P
+  sources: [fs-LZVY-7G5]
+burial:
+  place: Paxton, Ford Co., Illinois
+  confidence: P
+  sources: [fs-LZVY-7G5]
+parents:
+  father: peter-august-mork
+  mother: johanna-svensdotter
+  confidence: P
+spouses:
+  - person: carl-johan-rudolf-petersson
+    marriage:
+      date: 8 Jun 1889
+      place: Paxton, Ford Co., Illinois
+      confidence: P
+      sources: [fs-LZVY-7ZX]
+facts:
+  - type: Census
+    text: '1900 census, Wall Township, Ford Co., Illinois: "Annie S Peterson", wife, age 37, born Dec 1863 in Sweden, arrived 1886; mother of Alvin C W and his brothers.'
+    confidence: C
+    sources: [fs-MS71-KD1]
+  - type: Immigration
+    text: Arrived 1886 per the 1900 census.
+    confidence: C
+    sources: [fs-MS71-KD1]
+notes: "Albin's mother. Swedish-born; the 1900 census gives Sweden and an 1886 arrival (C). The FamilySearch tree places her birth in Jönköping and her death in Gratiot County, Michigan, in 1934 (P). Buried at Paxton with her husband."
+open_questions:
+  - Confirm the Jönköping parish against Sweden Household Examination Books (titles attached on the tree; not opened).
+sources: [fs-MS71-KD1, fs-XJL8-11D, fs-LZVY-7G5]

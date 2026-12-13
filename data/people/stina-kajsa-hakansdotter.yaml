@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: stina-kajsa-hakansdotter
+name: Stina Kajsa Håkansdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 28 Jul 1818
+  place: Tofteryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LX77-L4M]
+death:
+  date: 20 Sep 1863
+  place: Tofteryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LX77-L4M]
+spouses:
+  - person: hakan-johannesson
+    marriage:
+      date: 1836
+      place: Tofteryd, Jönköping, Sweden
+      confidence: U
+      sources: [fs-LX77-2PS]
+notes: "Named as mother of Gustaf Hackerson on FamilySearch Family Tree (LX77-L4M). FamilySearch Family Tree only; parish records not yet checked. Tree vitals for her show 0 attached sources."
+sources: [fs-LX77-L4M]

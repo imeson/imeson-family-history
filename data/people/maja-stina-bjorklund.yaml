@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-stina-bjorklund
+name: Maja Stina Johannesdotter Björklund
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maja Stina Johannesdr Bjorklund
+birth:
+  date: 18 Feb 1828
+  place: Skärstad, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LZVY-4CC]
+death:
+  date: 3 Jan 1902
+  place: Paxton, Ford Co., Illinois
+  confidence: U
+  sources: [fs-LZVY-4CC]
+burial:
+  place: Paxton, Ford Co., Illinois
+  confidence: U
+  sources: [fs-LZVY-4CC]
+spouses:
+  - person: peter-svensson
+    marriage:
+      date: 7 Nov 1858
+      place: Ölmstad, Jönköping, Sweden
+      confidence: U
+      sources: [fs-LZVY-W87]
+notes: "Mother of Carl Johan Rudolf Petersson per FamilySearch Family Tree (LZVY-4CC). FamilySearch Family Tree only; parish records not yet checked."
+sources: [fs-LZVY-4CC]

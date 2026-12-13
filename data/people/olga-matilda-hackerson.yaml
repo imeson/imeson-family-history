@@ -1,0 +1,44 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: olga-matilda-hackerson
+name: Olga Matilda (Hackerson) Peterson
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Olga M. Peterson
+  - Olga Hackerson
+  - Alga Hackerson (one birth index spelling)
+birth:
+  date: 24 Apr 1896
+  place: Laurens / Pocahontas Co., Iowa
+  confidence: C
+  sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-QPCQ-3Q4N, fs-LZPV-3GD]
+death:
+  date: 18 Sep 1979
+  place: Palo Alto, Santa Clara Co., California
+  confidence: P
+  sources: [fs-LZPV-3GD]
+parents:
+  father: gustaf-hackerson
+  mother: maria-christina-carlson
+  confidence: C
+spouses:
+  - person: albin-waldrun-peterson
+    marriage:
+      date: 3 Mar 1915
+      place: Albert City, Buena Vista Co., Iowa
+      confidence: C
+      sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS]
+facts:
+  - type: Census
+    text: '1930 census, Fort Dodge: "Olga Peterson", wife, 33, born Iowa; mother Mary Hackerson (Sweden) in the household.'
+    confidence: C
+    sources: [fs-XMK8-8GS]
+  - type: Census
+    text: '1940 census, Cedar Rapids: "Olga M Peterson", wife, 43, born Iowa.'
+    confidence: C
+    sources: [fs-KMY2-GNM]
+conflicts:
+  - "Birthplace Laurens (1915 marriage; Doris's 1929 birth record) vs Pocahontas (FamilySearch tree). Both are Pocahontas County, Iowa; kept as Laurens / Pocahontas Co."
+notes: "Doris's mother. Daughter of Gust Hackerson and Mary C. Carlson of the Albert City / Laurens Swedish community; married Albin at Albert City in 1915 at age 18. Later years with Albin in Fort Dodge and Cedar Rapids; the tree places her death in Palo Alto in 1979 (P)."
+sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS, fs-XMK8-8GS, fs-KMY2-GNM, fs-QPCQ-3Q4N, fs-LZPV-3GD]

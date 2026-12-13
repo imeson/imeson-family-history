@@ -1,39 +1,40 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: doris-peterson
-name: Doris (Peterson) Riviere
+name: Doris Irene (Peterson) Riviere
 sex: F
 living: false
 confidence: C
 also_known_as:
   - Doris P. Riviere
-  - Doris Irene? Peterson (middle name uncertain, family-provided)
-death:
-  date: 27 Aug 2010
-  place: Orlando, Florida
-  confidence: P
-  sources:
-    - otn-fl-riviere
-open_questions:
-  - Her parents (a Peterson family of Iowa, born about 1929). Not found.
-  - 'Middle name: Blake is unsure of Irene. Records give only "Doris P" (P is probably Peterson, her maiden name, used as a middle initial after marriage), so Irene is neither confirmed nor ruled out.'
-  - Exact birth and death dates rest on one Florida death-notice index; the 1950 census age (21 in April 1950) fits a January 1929 birth.
-  - "Dec 2026: still no parents. Best routes, all needing a FamilySearch or Ancestry login: 1930/1940 census for a Doris Peterson born about Jan 1929 in Iowa; Roy R. Riviere and Doris Peterson marriage (about 1947-51; Iowa, Colorado or Texas); SS Applications and Claims index; her Aug 2010 Orlando Sentinel obituary."
-notes: "\"Doris (Peterson) Riviere\" in her son Jeffrey's 2021 obituary; living in Orlando with Roy in 2008."
-sources:
-  - jeff-riviere-obit
-  - marie-gibson-obit
-  - census1950-riviere
-  - otn-fl-riviere
+  - Dorris Peterson (1930 census spelling)
 birth:
   date: 14 Jan 1929
-  place: Iowa
-  confidence: P
-  sources:
-    - census1950-riviere
-    - otn-fl-riviere
+  place: Fort Dodge, Webster Co., Iowa
+  confidence: C
+  sources: [fs-QPCQ-3Q4N, fs-XMK8-8GS, fs-JGB4-CZG]
+death:
+  date: 27 Aug 2010
+  place: Orlando, Orange Co., Florida
+  confidence: C
+  sources: [fs-JGB4-CZG, otn-fl-riviere]
+parents:
+  father: albin-waldrun-peterson
+  mother: olga-matilda-hackerson
+  confidence: C
+spouses:
+  - person: roy-riviere-jr
 facts:
+  - type: Census
+    text: '1930 census, Fort Dodge, Webster Co., Iowa: "Dorris Peterson", daughter, age 1, born Iowa; father Albin (Illinois), mother Olga (Iowa); maternal grandmother Mary Hackerson (76, Sweden) in the household.'
+    confidence: C
+    sources: [fs-XMK8-8GS]
+  - type: Census
+    text: '1940 census, Rapids Township, Cedar Rapids, Linn Co., Iowa: "Doris I Peterson", daughter, age 11, born Iowa, with Albin W and Olga M Peterson.'
+    confidence: C
+    sources: [fs-KMY2-GNM]
   - type: Census
     text: '1950 census, Colorado Springs, Colorado: "Doris P", wife of Roy R Riviere, 21, married, born Iowa.'
     confidence: C
-    sources:
-      - census1950-riviere
+    sources: [census1950-riviere]
+notes: "Iowa birth record (C) names her Doris Irene Peterson, born 14 Jan 1929 at Fort Dodge, to Albin Waltrud Peterson (36, born Paxton) and Olga Hackerson (32, born Laurens). The family moved from Fort Dodge to Cedar Rapids by 1940, and she later lived in Colorado Springs with Roy before Orlando. SSDI and the Florida death-notice index agree on 27 Aug 2010."
+sources: [fs-QPCQ-3Q4N, fs-XMK8-8GS, fs-KMY2-GNM, fs-JGB4-CZG, fs-KLHB-Y1F, fs-LZ5B-2BS, jeff-riviere-obit, marie-gibson-obit, census1950-riviere, otn-fl-riviere]

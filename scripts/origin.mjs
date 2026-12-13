@@ -10,6 +10,7 @@ export const FLAG_META = {
     gfrLabel: 'German origin (Germans from Russia)',
   },
   fi: { file: 'fi.svg', short: 'Finnish', label: 'Finnish origin' },
+  se: { file: 'se.svg', short: 'Swedish', label: 'Swedish origin' },
   'gb-sct': { file: 'gb-sct.svg', short: 'Scottish', label: 'Scottish origin' },
   'gb-eng': { file: 'gb-eng.svg', short: 'English', label: 'English origin' },
   ie: { file: 'ie.svg', short: 'Irish', label: 'Irish origin' },
@@ -20,6 +21,7 @@ export const FLAG_META = {
 const REGION_NAME = {
   de: 'German',
   fi: 'Finnish',
+  se: 'Swedish',
   'gb-sct': 'Scottish',
   'gb-eng': 'English',
   ie: 'Irish',
@@ -80,6 +82,10 @@ function regionOfPlace(place) {
 
   // Finland
   if (re('Finland|Lohtaja|Kaarlela|Korplax|Lohtea|Ostrobothnia|Räiha|Raiha').test(p)) return 'fi';
+
+  // Sweden
+  if (re('Sweden|Sverige|Jönköping|Jonkoping|Ölmstad|Olmstad|Skärstad|Skarstad|Tofteryd|Småland|Smaland').test(p)
+    && !re('Illinois|Iowa|Michigan|Minnesota|Wisconsin').test(p)) return 'se';
 
   // Scotland
   if (re('Scotland|Berwickshire|Channelkirk|Dundee|Glasgow|Ayrshire|Lanarkshire').test(p)
@@ -297,6 +303,7 @@ export function computeOrigins(people) {
 
   function titleFor(label, conf) {
     const base = label.replace(/^German origin/, 'German').replace(/^Finnish origin/, 'Finnish')
+      .replace(/^Swedish origin/, 'Swedish')
       .replace(/^Scottish origin/, 'Scottish').replace(/^English origin/, 'English')
       .replace(/^Irish origin/, 'Irish').replace(/^French-Canadian \(Quebec\) origin/, 'French-Canadian')
       .replace(/^French origin \(Waldensian\/Huguenot\)/, 'French (Waldensian/Huguenot)');

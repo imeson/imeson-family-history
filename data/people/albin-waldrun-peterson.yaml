@@ -1,0 +1,50 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: albin-waldrun-peterson
+name: Albin Waldrun Peterson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Albin Waltrud Peterson
+  - Albin W. Peterson
+  - Alvin C. W. Peterson (1900 census)
+birth:
+  date: 6 Feb 1892
+  place: Paxton, Ford Co., Illinois
+  confidence: C
+  sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-QPCQ-3Q4N, fs-LZVY-Q7F]
+death:
+  date: 20 Apr 1963
+  place: Alameda Co., California
+  confidence: P
+  sources: [fs-LZVY-Q7F]
+burial:
+  place: Sunset View Cemetery, El Cerrito, California
+  confidence: P
+  sources: [fs-LZVY-Q7F]
+parents:
+  father: carl-johan-rudolf-petersson
+  mother: anna-sophia-mork
+  confidence: C
+spouses:
+  - person: olga-matilda-hackerson
+    marriage:
+      date: 3 Mar 1915
+      place: Albert City, Buena Vista Co., Iowa
+      confidence: C
+      sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS]
+facts:
+  - type: Census
+    text: '1900 census, Wall Township, Ford Co., Illinois: "Alvin C W", son of C J R and Annie S Peterson, age 8, born Illinois; both parents born Sweden.'
+    confidence: C
+    sources: [fs-MS71-KDB]
+  - type: Census
+    text: '1930 census, Fort Dodge, Iowa: head, 38, born Illinois, parents born Sweden; wife Olga; children including Doris; mother-in-law Mary Hackerson in the household.'
+    confidence: C
+    sources: [fs-XMK8-8GS]
+  - type: Census
+    text: '1940 census, Cedar Rapids, Iowa: "Albin W Peterson", head, 48, born Illinois.'
+    confidence: C
+    sources: [fs-KMY2-GNM]
+notes: "Doris Irene Peterson's father. Born at Paxton to Swedish immigrants Charles J. R. and Anna Sophia Peterson; married Olga Matilda Hackerson at Albert City on 3 Mar 1915 (county marriage register names both sets of parents). The Iowa years ran Fort Dodge then Cedar Rapids; the FamilySearch tree places his death in Alameda County, California, in 1963 (P; California death index attached on the tree but not opened here)."
+sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS, fs-MS71-KDB, fs-XMK8-8GS, fs-KMY2-GNM, fs-QPCQ-3Q4N, fs-LZVY-Q7F]

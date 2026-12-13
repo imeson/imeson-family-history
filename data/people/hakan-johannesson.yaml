@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hakan-johannesson
+name: Håkan Johannesson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 13 Oct 1809
+  place: Tofteryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LX77-2PS]
+death:
+  date: 2 Aug 1892
+  place: Tofteryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LX77-2PS]
+spouses:
+  - person: stina-kajsa-hakansdotter
+    marriage:
+      date: 1836
+      place: Tofteryd, Jönköping, Sweden
+      confidence: U
+      sources: [fs-LX77-2PS]
+notes: "Named as father of Gustaf Hackerson on FamilySearch Family Tree (LX77-2PS). FamilySearch Family Tree only; parish records not yet checked."
+sources: [fs-LX77-2PS]

@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-svensson
+name: Peter Svensson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 30 Apr 1832
+  place: Ölmstad, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LZVY-W87]
+death:
+  date: 8 Mar 1912
+  place: Perdueville, Ford Co., Illinois
+  confidence: U
+  sources: [fs-LZVY-W87]
+burial:
+  place: Paxton, Ford Co., Illinois
+  confidence: U
+  sources: [fs-LZVY-W87]
+spouses:
+  - person: maja-stina-bjorklund
+    marriage:
+      date: 7 Nov 1858
+      place: Ölmstad, Jönköping, Sweden
+      confidence: U
+      sources: [fs-LZVY-W87]
+notes: "Father of Carl Johan Rudolf Petersson per FamilySearch Family Tree (LZVY-W87). FamilySearch Family Tree only; parish records not yet checked."
+sources: [fs-LZVY-W87]
