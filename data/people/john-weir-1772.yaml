@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-weir-1772
+name: John Weir
+sex: M
+living: false
+confidence: U
+also_known_as:
+  - John Wear
+birth:
+  date: 1772
+  place: Virginia
+  confidence: U
+  sources: [wikitree-weir-945]
+death:
+  date: 1850
+  place: Jackson, Cape Girardeau Co., Missouri
+  confidence: U
+  sources: [wikitree-weir-945]
+spouses:
+  - person: jane-weir
+    marriage:
+      date: 3 Jun 1797
+      place: Blount Co., Tennessee
+      confidence: U
+      sources: [wikitree-weir-945]
+conflicts:
+  - "Death 1850 Cape Girardeau, Missouri (WikiTree) vs 1851 Jackson Co., North Carolina (descendant forum). Marriage 1797 (WikiTree) vs 1792 (forum)."
+open_questions:
+  - WikiTree's profile is an unedited import from Ancestry member trees; it names his father as Samuel Weir of Augusta Co., Virginia (U).
+notes: "Father of Mary \"Polly\" (Weir) Hood Olinger per WikiTree Weir-945 and descendant posts. Weak: compiled trees only."
+sources: [wikitree-weir-945]

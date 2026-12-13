@@ -7,6 +7,7 @@ confidence: C
 also_known_as:
   - Kathrine Mohr
   - Wunderlich (alternate spelling; unresolved)
+  - Anna Katharina Wunderlich
 birth:
   date: 26 Jun 1848
   confidence: C
@@ -18,6 +19,10 @@ death:
 spouses:
   - person: henry-mohr
 conflicts:
-  - "Spelling Wanderlich (family charts) vs Wunderlich (some compiled trees)—unresolved."
+  - "Spelling Wanderlich (family charts) vs Wunderlich (compiled trees, \"Anna Katharina Wunderlich\"). Wunderlich is the usual Franconian surname and is probably right; kept as the alternate until a record is seen."
 notes: "Mother of George E. Mohr. Friedens Cemetery confirms Kathrine 26 Jun 1848–21 Feb 1915, wife of Heinrich (C). Birth year 1848 settled."
-sources: [txgenweb-friedens, maydell-mohr-ancestor-chart, mohr-family-history-typed]
+sources: [txgenweb-friedens, maydell-mohr-ancestor-chart, mohr-family-history-typed, ancestry-gus-mohr-hof]
+origin:
+  flag: de
+  confidence: P
+  reason: Came from Bavaria with her husband about 1875; son Gustav born at Hof, Bavaria, in 1873 per Ancestry tree summaries.

@@ -1618,3 +1618,36 @@ sources:
     title: "Norma Gillespie Lanarkshire marriage index: Helen Gillespie married David Forrest, 4 Oct 1864, Bothwell, Lanark"
     url: https://normagillespie.ca/scotland-lanark-marriages/
     type: index
+
+  - id: dallas-journal-2008-oakland
+    title: "The Dallas Journal, vol. 54 (2008), p. 41: Oakland Cemetery, Section 1 (Dallas Genealogical Society)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth186867/m1/43/
+    type: index
+  - id: ministerial-directory-1898
+    title: "E. C. Scott/Robinson, The Ministerial Directory of the Presbyterian Church U.S. and U.S.A. (1898): entries Hill, Robert and Sailes, J. T."
+    url: https://archive.org/stream/ministerialdirec00robi/ministerialdirec00robi_djvu.txt
+    type: book
+  - id: sailes-baptism-book
+    title: "James Thomas Sailes, Baptism: Its Doctrine and Mode Scripturally Presented (reprint listing)"
+    url: https://www.amazon.com/Baptism-Doctrine-James-Thomas-Sailes/dp/1360512128
+    type: book
+  - id: wikitree-hood-5328
+    title: "WikiTree: John Bain Hood (abt.1776-abt.1863), Hood-5328"
+    url: https://www.wikitree.com/wiki/Hood-5328
+    type: tree
+  - id: wikitree-weir-945
+    title: "WikiTree: John Weir (1772-1850), Weir-945 (GEDCOM import)"
+    url: https://www.wikitree.com/wiki/Weir-945
+    type: tree
+  - id: wikitree-weiss-2256
+    title: "WikiTree: Pauline (Weiss) Zernial (1837-1884), daughter of Johann Friedrich Weiss (1816-1900) of Dembau, Posen"
+    url: https://www.wikitree.com/wiki/Weiss-2256
+    type: tree
+  - id: ancestry-gus-mohr-hof
+    title: "Ancestry public-tree record summaries: Gustav (Gus) Mohr, b. 24 May 1873 Hof, Bavaria, son of Johann Heinrich Mohr and Anna Katharina Wunderlich (seen as search-engine summaries only)"
+    url: https://www.ancestry.com/genealogy/records/results?firstName=gustav&lastName=mohr
+    type: tree
+  - id: dignity-roy-riviere
+    title: "Dignity Memorial: Roy R Riviere (8 Sep 1926 - 12 Mar 2011), Woodlawn Funeral Home & Memorial Park, Gotha, FL"
+    url: https://www.dignitymemorial.com/obituaries/gotha-fl/roy-riviere-4601503
+    type: obituary

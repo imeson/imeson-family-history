@@ -1,0 +1,43 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-bain-hood
+name: John Bain Hood
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1776
+  place: North Carolina or Tennessee (uncertain)
+  confidence: U
+  sources: [wikitree-hood-5328]
+death:
+  date: about 1863
+  place: Cass (Bartow) Co., Georgia
+  confidence: P
+  sources: [wikitree-hood-5328]
+spouses:
+  - person: isabella-miller
+    marriage:
+      date: 4 Oct 1804
+      place: Knox Co., Tennessee
+      confidence: P
+      sources: [wikitree-hood-5328]
+  - name: Mary "Polly" Dyer
+    marriage:
+      date: 16 Feb 1832
+      place: Blount Co., Tennessee
+      confidence: P
+      sources: [wikitree-hood-5328]
+facts:
+  - type: Occupation
+    text: "Printer and newspaperman. Published in Camden, South Carolina (1803) and Greene Co., Tennessee (1805); with Samuel Miller founded the Mobile Centinel at Fort Stoddert in May 1811, remembered as the first newspaper in what became Alabama."
+    confidence: P
+    sources: [wikitree-hood-5328]
+  - type: Census
+    text: "1850 and 1860 censuses, Cass Co., Georgia, as a printer aged 70 and 80 (WikiTree's census abstracts)."
+    confidence: P
+    sources: [wikitree-hood-5328]
+open_questions:
+  - Parents given on WikiTree as Robert Hood and Elizabeth Stewart (U).
+  - "Birthplace: WikiTree says about 1776 in the Washington District, North Carolina (later Tennessee); his census entries say Tennessee."
+notes: "Father of Joseph Churchill Strong Hood per WikiTree Hood-5328 and descendant posts. J. C. S. Hood and his brother Samuel Miller Hood later ran the Athens, Tennessee, Gazette, so printing ran in the family. The 1804 marriage rests on the FamilySearch \"Tennessee, County Marriages\" index as cited by WikiTree (image not seen)."
+sources: [wikitree-hood-5328, genforum-hood-1539]

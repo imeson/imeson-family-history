@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-hill-belfast
+name: John Hill
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: sarah-sailes
+open_questions:
+  - Dates and a Belfast record (Presbyterian baptism of Robert Hill, 1868). Only Robert's Find a Grave biography names him.
+notes: "Father of Dr. Robert Hill (born Belfast 1868), as named on Robert's Find a Grave memorial. One source only."
+sources: [fag-35949254]

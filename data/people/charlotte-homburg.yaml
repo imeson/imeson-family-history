@@ -24,3 +24,9 @@ facts:
     sources: [mohr-family-history-typed]
 notes: "Lydia Weiss's mother. The thirteen-week crossing and Wehdem origin are family-compiled memories (U), waiting on church books and passenger lists."
 sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+origin:
+  flag: de
+  confidence: P
+  reason: German-born per family records (Wehdem, Westphalia, U for the village); married the Posen-born J. F. Weiss in Washington Co., Texas, in 1858 (county index, C) within the Wehdem-to-Washington County chain migration (the Emshoff family went the same way in 1858).
+open_questions:
+  - Wilhelm Niermann's Stemwede emigrant database (http://www.stemwedegenealogy.com/StemwedeEmigrantDatabase.pdf) should list a Homburg family from Wehdem; the PDF could not be downloaded in Dec 2026 (connection dropped).

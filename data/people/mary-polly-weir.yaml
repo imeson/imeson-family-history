@@ -54,8 +54,13 @@ facts:
 conflicts:
   - Some secondary pages give her death as 1864, which contradicts the 1870 census line and the 1902 date used here.
 open_questions:
-  - Parents claimed as John Weir and Jane "Jenny" Beard Weir in descendant posts (U; not added as confirmed people).
+  - 'Parents John Weir and Jane "Jenny" (Beard?) Weir added Dec 2026 at U: descendant posts and an unedited WikiTree import only.'
 notes: Maiden name Weir/Wear. Olinger was her second married name after J. C. S. Hood's death, not a birth surname.
 sources:
   - txgenweb-hood-estate
   - genforum-hood-1539
+  - wikitree-weir-945
+parents:
+  father: john-weir-1772
+  mother: jane-weir
+  confidence: U

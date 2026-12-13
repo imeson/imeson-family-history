@@ -48,8 +48,13 @@ facts:
     sources:
       - genforum-hood-1539
 open_questions:
-  - Parents claimed as John Bain Hood and Isabella Miller in descendant posts and WikiTree (U for this tree; not added as confirmed people).
+  - Parents added Dec 2026 at P from WikiTree Hood-5328 (citing the FamilySearch Knox Co., Tenn., marriage index, 1804) plus descendant posts. A primary record naming J. C. S. Hood as their son is still wanted.
 notes: Full name and dates are probable from descendant accounts citing a family Bible. The Tarrant County estate confirms he is the father of Isabelle Jane Hood (named Isabel Bierd formerly Isabel Hood) at C for the family link under the initials J. C. S. Hood.
 sources:
   - txgenweb-hood-estate
   - genforum-hood-1539
+  - wikitree-hood-5328
+parents:
+  father: john-bain-hood
+  mother: isabella-miller
+  confidence: P

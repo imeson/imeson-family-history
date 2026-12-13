@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jane-weir
+name: Jane "Jenny" (Beard?) Weir
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Jean Weir
+  - Jane Wear
+birth:
+  date: 19 Dec 1778
+  confidence: U
+  sources: [genforum-hood-1539]
+death:
+  date: 23 Feb 1863
+  place: Tarrant Co., Texas
+  confidence: U
+  sources: [genforum-hood-1539]
+spouses:
+  - person: john-weir-1772
+open_questions:
+  - Maiden name Beard rests on forum posts only.
+notes: "Mother of Mary (Weir) Hood Olinger per descendant posts. If the Tarrant Co. death is right, she followed her daughter's family to Texas."
+sources: [genforum-hood-1539, wikitree-weir-945]
