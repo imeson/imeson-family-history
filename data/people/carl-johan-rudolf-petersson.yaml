@@ -6,18 +6,20 @@ living: false
 confidence: C
 also_known_as:
   - Charles J. Peterson
+  - Charles John Rudolph Peterson
   - C. J. R. Peterson
   - C J R Peterson
+  - Karl Johan Rudolf Björklund (household book)
 birth:
   date: 30 Mar 1860
-  place: Sweden
+  place: Ölmstad, Jönköping, Sweden
   confidence: C
-  sources: [fs-MS71-KDB]
+  sources: [fs-QLGV-H2J9, fs-MS71-KDB]
 death:
   date: 13 Oct 1932
   place: Bethany Township, Gratiot Co., Michigan
-  confidence: P
-  sources: [fs-LZVY-7ZX]
+  confidence: C
+  sources: [fs-FHNP-58D]
 burial:
   place: Paxton, Ford Co., Illinois
   confidence: P
@@ -25,14 +27,14 @@ burial:
 parents:
   father: peter-svensson
   mother: maja-stina-bjorklund
-  confidence: P
+  confidence: C
 spouses:
   - person: anna-sophia-mork
     marriage:
       date: 8 Jun 1889
       place: Paxton, Ford Co., Illinois
-      confidence: P
-      sources: [fs-LZVY-7ZX]
+      confidence: C
+      sources: [fs-Q292-HMTJ]
 facts:
   - type: Census
     text: '1900 census, Wall Township, Ford Co., Illinois: "C J R Peterson", head, age 40, born March 1860 in Sweden, arrived 1881, married 11 years; wife Annie S; sons including Alvin C W (8).'
@@ -42,7 +44,5 @@ facts:
     text: Arrived 1881 per the 1900 census.
     confidence: C
     sources: [fs-MS71-KDB]
-notes: "Albin Peterson's father. Swedish immigrant who farmed in Ford County, Illinois, around Paxton; the 1900 census settles Sweden as birthplace (C) and 1881 as arrival. FamilySearch tree gives Ölmstad, Jönköping, as the parish (U until household examination books are checked) and a 1932 Michigan death (P)."
-open_questions:
-  - Open the Sweden Household Examination Books attached on FamilySearch for the Ölmstad parish birth.
-sources: [fs-MS71-KDB, fs-XJL8-11D, fs-LZVY-7ZX]
+notes: "Albin Peterson's father. Sweden Household Examination Books place him as son of Peter Svensson and Maja Stina Björklund, born 30 Mar 1860 Ölmstad (C). The 1889 Paxton marriage names both couples' parents. Farmed in Ford County; died in Gratiot County, Michigan, 1932 (Michigan death record names father Peter Peterson)."
+sources: [fs-QLGV-H2J9, fs-MS71-KDB, fs-Q292-HMTJ, fs-FHNP-58D, fs-XJL8-11D, fs-LZVY-7ZX]

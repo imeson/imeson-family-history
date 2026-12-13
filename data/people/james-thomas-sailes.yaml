@@ -3,25 +3,66 @@ id: james-thomas-sailes
 name: Rev. James Thomas Sailes
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - J. T. Sailes
   - Jas. Thos. Sailes
+  - James Thomas Sales (1867 marriage)
+  - Rev J T Sales (1931 obituary spelling)
+birth:
+  date: 17 Jan 1840
+  place: Belfast, Ireland
+  confidence: C
+  sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z]
+death:
+  date: 3 Apr 1931
+  place: Houston, Harris Co., Texas
+  confidence: C
+  sources: [fs-K7DX-3FS, fs-Q5S1-LKWW]
+burial:
+  place: Riverview Cemetery, Monroe, Ouachita Co., Louisiana
+  confidence: C
+  sources: [fs-7QMW-2W6Z]
 spouses:
+  - name: Ellen Simons
+    note: Married 6 May 1864 at Ballycarry, Larne, Ireland (civil registration); father of the groom given as Robert Sailes. May be an earlier marriage of this man, or a different James Thomas Sailes—unresolved.
+    marriage:
+      date: 6 May 1864
+      place: Ballycarry, Co. Antrim, Ireland
+      confidence: P
+      sources: [fs-QGV8-53HH]
   - person: mary-wd-sailes
-facts:
-  - type: Occupation
-    text: "Presbyterian minister. The 1898 Ministerial Directory lists \"SAILES, J. T., Belton, Tex.\", member of the Presbytery of Central Texas and pastor at Belton."
+    marriage:
+      date: 15 Jun 1867
+      place: Philadelphia, Pennsylvania
+      confidence: C
+      sources: [fs-Q2WN-CRSP]
+  - name: Georgia Owen
+    note: Wife in the 1920 Monroe census; remarriage about May 1911 per FamilySearch tree.
     confidence: C
-    sources: [ministerial-directory-1898]
+    sources: [fs-MV7L-RX8]
+facts:
+  - type: Census
+    text: '1880 census, Red Hill, Ouachita Co., Arkansas: James Thomas Sailes, 35, teacher, born Ireland (parents both Scotland); wife Mary W., 36, Ireland; daughters Elizabeth, 12, Tennessee, and Mary, 7, Missouri.'
+    confidence: C
+    sources: [fs-MNWJ-CH8]
+  - type: Census
+    text: '1920 census, Monroe, Louisiana: James T Sailes, 77, born Ireland; wife Georgia, 61, Louisiana.'
+    confidence: C
+    sources: [fs-MV7L-RX8]
+  - type: Census
+    text: '1930 census, Houston: James T Sailes, 90, widowed, born Ireland; living with daughter Marie Booth, 52, Missouri.'
+    confidence: C
+    sources: [fs-H1WM-16Z]
   - type: Occupation
-    text: "Author of \"Baptism: Its Doctrine and Mode Scripturally Presented in a Conversation Between a Baptist and a Presbyterian\" (still reprinted)."
-    confidence: P
-    sources: [sailes-baptism-book]
+    text: "Presbyterian minister and evangelist in Arkansas, Louisiana and Texas: Arcadia and Ruston (Red River Presbytery), Cameron and Belton (Central Texas), later Monroe and Delhi. Author of Baptism, its doctrine and mode (1907). Grand Chaplain of the Louisiana Grand Lodge of Masons, 1921."
+    confidence: C
+    sources: [ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes]
+conflicts:
+  - "Father named Thomas Sailes on the 1931 Texas death record vs Robert Sailes on the 1864 Ballycarry marriage and the FamilySearch tree. Unresolved whether the 1864 marriage is this man."
+  - "Parents' birthplaces vary by census: both Scotland (1880), father Ireland / mother Scotland (1920), both Ireland (1930)."
 open_questions:
-  - Birthplace and parents. His daughter Elizabeth was born in Pennsylvania in 1868, and his son-in-law Robert Hill's mother was also a Sailes from Belfast, so an Ulster origin is likely but unproven (U).
-  - "Lead only (U): a James T. Sailes was head teacher of Donaghmore No. 2 school, County Donegal, Ireland, in 1862 (https://www.cotyroneireland.com/schools/donegal.html). Same man? Not checked."
-  - "Lead only (U): a Rev. J. T. Sailes later served Cumberland/Presbyterian churches around Arcadia and Ruston, Louisiana (1899-1919 mentions). Not yet tied to this man."
-  - His own death date and grave.
-notes: "Elizabeth (Sailes) Hill's father. Find a Grave names him \"J. T. Sailes\"; his wife's grave in Oakland Cemetery, Dallas, reads \"Wife of Rev. Jas. Thos. Sailes\". The 1898 directory places a Rev. J. T. Sailes at Belton, Texas, the same Central Texas presbytery his son-in-law Robert Hill joined."
-sources: [fag-35949253, dallas-journal-2008-oakland, ministerial-directory-1898]
+  - Whether Robert Hill's mother Sarah Sailes was his sister (FamilySearch tree lists a sister Sarah)—marked U; no record opened ties them.
+  - Donaghmore No. 2 school, Co. Donegal, 1862 head teacher "James T. Sailes" remains an unproven lead (U).
+notes: "Elizabeth (Sailes) Hill's father. Ireland birth is C from every census and the Texas death record; Belfast is from the Houston Chronicle obituary of 5 Apr 1931, which also names daughters Mrs Marie Booth and Mrs Robert Hill. Married Mary Watson Davidson in Philadelphia in 1867; both born Ireland."
+sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z, fs-Q2WN-CRSP, fs-7QMW-2W6Z, fs-QGV8-53HH, fs-L5X6-Y5X, ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes, dallas-journal-2008-oakland]

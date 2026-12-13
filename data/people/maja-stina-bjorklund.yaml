@@ -3,29 +3,33 @@ id: maja-stina-bjorklund
 name: Maja Stina Johannesdotter Björklund
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Maja Stina Johannesdr Bjorklund
+  - Maja S. Bjorklund
+  - Maja Stina Peterson
 birth:
-  date: 18 Feb 1828
+  date: 18 Mar 1828
   place: Skärstad, Jönköping, Sweden
-  confidence: U
-  sources: [fs-LZVY-4CC]
+  confidence: C
+  sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF]
 death:
   date: 3 Jan 1902
   place: Paxton, Ford Co., Illinois
-  confidence: U
-  sources: [fs-LZVY-4CC]
+  confidence: C
+  sources: [fs-QVL5-N4HX]
 burial:
-  place: Paxton, Ford Co., Illinois
-  confidence: U
-  sources: [fs-LZVY-4CC]
+  place: Glen Cemetery, Paxton, Ford Co., Illinois
+  confidence: C
+  sources: [fs-QVL5-N4HX]
 spouses:
   - person: peter-svensson
     marriage:
       date: 7 Nov 1858
       place: Ölmstad, Jönköping, Sweden
-      confidence: U
-      sources: [fs-LZVY-W87]
-notes: "Mother of Carl Johan Rudolf Petersson per FamilySearch Family Tree (LZVY-4CC). FamilySearch Family Tree only; parish records not yet checked."
-sources: [fs-LZVY-4CC]
+      confidence: C
+      sources: [fs-QLGJ-1XRF, fs-QLGK-515S, fs-Q292-HMTJ]
+conflicts:
+  - "Birth day 18 Mar 1828 (Sweden Household Examination Books) vs 18 Feb 1828 (Find a Grave index QVL5-N4HX). Swedish household books used here."
+notes: "Mother of Carl Johan Rudolf Petersson. Household examinations place her birth at Skärstad and name her as Peter's wife and Karl Johan Rudolf's mother (C). Buried Glen Cemetery, Paxton."
+sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, fs-QVL5-N4HX, fs-Q292-HMTJ, fs-LZVY-4CC]

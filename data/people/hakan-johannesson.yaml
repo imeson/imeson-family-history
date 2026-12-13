@@ -4,22 +4,24 @@ name: Håkan Johannesson
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Haken Johanson (1878 Illinois marriage)
 birth:
   date: 13 Oct 1809
   place: Tofteryd, Jönköping, Sweden
-  confidence: U
+  confidence: P
   sources: [fs-LX77-2PS]
 death:
   date: 2 Aug 1892
   place: Tofteryd, Jönköping, Sweden
-  confidence: U
+  confidence: P
   sources: [fs-LX77-2PS]
 spouses:
   - person: stina-kajsa-hakansdotter
     marriage:
       date: 1836
       place: Tofteryd, Jönköping, Sweden
-      confidence: U
+      confidence: P
       sources: [fs-LX77-2PS]
-notes: "Named as father of Gustaf Hackerson on FamilySearch Family Tree (LX77-2PS). FamilySearch Family Tree only; parish records not yet checked."
-sources: [fs-LX77-2PS]
+notes: "Named as father of Gustaf Hackerson on the 1878 Paxton, Illinois, marriage (\"Haken Johanson\")—the only opened record that ties him to Gustaf (P). Tofteryd household books confirm a Håkan Johannesson of that parish with other children, but no opened Swedish record names Gustaf."
+sources: [fs-Q292-4XB8, fs-LX77-2PS]

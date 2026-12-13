@@ -3,12 +3,13 @@ id: elizabeth-sailes
 name: Elizabeth (Sailes) Hill
 sex: F
 living: false
-confidence: P
+confidence: C
 birth:
   date: 24 May 1868
-  place: Pennsylvania
+  place: Tennessee
   confidence: P
   sources:
+    - fs-MNWJ-CH8
     - fag-35949253
 death:
   date: 27 Dec 1935
@@ -21,13 +22,17 @@ burial:
   confidence: P
   sources:
     - fag-35949253
-open_questions:
-  - Her father Rev. James Thomas Sailes's birthplace (Ulster suspected, unproven) and whether she and her husband Robert Hill (whose mother was Sarah Sailes) were cousins.
-sources:
-  - fag-35949253
-  - dallas-journal-2008-oakland
 parents:
   father: james-thomas-sailes
   mother: mary-wd-sailes
-  confidence: P
-notes: "Parents per Find a Grave family links (P): \"J. T. Sailes\" and Mary Watson Davidson Sailes (1842-1909). Her mother's grave in Oakland Cemetery, Dallas, reads \"Wife of Rev. Jas. Thos. Sailes\" (Dallas Genealogical Society reading, C for the stone). So Elizabeth was a minister's daughter who married a minister."
+  confidence: C
+conflicts:
+  - "Birthplace Tennessee (1880 census, age 12) vs Pennsylvania on some compiled pages. Parents married in Philadelphia in 1867; Tennessee used from the opened census."
+open_questions:
+  - Whether she and her husband Robert Hill were cousins through Sarah Sailes (Robert's mother)—unproven (U).
+sources:
+  - fs-MNWJ-CH8
+  - fag-35949253
+  - dallas-journal-2008-oakland
+  - fs-Q5S1-LKWW
+notes: "Named as daughter Elizabeth, 12, born Tennessee, in the 1880 Sailes household at Red Hill, Arkansas (C for the parent link). The 1931 Houston Chronicle obituary of Rev. J. T. Sailes names \"Mrs Robert Hill\" among his daughters. Minister's daughter who married a minister."

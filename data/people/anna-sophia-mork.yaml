@@ -6,13 +6,13 @@ living: false
 confidence: C
 also_known_as:
   - Annie S. Peterson
+  - Anna Sofia Svensdr. / Petersdtr. Mörk
   - Anna Sophia Peterson Mork
-  - Anna Sophia Mork
 birth:
   date: 26 Dec 1863
-  place: Sweden
+  place: Ölmstad, Jönköping, Sweden
   confidence: C
-  sources: [fs-MS71-KD1]
+  sources: [fs-QLGV-M81G, fs-MS71-KD1]
 death:
   date: 30 Oct 1934
   place: Saint Louis, Gratiot Co., Michigan
@@ -25,14 +25,14 @@ burial:
 parents:
   father: peter-august-mork
   mother: johanna-svensdotter
-  confidence: P
+  confidence: C
 spouses:
   - person: carl-johan-rudolf-petersson
     marriage:
       date: 8 Jun 1889
       place: Paxton, Ford Co., Illinois
-      confidence: P
-      sources: [fs-LZVY-7ZX]
+      confidence: C
+      sources: [fs-Q292-HMTJ]
 facts:
   - type: Census
     text: '1900 census, Wall Township, Ford Co., Illinois: "Annie S Peterson", wife, age 37, born Dec 1863 in Sweden, arrived 1886; mother of Alvin C W and his brothers.'
@@ -42,7 +42,5 @@ facts:
     text: Arrived 1886 per the 1900 census.
     confidence: C
     sources: [fs-MS71-KD1]
-notes: "Albin's mother. Swedish-born; the 1900 census gives Sweden and an 1886 arrival (C). The FamilySearch tree places her birth in Jönköping and her death in Gratiot County, Michigan, in 1934 (P). Buried at Paxton with her husband."
-open_questions:
-  - Confirm the Jönköping parish against Sweden Household Examination Books (titles attached on the tree; not opened).
-sources: [fs-MS71-KD1, fs-XJL8-11D, fs-LZVY-7G5]
+notes: "Albin's mother. Household examination QLGV-M81G names her Anna Sofia, daughter of Peter August Mörk and Johanna Svensdr., born 26 Dec 1863 Ölmstad (C). The 1889 Paxton marriage repeats those parents. Buried at Paxton with her husband."
+sources: [fs-QLGV-M81G, fs-MS71-KD1, fs-Q292-HMTJ, fs-XJL8-11D, fs-LZVY-7G5]
