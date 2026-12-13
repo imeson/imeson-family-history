@@ -300,10 +300,150 @@ export function validateMilitary(p, where, errors) {
   }
 }
 
-export function computeInsights(people, origins, rootId) {
-  const firstNames = computeFirstNames(people);
-  const surnames = computeSurnames(people);
+/**
+ * People on one spouse's "side": the root, all ancestors, all descendants of
+ * those ancestors (collateral lines), plus spouses / co-parents one hop out
+ * (so the couple and shared children appear on both sides without pulling in
+ * the other spouse's ancestry).
+ */
+export function collectSide(people, rootId) {
+  const children = new Map();
+  for (const p of people.values()) {
+    for (const r of ['father', 'mother']) {
+      const par = p.parents?.[r];
+      if (!par) continue;
+      if (!children.has(par)) children.set(par, []);
+      children.get(par).push(p.id);
+    }
+  }
+
+  const blood = new Set();
+  function walkUp(id) {
+    if (!id || !people.has(id) || blood.has(id)) return;
+    blood.add(id);
+    const p = people.get(id);
+    walkUp(p.parents?.father);
+    walkUp(p.parents?.mother);
+  }
+  walkUp(rootId);
+
+  const side = new Set(blood);
+  const queue = [...blood];
+  while (queue.length) {
+    const id = queue.pop();
+    for (const c of children.get(id) || []) {
+      if (side.has(c)) continue;
+      side.add(c);
+      queue.push(c);
+    }
+  }
+
+  const out = new Set(side);
+  for (const id of side) {
+    const p = people.get(id);
+    for (const s of p?.spouses || []) {
+      if (s.person && people.has(s.person)) out.add(s.person);
+    }
+  }
+  for (const p of people.values()) {
+    for (const s of p.spouses || []) {
+      if (s.person && side.has(s.person)) out.add(p.id);
+    }
+    const f = p.parents?.father, m = p.parents?.mother;
+    if (f && m && people.has(f) && people.has(m)) {
+      if (side.has(f)) out.add(m);
+      if (side.has(m)) out.add(f);
+    }
+  }
+  return out;
+}
+
+export function filterPeople(people, idSet) {
+  const m = new Map();
+  for (const id of idSet) {
+    if (people.has(id)) m.set(id, people.get(id));
+  }
+  return m;
+}
+
+/** 50/50 average of two pedigree share maps (e.g. children's combined ancestry). */
+export function averageAncestry(a, b) {
+  const flags = new Set([
+    ...a.nations.map(n => n.flag),
+    ...b.nations.map(n => n.flag),
+  ]);
+  const byA = new Map(a.nations.map(n => [n.flag, n]));
+  const byB = new Map(b.nations.map(n => [n.flag, n]));
+  const nations = [];
+  let sum = 0;
+  for (const flag of flags) {
+    const na = byA.get(flag);
+    const nb = byB.get(flag);
+    const share = ((na?.share || 0) + (nb?.share || 0)) / 2;
+    const gfrShare = ((na?.gfrShare || 0) + (nb?.gfrShare || 0)) / 2;
+    sum += share;
+    const peopleMap = new Map();
+    for (const src of [na, nb]) {
+      for (const r of src?.people || []) {
+        const cur = peopleMap.get(r.id) || { id: r.id, share: 0, gfr: 0 };
+        cur.share += (r.share || 0) / 2;
+        cur.gfr += (r.gfr || 0) / 2;
+        peopleMap.set(r.id, cur);
+      }
+    }
+    const meta = FLAG_META[flag];
+    nations.push({
+      flag,
+      untraced: flag === '_untraced',
+      label: flag === '_untraced' ? 'Not yet traced' : (meta?.short || flag),
+      share,
+      gfrShare,
+      people: [...peopleMap.values()].sort((x, y) => y.share - x.share || x.id.localeCompare(y.id)),
+    });
+  }
+  nations.sort((x, y) => y.share - x.share || x.label.localeCompare(y.label, 'en'));
+
+  const hundredths = nations.map(n => Math.floor(n.share * 10000 + 1e-9));
+  let rem = 10000 - hundredths.reduce((s, n) => s + n, 0);
+  const order = nations.map((n, i) => ({ i, frac: n.share * 10000 - hundredths[i] }))
+    .sort((x, y) => y.frac - x.frac);
+  for (let k = 0; k < rem; k++) hundredths[order[k].i] += 1;
+  for (let i = 0; i < nations.length; i++) {
+    nations[i].pct = hundredths[i] / 100;
+    nations[i].gfrPct = Math.round(nations[i].gfrShare * 10000) / 100;
+  }
+  return { nations, sum };
+}
+
+export function computeInsights(people, origins, rootId, idSet = null) {
+  const subset = idSet ? filterPeople(people, idSet) : people;
+  const firstNames = computeFirstNames(subset);
+  const surnames = computeSurnames(subset);
   const ancestry = computeAncestry(people, origins, rootId);
-  const military = computeMilitary(people);
+  const military = computeMilitary(subset);
   return { firstNames, surnames, ancestry, military };
+}
+
+/**
+ * Blake / Katie / Combined insight bundles for the Insights page.
+ * `sides` is [{ key, label, rootId }, ...] for the two spouses; Combined is derived.
+ */
+export function computeSideInsights(people, origins, sides) {
+  const [a, b] = sides;
+  const setA = collectSide(people, a.rootId);
+  const setB = collectSide(people, b.rootId);
+  const insightA = computeInsights(people, origins, a.rootId, setA);
+  const insightB = computeInsights(people, origins, b.rootId, setB);
+  const combinedPeople = people; // everyone — current site-wide behavior
+  const combined = {
+    firstNames: computeFirstNames(combinedPeople),
+    surnames: computeSurnames(combinedPeople),
+    ancestry: averageAncestry(insightA.ancestry, insightB.ancestry),
+    military: computeMilitary(combinedPeople),
+  };
+  return {
+    [a.key]: { ...insightA, label: a.label, rootId: a.rootId, personCount: setA.size },
+    [b.key]: { ...insightB, label: b.label, rootId: b.rootId, personCount: setB.size },
+    combined: { ...combined, label: 'Combined', rootId: null, personCount: people.size },
+  };
 }

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
-import { computeInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
+import { computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -54,11 +54,20 @@ for (const p of people.values()) {
   if (p.living && JSON.stringify(p).match(/\b\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{4}\b/)) warnings.push(w + ': living person has a full date in the file; the site shows only the year');
 }
 if (!people.has(config.rootPerson)) errors.push('site.config.json: rootPerson "' + config.rootPerson + '" not found');
+for (const t of config.trees || []) {
+  if (!people.has(t.root)) errors.push('site.config.json: trees[].root "' + t.root + '" not found');
+}
 const origins = computeOrigins(people);
 {
   const anc = computeInsights(people, origins, config.rootPerson).ancestry;
   if (Math.abs(anc.sum - 1) > 1e-9) {
     errors.push('insights: Blake\'s ancestry shares sum to ' + (anc.sum * 100).toFixed(4) + '% (should be 100)');
+  }
+  for (const t of config.trees || []) {
+    const other = computeInsights(people, origins, t.root).ancestry;
+    if (Math.abs(other.sum - 1) > 1e-9) {
+      errors.push('insights: ancestry for "' + t.root + '" sums to ' + (other.sum * 100).toFixed(4) + '% (should be 100)');
+    }
   }
 }
 for (const w of warnings) console.warn('warning: ' + w);
@@ -248,119 +257,222 @@ function page({ title, body, desc = '', extraHead = '' }) {
     + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
 }
 function insightsPage() {
-  const { firstNames, surnames, ancestry, military } = computeInsights(people, origins, ROOTID);
-  const nameLink = (id) => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>';
-  const firstCount = firstNames.list.length;
-  const surnameCount = surnames.list.length;
+  const katieRoot = (config.trees || []).find(t => t.root)?.root || 'katie-imeson';
+  const sideDefs = [
+    { key: 'blake', label: 'Blake', rootId: ROOTID },
+    { key: 'katie', label: 'Katie', rootId: katieRoot },
+  ];
+  const bySide = computeSideInsights(people, origins, sideDefs);
+  const sideOrder = ['blake', 'katie', 'combined'];
+  const nameLink = (id) => {
+    const p = people.get(id);
+    if (!p) return esc(id);
+    return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>';
+  };
+  const combined = bySide.combined;
+  const tocSurname = combined.surnames.list.length;
+  const tocFirst = combined.firstNames.list.length;
+
+  function renderAncestry(sideKey, data) {
+    let html = '';
+    if (sideKey === 'combined') {
+      html += '<p>A 50/50 average of Blake\'s and Katie\'s direct-ancestor pedigrees &mdash; the ancestry their children inherit from both sides.</p>';
+    } else {
+      html += '<p>' + esc(data.label) + '\'s direct-ancestor pedigree: each parent is half, down to the deepest ancestor on that line with a documented origin.</p>';
+    }
+    html += '<div class="nations">';
+    for (const n of data.ancestry.nations) {
+      const flag = n.untraced ? '' : flagImgHtml({ show: true, flag: n.flag, title: n.label, label: n.label }, { size: 'page' });
+      const summary = '<span class="nation-line"><span class="nation-name">' + esc(n.label) + '</span>'
+        + (flag ? ' ' + flag : '')
+        + ' <span class="nation-pct">' + n.pct.toFixed(2) + '%</span></span>'
+        + ((n.flag === 'de' && n.gfrShare > 0)
+          ? '<span class="nation-sub">of which Germans from Russia ' + n.gfrPct.toFixed(2) + '%</span>'
+          : '');
+      const items = [];
+      for (const r of n.people) {
+        const person = people.get(r.id);
+        if (!person || person.living) continue;
+        const gfrNote = n.flag === 'de' && r.gfr ? ' <span class="muted">Germans from Russia</span>' : '';
+        items.push('<li>' + nameLink(r.id) + gfrNote + '</li>');
+      }
+      if (items.length) {
+        html += '<details class="nation"><summary>' + summary + '</summary><ul class="insight-anc">' + items.join('') + '</ul></details>';
+      } else {
+        html += '<div class="nation nation-static">' + summary + '</div>';
+      }
+    }
+    html += '</div>';
+    if (sideKey === 'combined') {
+      html += '<p class="muted small">Based on documented origins in Blake\'s and Katie\'s direct ancestry (averaged 50/50), not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
+    } else {
+      html += '<p class="muted small">Based on documented origins in ' + esc(data.label) + '\'s direct ancestry, not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
+    }
+    return html;
+  }
+
+  function renderMilitary(data) {
+    const { military } = data;
+    let html = '';
+    if (military.confirmed.length) {
+      html += '<ul class="insight-mil">';
+      for (const r of military.confirmed) {
+        html += '<li>' + nameLink(r.id) + (r.conflict ? ' (' + esc(r.conflict) + ')' : '') + '</li>';
+      }
+      html += '</ul>';
+    } else {
+      html += '<p class="muted">No confirmed military service recorded yet.</p>';
+    }
+    if (military.possible.length) {
+      html += '<h3>Possible / historical</h3>';
+      html += '<ul class="insight-mil">';
+      for (const r of military.possible) {
+        html += '<li>' + nameLink(r.id)
+          + (r.conflict ? ' \u2014 ' + esc(r.conflict) : '')
+          + (r.note ? ' (' + esc(r.note) + ')' : '')
+          + '</li>';
+      }
+      html += '</ul>';
+    }
+    return html;
+  }
+
+  function renderSurnames(data) {
+    const surnameCount = data.surnames.list.length;
+    let html = '<details class="insight-fold">';
+    html += '<summary><span class="insight-fold-title">Last names (' + surnameCount + ')</span></summary>';
+    html += '<p>Birth surnames: the maiden name in parentheses when a married name is written that way, otherwise the surname as recorded. Sorted by how often they appear.</p>';
+    html += '<ul class="insight-names">';
+    for (const n of data.surnames.list) {
+      html += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
+    }
+    html += '</ul>';
+    html += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
+    html += '</details>';
+    return html;
+  }
+
+  function renderFirstNames(sideKey, data) {
+    const firstCount = data.firstNames.list.length;
+    let html = '<details class="insight-fold">';
+    html += '<summary><span class="insight-fold-title">First names (' + firstCount + ')</span></summary>';
+    html += '<p>Every first given name ' + (sideKey === 'combined' ? 'in the dataset' : 'on this side') + ', A to Z. Spelling variants such as Johann, Johan and John are counted separately.</p>';
+    html += '<div class="insight-tools">';
+    html += '<button type="button" class="btn-small copy-names">Copy names</button>';
+    html += '<span class="copy-status visually-hidden" aria-live="polite"></span>';
+    html += '</div>';
+    html += '<p class="muted small">Copies the names only, one per line &mdash; handy for brainstorming baby names.</p>';
+    html += '<ul class="insight-names first-names-list">';
+    for (const n of data.firstNames.list) {
+      const href = '/people/?first=' + encodeURIComponent(n.name);
+      const slug = behindTheNameSlug(n.name);
+      const bth = slug ? ' <a class="etym" href="https://www.behindthename.com/name/' + esc(slug) + '" target="_blank" rel="noopener" title="Meaning and popularity of ' + esc(n.name) + ' on Behind the Name">info</a>' : '';
+      html += '<li data-name="' + esc(n.name) + '" data-count="' + n.count + '"><a href="' + esc(href) + '">' + esc(n.name) + '</a> (' + n.count + ')' + bth + '</li>';
+    }
+    html += '</ul>';
+    if (data.firstNames.unnamed) {
+      const n = data.firstNames.unnamed;
+      html += '<p class="muted small">' + n + ' person' + (n === 1 ? '' : 's') + ' with no recorded given name ' + (n === 1 ? 'is' : 'are') + ' omitted.</p>';
+    }
+    html += '</details>';
+    return html;
+  }
+
+  function sidePanels(render) {
+    let html = '';
+    for (const key of sideOrder) {
+      const data = bySide[key];
+      const hidden = key === 'combined' ? '' : ' hidden';
+      html += '<div class="insight-side-panel" data-side="' + key + '"'
+        + ' data-surname-count="' + data.surnames.list.length + '"'
+        + ' data-first-count="' + data.firstNames.list.length + '"'
+        + hidden + '>' + render(key, data) + '</div>';
+    }
+    return html;
+  }
+
   let h = '<main class="list insights"><h1>Insights</h1>';
-  h += '<p>Names, origins and service drawn from the people in this tree. Living relatives appear in name counts only.</p>';
+  h += '<p>Names, origins and service drawn from the people in this tree. Switch between Blake\'s side, Katie\'s side, or both. Living relatives appear in name counts only.</p>';
+
+  h += '<div class="insight-controls">';
+  h += '<div class="insight-sides" role="tablist" aria-label="Family side">';
+  for (const key of sideOrder) {
+    const label = bySide[key].label;
+    const selected = key === 'combined';
+    h += '<button type="button" class="insight-side-tab" role="tab" id="side-tab-' + key + '" data-side="' + key + '"'
+      + ' aria-selected="' + (selected ? 'true' : 'false') + '"'
+      + (selected ? '' : ' tabindex="-1"')
+      + '>' + esc(label) + '</button>';
+  }
+  h += '</div>';
   h += '<nav class="insight-toc" aria-label="On this page"><ul>';
   h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
   h += '<li><a href="#military">Military &amp; conflicts</a></li>';
-  h += '<li><a href="#surnames">Last names (' + surnameCount + ')</a></li>';
-  h += '<li><a href="#first-names">First names (' + firstCount + ')</a></li>';
-  h += '</ul></nav>';
+  h += '<li><a href="#surnames">Last names (<span data-toc-count="surnames">' + tocSurname + '</span>)</a></li>';
+  h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
+  h += '</ul></nav></div>';
 
-  h += '<section id="ancestry">';
-  h += '<h2>Ancestry by nation</h2>';
-  h += '<p>' + esc(rootFirst) + '\'s direct-ancestor pedigree: each parent is half, down to the deepest ancestor on that line with a documented origin.</p>';
-  h += '<div class="nations">';
-  for (const n of ancestry.nations) {
-    const flag = n.untraced ? '' : flagImgHtml({ show: true, flag: n.flag, title: n.label, label: n.label }, { size: 'page' });
-    const summary = '<span class="nation-line"><span class="nation-name">' + esc(n.label) + '</span>'
-      + (flag ? ' ' + flag : '')
-      + ' <span class="nation-pct">' + n.pct.toFixed(2) + '%</span></span>'
-      + ((n.flag === 'de' && n.gfrShare > 0)
-        ? '<span class="nation-sub">of which Germans from Russia ' + n.gfrPct.toFixed(2) + '%</span>'
-        : '');
-    const anc = n.people.length
-      ? '<ul class="insight-anc">' + n.people.map(r => {
-        const gfrNote = n.flag === 'de' && r.gfr ? ' <span class="muted">Germans from Russia</span>' : '';
-        return '<li>' + nameLink(r.id) + gfrNote + '</li>';
-      }).join('') + '</ul>'
-      : '';
-    if (anc) {
-      h += '<details class="nation"><summary>' + summary + '</summary>' + anc + '</details>';
-    } else {
-      h += '<div class="nation nation-static">' + summary + '</div>';
-    }
-  }
-  h += '</div>';
-  h += '<p class="muted small">Based on documented origins in ' + esc(rootFirst) + '\'s direct ancestry, not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
+  // Stable section ids; each section pre-renders Blake / Katie / Combined panels (Combined visible without JS).
+  h += '<section id="ancestry"><h2>Ancestry by nation</h2>';
+  h += sidePanels((key, data) => renderAncestry(key, data));
   h += '</section>';
 
-  h += '<section id="military">';
-  h += '<h2>Military &amp; conflicts</h2>';
-  if (military.confirmed.length) {
-    h += '<ul class="insight-mil">';
-    for (const r of military.confirmed) {
-      h += '<li>' + nameLink(r.id) + (r.conflict ? ' (' + esc(r.conflict) + ')' : '') + '</li>';
-    }
-    h += '</ul>';
-  } else {
-    h += '<p class="muted">No confirmed military service recorded yet.</p>';
-  }
-  if (military.possible.length) {
-    h += '<h3>Possible / historical</h3>';
-    h += '<ul class="insight-mil">';
-    for (const r of military.possible) {
-      h += '<li>' + nameLink(r.id)
-        + (r.conflict ? ' \u2014 ' + esc(r.conflict) : '')
-        + (r.note ? ' (' + esc(r.note) + ')' : '')
-        + '</li>';
-    }
-    h += '</ul>';
-  }
+  h += '<section id="military"><h2>Military &amp; conflicts</h2>';
+  h += sidePanels((key, data) => renderMilitary(data));
   h += '</section>';
 
   h += '<section id="surnames">';
-  h += '<details class="insight-fold">';
-  h += '<summary><span class="insight-fold-title">Last names (' + surnameCount + ')</span></summary>';
-  h += '<p>Birth surnames: the maiden name in parentheses when a married name is written that way, otherwise the surname as recorded. Sorted by how often they appear.</p>';
-  h += '<ul class="insight-names">';
-  for (const n of surnames.list) {
-    h += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
-  }
-  h += '</ul>';
-  h += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
-  h += '</details></section>';
+  h += sidePanels((key, data) => renderSurnames(data));
+  h += '</section>';
 
   h += '<section id="first-names" data-sort="alpha">';
-  h += '<details class="insight-fold">';
-  h += '<summary><span class="insight-fold-title">First names (' + firstCount + ')</span></summary>';
-  h += '<p>Every first given name in the dataset, A to Z. Spelling variants such as Johann, Johan and John are counted separately.</p>';
-  h += '<div class="insight-tools">';
-  h += '<button type="button" class="btn-small" id="copy-names">Copy names</button>';
-  h += '<span id="copy-status" class="visually-hidden" aria-live="polite"></span>';
-  h += '</div>';
-  h += '<p class="muted small">Copies the names only, one per line &mdash; handy for brainstorming baby names.</p>';
-  h += '<ul class="insight-names" id="first-names-list">';
-  for (const n of firstNames.list) {
-    const href = '/people/?first=' + encodeURIComponent(n.name);
-    const slug = behindTheNameSlug(n.name);
-    const bth = slug ? ' <a class="etym" href="https://www.behindthename.com/name/' + esc(slug) + '" target="_blank" rel="noopener" title="Meaning and popularity of ' + esc(n.name) + ' on Behind the Name">info</a>' : '';
-    h += '<li data-name="' + esc(n.name) + '" data-count="' + n.count + '"><a href="' + esc(href) + '">' + esc(n.name) + '</a> (' + n.count + ')' + bth + '</li>';
-  }
-  h += '</ul>';
-  if (firstNames.unnamed) {
-    h += '<p class="muted small">' + firstNames.unnamed + ' person with no recorded given name is omitted.</p>';
-  }
-  h += '</details></section>';
+  h += sidePanels((key, data) => renderFirstNames(key, data));
+  h += '</section>';
 
   h += '<script>(function(){'
+    + 'const VALID={blake:1,katie:1,combined:1};'
+    + 'const tabs=[...document.querySelectorAll(".insight-side-tab")];'
+    + 'const panels=[...document.querySelectorAll(".insight-side-panel")];'
+    + 'function sideFromUrl(){const q=new URLSearchParams(location.search).get("side");'
+    + 'if(q&&VALID[String(q).toLowerCase()])return String(q).toLowerCase();'
+    + 'const raw=(location.hash||"").replace(/^#/,"");'
+    + 'const m=raw.match(/^side=(blake|katie|combined)$/i);return m?m[1].toLowerCase():"combined"}'
+    + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
+    + 'return /^(ancestry|military|surnames|first-names)$/.test(raw)?raw:""}'
+    + 'function setUrl(side,section){const url=new URL(location.href);'
+    + 'if(side==="combined")url.searchParams.delete("side");else url.searchParams.set("side",side);'
+    + 'const path=url.pathname+url.search+(section?"#"+section:"");'
+    + 'history.replaceState(null,"",path)}'
+    + 'function updateToc(side){const sample=panels.find(p=>p.dataset.side===side);if(!sample)return;'
+    + 'const sEl=document.querySelector("[data-toc-count=surnames]");'
+    + 'const fEl=document.querySelector("[data-toc-count=first-names]");'
+    + 'if(sEl)sEl.textContent=sample.dataset.surnameCount;'
+    + 'if(fEl)fEl.textContent=sample.dataset.firstCount}'
+    + 'function showSide(side){if(!VALID[side])side="combined";'
+    + 'tabs.forEach(t=>{const on=t.dataset.side===side;t.setAttribute("aria-selected",on?"true":"false");t.tabIndex=on?0:-1});'
+    + 'panels.forEach(p=>{p.hidden=p.dataset.side!==side});'
+    + 'updateToc(side);'
+    + 'setUrl(side,sectionFromHash())}'
     + 'function openTarget(id){if(!id)return;const el=document.getElementById(id);if(!el)return;'
-    + 'const fold=el.matches("details.insight-fold")?el:el.querySelector(":scope > details.insight-fold");'
+    + 'const visible=el.querySelector(".insight-side-panel:not([hidden])");'
+    + 'const foldRoot=visible||el;'
+    + 'const fold=foldRoot.matches("details.insight-fold")?foldRoot:foldRoot.querySelector("details.insight-fold");'
     + 'if(fold)fold.open=true;el.scrollIntoView({behavior:"smooth",block:"start"})}'
-    + 'function fromHash(){openTarget(location.hash.slice(1))}'
-    + 'window.addEventListener("hashchange",fromHash);'
+    + 'function fromHash(){const raw=location.hash.slice(1);if(!raw||/^side=/.test(raw))return;openTarget(raw)}'
+    + 'tabs.forEach(t=>t.addEventListener("click",()=>showSide(t.dataset.side)));'
     + 'document.querySelectorAll(".insight-toc a[href^=\'#\']").forEach(a=>a.addEventListener("click",e=>{'
     + 'const id=(a.getAttribute("href")||"").slice(1);if(!id)return;e.preventDefault();'
-    + 'if(location.hash.slice(1)===id)openTarget(id);else{history.pushState(null,"","#"+id);openTarget(id)}}));'
+    + 'setUrl(sideFromUrl(),id);openTarget(id)}));'
+    + 'window.addEventListener("hashchange",fromHash);'
+    + 'showSide(sideFromUrl());'
     + 'if(location.hash)fromHash();'
-    + 'const btn=document.getElementById("copy-names");const status=document.getElementById("copy-status");'
-    + 'if(btn)btn.addEventListener("click",async()=>{const text=[...document.querySelectorAll("#first-names-list [data-name]")].map(li=>li.dataset.name).join("\\n");'
+    + 'document.querySelectorAll(".copy-names").forEach(btn=>btn.addEventListener("click",async()=>{'
+    + 'const panel=btn.closest(".insight-side-panel");'
+    + 'const list=panel&&panel.querySelector(".first-names-list");'
+    + 'const status=panel&&panel.querySelector(".copy-status");'
+    + 'const text=[...(list?list.querySelectorAll("[data-name]"):[])].map(li=>li.dataset.name).join("\\n");'
     + 'try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}'
-    + 'btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)});'
+    + 'btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)}));'
     + '})()<\/script>';
   h += '</main>';
   return h;
@@ -554,8 +666,16 @@ write('family.ged', gedcom());
 write('data/people.json', JSON.stringify([...people.values()], null, 1));
 write('robots.txt', config.allowIndexing ? 'User-agent: *\nAllow: /\n' : 'User-agent: *\nDisallow: /\n');
 const maxG = Math.max(...gen.values());
-const insightStats = computeInsights(people, origins, ROOTID);
-console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Insights: ' + insightStats.firstNames.list.length + ' first names, ' + insightStats.surnames.list.length + ' surnames. Output: dist/');
+const katieRootId = (config.trees || []).find(t => t.root)?.root || 'katie-imeson';
+const insightStats = computeSideInsights(people, origins, [
+  { key: 'blake', label: 'Blake', rootId: ROOTID },
+  { key: 'katie', label: 'Katie', rootId: katieRootId },
+]);
+const fmtAnc = (side) => insightStats[side].ancestry.nations.map(n => n.label + ' ' + n.pct.toFixed(2) + '%').join(', ');
+console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Insights: Blake ' + insightStats.blake.firstNames.list.length + ' first / ' + insightStats.blake.surnames.list.length + ' surnames; Katie ' + insightStats.katie.firstNames.list.length + ' first / ' + insightStats.katie.surnames.list.length + ' surnames; Combined ' + insightStats.combined.firstNames.list.length + ' first / ' + insightStats.combined.surnames.list.length + ' surnames. Output: dist/');
+console.log('Ancestry Blake: ' + fmtAnc('blake'));
+console.log('Ancestry Katie: ' + fmtAnc('katie'));
+console.log('Ancestry Combined: ' + fmtAnc('combined'));
 
 // "Mary (Weixel) Bellon" (female) -> birth name "Mary /Weixel/" plus married name "Mary /Bellon/".
 function gedNames(p) {
