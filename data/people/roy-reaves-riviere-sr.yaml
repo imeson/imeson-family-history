@@ -12,11 +12,12 @@ birth:
     - fag-39756124
 death:
   date: 6 Jul 1948
-  place: Smith Co., Texas
+  place: Tyler, Smith Co., Texas
   confidence: C
   sources:
     - fag-39756124
     - fag-34961223
+    - fs-K395-74M
 burial:
   place: Rose Hill Cemetery, Tyler, Smith Co., Texas
   confidence: C
@@ -26,7 +27,9 @@ burial:
 parents:
   father: richard-andrews-riviere
   mother: mollie-beaird
-  confidence: P
+  confidence: C
+  sources:
+    - fs-K395-74M
 spouses:
   - person: mary-hill
     marriage:
@@ -35,8 +38,9 @@ spouses:
       sources:
         - fag-39756124
         - fag-208116710
-notes: '"Roy and Mary Riviere" are named as parents of Marie Riviere Gibson (born Tyler, 1923), whose brother was Rev. Dr. Roy Riviere. Find a Grave has two memorials for him (39756124 and 34961223).'
+notes: '"Roy and Mary Riviere" are named as parents of Marie Riviere Gibson (born Tyler, 1923), whose brother was Rev. Dr. Roy Riviere. Find a Grave has two memorials for him (39756124 and 34961223). Texas death certificate names father R A Riviere and mother Mary C Beaird.'
 sources:
   - fag-39756124
   - fag-34961223
+  - fs-K395-74M
   - marie-gibson-obit

@@ -179,6 +179,17 @@ export function computeOrigins(people) {
         const flag = p.origin.flag;
         const meta = FLAG_META[flag];
         const conf = p.origin.confidence || 'P';
+        // Same rule as makeShow: only C/P flags are shown (U stays recorded but hidden).
+        if (conf !== 'C' && conf !== 'P') {
+          const o = {
+            status: 'hide-U',
+            flag,
+            confidence: conf,
+            reason: p.origin.reason || `origin would be ${flag} but support is only U`,
+          };
+          memo.set(id, o);
+          return o;
+        }
         const gfr = !!p.origin.gfr || /germans from russia/i.test(p.origin.label || '');
         const label = p.origin.label || (gfr ? meta?.gfrLabel : meta?.label) || flag;
         const reason = p.origin.reason || 'manual override';
