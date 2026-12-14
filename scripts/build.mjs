@@ -413,7 +413,27 @@ function insightsPage() {
   h += '</ul></nav></div>';
 
   // Stable section ids; each section pre-renders Blake / Katie / Combined panels (Combined visible without JS).
-  h += '<section id="ancestry"><h2>Ancestry by nation</h2>';
+  h += '<section id="ancestry">';
+  h += '<div class="section-title">';
+  h += '<h2 id="ancestry-heading">Ancestry by nation</h2>';
+  // Declarative popover: click/tap works without JS; browser wires aria-expanded
+  // and Esc / light-dismiss. Minimal JS below adds desktop hover + placement.
+  h += '<button type="button" class="info-btn" id="ancestry-help-btn"'
+    + ' aria-expanded="false" aria-controls="ancestry-help"'
+    + ' popovertarget="ancestry-help">';
+  h += '<span class="info-btn-mark" aria-hidden="true">i</span>';
+  h += '<span class="visually-hidden">How these percentages work</span>';
+  h += '</button>';
+  h += '<div id="ancestry-help" class="info-popover" popover="auto" role="note" aria-labelledby="ancestry-help-btn">';
+  h += '<ul class="info-popover-list">';
+  h += '<li>These percentages are a genealogical estimate from the tree, not a DNA test. Each parent is 50%, each grandparent 25%, each great-grandparent 12.5%, and so on.</li>';
+  h += '<li>A line\u2019s share goes to the homeland of the earliest ancestor on that path who has a confirmed (C) or probable (P) origin flag\u2014the same rule as the flags on person pages.</li>';
+  h += '<li><b>Not yet traced</b> means research has not yet reached an immigrant with a known homeland on that line.</li>';
+  h += '<li>Going deeper (finding parents of the earliest known ancestors) can shrink \u201cNot yet traced\u201d and can split a line between countries as the tree grows back.</li>';
+  h += '<li>Going wider (adding siblings, cousins, or children) adds people and stories but does not change these percentages\u2014only direct ancestors count. On Combined, the chart is a 50/50 average of Blake\u2019s and Katie\u2019s pedigrees.</li>';
+  h += '<li>DNA tests can differ: genes are inherited randomly, and DNA regions do not match modern borders.</li>';
+  h += '</ul></div>';
+  h += '</div>';
   h += sidePanels((key, data) => renderAncestry(key, data));
   h += '</section>';
 
@@ -473,6 +493,47 @@ function insightsPage() {
     + 'const text=[...(list?list.querySelectorAll("[data-name]"):[])].map(li=>li.dataset.name).join("\\n");'
     + 'try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}'
     + 'btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)}));'
+    + '(function ancestryHelp(){'
+    + 'const btn=document.getElementById("ancestry-help-btn");'
+    + 'const tip=document.getElementById("ancestry-help");'
+    + 'if(!btn||!tip)return;'
+    + 'const canPopover=typeof tip.showPopover==="function";'
+    + 'let hoverOpen=false;let sticky=false;let leaveTimer=0;'
+    + 'const fine=()=>window.matchMedia("(hover: hover) and (pointer: fine)").matches;'
+    + 'function setExpanded(open){btn.setAttribute("aria-expanded",open?"true":"false")}'
+    + 'function isOpen(){return canPopover?tip.matches(":popover-open"):!tip.hasAttribute("hidden")}'
+    + 'function place(){const r=btn.getBoundingClientRect();const pad=12;const gap=6;'
+    + 'const width=Math.min(tip.offsetWidth||448,window.innerWidth-pad*2);'
+    + 'let left=Math.min(Math.max(pad,r.left),window.innerWidth-pad-width);'
+    + 'const spaceBelow=window.innerHeight-r.bottom-gap-pad;'
+    + 'const spaceAbove=r.top-gap-pad;'
+    + 'const preferBelow=spaceBelow>=Math.min(220,spaceAbove)||spaceBelow>=spaceAbove;'
+    + 'const maxH=Math.max(120,preferBelow?spaceBelow:spaceAbove);'
+    + 'tip.style.maxHeight=maxH+"px";tip.style.left=left+"px";tip.style.right="auto";'
+    + 'if(preferBelow){tip.style.top=(r.bottom+gap)+"px";tip.style.bottom="auto"}'
+    + 'else{tip.style.top="auto";tip.style.bottom=(window.innerHeight-r.top+gap)+"px"}}'
+    + 'function openTip(fromHover){if(canPopover)tip.showPopover();else{tip.removeAttribute("hidden");tip.classList.add("info-popover-open")}'
+    + 'setExpanded(true);place();if(fromHover)hoverOpen=true;else{sticky=true;hoverOpen=false}}'
+    + 'function closeTip(){if(canPopover){if(tip.matches(":popover-open"))tip.hidePopover()}'
+    + 'else{tip.setAttribute("hidden","");tip.classList.remove("info-popover-open")}'
+    + 'setExpanded(false);hoverOpen=false;sticky=false}'
+    + 'if(!canPopover){tip.setAttribute("hidden","");btn.removeAttribute("popovertarget")}'
+    + 'btn.addEventListener("click",e=>{'
+    + 'if(hoverOpen&&isOpen()){e.preventDefault();e.stopImmediatePropagation();sticky=true;hoverOpen=false;return}'
+    + 'if(!canPopover){e.preventDefault();if(isOpen()&&sticky)closeTip();else openTip(false)}'
+    + '},true);'
+    + 'if(canPopover)tip.addEventListener("toggle",()=>{const open=tip.matches(":popover-open");setExpanded(open);'
+    + 'if(open){place();if(!hoverOpen)sticky=true}else{sticky=false;hoverOpen=false}});'
+    + 'btn.addEventListener("mouseenter",()=>{if(!fine())return;clearTimeout(leaveTimer);if(!isOpen())openTip(true)});'
+    + 'btn.addEventListener("mouseleave",()=>{if(!fine()||!hoverOpen||sticky)return;'
+    + 'leaveTimer=setTimeout(()=>{if(!tip.matches(":hover"))closeTip()},140)});'
+    + 'tip.addEventListener("mouseenter",()=>clearTimeout(leaveTimer));'
+    + 'tip.addEventListener("mouseleave",()=>{if(!fine()||!hoverOpen||sticky)return;closeTip()});'
+    + 'document.addEventListener("keydown",e=>{if(e.key==="Escape"&&isOpen()){closeTip();btn.focus()}});'
+    + 'window.addEventListener("resize",()=>{if(isOpen())place()});'
+    + 'if(!canPopover)document.addEventListener("click",e=>{'
+    + 'if(!isOpen())return;if(e.target===btn||btn.contains(e.target)||tip.contains(e.target))return;closeTip()});'
+    + '})();'
     + '})()<\/script>';
   h += '</main>';
   return h;
