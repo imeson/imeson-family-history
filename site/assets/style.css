@@ -35,6 +35,16 @@ code{background:#eee;padding:1px 4px;border-radius:4px}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .filter-note{margin:.4em 0 .8em;padding:8px 12px;background:#eef4fb;border:1px solid #cfe0f2;border-radius:8px}
 .insights>section{scroll-margin-top:5.5rem}
+.section-title{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:.35em .45em;margin:1.6em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:4px}
+.section-title h2{margin:0;border:0;padding:0}
+.info-btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;width:1.6rem;height:1.6rem;padding:0;margin:0;border:1.5px solid var(--muted);border-radius:50%;background:transparent;color:var(--muted);font:inherit;font-size:.8rem;font-weight:700;line-height:1;cursor:pointer;flex:0 0 auto}
+.info-btn:hover,.info-btn:focus-visible{border-color:var(--accent);color:var(--accent);outline:2px solid transparent}
+.info-btn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+.info-btn-mark{font-style:normal;font-family:Georgia,"Times New Roman",serif;font-size:.9em;transform:translateY(-.02em)}
+.info-popover{box-sizing:border-box;width:max-content;max-width:min(28rem,calc(100vw - 2rem));margin:0;padding:12px 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:.92rem;line-height:1.45;z-index:30;inset:unset;overflow-y:auto;overscroll-behavior:contain}
+.info-popover:popover-open,.info-popover.info-popover-open{position:fixed}
+.info-popover-list{margin:0;padding-left:1.15em}
+.info-popover-list li{margin:.45em 0}
 .insight-controls{margin:1em 0 1.4em;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;gap:10px}
 .insight-sides{display:flex;flex-wrap:wrap;gap:6px}
 .insight-side-tab{appearance:none;background:#f7f4ec;border:1px solid var(--line);border-radius:8px;padding:6px 14px;font:inherit;font-size:.95rem;color:var(--ink);cursor:pointer}
