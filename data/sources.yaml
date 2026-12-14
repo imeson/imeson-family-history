@@ -1953,3 +1953,51 @@ sources:
     title: "Robert Lee, Refugee Land Acquisitions in the Rappahannock Region (June 2023): Pierre Riviere, Lancaster"
     url: https://www.lonniehlee.com/blog/refugee-land-acquisition-in-the-rappahannock-region-unpublished-supplement-to-the-huguenot-anglican-refuge-in-virginia
     type: article
+  - id: hudson-beaird-2002
+    title: "Timothy Dean Hudson, The William Beaird Sr. Family (unpublished manuscript, 2002; rev. 10 Nov 2023), abstracts of Wayne Co. NC, Georgia and Bibb Co. AL records"
+    url: https://www.southernfamilies.net/unionparla/bios/beaird.pdf
+    type: compiled
+  - id: wayne-nc-walding-will-1789
+    title: "Will of Benjamin Walding, Wayne Co., NC, dated 28 Sep 1789, probated Jan 1795 (Will Book A, pp. 545–546), as transcribed in Hudson 2002 pp. 28–29"
+    url: https://www.southernfamilies.net/unionparla/bios/beaird.pdf
+    type: record
+  - id: wayne-nc-deed-1787-walding-beard
+    title: "Wayne Co., NC Deed Book 4, pp. 17–18: Benjamin Walding to Edmund Beard, 75 acres, 8 Oct 1787, as abstracted in Hudson 2002 p. 28"
+    url: https://www.southernfamilies.net/unionparla/bios/beaird.pdf
+    type: record
+  - id: wayne-nc-tax-1786
+    title: "Wayne Co., NC tax list 1786 (NC State Archives): John Beard Sr. 450 acres, John Beard Jr., Benjamin Walding"
+    url: https://digital.ncdcr.gov/Documents/Detail/tax-lists-wayne-county-1786/361906
+    type: record
+  - id: census1790-wayne-nc-transcription
+    title: "1790 Federal Census, Wayne Co., NC (transcription by Mamre Wilson, Genealogy Trails): Bicard [Beard?], Edmond; Waldin, Benjamin and Samuel; Beard, John"
+    url: https://genealogytrails.com/ncar/wayne/cen_1790_usfed.html
+    type: census
+  - id: hudson-forum-beaird-388
+    title: "Timothy Hudson, 'Edmond Beaird of Bibb Co AL/Wayne Co NC', Genealogy.com Beaird forum, 14 Sep 2001 (evidence that the Wayne Co. and Bibb Co. Edmonds are one man)"
+    url: https://www.genealogy.com/forum/surnames/topics/beaird/388/
+    type: forum
+  - id: bbbeaird-1908-origin-tradition
+    title: "B. B. Beaird (1840–1915), 1908 letter and typed history, quoted by Jason Beaird in Genealogy.com Beaird forum thread 'Letter about Edmund Beaird' (19 Nov 2000)"
+    url: https://www.support.genealogy.com/forum/surnames/topics/beaird/305/
+    type: forum
+  - id: beaird-forum-284-edmund-father-ireland
+    title: "Genealogy.com Beaird forum, 'Letter about Edmund Beaird', 1 Oct 2000 (asks for Edmund's father, said to have settled in SC from Ireland); reply by T. Hudson 13 Nov 2000"
+    url: https://www.support.genealogy.com/forum/surnames/topics/beaird/292/
+    type: forum
+  - id: genforum-beaird-94-adams
+    title: "R. Paul Adams post, Genforum Beaird board, 26 Oct 1998: Edmund Beaird b. 1761 son of John Beaird b. 1730, grandson of William Beaird b. 1690–1710 (no sources given)"
+    url: https://www.genforum.genealogy.com/forum/surnames/topics/beaird/94/
+    type: forum
+  - id: wikitree-beaird-26
+    title: "WikiTree: William Beaird (1794–aft. 1885), Beaird-26 (ancestor boxes list John Beaird Sr. and Elizabeth Frances Carraway; no sources for them)"
+    url: https://www.wikitree.com/wiki/Beaird-26
+    type: tree
+  - id: ftdna-baird-ydna-project
+    title: "FamilyTreeDNA Baird Y-DNA Project, public results page (kit 988357 'John Beaird, Sr., b. 1730 and d. 1810', R-M198, Y-DNA111, in group 7A R1a)"
+    url: https://www.familytreedna.com/public/baird?iframe=ydna-results-overview
+    type: database
+  - id: lrl-tx-bb-beaird
+    title: "Texas Legislative Reference Library: member profile, Benjamin Bryant Beaird (1 Aug 1840 – 20 Jan 1915)"
+    url: https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=3505
+    type: record

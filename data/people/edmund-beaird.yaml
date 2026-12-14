@@ -23,13 +23,19 @@ burial:
   confidence: P
   sources:
     - alagenealogy-edmund-beaird
+parents:
+  father: john-beard-sr-wayne-nc
+  confidence: U
 spouses:
   - person: sarah-walding
     marriage:
-      date: about 1791
+      date: about 1787 (before Sep 1789)
       place: Wayne Co., North Carolina
-      confidence: P
+      confidence: C
       sources:
+        - wayne-nc-walding-will-1789
+        - wayne-nc-deed-1787-walding-beard
+        - hudson-beaird-2002
         - alagenealogy-edmund-beaird
         - genforum-beard-301
 facts:
@@ -38,9 +44,43 @@ facts:
     confidence: P
     sources:
       - alagenealogy-edmund-beaird
+  - type: Land
+    text: "8 Oct 1787 received 75 acres in Wayne Co., NC from his father-in-law Benjamin Walding (Deed Book 4, pp. 17–18); NC land grant of 80 acres on the north side of the Neuse, surveyed 1790 (Grants vol. 76, p. 103); sold his Wayne Co. land 31 Oct 1795 (Deed Book 5E, p. 301)."
+    confidence: C
+    sources:
+      - wayne-nc-deed-1787-walding-beard
+      - hudson-beaird-2002
+  - type: Census
+    text: "1790 Wayne Co., NC census transcription lists 'Bicard, Edmond' (2 white males 16+, 3 females) next to Benjamin and Samuel Waldin; probably Edmund Beard."
+    confidence: P
+    sources:
+      - census1790-wayne-nc-transcription
+  - type: Migration
+    text: "Moved to Hancock Co., GA 1795–97 (taxed 1797), Baldwin Co., GA about 1806, Jasper (then Randolph) Co. 1807–1818, then Mulberry Creek, Bibb Co., AL 1818 until about 1850; lived with daughter Sarah Connell in Autauga Co. in 1850."
+    confidence: C
+    sources:
+      - hudson-beaird-2002
+      - hudson-forum-beaird-388
+  - type: Occupation
+    text: Described as a blacksmith in the 1787 Wayne Co. deed.
+    confidence: C
+    sources:
+      - wayne-nc-deed-1787-walding-beard
+  - type: Origin and identity
+    text: "Grandson B. B. Beaird recorded in 1908 that Edmund's father came from Ireland and settled in South Carolina; no record yet names Edmund's father. Hudson thinks John Beard of Wayne Co. is likely."
+    confidence: U
+    sources:
+      - bbbeaird-1908-origin-tradition
+      - beaird-forum-284-edmund-father-ireland
+      - hudson-beaird-2002
+conflicts:
+  - "Birth about 1761 (1850 census age 89) vs 1749 (2000 forum posts); death 1851 or 1852, no record found in Bibb or Autauga (Hudson)."
+  - "Online trees merge him with the older Edmond Beard of Wilkes/Burke Co., GA, whose wife was Keziah (Revolutionary soldier, d. before 1802). They are different men."
 open_questions:
-  - Father named "John" Beaird on the compiled page only (U).
+  - Father unproven; see john-beard-sr-wayne-nc.
 notes: Probable father of Benjamin Beaird. Gandrud's Bibb County marriage note calls Benjamin's mother "the widow Giles"; that is probably Sarah Walding previously married to a Giles (P, not confirmed).
 sources:
   - alagenealogy-edmund-beaird
   - genforum-beard-301
+  - hudson-beaird-2002
+  - wayne-nc-walding-will-1789

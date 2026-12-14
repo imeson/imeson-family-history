@@ -1,0 +1,53 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-beard-sr-wayne-nc
+name: John Beard (Beaird) Sr.
+sex: M
+living: false
+confidence: U
+also_known_as:
+  - John Beaird
+birth:
+  date: about 1730
+  confidence: U
+  sources:
+    - wikitree-beaird-26
+death:
+  date: about 1810
+  confidence: U
+  sources:
+    - wikitree-beaird-26
+facts:
+  - type: Tax
+    text: "Taxed 1786 in Wayne Co., NC, district 1, on 450 acres, with a John Beard Jr. also listed (Hudson 2002 p. 28)."
+    confidence: P
+    sources:
+      - wayne-nc-tax-1786
+      - hudson-beaird-2002
+  - type: Census
+    text: "1790 census Wayne Co., NC: Beard, John, 3 free white males 16+, 3 under 16, 3 females."
+    confidence: P
+    sources:
+      - census1790-wayne-nc-transcription
+  - type: Origin and identity
+    text: "WikiTree and the FamilyTreeDNA Baird project list him as born about 1730 and died about 1810, WikiTree adding Huntingdon, England and wife Elizabeth Frances Carraway; no source for either is shown. Edmund's grandson B. B. Beaird recorded a tradition that Edmund's father came from Ireland and settled in South Carolina."
+    confidence: U
+    sources:
+      - wikitree-beaird-26
+      - ftdna-baird-ydna-project
+      - bbbeaird-1908-origin-tradition
+conflicts:
+  - "Birthplace: Huntingdon, England (WikiTree, unsourced) vs Ireland by way of South Carolina (B. B. Beaird family tradition) vs Scottish Baird Y-DNA cluster (FamilyTreeDNA project)."
+  - "Wayne Co. John Beard lived in a different district from Edmund and the Waldings (1786 tax list, 1790 census), so the father link is not clearly supported."
+open_questions:
+  - No record yet names him as Edmund's father. Search Wayne Co. deeds, wills and estates 1779–1810 for 'my son Edmund'.
+  - The Thomas Carraway estate purchase of 1792 by Edmund and John Beard may show their link.
+notes: "Hudson (2002 p. 9) says circumstantial evidence points to Edmund being the son of John Beaird of Wayne Co. but it is not known for certain. Treat as a working hypothesis (U)."
+sources:
+  - hudson-beaird-2002
+  - wayne-nc-tax-1786
+  - wikitree-beaird-26
+origin:
+  flag: ie
+  confidence: U
+  label: Irish origin (family tradition; Scots-Irish)
+  reason: B. B. Beaird (grandson of Edmund) recorded in 1908 that Edmund's father came from Ireland; the FamilyTreeDNA Baird project places a kit for John Beaird Sr. in a mostly Scottish R1a cluster. No record states a birthplace.

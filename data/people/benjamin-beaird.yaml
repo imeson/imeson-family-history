@@ -7,10 +7,11 @@ confidence: P
 also_known_as:
   - Benjamin Beard
 birth:
-  date: 20 Jun 1799
-  place: Milledgeville, Georgia
+  date: 30 Jul 1799
+  place: Hancock Co., Georgia
   confidence: P
   sources:
+    - hudson-beaird-2002
     - alagenealogy-edmund-beaird
 death:
   date: 24 Apr 1876
@@ -41,11 +42,19 @@ facts:
     confidence: C
     sources:
       - loughery-bb-beaird
+  - type: Office
+    text: Justice of the Peace, Bibb Co., AL, and delegate for Mulberry Church to the Mulberry Baptist Association (Hudson, Bibb Co. records).
+    confidence: P
+    sources:
+      - hudson-beaird-2002
 conflicts:
   - "Death place: Dallas, Dallas Co. (compiled genealogy) vs Tyler, Smith Co. (Loughery 1897: both parents of B. B. Beaird \"died at Tyler ... about 1870\")."
-  - "Birth: about 1794 (Loughery) vs 20 Jun 1799 (compiled genealogy / Find a Grave family links)."
-notes: Probable father of John Walden Beaird. Loughery names Benjamin and Caroline C. Beaird as parents of Judge B. B. Beaird and says they reared fourteen children; the compiled Descendants of Edmund Beaird list matches that count and includes John Walden.
+  - "Birth place Milledgeville, GA (compiled list) vs probably Hancock Co. (Edmund lived in Hancock until about 1806; Baldwin Co. not settled until about 1803–1806). Birth date 20 Jun 1799 (compiled list) vs 30 Jul 1799 (family Bible page, Hudson p. 7)."
+  - "Birth: about 1794 (Loughery) vs 30 Jul 1799 (family Bible page / Hudson)."
+notes: "Probable father of John Walden Beaird. Loughery names Benjamin and Caroline C. Beaird as parents of Judge B. B. Beaird and says they reared fourteen children; the compiled Descendants of Edmund Beaird list matches that count and includes John Walden. His son B. B. Beaird called Edmund his grandfather (1908 letter, via forum)."
 sources:
   - loughery-bb-beaird
   - alagenealogy-edmund-beaird
   - gandrud-bibb-marr
+  - hudson-beaird-2002
+  - bbbeaird-1908-origin-tradition

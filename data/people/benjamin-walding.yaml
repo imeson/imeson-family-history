@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: benjamin-walding
+name: Benjamin Walding
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Benjamin Walden
+death:
+  date: late 1794
+  place: Wayne Co., North Carolina
+  confidence: P
+  sources:
+    - wayne-nc-walding-will-1789
+spouses:
+  - name: Sarah (maiden name unknown)
+    confidence: U
+facts:
+  - type: Will
+    text: "Carpenter of Wayne Co., NC. Will dated 28 Sep 1789, probated Jan 1795 (Wayne Co. Will Book A, pp. 545–546). Names wife Sarah, son Samuel, daughters Elender and Patience, and sons-in-law Edmund Beird (with wife Sarah) and Elias Grantham (with wife Mary); executors wife Sarah, son Samuel and John Oliver of Johnston Co."
+    confidence: C
+    sources:
+      - wayne-nc-walding-will-1789
+  - type: Land
+    text: "8 Oct 1787 deeded 75 acres to Edmund Beard, blacksmith (Wayne Co. Deed Book 4, pp. 17–18)."
+    confidence: C
+    sources:
+      - wayne-nc-deed-1787-walding-beard
+open_questions:
+  - Wife's maiden name; Hudson suggests Oliver (John Oliver is an executor and Edmond Oliver Beaird is a grandson) but it is circumstantial only.
+notes: Father of Sarah (Walding) Beaird. Not previously on the site.
+sources:
+  - hudson-beaird-2002
+  - wayne-nc-walding-will-1789

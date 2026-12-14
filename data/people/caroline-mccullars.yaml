@@ -36,6 +36,11 @@ facts:
     confidence: C
     sources:
       - loughery-bb-beaird
+  - type: Origin and identity
+    text: "Her son B. B. Beaird recorded in 1908 that his mother's-side great-grandmother came from Scotland (family tradition, U)."
+    confidence: U
+    sources:
+      - bbbeaird-1908-origin-tradition
 conflicts:
   - "Loughery gives her birth as about 1798, against 30 Oct 1804 in the compiled genealogy."
   - "Death place: with Benjamin, Tyler about 1870 per Loughery vs 1878 date on the compiled page."
@@ -45,3 +50,4 @@ sources:
   - alagenealogy-edmund-beaird
   - gandrud-bibb-marr
   - etfr-mccullers-472
+  - bbbeaird-1908-origin-tradition
