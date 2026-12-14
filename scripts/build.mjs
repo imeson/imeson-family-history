@@ -40,7 +40,7 @@ for (const p of people.values()) {
   if (!p.name) errors.push(w + ': missing name');
   checkConf(w, p.confidence);
   for (const k of ['birth', 'death', 'burial']) if (p[k]) { checkConf(w + '.' + k, p[k].confidence); checkSrc(w + '.' + k, p[k].sources); }
-  if (p.parents) { for (const r of ['father', 'mother']) if (p.parents[r] && !people.has(p.parents[r])) errors.push(w + ': parent "' + p.parents[r] + '" not found'); checkConf(w + '.parents', p.parents.confidence); }
+  if (p.parents) { for (const r of ['father', 'mother']) if (p.parents[r] && !people.has(p.parents[r])) errors.push(w + ': parent "' + p.parents[r] + '" not found'); checkConf(w + '.parents', p.parents.confidence); checkSrc(w + '.parents', p.parents.sources); }
   for (const s of p.spouses || []) { if (s.person && !people.has(s.person)) errors.push(w + ': spouse "' + s.person + '" not found'); if (s.marriage) { checkConf(w + '.marriage', s.marriage.confidence); checkSrc(w + '.marriage', s.marriage.sources); } }
   for (const f of p.facts || []) { checkConf(w + '.facts', f.confidence); checkSrc(w + '.facts', f.sources); }
   checkSrc(w, p.sources);
@@ -576,7 +576,7 @@ function personPage(id) {
   // family
   h += '<section><h2>Family</h2><dl class="fam">';
   const f = p.parents?.father, m = p.parents?.mother;
-  h += '<dt>Parents ' + (p.parents ? badge(p.parents.confidence) : '') + '</dt><dd>' + ([f, m].filter(Boolean).map(plink).join('<br>') || '<span class="muted">Not identified</span>') + '</dd>';
+  h += '<dt>Parents ' + (p.parents ? badge(p.parents.confidence) + cite(p.parents.sources) : '') + '</dt><dd>' + ([f, m].filter(Boolean).map(plink).join('<br>') || '<span class="muted">Not identified</span>') + '</dd>';
   const sp = spouses.get(id); const named = (p.spouses || []).filter(s => s.name);
   if ((sp && sp.size) || named.length) {
     h += '<dt>Spouse(s)</dt><dd>';
@@ -713,7 +713,7 @@ write('people/index.html', page({
 // sources page
 const citedBy = new Map();
 const note = (s, id) => { if (!citedBy.has(s)) citedBy.set(s, new Set()); citedBy.get(s).add(id); };
-for (const p of people.values()) { const all = [...(p.sources || []), ...['birth', 'death', 'burial'].flatMap(k => p[k]?.sources || []), ...(p.facts || []).flatMap(f => f.sources || []), ...(p.spouses || []).flatMap(s => s.marriage?.sources || []), ...(p.images || []).map(i => i.source).filter(Boolean)]; for (const s of all) note(s, p.id); }
+for (const p of people.values()) { const all = [...(p.sources || []), ...['birth', 'death', 'burial'].flatMap(k => p[k]?.sources || []), ...(p.parents?.sources || []), ...(p.facts || []).flatMap(f => f.sources || []), ...(p.spouses || []).flatMap(s => s.marriage?.sources || []), ...(p.images || []).map(i => i.source).filter(Boolean)]; for (const s of all) note(s, p.id); }
 const types = [...new Set([...sources.values()].map(s => s.type || 'web'))].sort();
 let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every source cited anywhere on the site. Finnish church-book images are free page scans from the Genealogical Society of Finland (SSHY). FamilySearch records need a free login to open.</p><input id="filter" type="search" placeholder="Filter sources" aria-label="Filter sources">';
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }

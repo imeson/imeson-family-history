@@ -7,20 +7,23 @@ confidence: P
 birth:
   date: 19 Aug 1849
   place: Georgia
-  confidence: U
+  confidence: C
   sources:
     - fag-64383216
+    - fs-MFJ8-HG5
     - gcom-riviere-ga
 death:
   date: 29 May 1903
   confidence: P
   sources:
     - fag-64383216
+    - fs-QV2Z-XT3Y
 burial:
   place: Oakwood Cemetery, Tyler, Smith Co., Texas
-  confidence: P
+  confidence: C
   sources:
     - fag-64383216
+    - fs-QV2Z-XT3Y
 spouses:
   - person: mollie-beaird
     marriage:
@@ -35,15 +38,25 @@ facts:
     sources:
       - tylerpaper-riviere-house
   - type: Census
-    text: "1880 Smith Co. index lists R. A. Reviere age 27 (about 1853), which conflicts with the Oakwood grave birth 19 Aug 1849."
-    confidence: U
+    text: "1880 Tyler, Smith Co., Texas, ED 94: R. A. Reviere, 27, born Georgia, single, cotton broker, boarding with Wm. W. Sharp; father and mother both born Georgia. Age 27 (about 1853) conflicts with the Oakwood grave birth 19 Aug 1849."
+    confidence: C
+    sources:
+      - fs-MFJ8-HG5
 conflicts:
   - "1880 age 27 vs grave birth 19 Aug 1849."
   - "Mollie death 1945 (grave) vs 1954 in some forum titles."
 open_questions:
-  - Parents unknown. Ruled out (P): Francis Riviere × Elizebeth Bellah; Thomas W. Reviere's son Richard of Upson (in Georgia in 1880). Open leads include Thomas W./Caroline Andrews's son Andrew and the wider Upson/Pike family of Richard Riviere (1771-1819) × Dicey Gresham.
-  - 1900 Tyler census image (parents' birthplaces) not yet seen in free indexes.
-notes: "Forum posts title him as born Georgia 1849 (U). Parents' birthplaces and exact Georgia county remain open; the surname line still ends with him."
+  - Parents still unidentified. Ruled out (P): Francis Riviere × Elizebeth Bellah; Thomas W. Riviere and Caroline M. Andrews's son Richard (widowed farmer in Thomaston, Upson Co., GA, in 1880 at https://www.familysearch.org/ark:/61903/1:1:M8P3-F98 while our Richard was in Tyler). Open leads include Thomas W./Caroline Andrews's son Andrew and the wider Upson/Pike family of Richard Riviere (1771-1819) × Dicey Gresham.
+  - 1900 Tyler census not found under any spelling variant (likely mis-indexed); parents' birthplaces otherwise open beyond the 1880 Georgia–Georgia report.
+notes: "1880 census confirms Georgia birth and Georgia-born parents (C). Possible surname origin (U only): French Huguenot via the Revere/Riveer family of Lancaster Co., Virginia (Peter Revere / \"Pierre Riviere\", landowner 1704–1726, listed as a Huguenot refugee by historian Robert Lee). Online trees that place parents in Blois and Sainte-Foy confuse this line with Paul Revere's unrelated Rivoire family. Exact Georgia county and parents remain open; the surname line still ends with him."
 sources:
   - fag-64383216
+  - fs-MFJ8-HG5
+  - fs-QV2Z-XT3Y
+  - fs-M8P3-F98
   - gcom-riviere-ga
+origin:
+  flag: fr
+  confidence: U
+  label: French origin (Huguenot, via colonial Virginia c.1700)
+  reason: Possible Lancaster Co., Virginia Revere/Riveer Huguenot line (Peter Revere / "Pierre Riviere"); parents of Richard Andrews Riviere Sr. are unidentified, and Blois/Sainte-Foy claims confuse this surname with Paul Revere's unrelated Rivoire family.
