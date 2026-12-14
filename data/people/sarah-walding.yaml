@@ -8,10 +8,11 @@ also_known_as:
   - Sarah Giles
   - the widow Giles
 birth:
-  date: about 1751
+  date: about 1760
   confidence: U
   sources:
     - alagenealogy-edmund-beaird
+    - wikitree-beaird-26
 death:
   date: 13 Sep 1840
   place: Bibb Co., Alabama
@@ -23,29 +24,36 @@ burial:
   confidence: P
   sources:
     - alagenealogy-edmund-beaird
+parents:
+  father: benjamin-walding
+  confidence: C
 spouses:
   - person: edmund-beaird
     marriage:
-      date: about 1791
+      date: about 1787 (before Sep 1789)
       place: Wayne Co., North Carolina
-      confidence: P
+      confidence: C
       sources:
+        - wayne-nc-walding-will-1789
+        - wayne-nc-deed-1787-walding-beard
+        - hudson-beaird-2002
         - alagenealogy-edmund-beaird
         - genforum-beard-301
 facts:
   - type: Note
-    text: Gandrud's Bibb County marriage abstract calls Benjamin Beaird's mother "the widow Giles." A compiled account identifies her as Sarah Walding, previously married to a Giles; that identification is probable, not confirmed.
+    text: "Walding will 28 Sep 1789 names 'Edmund Beird and Sarah his wife' as son-in-law and daughter. Gandrud's 'widow Giles' is not supported by Hudson's records (no Giles in Wayne Co. 1786)."
     confidence: P
     sources:
+      - wayne-nc-walding-will-1789
       - gandrud-bibb-marr
-      - genforum-beard-301
 conflicts:
-  - Stated birth about 1751 is about ten years before Edmund's 1761 birth; unexplained if both dates are right.
+  - "Compiled list gives about 1751 but she bore children from 1789 to 1803 (last child at about age 52), so about 1755–1765 is more likely."
 open_questions:
-  - Parents Benjamin Walding and Sarah (compiled only, U).
   - Name and dates of any earlier Giles marriage.
 notes: Probable mother of Benjamin Beaird. John Walden Beaird's middle name echoes Walding.
 sources:
   - alagenealogy-edmund-beaird
   - gandrud-bibb-marr
   - genforum-beard-301
+  - wayne-nc-walding-will-1789
+  - hudson-beaird-2002

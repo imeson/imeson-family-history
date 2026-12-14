@@ -25,5 +25,9 @@ parents:
   father: john-walden-beaird
   mother: isabelle-hood
   confidence: P
+conflicts:
+  - "Find a Grave death date 12 Oct 1945 equals her wedding day and month (12 Oct 1880); a 2007 forum post gives death 1954. Check Texas death certificate."
+open_questions:
+  - Texas death certificate to confirm date and parents.
 sources:
   - fag-64383230
