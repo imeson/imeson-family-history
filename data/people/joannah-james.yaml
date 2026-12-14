@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joannah-james
+name: Joannah (James) Riveer
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Joanna James
+birth:
+  confidence: U
+  sources:
+    - fs-L8YQ-HF4
+spouses:
+  - person: john-riveer
+    marriage:
+      confidence: U
+      sources:
+        - fs-L8YQ-HF4
+facts:
+  - type: Will
+    text: "Named as wife Joannah in the 1775 will of John Riveer Sr. of Lancaster Co., Virginia (proved 1787); she was an executor."
+    confidence: C
+    sources:
+      - gcom-carter-14773
+open_questions:
+  - Maiden name James is U (FamilySearch tree L8YQ-HF4 only).
+notes: "Wife Joannah of John Riveer Sr.'s 1775 will (C for the given name as wife). Surname James is tree-only (U)."
+sources:
+  - gcom-carter-14773
+  - fs-L8YQ-HF4

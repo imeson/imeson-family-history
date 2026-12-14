@@ -1,0 +1,55 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: j-milton-riviere
+name: J. Milton "Wilton" Riviere
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Wilton Reviere
+  - Milton Rivire
+  - J. Milton Reviere
+birth:
+  date: about 1806–1809
+  place: Georgia (Wilkes Co. per FamilySearch tree)
+  confidence: P
+  sources:
+    - fs-MZYC-65N
+    - fs-LZ5L-7CB
+parents:
+  father: richard-reviere-1753
+  mother: dicey-gresham
+  confidence: U
+  sources:
+    - fs-LZ5L-7CB
+    - fs-LHSZ-5NX
+spouses:
+  - person: elizabeth-melinda-riviere
+    marriage:
+      confidence: P
+      sources:
+        - fs-MZYC-65N
+        - fs-LZ5L-7CB
+facts:
+  - type: Census
+    text: "1850 Pike Co., Georgia, household 718: Wilton Reviere, 44, born Georgia, with Elisabeth 40 and children including Richard A., age 1."
+    confidence: C
+    sources:
+      - fs-MZYC-65N
+  - type: Census
+    text: "1880 Nances, Muscogee Co., Georgia: Milton Rivire (per FamilySearch tree LZ5L-7CB; census image not separately cited here)."
+    confidence: U
+    sources:
+      - fs-LZ5L-7CB
+open_questions:
+  - No marriage record, 1860 census, or estate yet found for Milton/Wilton.
+  - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
+notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household; relationships not stated on the census)."
+sources:
+  - fs-MZYC-65N
+  - fs-LZ5L-7CB
+  - fs-LHSZ-5NX
+origin:
+  flag: fr
+  confidence: U
+  label: French origin (Huguenot, via colonial Virginia c.1700)
+  reason: Deeper Lancaster Co., Virginia, Revere/Riveer Huguenot claim is U only; his own parents are tree-only (U).

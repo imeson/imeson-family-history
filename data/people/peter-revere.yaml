@@ -1,0 +1,57 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-revere
+name: Peter Revere
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Pierre Riviere
+  - Peter Reveer
+  - Peter Rivers
+  - Peter Rever
+birth:
+  date: about 1678
+  confidence: U
+  sources:
+    - fs-PWGQ-MCC
+death:
+  date: about 1725/26
+  place: Lancaster Co., Virginia
+  confidence: P
+  sources:
+    - wikitree-rivoire-1
+    - fs-PWGQ-MCC
+spouses:
+  - person: ann-burke
+    marriage:
+      date: "1704"
+      place: Lancaster Co., Virginia
+      confidence: U
+      sources:
+        - fs-PWGQ-MCC
+        - fs-K8JQ-1XG
+facts:
+  - type: Land
+    text: "Owned land in Lancaster Co., Virginia, 1704–1726 (Lancaster Deed Book 11, as cited on WikiTree Rivoire-1): 50 acres in 1704; 210 acres from Daniel McCarty in 1719; on 24 Dec 1725 deeded land to son and heir apparent Peter Rivers Jr., with remainder to John Rivers (second son) and Wm Rivers (third son)."
+    confidence: P
+    sources:
+      - wikitree-rivoire-1
+  - type: Origin and identity
+    text: "Huguenot historian Robert Lee lists \"Pierre Riviere\" as a refugee landowner who acquired 413 acres in Lancaster through purchases between 1705 and 1726. No record yet found states that he was born in France."
+    confidence: U
+    sources:
+      - lee-huguenot-rappahannock
+      - wikitree-rivoire-1
+open_questions:
+  - Birth in France is not stated in any opened record (U only).
+notes: "Earliest known man of the Lancaster Co., Virginia, Revere/Riveer/Rivers family. Online trees that give him parents in Blois and Sainte-Foy-la-Grande come from confusion with Paul Revere's unrelated Rivoire family of Boston (Sainte-Foy-la-Grande was Apollos Rivoire's hometown). Treat that parentage as U, probably wrong. FamilySearch tree PWGQ-MCC."
+sources:
+  - wikitree-rivoire-1
+  - lee-huguenot-rappahannock
+  - fs-PWGQ-MCC
+  - fs-K8JQ-1XG
+origin:
+  flag: fr
+  confidence: U
+  label: French origin (Huguenot, via colonial Virginia c.1700)
+  reason: Listed as Huguenot refugee landowner "Pierre Riviere" by historian Robert Lee; no opened record states a French birth. Blois/Sainte-Foy parentage confuses this man with Paul Revere's unrelated Rivoire family.

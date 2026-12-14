@@ -1,0 +1,57 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: richard-reviere-1753
+name: Richard Reviere
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Richard Revier
+  - Richard Revere
+  - Richard Riviere
+birth:
+  date: about 1753
+  place: Lancaster Co., Virginia
+  confidence: U
+  sources:
+    - fs-LHSZ-5NX
+death:
+  date: "1816"
+  place: Wilkes Co., Georgia
+  confidence: C
+  sources:
+    - early-records-ga-wilkes-wills
+parents:
+  father: john-riveer
+  mother: joannah-james
+  confidence: U
+  sources:
+    - fs-LHSZ-5NX
+    - fs-LY3S-4JW
+spouses:
+  - person: dicey-gresham
+    marriage:
+      date: "1796"
+      place: Wilkes Co., Georgia
+      confidence: U
+      sources:
+        - fs-LCTP-88Z
+        - fs-LHSZ-5NX
+facts:
+  - type: Will
+    text: "Will abstract (Early Records of Georgia, vol. 2): REVIER, RICHARD. To wife Dysa all property for life or widowhood, final division to all my children, some under age. Wife Dysa, son Holland and friend Jones Kendrick, executors. Signed 1 May 1816; probated 5 Nov 1816."
+    confidence: C
+    sources:
+      - early-records-ga-wilkes-wills
+open_questions:
+  - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
+  - Parent link from J. Milton "Wilton" Riviere is tree-only (U).
+notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven."
+sources:
+  - early-records-ga-wilkes-wills
+  - fs-LHSZ-5NX
+  - fs-LCTP-88Z
+origin:
+  flag: fr
+  confidence: U
+  label: French origin (Huguenot, via colonial Virginia c.1700)
+  reason: Claimed descent from the Lancaster Co., Virginia, Revere/Riveer line is unproven at this generation; Huguenot origin for the surname remains U only.

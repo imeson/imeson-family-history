@@ -1258,8 +1258,8 @@ sources:
     url: https://www.findagrave.com/memorial/35949253
     type: grave
   - id: fag-64383216
-    title: "Find a Grave: Richard Andrews Riviere Sr. (1849-1903)"
-    url: https://www.findagrave.com/memorial/64383216
+    title: "Find a Grave: Richard Andrews Riviere Sr. (1849-1903), Oakwood Cemetery, Tyler, plot 7"
+    url: https://www.findagrave.com/memorial/64383216/richard-andrews-riviere
     type: grave
   - id: fag-64383230
     title: 'Find a Grave: Mary Caroline "Mollie" Beaird Riviere (1859-1945)'
@@ -1881,3 +1881,75 @@ sources:
     title: "FamilySearch: Texas Deaths, Roy R. Riviere, 6 Jul 1948, Tyler (father R A Riviere, mother Mary C Beaird)"
     url: https://www.familysearch.org/ark:/61903/1:1:K395-74M
     type: familysearch
+  - id: fs-QV1C-YQCY
+    title: "FamilySearch: Texas County Marriage Records, R. A. Revier and Mollie C. Beaird, 12 Oct 1880, Smith Co."
+    url: https://www.familysearch.org/ark:/61903/1:1:QV1C-YQCY
+    type: familysearch
+  - id: fs-img-riviere-probate-1906
+    title: "FamilySearch image: Smith Co., Texas, Probate Records 1902–1920, p. 88, community estate of R. A. Riviere (17 Jan 1906)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9QS-RZ1V
+    type: familysearch
+  - id: fs-img-riviere-deed-1881
+    title: "FamilySearch image: Smith Co., Texas, deed 8 Jun 1881, H. M. and Georgia A. Owens to R. A. Riviere"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SN-TSZ4-V
+    type: familysearch
+  - id: fs-MZYC-65N
+    title: "FamilySearch: 1850 census, Pike Co., Georgia, household 718: Wilton Reviere"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZYC-65N
+    type: familysearch
+  - id: fs-MZYC-65R
+    title: "FamilySearch: 1850 census, Pike Co., Georgia, household 718: Richard A. Reviere, age 1"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZYC-65R
+    type: familysearch
+  - id: fs-LZ5L-WCK
+    title: "FamilySearch Family Tree: Richard A. Riviere (LZ5L-WCK)"
+    url: https://www.familysearch.org/tree/person/details/LZ5L-WCK
+    type: tree
+  - id: fs-LZ5L-7CB
+    title: "FamilySearch Family Tree: J. Milton Riviere (LZ5L-7CB)"
+    url: https://www.familysearch.org/tree/person/details/LZ5L-7CB
+    type: tree
+  - id: fs-LZ5L-7XC
+    title: "FamilySearch Family Tree: Elizabeth Melinda Elliot (LZ5L-7XC)"
+    url: https://www.familysearch.org/tree/person/details/LZ5L-7XC
+    type: tree
+  - id: fs-LHSZ-5NX
+    title: "FamilySearch Family Tree: Richard Reviere (LHSZ-5NX)"
+    url: https://www.familysearch.org/tree/person/details/LHSZ-5NX
+    type: tree
+  - id: fs-LCTP-88Z
+    title: "FamilySearch Family Tree: Dicey Gresham (LCTP-88Z)"
+    url: https://www.familysearch.org/tree/person/details/LCTP-88Z
+    type: tree
+  - id: fs-LY3S-4JW
+    title: "FamilySearch Family Tree: John L. Riveer (LY3S-4JW)"
+    url: https://www.familysearch.org/tree/person/details/LY3S-4JW
+    type: tree
+  - id: fs-L8YQ-HF4
+    title: "FamilySearch Family Tree: Joannah James (L8YQ-HF4)"
+    url: https://www.familysearch.org/tree/person/details/L8YQ-HF4
+    type: tree
+  - id: fs-PWGQ-MCC
+    title: "FamilySearch Family Tree: Peter Reveer (PWGQ-MCC)"
+    url: https://www.familysearch.org/tree/person/details/PWGQ-MCC
+    type: tree
+  - id: fs-K8JQ-1XG
+    title: "FamilySearch Family Tree: Ann Burke (K8JQ-1XG)"
+    url: https://www.familysearch.org/tree/person/details/K8JQ-1XG
+    type: tree
+  - id: early-records-ga-wilkes-wills
+    title: "Grace G. Davidson, Early Records of Georgia, vol. 2 (Wilkes), Will Book 1792–1819 abstract: Revier, Richard (1816)"
+    url: https://thegagenweb.com/gawilkes/Records/Wills_1792-1819.htm
+    type: book
+  - id: gcom-carter-14773
+    title: "Genealogy.com forum: abstract of will of John Riveer Sr., Lancaster Co., Virginia (1775/1787)"
+    url: https://www.genealogy.com/forum/surnames/topics/carter/14773/
+    type: article
+  - id: wikitree-rivoire-1
+    title: "WikiTree: Peter Revere / Rivers / Rivoire (Rivoire-1), Lancaster Co., Virginia deeds"
+    url: https://www.wikitree.com/wiki/Rivoire-1
+    type: tree
+  - id: lee-huguenot-rappahannock
+    title: "Robert Lee, Refugee Land Acquisitions in the Rappahannock Region (June 2023): Pierre Riviere, Lancaster"
+    url: https://www.lonniehlee.com/blog/refugee-land-acquisition-in-the-rappahannock-region-unpublished-supplement-to-the-huguenot-anglican-refuge-in-virginia
+    type: article
