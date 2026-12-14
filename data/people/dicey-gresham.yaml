@@ -1,0 +1,40 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dicey-gresham
+name: Dicey (Gresham) Reviere
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Dysa (1816 will of Richard Revier)
+  - Dicey Gresham
+birth:
+  date: about 1771
+  confidence: U
+  sources:
+    - fs-LCTP-88Z
+death:
+  date: about 1826
+  place: Wilkes Co., Georgia
+  confidence: U
+  sources:
+    - fs-LCTP-88Z
+spouses:
+  - person: richard-reviere-1753
+    marriage:
+      date: "1796"
+      place: Wilkes Co., Georgia
+      confidence: U
+      sources:
+        - fs-LCTP-88Z
+facts:
+  - type: Will
+    text: "Named as wife Dysa in the 1816 will abstract of Richard Revier of Wilkes Co., Georgia (Early Records of Georgia, vol. 2)."
+    confidence: C
+    sources:
+      - early-records-ga-wilkes-wills
+open_questions:
+  - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
+notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage)."
+sources:
+  - early-records-ga-wilkes-wills
+  - fs-LCTP-88Z

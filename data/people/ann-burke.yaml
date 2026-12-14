@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ann-burke
+name: Ann (Burke) Revere
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Ann Burke
+birth:
+  confidence: U
+  sources:
+    - fs-K8JQ-1XG
+spouses:
+  - person: peter-revere
+    marriage:
+      date: "1704"
+      place: Lancaster Co., Virginia
+      confidence: U
+      sources:
+        - fs-PWGQ-MCC
+        - fs-K8JQ-1XG
+open_questions:
+  - Marriage to Peter Revere in 1704 and her identity as mother of John Riveer rest on FamilySearch tree profiles only (U).
+notes: "Wife of Peter Revere / \"Pierre Riviere\" per FamilySearch tree K8JQ-1XG (U). Not named in the opened Lancaster deed abstracts cited for Peter's sons."
+sources:
+  - fs-K8JQ-1XG
+  - fs-PWGQ-MCC

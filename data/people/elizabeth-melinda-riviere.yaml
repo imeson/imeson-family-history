@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elizabeth-melinda-riviere
+name: Elizabeth Melinda (Elliot?) Riviere
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Elisabeth Reviere (1850 census)
+  - Elizabeth Melinda Elliot
+birth:
+  date: about 1809–1810
+  place: Georgia
+  confidence: C
+  sources:
+    - fs-MZYC-65N
+spouses:
+  - person: j-milton-riviere
+    marriage:
+      confidence: P
+      sources:
+        - fs-MZYC-65N
+        - fs-LZ5L-7CB
+facts:
+  - type: Census
+    text: "1850 Pike Co., Georgia, household 718: Elisabeth, 40, born Georgia, in the Wilton Reviere household with Richard A., age 1."
+    confidence: C
+    sources:
+      - fs-MZYC-65N
+open_questions:
+  - Maiden name Elliot is U (FamilySearch tree LZ5L-7XC only; unsourced). Elliott parents not added.
+notes: "Probable mother of Richard Andrews Riviere Sr. (P from the 1850 Pike household; census states no relationships). FamilySearch tree LZ5L-7XC gives birth 5 Feb 1809, Upson Co., Georgia, and maiden name Elliot (U)."
+sources:
+  - fs-MZYC-65N
+  - fs-LZ5L-7XC

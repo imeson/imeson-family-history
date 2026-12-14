@@ -1,0 +1,57 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-riveer
+name: John Riveer
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - John Riveer Sr.
+  - John Revere
+  - John L. Riveer
+birth:
+  date: about 1720
+  place: Christ Church Parish, Lancaster Co., Virginia
+  confidence: U
+  sources:
+    - fs-LY3S-4JW
+death:
+  date: "1787"
+  place: Lancaster Co., Virginia
+  confidence: C
+  sources:
+    - gcom-carter-14773
+parents:
+  father: peter-revere
+  mother: ann-burke
+  confidence: P
+  sources:
+    - wikitree-rivoire-1
+    - fs-PWGQ-MCC
+    - fs-LY3S-4JW
+spouses:
+  - person: joannah-james
+    marriage:
+      confidence: U
+      sources:
+        - fs-L8YQ-HF4
+        - gcom-carter-14773
+facts:
+  - type: Will
+    text: "Will dated 24 Jan 1775, recorded 18 Jun 1787 (Lancaster Co., Virginia, Will Book 22, pp. 150–151). Names wife Joannah; sons Peter, Wyatt, Richard, Bushrod and John Riveer; daughters Amy, Agge Riveer, Hannah Webb and Sarah Brown; granddaughter Milly Brown. Executors: his wife, brother Johnson Riveer and son Richard Riveer."
+    confidence: C
+    sources:
+      - gcom-carter-14773
+open_questions:
+  - Whether son Richard of this will is the same man as Richard Revier of Wilkes Co., Georgia (d. 1816) is unproven (U).
+  - Wife's maiden name James is U (FamilySearch tree L8YQ-HF4).
+notes: "Christ Church Parish, Lancaster Co., Virginia. FamilySearch tree LY3S-4JW. The 1725 deed of Peter Revere/Rivers names John Rivers as second son (P for the father link)."
+sources:
+  - gcom-carter-14773
+  - wikitree-rivoire-1
+  - fs-LY3S-4JW
+  - fs-L8YQ-HF4
+origin:
+  flag: fr
+  confidence: U
+  label: French origin (Huguenot, via colonial Virginia c.1700)
+  reason: Son of Peter Revere / "Pierre Riviere"; the Huguenot/France claim for that immigrant remains U only.

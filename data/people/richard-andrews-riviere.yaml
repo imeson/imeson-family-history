@@ -11,25 +11,38 @@ birth:
   sources:
     - fag-64383216
     - fs-MFJ8-HG5
+    - fs-MZYC-65R
     - gcom-riviere-ga
 death:
   date: 29 May 1903
-  confidence: P
+  place: Tyler, Smith Co., Texas
+  confidence: C
   sources:
+    - fs-img-riviere-probate-1906
     - fag-64383216
     - fs-QV2Z-XT3Y
 burial:
-  place: Oakwood Cemetery, Tyler, Smith Co., Texas
+  place: Oakwood Cemetery, Tyler, Smith Co., Texas (plot 7)
   confidence: C
   sources:
     - fag-64383216
     - fs-QV2Z-XT3Y
+parents:
+  father: j-milton-riviere
+  mother: elizabeth-melinda-riviere
+  confidence: P
+  sources:
+    - fs-MZYC-65R
+    - fs-MZYC-65N
+    - fs-LZ5L-WCK
 spouses:
   - person: mollie-beaird
     marriage:
-      date: "1880"
-      confidence: P
+      date: 12 Oct 1880
+      place: Smith Co., Texas
+      confidence: C
       sources:
+        - fs-QV1C-YQCY
         - fag-64383216
 facts:
   - type: Residence
@@ -38,25 +51,47 @@ facts:
     sources:
       - tylerpaper-riviere-house
   - type: Census
+    text: "1850 Pike Co., Georgia, household 718: Richard A., age 1, in the household of Wilton Reviere 44 and Elisabeth 40 (ark MZYC-65R). The census states no relationships."
+    confidence: C
+    sources:
+      - fs-MZYC-65R
+  - type: Census
     text: "1880 Tyler, Smith Co., Texas, ED 94: R. A. Reviere, 27, born Georgia, single, cotton broker, boarding with Wm. W. Sharp; father and mother both born Georgia. Age 27 (about 1853) conflicts with the Oakwood grave birth 19 Aug 1849."
     confidence: C
     sources:
       - fs-MFJ8-HG5
+  - type: Land
+    text: "8 Jun 1881 deed: H. M. and Georgia A. Owens to R. A. Riviere (Smith Co., Texas)."
+    confidence: C
+    sources:
+      - fs-img-riviere-deed-1881
+  - type: Estate
+    text: "Smith Co. Probate Records 1902–1920, p. 88, 17 Jan 1906: community estate of R. A. Riviere, died 29 May 1903 in Tyler; five surviving children named Belle Waldon, Frank Beard, Roy Reaves, Azile and Paul. Appraisers S. D. Reaves, P. Kilfoyle and John Durst."
+    confidence: C
+    sources:
+      - fs-img-riviere-probate-1906
 conflicts:
   - "1880 age 27 vs grave birth 19 Aug 1849."
   - "Mollie death 1945 (grave) vs 1954 in some forum titles."
+  - "FamilySearch tree LZ5L-WCK places his birth in Upson Co., Georgia, and attaches an 1870 Neshoba Co., Mississippi, census that may be a different man (U)."
 open_questions:
-  - Parents still unidentified. Ruled out (P): Francis Riviere × Elizebeth Bellah; Thomas W. Riviere and Caroline M. Andrews's son Richard (widowed farmer in Thomaston, Upson Co., GA, in 1880 at https://www.familysearch.org/ark:/61903/1:1:M8P3-F98 while our Richard was in Tyler). Open leads include Thomas W./Caroline Andrews's son Andrew and the wider Upson/Pike family of Richard Riviere (1771-1819) × Dicey Gresham.
+  - "Parent link is P only: the 1850 Pike household lists Richard A., age 1, with Wilton and Elisabeth, but the census states no relationships. A record that names his parents would raise this to C."
   - 1900 Tyler census not found under any spelling variant (likely mis-indexed); parents' birthplaces otherwise open beyond the 1880 Georgia–Georgia report.
-notes: "1880 census confirms Georgia birth and Georgia-born parents (C). Possible surname origin (U only): French Huguenot via the Revere/Riveer family of Lancaster Co., Virginia (Peter Revere / \"Pierre Riviere\", landowner 1704–1726, listed as a Huguenot refugee by historian Robert Lee). Online trees that place parents in Blois and Sainte-Foy confuse this line with Paul Revere's unrelated Rivoire family. Exact Georgia county and parents remain open; the surname line still ends with him."
+notes: "Parents now identified as probable: J. Milton \"Wilton\" Riviere/Reviere and Elizabeth Melinda (Elliot?) of the 1850 Pike Co., Georgia, household (P; census states no relationships; FamilySearch tree LZ5L-WCK agrees). 1880 census confirms Georgia birth and Georgia-born parents (C). Ruled out earlier (P): Francis Riviere × Elizebeth Bellah; Thomas W. Riviere and Caroline M. Andrews's son Richard (widowed farmer in Thomaston, Upson Co., GA, in 1880 while this Richard was in Tyler). Possible surname origin (U only): French Huguenot via the Revere/Riveer family of Lancaster Co., Virginia, ending in Peter Revere / \"Pierre Riviere\". Online trees that place that Peter’s parents in Blois and Sainte-Foy confuse this line with Paul Revere's unrelated Rivoire family."
 sources:
   - fag-64383216
   - fs-MFJ8-HG5
   - fs-QV2Z-XT3Y
   - fs-M8P3-F98
+  - fs-QV1C-YQCY
+  - fs-img-riviere-probate-1906
+  - fs-img-riviere-deed-1881
+  - fs-MZYC-65R
+  - fs-MZYC-65N
+  - fs-LZ5L-WCK
   - gcom-riviere-ga
 origin:
   flag: fr
   confidence: U
   label: French origin (Huguenot, via colonial Virginia c.1700)
-  reason: Possible Lancaster Co., Virginia Revere/Riveer Huguenot line (Peter Revere / "Pierre Riviere"); parents of Richard Andrews Riviere Sr. are unidentified, and Blois/Sainte-Foy claims confuse this surname with Paul Revere's unrelated Rivoire family.
+  reason: Probable parents identified (P), but the French Huguenot claim for the deeper Lancaster Co., Virginia, Revere/Riveer line (Peter Revere / "Pierre Riviere") remains U only; Blois/Sainte-Foy parentage confuses this surname with Paul Revere's unrelated Rivoire family.
