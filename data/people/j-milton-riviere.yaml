@@ -30,6 +30,32 @@ spouses:
         - fs-MZYC-65N
         - fs-LZ5L-7CB
 facts:
+  - type: Will
+    text: "Named 'my beloved Son in law Milton Riviere' and appointed executor in item 7 of the will of Andrew Elliott of Upson Co., Georgia (5 Apr 1857; proved 6 Oct 1862). The probate record notes the will and two codicils proved and Milton qualified as executor."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
+  - type: Estate
+    text: "As executor of Andrew Elliott, swore to the estate return for 1863 on 12 May 1864, and received a share equal to those paid to the daughters' husbands (Malinda Driggers, J. M. Hicks, Tho. Hamilton, Marcena White, Mary Ann Hicks, Wm B. Smith)."
+    confidence: C
+    sources:
+      - fs-img-upson-estate-andrew-elliott-1863
+  - type: Census (possible)
+    text: "1860 Upson Co., Georgia, 561st District: 'C M Riviere', female, 37, with C E 16, Richd 14, Andrews 11 and M V 7; the household head's name is not indexed. Possibly Milton's household, with Richd and Andrews echoing Richard Andrews Riviere. Identification unproven (U)."
+    confidence: U
+    sources:
+      - fs-MZMV-465
+  - type: Marriage search
+    text: "The typed Upson Co., Georgia, marriage list for Books A-B (1825-1860) has no marriage of Milton or Wilton Riviere; its Riviere entries are Thomas W. (1840), Thomas R. (1852), John M. (1854), William (1855) and James F. (1856)."
+    confidence: P
+    sources:
+      - upson-marr-booksAB-list
+  - type: Estate
+    text: "The Upson Co. wills and loose estate lists contain no estate of Milton or Wilton Riviere/Reviere."
+    confidence: P
+    sources:
+      - upson-wills-list
+      - upson-loose-estates-list
   - type: Census
     text: "1830 census, Upson Co., Georgia: Milton Reviere (FamilySearch index)."
     confidence: P
@@ -49,8 +75,10 @@ conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
 open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
-  - No 1860 census or estate yet found for Milton/Wilton.
+  - "Check the 1860 Upson Co. 'C M Riviere' household (ark MZMV-465) image for the head of household and whether it is Milton's family."
+  - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
+  - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household; relationships not stated on the census)."
 sources:
   - fs-MZYC-65N
@@ -58,6 +86,13 @@ sources:
   - fs-LHSZ-5NX
   - fs-XHGB-VDC
   - upson-marr-bookA-index-r
+  - fs-img-upson-will-andrew-elliott-1857
+  - fs-img-upson-estate-andrew-elliott-1863
+  - fs-MZMV-465
+  - upson-marr-booksAB-list
+  - upson-wills-list
+  - upson-loose-estates-list
+  - early-records-ga-wilkes-estates
 origin:
   flag: fr
   confidence: U

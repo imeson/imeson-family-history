@@ -1,0 +1,67 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mary-elliott
+name: Mary "Polly" (Paschall?) Elliott
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Mrs. Mary Elliott
+  - Mary Polly Paschall
+birth:
+  date: 6 Jan 1789
+  place: Georgia (Wilkes Co. per compiled Paschal genealogy)
+  confidence: P
+  sources:
+    - upson-martin-cemetery
+    - paschal-genealogy-aqwg04
+death:
+  date: 23 Dec 1883
+  place: Upson Co., Georgia
+  confidence: P
+  sources:
+    - upson-martin-cemetery
+    - paschal-genealogy-aqwg04
+burial:
+  place: Martin Cemetery, Upson Co., Georgia
+  confidence: P
+  sources:
+    - upson-martin-cemetery
+spouses:
+  - person: andrew-elliott
+    marriage:
+      date: about 1807
+      place: Wilkes Co., Georgia
+      confidence: U
+      sources:
+        - paschal-genealogy-aqwg04
+facts:
+  - type: Will
+    text: "Andrew Elliott's will (1857) and codicils (1860, 1862) provide for his wife Mary during her widowhood."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
+  - type: Census
+    text: "1850 Upson Co., household 162: Mary, 50, in Andrew Elliott's household. 1860 Upson, dwelling 967: Mary, 70, born Georgia."
+    confidence: C
+    sources:
+      - upson-1850-pt1
+      - uscensus-upson-1860-p659
+  - type: Compiled tree
+    text: "The compiled Paschal genealogy lists Mary Polly Paschall, born 6 Jan 1791 Wilkes Co., daughter of William Paschall and Mary Hammock, married Andrew Elliott about 1807 in Wilkes Co. WikiTree also gives her as Mary (Paschall) Elliott."
+    confidence: U
+    sources:
+      - paschal-genealogy-aqwg04
+      - wikitree-elliott-9788
+conflicts:
+  - "Birth: 6 Jan 1789 (gravestone) vs 6 Jan 1791 (compiled Paschal genealogy)."
+open_questions:
+  - Maiden name Paschall is compiled only (U); no record seen that names her parents.
+  - Her link as mother of Elizabeth Melinda is P, inferred through her husband Andrew.
+notes: "Wife Mary of Andrew Elliott (C from his will). Probable mother of Elizabeth Melinda (Elliott) Riviere (P)."
+sources:
+  - upson-martin-cemetery
+  - paschal-genealogy-aqwg04
+  - wikitree-elliott-9788
+  - fs-img-upson-will-andrew-elliott-1857
+  - upson-1850-pt1
+  - uscensus-upson-1860-p659

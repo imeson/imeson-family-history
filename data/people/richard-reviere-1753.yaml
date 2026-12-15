@@ -42,6 +42,16 @@ facts:
     confidence: C
     sources:
       - early-records-ga-wilkes-wills
+  - type: Estate
+    text: "Estate returns (Early Records of Georgia, vol. 2, p. 283): Dysa and Holland Reviere, executors. Jan. 1818: paid John H. Reviere for making Richard's coffin and a coffin for Cordelia Reviere, one of the legatees; paid Harbert Reviere for a colt. Sept. 1819: paid Holland and Harbert B. Reviere $381.00 each, 'my proportionate share'. Receipt to Jas. Thompson in right of his wife Dicy Reviere, admx, tax for 1819. Return of Holland recorded 1827, paid Jas. Thomson a slave Sealy. Milton is not named in the abstract."
+    confidence: C
+    sources:
+      - early-records-ga-wilkes-estates
+  - type: Tax
+    text: "Remnant Wilkes Co. tax digest (undated, before 1802): Richard Reviere, 1 poll, 300 acres Wilkes Co."
+    confidence: P
+    sources:
+      - early-records-ga-wilkes-estates
 open_questions:
   - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U).
@@ -50,6 +60,7 @@ sources:
   - early-records-ga-wilkes-wills
   - fs-LHSZ-5NX
   - fs-LCTP-88Z
+  - early-records-ga-wilkes-estates
 origin:
   flag: fr
   confidence: U

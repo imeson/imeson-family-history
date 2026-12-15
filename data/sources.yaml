@@ -2041,3 +2041,79 @@ sources:
     title: "Upson Co., Georgia, Marriage Book A (1825-1858), handwritten index, R page (Jossey site images)"
     url: https://www.thehouseofjossey-josey.org/Upson%20Co,%20GA,%20Marriages,%201825-1915/Upson%20Co,%20GA,%20Marriages,%20Book%20A,%201825-1858/Index/R.jpg
     type: image
+  - id: early-records-ga-wilkes-estates
+    title: "Grace G. Davidson, Early Records of Georgia, vol. 2 (Wilkes), estate returns and tax digest: Reviere, Richard dec'd (book p. 283)"
+    url: https://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+  - id: early-records-ga-wilkes-marriages
+    title: "Grace G. Davidson, Early Records of Georgia, vol. 2 (Wilkes), marriage list: Thompson-Dicy Reviere 1819 (p. 356), Paschal-Dyey Gresham 1820 (p. 350), Herbert B. Reviere-Mary Gresham 1822"
+    url: https://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+  - id: upson-marr-booksAB-list
+    title: "Upson Co., Georgia, Marriages, Volume A-B, 1825-1860 (typed list, USGenWeb Archives; Wayback Machine copy)"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/vitals/marriages/marra.txt
+    type: index
+  - id: uscensus-upson-1860-p659
+    title: "1860 census, Upson Co., Georgia, 494th District G.M., p. 121/659, dwelling 967: Andrew Elliott household incl. Malinda Driggers, 51 (USGenWeb Census Project transcription)"
+    url: https://us-census.org/pub/usgenweb/census/ga/upson/1860/pg00659.txt
+    type: census
+  - id: upson-1850-pt1
+    title: "1850 census, Upson Co., Georgia, transcription part 1 (USGenWeb Archives; Wayback Machine copy): household 162, Elliott, Andrew 60, born Ga., Mary 50"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/census/1850/pt1.txt
+    type: census
+  - id: upson-1830-heads
+    title: "1830 census, Upson Co., Georgia, heads of households (USGenWeb Archives; Wayback Machine copy): Andw. W. Elliott; Milton Reviere"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/census/1830/heads.txt
+    type: census
+  - id: upson-1840-index
+    title: "1840 census, Upson Co., Georgia, index (USGenWeb Archives; Wayback Machine copy): Elliott, Andrew, p. 36"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/census/1840/1840indx.txt
+    type: index
+  - id: wikitree-elliott-9788
+    title: "WikiTree: Nancy \"Nicey\" Elliott (Elliott-9788), daughter of Andrew Nelson Elliott and Mary (Paschall), sister of Malinda Elliott"
+    url: https://www.wikitree.com/wiki/Elliott-9788
+    type: tree
+  - id: fag-68360171
+    title: "Find a Grave: Andrew Nelson Elliott (1782-1862), Martin Cemetery, Upson Co., Georgia, with linked spouse and children"
+    url: https://www.findagrave.com/memorial/68360171/andrew_nelson_elliott
+    type: grave
+  - id: upson-martin-cemetery
+    title: "Martin Cemetery, Upson Co., Georgia, transcription (USGenWeb Archives; Wayback Machine copy): Andrew Elliott 13 Dec 1782 - 4 Sep 1862; Mrs. Mary Elliott 6 Jan 1789 - 23 Dec 1883"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/cemeteries/martin.txt
+    type: grave
+  - id: paschal-genealogy-aqwg04
+    title: "Paschal-Paschall genealogy, fourth generation: children of William Paschall and Mary Hammock, incl. Mary Polly Paschall m. Andrew Elliott and Dennis Paschall"
+    url: http://paschal-paschall.com/Data/xcpas/aqwg04.htm
+    type: compiled
+  - id: fs-img-upson-will-andrew-elliott-1857
+    title: "FamilySearch: Upson Co., Georgia, Will Books 1825-1875, image 156: will of Andrew Elliott, 5 Apr 1857, with codicils of 1860 and 1862, proved 6 Oct 1862"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-8QDG
+    type: image
+  - id: fs-img-upson-estate-andrew-elliott-1863
+    title: "FamilySearch: Upson Co., Georgia, Records on Estates 1859-1867, image 331: estate of Andrew Elliott, executor's return for 1863 by Milton Riviere"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93R-87YP
+    type: image
+  - id: fs-img-upson-estate-andrew-elliott-inv-1862
+    title: "FamilySearch: Upson Co., Georgia, Records on Estates 1859-1867, image 241: inventory of Andrew Elliott's estate, 15 Dec 1862 (OCR)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93R-8W9Z
+    type: image
+  - id: fs-MZMV-465
+    title: "FamilySearch: 1860 census, Upson Co., Georgia, 561st District: C M Riviere, female, 37, with C E, Richd, Andrews and M V"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZMV-465
+    type: familysearch
+  - id: fs-Q289-CWH8
+    title: "FamilySearch: Georgia, County Marriages, 1785-1950: James Thompson and Dicy Revere, 21 Nov 1819, Wilkes Co."
+    url: https://www.familysearch.org/ark:/61903/1:1:Q289-CWH8
+    type: familysearch
+  - id: fs-Q289-CFJL
+    title: "FamilySearch: Georgia, County Marriages, 1785-1950: Dennis Paschal and Dycy Gresham, 7 Sep 1820, Wilkes Co."
+    url: https://www.familysearch.org/ark:/61903/1:1:Q289-CFJL
+    type: familysearch
+  - id: upson-wills-list
+    title: "Upson Co., Georgia, wills list, Thomaston-Upson County Archives (USGenWeb Archives; Wayback Machine copy): 143. Elliott, Andrew 1857"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/wills/willslist.txt
+    type: index
+  - id: upson-loose-estates-list
+    title: "Upson Co., Georgia, loose estate records list (USGenWeb Archives; Wayback Machine copy): 436. Elliott, Andrew 1860; 438. Elliott, Mary 1884"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/wills/loose.txt
+    type: index
