@@ -53,12 +53,28 @@ facts:
     confidence: C
     sources:
       - fs-img-upson-estate-andrew-elliott-1863
+  - type: Estate (circumstantial)
+    text: "Named among those who hired slaves and rented plantations from the estate of William Paschal Sr., deceased, Wilkes Co., Georgia, 1807-1815, with Mary, William, Thomas and Samuel Paschal(l). Andrew is not listed as a head of household in the 1820 Wilkes census index."
+    confidence: P
+    sources:
+      - early-records-ga-wilkes-paschal-est
+      - wilkes-1820-index
+  - type: Census
+    text: "1850 Upson Co., Georgia, image viewed (ark 61903/1:1:MZYX-4WD): Andrew Elliott 60, farmer, real estate 4500, born Ga.; Mary 50, born Ga."
+    confidence: C
+    sources:
+      - fs-MZYX-4WD
+  - type: Census
+    text: "1860 Upson Co., Georgia, p. 663, 494th District, dwelling 967/860, image viewed: Andrew Elliott 77, farmer, born N Carolina; Mary Elliott 70, born Georgia; Malinda Driggers 51, 'Serving'. A mark appears on Mary's line in one of the columns after birthplace (see mary-elliott)."
+    confidence: C
+    sources:
+      - fs-MZMV-B73
 conflicts:
-  - "Birthplace: Georgia (1850 census; Find a Grave) vs North Carolina (1860 census). WikiTree gives North Carolina."
+  - "Birthplace: Georgia (1850 census, image checked; Find a Grave) vs North Carolina (1860 census, image checked). WikiTree gives North Carolina."
   - "Middle name Nelson appears on Find a Grave and WikiTree; not seen in the records checked."
   - "Death 4 Sep 1862 (gravestone, Find a Grave) is consistent with the will being proved 6 Oct 1862."
 open_questions:
-  - Parents and origin unknown. Both reported birthplaces are in the United States, so no origin flag is given.
+  - Parents and origin unknown. Both reported birthplaces are in the United States, so no origin flag is given. No open source found names his parents.
   - "Identify the daughter Margaret named in item 8 of the will, and how the Bins, Dean and Isaiah Elliott payees relate to the children."
 notes: "Father-in-law of J. Milton Riviere per his 1857 will. Probable father of Elizabeth Melinda (Elliott) Riviere (P)."
 sources:
@@ -70,3 +86,7 @@ sources:
   - upson-1840-index
   - fs-img-upson-will-andrew-elliott-1857
   - fs-img-upson-estate-andrew-elliott-1863
+  - early-records-ga-wilkes-paschal-est
+  - wilkes-1820-index
+  - fs-MZYX-4WD
+  - fs-MZMV-B73

@@ -41,7 +41,7 @@ facts:
     sources:
       - fs-img-upson-estate-andrew-elliott-1863
   - type: Census (possible)
-    text: "1860 Upson Co., Georgia, 561st District: 'C M Riviere', female, 37, with C E 16, Richd 14, Andrews 11 and M V 7; the household head's name is not indexed. Possibly Milton's household, with Richd and Andrews echoing Richard Andrews Riviere. Identification unproven (U)."
+    text: "1860 Upson Co., Georgia, p. 561, 561st District, Thomaston PO, dwelling 183, family 163, image viewed: C M Riviere, 37, female, farmer, personal estate 1260, born Georgia; C E 16 F; Richd 14 M; Andrews 11 M; M V 7 F, all born Georgia. No Milton is in the household. C M, born about 1823, is not Milton's wife Elizabeth (40 in 1850). Possibly a son's or other relative's household; identification unproven (U)."
     confidence: U
     sources:
       - fs-MZMV-465
@@ -75,7 +75,7 @@ conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
 open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
-  - "Check the 1860 Upson Co. 'C M Riviere' household (ark MZMV-465) image for the head of household and whether it is Milton's family."
+  - "The 1860 Upson Co. 'C M Riviere' household image shows C M, female, 37, as head, with C E 16, Richd 14, Andrews 11 and M V 7, and no Milton. Identify C M and how this household relates to Milton."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
@@ -93,6 +93,7 @@ sources:
   - upson-wills-list
   - upson-loose-estates-list
   - early-records-ga-wilkes-estates
+  - fs-img-1860-upson-riviere
 origin:
   flag: fr
   confidence: U

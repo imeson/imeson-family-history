@@ -2094,7 +2094,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93R-87YP
     type: image
   - id: fs-img-upson-estate-andrew-elliott-inv-1862
-    title: "FamilySearch: Upson Co., Georgia, Records on Estates 1859-1867, image 241: inventory of Andrew Elliott's estate, 15 Dec 1862 (OCR)"
+    title: "FamilySearch: Upson Co., Georgia, Records on Estates 1859-1867, image 241: inventory of Andrew Elliott's estate, 15 Dec 1862, signed by Milton Riviere (image read directly)"
     url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93R-8W9Z
     type: image
   - id: fs-MZMV-465
@@ -2117,3 +2117,99 @@ sources:
     title: "Upson Co., Georgia, loose estate records list (USGenWeb Archives; Wayback Machine copy): 436. Elliott, Andrew 1860; 438. Elliott, Mary 1884"
     url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/upson/wills/loose.txt
     type: index
+  - id: ncgs-wayne-estate-index
+    title: "North Carolina Genealogical Society: North Carolina Estate Files, Wayne County Index (entry 'Beard, John (1806)')"
+    url: https://www.ncgenealogy.org/north-carolina-estate-files-wayne-county-index/
+    type: index
+  - id: wayne-nc-carraway-deed-1791
+    title: "Wayne Co., NC, deed abstract: Thomas Carraway deed of gift to his children, incl. daughter Elizabeth Beard, 19 Mar 1791, Deed Book 5 p. 60 (USGenWeb Archives; Wayback Machine copy)"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/nc/wayne/deeds/carway20.txt
+    type: record
+  - id: gcom-mccullers-44
+    title: "Genealogy.com McCullers forum: William and Agnes Crocket McCullers (Dwight Dennis, 12 Nov 2005)"
+    url: https://www.support.genealogy.com/forum/surnames/topics/mccullers/44/
+    type: article
+  - id: gcom-mccullers-45
+    title: "Genealogy.com McCullers forum: reply on William and Agnes Crocket McCullers (James McCullers, 22 Nov 2005)"
+    url: https://www.support.genealogy.com/forum/surnames/topics/mccullers/45/
+    type: article
+  - id: gcom-mccullers-46
+    title: "Genealogy.com McCullers forum: Morgan Co., GA tax lists 1817-1818 (Dwight Dennis, 23 Nov 2005)"
+    url: https://www.support.genealogy.com/forum/surnames/topics/mccullers/46/
+    type: article
+  - id: gcom-mccullers-48
+    title: "Genealogy.com McCullers forum: Sarah Crockett vs John Goodgame divorce, 1830, with William McCullers as next friend (James McCullers, 26 Nov 2005)"
+    url: https://www.support.genealogy.com/forum/surnames/topics/mccullers/48/
+    type: article
+  - id: morgan-ga-tax-1818
+    title: "Morgan Co., Georgia, 1818 tax digest index (USGenWeb Archives; Wayback Machine copy): McCullers, Mathew and McCullers, William, p. 94"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/morgan/taxlists/1818.txt
+    type: index
+  - id: blount-marr-genealogytrails
+    title: "Genealogy Trails: Marriage Records in Blount County, TN (WEER, John and WEIR, Jenny, 3 Jun 1797)"
+    url: https://genealogytrails.com/tenn/blount/marriages.html
+    type: index
+  - id: genforum-hood-2793
+    title: "Genforum Hood: parents of Mary Weir, wife of J. C. S. Hood (Rachel Hood Comer, 2 Oct 2000)"
+    url: https://www.genforum.genealogy.com/forum/surnames/topics/hood/2793/
+    type: article
+  - id: gcom-weir-317
+    title: "Genealogy.com Weir forum: Mary (Polly), daughter of John and Jane Weir, citing JoAnn Wear Spore, From Here and There to the White House (1 Apr 1999)"
+    url: https://www.genealogy.com/forum/surnames/topics/weir/317/
+    type: article
+  - id: early-records-ga-wilkes-paschal-est
+    title: "Grace G. Davidson, Early Records of Georgia, vol. 2 (Wilkes), estate returns of William Paschal(l), dec'd (book pp. 169 and 270): Andrew Elliott hires slaves and rents a plantation"
+    url: https://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+  - id: wilkes-paschal-admin-1807
+    title: "Wilkes Co., Georgia, administration bond of William Paschal Sr., 6 July 1807, Mary and William Paschal administrators (USGenWeb Archives; Wayback Machine copy)"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/wilkes/wills/paschalw.txt
+    type: record
+  - id: wilkes-1820-index
+    title: "1820 census, Wilkes Co., Georgia, index (USGenWeb Archives; Wayback Machine copy)"
+    url: https://web.archive.org/web/2025id_/http://files.usgwarchives.net/ga/wilkes/census/1820/index/aaaa-lym.txt
+    type: index
+  - id: fs-nc-estate-john-beard-1806
+    title: "FamilySearch: North Carolina, Estate Files, 1663-1979, Wayne Co., Beard, John (1806), ark:/61903/1:1:QJDF-CLFS, DGS 7393016: administrators' bond 21 Nov 1806 (img 165), wrapper (img 160), widow Elizabeth's dower 3 Nov 1808 (img 163), sale (imgs 161, 172-174)"
+    url: https://www.familysearch.org/ark:/61903/1:1:QJDF-CLFS
+    type: image
+  - id: fs-MZYX-4WD
+    title: "FamilySearch: 1850 census, Upson Co., Georgia: Andrew Elliott 60 and Mary 50, both born Georgia"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZYX-4WD
+    type: familysearch
+  - id: fs-MZMV-B73
+    title: "FamilySearch: 1860 census, Upson Co., Georgia, p. 663, 494th District, dwelling 967: Andrew Elliott 77 born N Carolina, Mary 70 born Georgia, Malinda Driggers 51"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZMV-B73
+    type: familysearch
+  - id: fs-img-1860-upson-riviere
+    title: "FamilySearch: 1860 census, Upson Co., Georgia, image 27, p. 561, 561st District, dwelling 183/163: C M Riviere 37 F with C E 16, Richd 14, Andrews 11, M V 7"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBT-FJQ
+    type: image
+  - id: algenweb-bibb-circuit-1826-36
+    title: "Bibb Co., Alabama, Notes from 1826-1836 Circuit Court Book (Records Book 1), compiled by Jacquelyn Cox Otts (1993), ALGenWeb: Sarah Goodgame (by her next friend) vs John Goodgame, divorce, April term 1830, pp. 54-56"
+    url: https://www.algenweb.org/bibb/court/minutes/1826circuitmin.html
+    type: record
+  - id: goodspeed-arkansas-1890-goodgame
+    title: "Biographical and Historical Memoirs of Southern Arkansas (Goodspeed, 1890), pp. 719-720, sketch of Capt. John A. Goodgame: grandmother Sarah E. Crockett 'a second cousin of David Crockett'"
+    url: https://genealogytrails.com/ark/dallas/bios_g.html
+    type: book
+  - id: gcom-crockett-2946
+    title: "Genealogy.com Crockett forum: sources on Sarah Elizabeth Crockett Goodgame, incl. the 1893 memorandum calling her 'a sister of David Crockett' (Dwight Dennis, 16 Dec 2005)"
+    url: https://www.genealogy.com/forum/surnames/topics/crockett/2946/
+    type: article
+  - id: gcom-crockett-3595
+    title: "Genealogy.com Crockett forum: a McCullers descendant's statement that Agnes Crockett was a sister of Sarah Crockett Goodgame (Otis Fuller, 28 Oct 2011)"
+    url: https://www.genealogy.com/forum/surnames/topics/crockett/3595/
+    type: article
+  - id: wikitree-crockett-597
+    title: "WikiTree: Sarah Elizabeth (Crockett) Goodgame (1780-1853), parents unknown; research notes on the sister and second-cousin claims"
+    url: https://www.wikitree.com/wiki/Crockett-597
+    type: tree
+  - id: chilton-hist-sarah-goodgame-grave
+    title: "Chilton County Historical Society: the grave of Sarah Crockett Goodgame, Mullins Cemetery (gravestone inscription)"
+    url: https://chiltoncountyhistoricalsociety.org/cemeteries/The_grave_of_Sara_Crockett_Goodgame.pdf
+    type: article
+  - id: dddc-elder-david-family
+    title: "Direct Descendants and Kin of David Crockett (goahead.org): 'Many things have been written and copied on the Grandfather David Crockett's family' (documented children of David and Elizabeth Crockett)"
+    url: https://goahead.org/wp-content/uploads/2018/08/David-Crockett-Elder-Family.pdf
+    type: compiled

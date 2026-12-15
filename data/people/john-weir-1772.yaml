@@ -21,11 +21,34 @@ spouses:
     marriage:
       date: 3 Jun 1797
       place: Blount Co., Tennessee
-      confidence: U
-      sources: [wikitree-weir-945]
+      confidence: P
+      sources: [wikitree-weir-945, blount-marr-genealogytrails, genforum-hood-2793]
+facts:
+  - type: Marriage
+    text: "Blount Co., Tennessee, marriage list: 'WEER, John' and 'WEIR, Jenny', 3 Jun 1797. The bride is listed under the surname Weir, not Beard."
+    confidence: P
+    sources:
+      - blount-marr-genealogytrails
+  - type: Compiled tree
+    text: "WikiTree (an unedited GEDCOM import) gives his father as Samuel Weir (about 1749 - after 1802, Augusta Co., Virginia), and shows Samuel's father as Hugh Weir, 'abt 1725 - 03 Aug 1779 Enniskillen, County Fermanagh, Ireland'. No sources are given beyond Ancestry member trees. Lead only (U)."
+    confidence: U
+    sources:
+      - wikitree-weir-945
+  - type: Parentage (compiled)
+    text: "A descendant post gives Mary (Weir) Hood's parents as John Weir, born 1772 Virginia, died 1851 Jackson Co., NC, married 3 Jun 1792 to Jane Wear, born 19 Dec 1778 Virginia. A published Wear family book is cited by another poster for Mary as daughter of John and Jane Weir."
+    confidence: U
+    sources:
+      - genforum-hood-2793
+      - gcom-weir-317
 conflicts:
+  - "Marriage date: 3 Jun 1797 (Blount Co. marriage list; WikiTree) vs 3 Jun 1792 (descendant post)."
   - "Death 1850 Cape Girardeau, Missouri (WikiTree) vs 1851 Jackson Co., North Carolina (descendant forum). Marriage 1797 (WikiTree) vs 1792 (forum)."
 open_questions:
   - WikiTree's profile is an unedited import from Ancestry member trees; it names his father as Samuel Weir of Augusta Co., Virginia (U).
+  - Look for Augusta Co., Virginia, records of Samuel and Hugh Weir to test the Irish-born grandfather lead.
 notes: "Father of Mary \"Polly\" (Weir) Hood Olinger per WikiTree Weir-945 and descendant posts. Weak: compiled trees only."
-sources: [wikitree-weir-945]
+sources:
+  - wikitree-weir-945
+  - blount-marr-genealogytrails
+  - genforum-hood-2793
+  - gcom-weir-317

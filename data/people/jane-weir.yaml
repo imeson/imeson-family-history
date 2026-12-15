@@ -18,7 +18,18 @@ death:
   sources: [genforum-hood-1539]
 spouses:
   - person: john-weir-1772
+facts:
+  - type: Marriage
+    text: "Blount Co., Tennessee, marriage list: 'WEER, John' and 'WEIR, Jenny', 3 Jun 1797. The bride is entered as Weir, which conflicts with the maiden name Beard given in forum posts."
+    confidence: P
+    sources:
+      - blount-marr-genealogytrails
+conflicts:
+  - "Maiden name: Beard (forum posts, U) vs Weir as entered for the bride 'Jenny' in the Blount Co. marriage list (which may be a clerical carry-over of the groom's surname)."
 open_questions:
   - Maiden name Beard rests on forum posts only.
 notes: "Mother of Mary (Weir) Hood Olinger per descendant posts. If the Tarrant Co. death is right, she followed her daughter's family to Texas."
-sources: [genforum-hood-1539, wikitree-weir-945]
+sources:
+  - genforum-hood-1539
+  - wikitree-weir-945
+  - blount-marr-genealogytrails
