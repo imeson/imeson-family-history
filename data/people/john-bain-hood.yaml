@@ -6,14 +6,14 @@ living: false
 confidence: P
 birth:
   date: about 1776
-  place: North Carolina or Tennessee (uncertain)
+  place: North Carolina, Tennessee, or Virginia (uncertain)
   confidence: U
-  sources: [wikitree-hood-5328]
+  sources: [wikitree-hood-5328, fs-M8G5-S21]
 death:
-  date: about 1863
-  place: Cass (Bartow) Co., Georgia
+  date: 4 Mar 1863
+  place: McMinn Co., Tennessee
   confidence: P
-  sources: [wikitree-hood-5328]
+  sources: [genforum-hood-5189, wikitree-hood-5328]
 spouses:
   - person: isabella-miller
     marriage:
@@ -36,8 +36,15 @@ facts:
     text: "1850 and 1860 censuses, Cass Co., Georgia, as a printer aged 70 and 80 (WikiTree's census abstracts)."
     confidence: P
     sources: [wikitree-hood-5328]
+  - type: Death
+    text: "Obituary in The Athens Post, 20 Mar 1863 (as quoted on Genforum): died 4 Mar 1863, in his 87th year, at the residence of Col. Moses Cunningham, McMinn Co., printer."
+    confidence: P
+    sources:
+      - genforum-hood-5189
+conflicts:
+  - "Death place: McMinn Co., Tennessee (1863 Athens Post obituary, as quoted on Genforum, P) vs Cass Co., Georgia (WikiTree)."
+  - "Birthplace: son Arthur's 1880 census gives his father born Virginia (P, weak); John Bain's own 1850/1860 census entries say Tennessee; WikiTree says Washington District, North Carolina; Mobile Bay Magazine says North Carolinian."
 open_questions:
   - Parents given on WikiTree as Robert Hood and Elizabeth Stewart (U).
-  - "Birthplace: WikiTree says about 1776 in the Washington District, North Carolina (later Tennessee); his census entries say Tennessee."
-notes: "Father of Joseph Churchill Strong Hood per WikiTree Hood-5328 and descendant posts. J. C. S. Hood and his brother Samuel Miller Hood later ran the Athens, Tennessee, Gazette, so printing ran in the family. The 1804 marriage rests on the FamilySearch \"Tennessee, County Marriages\" index as cited by WikiTree (image not seen)."
-sources: [wikitree-hood-5328, genforum-hood-1539]
+notes: "Father of Joseph Churchill Strong Hood per WikiTree Hood-5328 and descendant posts. J. C. S. Hood and his brother Samuel Miller Hood later ran the Athens, Tennessee, Gazette, so printing ran in the family. The 1804 marriage rests on the FamilySearch \"Tennessee, County Marriages\" index as cited by WikiTree (image not seen). Probable son Arthur Hood (judge, Cuthbert, GA) reported father born Virginia in 1880."
+sources: [wikitree-hood-5328, genforum-hood-1539, genforum-hood-5189, fs-M8G5-S21]

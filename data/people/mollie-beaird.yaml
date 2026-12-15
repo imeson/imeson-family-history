@@ -3,18 +3,21 @@ id: mollie-beaird
 name: Mary Caroline "Mollie" (Beaird) Riviere
 sex: F
 living: false
-confidence: P
+confidence: C
 birth:
   date: 2 Feb 1859
   place: Denton Co., Texas
-  confidence: P
+  confidence: C
   sources:
+    - fs-K393-5JZ
     - fag-64383230
 death:
   date: 12 Oct 1945
   place: Tyler, Smith Co., Texas
-  confidence: P
+  confidence: C
   sources:
+    - fs-K393-5JZ
+    - fs-K393-5J4
     - fag-64383230
 burial:
   place: Oakwood Cemetery, Tyler, Smith Co., Texas
@@ -24,10 +27,26 @@ burial:
 parents:
   father: john-walden-beaird
   mother: isabelle-hood
-  confidence: P
+  confidence: C
+  sources:
+    - fs-K393-5JZ
+facts:
+  - type: Death record
+    text: "Texas death index: Mollie C Riviere, born 2 Feb 1859 Denton, Texas, widowed, died 12 Oct 1945 Tyler, Smith Co.; father John W Beaird, mother Isabell Jane Hood; certificate 45798. A duplicate index entry is filed under R A Riviere."
+    confidence: C
+    sources:
+      - fs-K393-5JZ
+      - fs-K393-5J4
+  - type: Church
+    text: "Listed as Mrs Mollie Riviere among the members from the 1888 roll still in First Baptist Church, Tyler, in the church's 1938 historical sketch."
+    confidence: P
+    sources:
+      - fbc-tyler-sketch-1938
 conflicts:
-  - "Find a Grave death date 12 Oct 1945 equals her wedding day and month (12 Oct 1880); a 2007 forum post gives death 1954. Check Texas death certificate."
-open_questions:
-  - Texas death certificate to confirm date and parents.
+  - "A 2007 forum post gave death 1954; the Texas death index gives 12 Oct 1945 (C). The 1954 date is wrong."
+notes: "Death date settled as 12 Oct 1945 by the Texas death index, matching Find a Grave. The death falls on the same day and month as her 1880 marriage. Parents confirmed by the death index."
 sources:
   - fag-64383230
+  - fs-K393-5JZ
+  - fs-K393-5J4
+  - fbc-tyler-sketch-1938
