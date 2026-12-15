@@ -45,8 +45,8 @@ facts:
     sources:
       - fs-img-upson-estate-andrew-elliott-1863
   - type: Estate
-    text: "Inventory of Andrew Elliott's estate, 15 Dec 1862 (FamilySearch OCR, image not viewed): accounts listed under 'Malinda Driggers', 'Elizabeth River' and 'Milton Rivine'. 'Elizabeth River' is probably Elizabeth (Elliott) Riviere (U reading)."
-    confidence: U
+    text: "Inventory and schedule of money, notes and accounts due to the estate of Andrew Elliott, deceased, 15 Dec 1862, signed by Milton Riviere and sworn 27 Dec 1862 (image 241, read directly): 'One ofc on Elizabeth Riviere for Negro boy Manroe 410'. Nearby entries: 'One ofc on Malinda Driggers for Negro boy Henry 310' and 'One ofc on Milton Riviere ... ballance 96 70'. Elizabeth Riviere is charged for a slave from the estate, as are Malinda Driggers and Milton, which fits her being a daughter (or Milton's wife) who took estate property; the entry states no relationship."
+    confidence: C
     sources:
       - fs-img-upson-estate-andrew-elliott-inv-1862
   - type: Marriage search
@@ -67,7 +67,7 @@ facts:
       - wikitree-elliott-9788
 open_questions:
   - "Which daughter of Andrew Elliott was Milton's wife is inferred, not stated: the will calls Milton a son-in-law and the estate pays him a child's share, but neither names her. Identification with Elizabeth Melinda rests on Milton being her husband (P)."
-  - "Whether 'Elizabeth River' in the 1862 inventory (OCR only) is this Elizabeth."
+  - "Whether the 'Elizabeth Riviere' charged in the 1862 inventory is this Elizabeth (likely, P: she is the only Elizabeth Riviere known in the family)."
 conflicts:
   - "Earlier passes treated the maiden name Elliot as U (FamilySearch tree LZ5L-7XC only). Andrew Elliott's will naming Milton Riviere as son-in-law now supports Elliott as her maiden name (P), though the will does not name her."
 notes: "Daughter of Andrew Elliott and Mary (Elliott) of Upson Co., Georgia (P): Andrew's 1857 will names son-in-law Milton Riviere as executor, and the 1863 estate return pays Milton a child's share. Probable mother of Richard Andrews Riviere Sr. (P from the 1850 Pike household; census states no relationships). FamilySearch tree LZ5L-7XC gives birth 5 Feb 1809, Upson Co., Georgia, and maiden name Elliot (now supported as Elliott, P)."

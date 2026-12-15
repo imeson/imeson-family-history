@@ -52,11 +52,27 @@ facts:
     sources:
       - paschal-genealogy-aqwg04
       - wikitree-elliott-9788
+  - type: Estate (circumstantial)
+    text: "Estate of William Paschal Sr., deceased, Wilkes Co., Georgia: Mary and William Paschall, administrators. Andrew Elliott hired slaves from the estate, and rented one of its plantations in 1814-15, alongside Mary, William, Thomas and Samuel Paschal(l). This places Andrew among the Paschal family circle, consistent with his wife being a Paschall daughter, but the abstracts do not name the heirs or say Andrew was a son-in-law."
+    confidence: U
+    sources:
+      - early-records-ga-wilkes-paschal-est
+  - type: Administration
+    text: "Administration bond, Wilkes Co., 6 July 1807: Mary Paschal and William Paschal administrators of William Paschal Senr, deceased; sureties Thomas Gresham and Thomas Leverit. William Sr. died intestate, so no will names his children."
+    confidence: C
+    sources:
+      - wilkes-paschal-admin-1807
+  - type: Census
+    text: "1860 Upson Co., Georgia, p. 663, dwelling 967: Mary Elliott, 70, born Georgia. A '1' is written on her line in the first column after birthplace, which on the 1860 schedule is 'Married within the year'. If the mark belongs to that column, it could mean the Mary of 1860 was a recent (second) wife of Andrew, which would bear on whether Elizabeth Melinda's mother was this Mary. But the column heading was not legible in the crop examined, and the 1850 census shows Mary, 50, in Andrew's household, so the reading is unproven (U)."
+    confidence: U
+    sources:
+      - fs-MZMV-B73
 conflicts:
   - "Birth: 6 Jan 1789 (gravestone) vs 6 Jan 1791 (compiled Paschal genealogy)."
 open_questions:
-  - Maiden name Paschall is compiled only (U); no record seen that names her parents.
+  - Maiden name Paschall is compiled only (U); no record seen that names her parents. Look for the division or returns of William Paschal Sr.'s estate naming heirs, or a deed from his heirs.
   - Her link as mother of Elizabeth Melinda is P, inferred through her husband Andrew.
+  - "Check the 1860 Upson image column headings to confirm whether the mark on Mary's line is in 'Married within the year', and whether Andrew remarried after 1850. Andrew's 1857 will names 'my wife Mary' but gives no maiden name."
 notes: "Wife Mary of Andrew Elliott (C from his will). Probable mother of Elizabeth Melinda (Elliott) Riviere (P)."
 sources:
   - upson-martin-cemetery
@@ -65,3 +81,6 @@ sources:
   - fs-img-upson-will-andrew-elliott-1857
   - upson-1850-pt1
   - uscensus-upson-1860-p659
+  - early-records-ga-wilkes-paschal-est
+  - wilkes-paschal-admin-1807
+  - fs-MZMV-B73

@@ -26,9 +26,40 @@ facts:
     confidence: P
     sources:
       - etfr-mccullers-472
+  - type: Church and office
+    text: "Descendant forum posts say William and Agnes were early members of Mulberry Baptist Church (Bibb, now Chilton Co., AL) by 1818, and that William was sworn in as a justice of the peace in Bibb Co. in 1818."
+    confidence: U
+    sources:
+      - gcom-mccullers-44
+      - gcom-mccullers-45
+  - type: Tax (possible)
+    text: "Morgan Co., Georgia, 1818 tax digest index: McCullers, Mathew and McCullers, William, both on p. 94. A forum poster noted that several early Mulberry Baptist members appear on this digest. Whether this William is the Bibb Co. William is not established (U)."
+    confidence: U
+    sources:
+      - morgan-ga-tax-1818
+      - gcom-mccullers-46
+  - type: Land
+    text: "28 Mar 1825, Cahaba land office: Edmund Baird, assignee of Wm. McCullers, paid the balance due on 160.20 acres (SW quarter of Section 32, Township 22, Range 13), purchased 26 Jan 1820."
+    confidence: P
+    sources:
+      - hudson-beaird-2002
+  - type: Court
+    text: "April term 1830, Bibb Co., AL circuit court (Records Book 1, pp. 54-56): 'Sarah Goodgame (by her next friend) vs John Goodgame - Divorce'. 'Sarah's next friend was William McCullers.' Sarah left John in 1828; later in 1830 her next friend asked for dismissal of the bill (abstract by Jacquelyn Cox Otts, 1993, on ALGenWeb)."
+    confidence: P
+    sources:
+      - gcom-mccullers-48
+      - algenweb-bibb-circuit-1826-36
 open_questions:
   - Confirm the 1870 Smith County census image first-hand.
+  - Parents and origin unknown. Forum researchers could not separate the Bibb Co. William from other Georgia Williams; they describe one Georgia McCullers group as from North Carolina and another as from Ireland (Alexander McCullers's pension, as reported on the forum), neither tied to him (U).
 notes: Probable father of Caroline C. (McCullers) Beaird, per Gandrud's Bibb County marriage note and the East Texas Family Records query.
 sources:
   - etfr-mccullers-472
   - gandrud-bibb-marr
+  - gcom-mccullers-44
+  - gcom-mccullers-45
+  - gcom-mccullers-46
+  - gcom-mccullers-48
+  - morgan-ga-tax-1818
+  - hudson-beaird-2002
+  - algenweb-bibb-circuit-1826-36

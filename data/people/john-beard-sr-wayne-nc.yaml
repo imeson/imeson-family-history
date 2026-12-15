@@ -35,17 +35,59 @@ facts:
       - wikitree-beaird-26
       - ftdna-baird-ydna-project
       - bbbeaird-1908-origin-tradition
+  - type: Estate index
+    text: "The NC Genealogical Society's index of Wayne Co. estate files lists 'Beard, John (1806)'. This suggests a John Beard of Wayne Co. died about 1806, earlier than the 'about 1810' given by WikiTree. The estate file (read Dec 2026) names the widow Elizabeth but no heirs, and Edmund does not appear in it."
+    confidence: P
+    sources:
+      - ncgs-wayne-estate-index
+  - type: Deed (research note)
+    text: "Wayne Co. Deed Book 5, #1115 p. 60, 19 Mar 1791: Thomas Carraway's deed of gift to his son John Carraway, 'daughter Elizabeth Beard', son Elijah Carraway and daughter Amey Brown. So an Elizabeth (Carraway) Beard was a married daughter of Thomas Carraway in 1791. Which Beard she married is not stated. This may be the basis of WikiTree's 'Elizabeth Frances Carraway' as wife of John Beaird Sr., and fits Hudson's remark that one of the Wayne John Beards possibly married a Carraway (U)."
+    confidence: U
+    sources:
+      - wayne-nc-carraway-deed-1791
+      - hudson-beaird-2002
+  - type: Estate
+    text: "Wayne Co., NC, estate file of John Beard (North Carolina, Estate Files, 1663-1979, ark 61903/1:1:QJDF-CLFS). Administrators Jesse Blanchard and Joshua Musgrave gave bond 21 Nov 1806 (image 165). The estate is therefore that of a John Beard who died in or shortly before 1806."
+    confidence: C
+    sources:
+      - fs-nc-estate-john-beard-1806
+  - type: Dower
+    text: "Image 163: land laid off 'to Elizabeth Beard her dower in the land of her decd husband', dated 'the 3rd day of Nov 1808' (the year is slightly unclear). Image 160, the file wrapper: 'To summons a Jury to layoff Widow Beards Dower', recorded 1808. So John's widow was named Elizabeth. A land sale is also dated 3 Nov 1808 (image 161)."
+    confidence: C
+    sources:
+      - fs-nc-estate-john-beard-1806
+  - type: Estate sale
+    text: "Sale of the personal estate (images 172-174): buyers include Wm Beard, Elizabeth Beard (twice on image 173; 'Elayzieth Beard' on 174) and Maryann Moore. The FamilySearch lookup also lists Winn Beard and Elizabeth Bean as buyers. No relationships are stated, so the buyers cannot be identified as heirs."
+    confidence: P
+    sources:
+      - fs-nc-estate-john-beard-1806
+  - type: Estate (negative)
+    text: "No Edmund Beard/Beaird appears anywhere in the estate file, as buyer, heir or otherwise. Image 169 may read 'John Beard Junier' (unclear). The file neither supports nor rules out Edmund as a son, but it gives no positive link."
+    confidence: P
+    sources:
+      - fs-nc-estate-john-beard-1806
+  - type: Wife (research note)
+    text: "The widow Elizabeth in the 1806 estate fits the 1791 Carraway deed of gift naming 'daughter Elizabeth Beard'. If they are the same woman, John's wife was Elizabeth (Carraway) Beard (P). The deed does not name her husband."
+    confidence: P
+    sources:
+      - fs-nc-estate-john-beard-1806
+      - wayne-nc-carraway-deed-1791
 conflicts:
+  - "Death: about 1810 (WikiTree, unsourced) vs the estate file indexed 'Beard, John (1806)', whose administrators gave bond 21 Nov 1806."
   - "Birthplace: Huntingdon, England (WikiTree, unsourced) vs Ireland by way of South Carolina (B. B. Beaird family tradition) vs Scottish Baird Y-DNA cluster (FamilyTreeDNA project)."
   - "Wayne Co. John Beard lived in a different district from Edmund and the Waldings (1786 tax list, 1790 census), so the father link is not clearly supported."
 open_questions:
   - No record yet names him as Edmund's father. Search Wayne Co. deeds, wills and estates 1779–1810 for 'my son Edmund'.
   - The Thomas Carraway estate purchase of 1792 by Edmund and John Beard may show their link.
+  - The 1806 estate file names no heirs. Look for the land-sale account, a division of the estate, or deeds by the heirs to test whether Edmund was a son, and whether the buyers William and Winn Beard were sons.
 notes: "Hudson (2002 p. 9) says circumstantial evidence points to Edmund being the son of John Beaird of Wayne Co. but it is not known for certain. Treat as a working hypothesis (U)."
 sources:
   - hudson-beaird-2002
   - wayne-nc-tax-1786
   - wikitree-beaird-26
+  - ncgs-wayne-estate-index
+  - wayne-nc-carraway-deed-1791
+  - fs-nc-estate-john-beard-1806
 origin:
   flag: ie
   confidence: U

@@ -12,9 +12,78 @@ spouses:
       confidence: P
       sources:
         - etfr-mccullers-472
+facts:
+  - type: Church
+    text: "Descendant forum posts say William and Agnes were early members of Mulberry Baptist Church by 1818."
+    confidence: U
+    sources:
+      - gcom-mccullers-44
+  - type: Death
+    text: "A descendant wrote that Agnes died sometime in the 1840s, before William moved to Texas with his daughter and her husband."
+    confidence: U
+    sources:
+      - gcom-mccullers-45
+  - type: Family tradition
+    text: "Agnes, and Sarah Crockett (who married John Goodgame), were reported to be second cousins of Davy Crockett; the descendant who reported it said many had researched the claim with no proof. Agnes and Sarah were also said to be sisters, likewise unproven."
+    confidence: U
+    sources:
+      - gcom-mccullers-45
+      - gcom-mccullers-48
+  - type: Maiden name
+    text: "Gandrud, Marriage Records of Bibb County, Alabama, 1820-1860, p. 8, note to the 1820 marriage of Benjamin Beard and Caroline McCullers: 'She was dau. of Wm. McCullers and wife Agnes (Crockett) McCullers.' Compiled, but the source of Agnes's maiden name Crockett."
+    confidence: P
+    sources:
+      - gandrud-bibb-marr
+  - type: Court
+    text: "April term 1830, Bibb Co., Alabama, circuit court (Records Book 1, pp. 54-56), abstract by Jacquelyn Cox Otts (1993): 'Sarah Goodgame (by her next friend) vs John Goodgame - Divorce'. 'Sarah's next friend was William McCullers.' Sarah married John in Georgia; she left him in 1828; later in 1830 her next friend asked for dismissal of the bill. Acting as next friend shows a close connection between William and Sarah, but does not state a relationship."
+    confidence: P
+    sources:
+      - algenweb-bibb-circuit-1826-36
+  - type: Family tradition (Davy Crockett)
+    text: "Agnes was 'reported to be' a second cousin of Davy Crockett, together with Sarah Crockett (wife of John Goodgame). The statement is from a 2005 forum post by a descendant, who added that 'many have researched that claim with no proof' and that he believed the story 'came out of Texas'. No record or cited source supports it."
+    confidence: U
+    sources:
+      - gcom-mccullers-45
+  - type: Family tradition (provenance)
+    text: "The second-cousin statement is documented earlier for Sarah, not Agnes: Goodspeed's Biographical and Historical Memoirs of Southern Arkansas (1890, pp. 719-720), sketch of Sarah's grandson Capt. John A. Goodgame: 'whose maiden name was Sarah E. Crockett was a second cousin of David Crockett, and was born in Georgia'. A competing 1893 family memorandum called Sarah 'a sister of David Crockett', which the Bible record of John and Rebecca (Hawkins) Crockett's children rules out. Whether Agnes shared Sarah's claimed kinship depends on Agnes and Sarah being sisters or otherwise related, which is also unproven."
+    confidence: U
+    sources:
+      - goodspeed-arkansas-1890-goodgame
+      - gcom-crockett-2946
+      - wikitree-crockett-597
+  - type: Research note (Sarah Crockett Goodgame)
+    text: "Sarah Crockett, born 1780, died 30 Sep 1853, buried at Mullins Cemetery, Chilton Co., Alabama; her gravestone reads 'Born in Virginia A.D. 1780 moved to Georgia, in early life. Removed to Alabama in 1819.' She married John (Chapman) Goodgame. WikiTree lists her parents as unknown. She was an early member of Mulberry Baptist Church with William and Agnes, and William was her next friend in the 1830 divorce. The claim that she and Agnes were sisters is from forum posts only. No person file is added for Sarah because no record links her to Agnes."
+    confidence: U
+    sources:
+      - chilton-hist-sarah-goodgame-grave
+      - wikitree-crockett-597
+      - gcom-mccullers-44
+      - gcom-mccullers-48
+      - gcom-crockett-3595
+  - type: Research note (candidate kin)
+    text: "Second cousins share great-grandparents. Davy Crockett's grandfather David Crockett and his wife Elizabeth were killed in 1777 near Rogersville, Tennessee; the Direct Descendants society's documented list gives six sons (William, John, Robert, Joseph, Alexander, James) and says nothing is proved about the grandfather's siblings. For Agnes to be Davy's second cousin on his father's side, her father would have to be a grandson of a brother of the elder David. No record found names Agnes's parents or birthplace."
+    confidence: U
+    sources:
+      - dddc-elder-david-family
 open_questions:
   - Birth, death and parents not yet found in records checked for this tree.
+  - Whether Agnes and Sarah Crockett Goodgame were sisters.
+  - "Find Agnes's birth year and birthplace (1820-1840 Alabama census age brackets; a grave or Bible record) and her parents."
+  - "Read the original Bibb Co. circuit court file of Sarah Goodgame vs John Goodgame (1830) for any statement of kinship with William or Agnes McCullers."
 notes: Probable mother of Caroline C. (McCullers) Beaird (Gandrud note; East Texas Family Records query).
+conflicts:
+  - "Sarah's birthplace: Virginia (gravestone; 1850 census as reported on the forum) vs Georgia (Goodspeed 1890)."
+  - "Sarah's relationship to Davy Crockett: sister (1893 memorandum; Boddie, Historical Southern Families vol. IV) vs second cousin (Goodspeed 1890). The sister claim is contradicted by the Bible record of Davy's siblings."
 sources:
   - etfr-mccullers-472
   - gandrud-bibb-marr
+  - gcom-mccullers-44
+  - gcom-mccullers-45
+  - gcom-mccullers-48
+  - algenweb-bibb-circuit-1826-36
+  - goodspeed-arkansas-1890-goodgame
+  - gcom-crockett-2946
+  - wikitree-crockett-597
+  - chilton-hist-sarah-goodgame-grave
+  - gcom-crockett-3595
+  - dddc-elder-david-family
