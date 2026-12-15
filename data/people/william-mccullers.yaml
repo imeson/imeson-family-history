@@ -49,6 +49,29 @@ facts:
     sources:
       - gcom-mccullers-48
       - algenweb-bibb-circuit-1826-36
+  - type: Census (possible)
+    text: "1820 census, Walton Co., Georgia, p. 256: a William Mccullers heads a household. The FamilySearch lookup reports no Crockett or Goodgame neighbours, and no Crocketts in Walton Co. in 1820 or 1830. Whether this William is Agnes's husband is not established (U)."
+    confidence: U
+    sources:
+      - fs-XHG6-5QR
+  - type: Census and land (other leads)
+    text: "Other leads reported by the FamilySearch lookup: a William McCullers in Jackson Co., Georgia, district 253, in 1830 (ark 1:1:XHGL-BFW), and a William land entry at the Cahaba land office, Dallas Co., Alabama, 2 Mar 1826 (ark 1:1:6JJB-P7N3). Neither is identified with this William (U)."
+    confidence: U
+    sources:
+      - fs-XHGL-BFW
+      - fs-6JJB-P7N3
+  - type: Census (corrected lead)
+    text: "1840 census, Talladega Co., Alabama, p. 281: the FamilySearch lookup reports the indexed 'McCULER' entry is David McCuler, with 1 male 30-40, 1 female 20-30 and young children, and no enslaved people. It is not Agnes or William. David G. McCullers appears in Talladega Co. deeds in 1846-47."
+    confidence: P
+    sources:
+      - fs-XHB4-5H4
+      - fs-img-talladega-deeds-mccullers
+      - talladega-1840-index
+  - type: Marriage index
+    text: "Bibb Co., Alabama, marriage index (typed list, image 551 of DGS 005175923): 'Beard, Edmond O. to Gildger Goodgame' and 'Beard, Benjamin to Caroline McCullers', with no dates or book pages. The list has no Crockett entries."
+    confidence: P
+    sources:
+      - fs-img-bibb-marr-index-551
 open_questions:
   - Confirm the 1870 Smith County census image first-hand.
   - Parents and origin unknown. Forum researchers could not separate the Bibb Co. William from other Georgia Williams; they describe one Georgia McCullers group as from North Carolina and another as from Ireland (Alexander McCullers's pension, as reported on the forum), neither tied to him (U).
@@ -63,3 +86,10 @@ sources:
   - morgan-ga-tax-1818
   - hudson-beaird-2002
   - algenweb-bibb-circuit-1826-36
+  - fs-XHG6-5QR
+  - fs-XHGL-BFW
+  - fs-6JJB-P7N3
+  - fs-XHB4-5H4
+  - fs-img-talladega-deeds-mccullers
+  - talladega-1840-index
+  - fs-img-bibb-marr-index-551
