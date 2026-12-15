@@ -47,6 +47,11 @@ facts:
     confidence: P
     sources:
       - hudson-beaird-2002
+  - type: Marriage index
+    text: "Bibb Co., Alabama, marriage index (typed list, image 551): 'Beard, Benjamin to Caroline McCullers', no date. Consistent with the 1820 licence and marriage recorded by Gandrud."
+    confidence: P
+    sources:
+      - fs-img-bibb-marr-index-551
 conflicts:
   - "Death place: Dallas, Dallas Co. (compiled genealogy) vs Tyler, Smith Co. (Loughery 1897: both parents of B. B. Beaird \"died at Tyler ... about 1870\")."
   - "Birth place Milledgeville, GA (compiled list) vs probably Hancock Co. (Edmund lived in Hancock until about 1806; Baldwin Co. not settled until about 1803–1806). Birth date 20 Jun 1799 (compiled list) vs 30 Jul 1799 (family Bible page, Hudson p. 7)."
@@ -58,3 +63,4 @@ sources:
   - gandrud-bibb-marr
   - hudson-beaird-2002
   - bbbeaird-1908-origin-tradition
+  - fs-img-bibb-marr-index-551

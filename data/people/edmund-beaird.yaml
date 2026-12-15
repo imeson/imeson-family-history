@@ -73,6 +73,18 @@ facts:
       - bbbeaird-1908-origin-tradition
       - beaird-forum-284-edmund-father-ireland
       - hudson-beaird-2002
+  - type: Son's marriage
+    text: "Bibb Co., Alabama, marriage index (typed list, image 551): 'Beard, Edmond O. to Gildger Goodgame', no date. Hudson (2002) transcribes the marriage bond of 9 Sept 1819 in Cahawba Co., Alabama, between Edmond Oliver Beaird and Eliza Goodgame, with Edmond Beaird as security, and the marriage on 7 Oct 1819. The family Bible gives Edmond O. Beaird's birth as 26 Sept 1801. So Edmond O. is a son of Edmund, not Edmund himself (P). Whether 'Gildger' is the same bride as Eliza is likely but not stated (P)."
+    confidence: P
+    sources:
+      - fs-img-bibb-marr-index-551
+      - hudson-beaird-2002
+  - type: Research note (Goodgame link)
+    text: "If Gildger/Eliza Goodgame was a daughter of John Goodgame and Sarah (Crockett) Goodgame, as the compiled Goodgame line lists ('Eliza Glidger (Goodgame) Beaird'), then Edmund's son married a Goodgame daughter. That would be another link between the Beaird/McCullers and Goodgame families in Bibb Co., but it says nothing about Agnes's parentage (U)."
+    confidence: U
+    sources:
+      - wikitree-crockett-597
+      - hudson-beaird-2002
 conflicts:
   - "Birth about 1761 (1850 census age 89) vs 1749 (2000 forum posts); death 1851 or 1852, no record found in Bibb or Autauga (Hudson)."
   - "Online trees merge him with the older Edmond Beard of Wilkes/Burke Co., GA, whose wife was Keziah (Revolutionary soldier, d. before 1802). They are different men."
@@ -84,3 +96,5 @@ sources:
   - genforum-beard-301
   - hudson-beaird-2002
   - wayne-nc-walding-will-1789
+  - fs-img-bibb-marr-index-551
+  - wikitree-crockett-597
