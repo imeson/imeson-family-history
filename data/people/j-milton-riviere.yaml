@@ -31,6 +31,11 @@ spouses:
         - fs-LZ5L-7CB
 facts:
   - type: Census
+    text: "1830 census, Upson Co., Georgia: Milton Reviere (FamilySearch index)."
+    confidence: P
+    sources:
+      - fs-XHGB-VDC
+  - type: Census
     text: "1850 Pike Co., Georgia, household 718: Wilton Reviere, 44, born Georgia, with Elisabeth 40 and children including Richard A., age 1."
     confidence: C
     sources:
@@ -40,14 +45,19 @@ facts:
     confidence: U
     sources:
       - fs-LZ5L-7CB
+conflicts:
+  - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
 open_questions:
-  - No marriage record, 1860 census, or estate yet found for Milton/Wilton.
+  - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
+  - No 1860 census or estate yet found for Milton/Wilton.
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household; relationships not stated on the census)."
 sources:
   - fs-MZYC-65N
   - fs-LZ5L-7CB
   - fs-LHSZ-5NX
+  - fs-XHGB-VDC
+  - upson-marr-bookA-index-r
 origin:
   flag: fr
   confidence: U

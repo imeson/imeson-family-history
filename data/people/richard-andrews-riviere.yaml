@@ -56,6 +56,11 @@ facts:
     sources:
       - fs-MZYC-65R
   - type: Census
+    text: "1870 Beat 4, Neshoba Co., Mississippi: Richard Revier, 20, born Georgia, living in the household of William W Foy. Identification with this Richard is unproven (U)."
+    confidence: U
+    sources:
+      - fs-MFSK-2RS
+  - type: Census
     text: "1880 Tyler, Smith Co., Texas, ED 94: R. A. Reviere, 27, born Georgia, single, cotton broker, boarding with Wm. W. Sharp; father and mother both born Georgia. Age 27 (about 1853) conflicts with the Oakwood grave birth 19 Aug 1849."
     confidence: C
     sources:
@@ -71,9 +76,9 @@ facts:
     sources:
       - fs-img-riviere-probate-1906
 conflicts:
-  - "1880 age 27 vs grave birth 19 Aug 1849."
-  - "Mollie death 1945 (grave) vs 1954 in some forum titles."
-  - "FamilySearch tree LZ5L-WCK places his birth in Upson Co., Georgia, and attaches an 1870 Neshoba Co., Mississippi, census that may be a different man (U)."
+  - "1880 age 27 (about 1853) vs grave birth 19 Aug 1849; the 1870 Neshoba age 20 fits 1849 better if that census is him (U)."
+  - "Mollie death 1945 vs 1954: resolved as 12 Oct 1945 (C, Texas death index fs-K393-5JZ)."
+  - "FamilySearch tree LZ5L-WCK places his birth in Upson Co., Georgia, and attaches an 1870 Neshoba Co., Mississippi, census: Richard Revier, 20, born GA, in the William W Foy household, Beat 4 (ark MFSK-2RS). Age 20 fits the 1849 birth, but nothing links that household to the Pike Co. family (U)."
 open_questions:
   - "Parent link is P only: the 1850 Pike household lists Richard A., age 1, with Wilton and Elisabeth, but the census states no relationships. A record that names his parents would raise this to C."
   - 1900 Tyler census not found under any spelling variant (likely mis-indexed); parents' birthplaces otherwise open beyond the 1880 Georgia–Georgia report.
@@ -89,6 +94,7 @@ sources:
   - fs-MZYC-65R
   - fs-MZYC-65N
   - fs-LZ5L-WCK
+  - fs-MFSK-2RS
   - gcom-riviere-ga
 origin:
   flag: fr

@@ -2001,3 +2001,43 @@ sources:
     title: "Texas Legislative Reference Library: member profile, Benjamin Bryant Beaird (1 Aug 1840 – 20 Jan 1915)"
     url: https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=3505
     type: record
+  - id: fs-M8G5-S21
+    title: "FamilySearch: 1880 census, Cuthbert, Randolph Co., Georgia, ED 59, sheet 117B: Arthur Hood"
+    url: https://www.familysearch.org/ark:/61903/1:1:M8G5-S21
+    type: familysearch
+  - id: fs-K393-5JZ
+    title: "FamilySearch: Texas Deaths 1890-1977, Mollie C Riviere, died 12 Oct 1945, Tyler, certificate 45798"
+    url: https://www.familysearch.org/ark:/61903/1:1:K393-5JZ
+    type: familysearch
+  - id: fs-K393-5J4
+    title: "FamilySearch: Texas Deaths 1890-1977, duplicate index entry for Mollie C Riviere under R A Riviere"
+    url: https://www.familysearch.org/ark:/61903/1:1:K393-5J4
+    type: familysearch
+  - id: fs-MFSK-2RS
+    title: "FamilySearch: 1870 census, Beat 4, Neshoba Co., Mississippi, household 1026: Richard Revier, 20, in William W Foy household"
+    url: https://www.familysearch.org/ark:/61903/1:1:MFSK-2RS
+    type: familysearch
+  - id: fs-XHGB-VDC
+    title: "FamilySearch: 1830 census, Upson Co., Georgia: Milton Reviere"
+    url: https://www.familysearch.org/ark:/61903/1:1:XHGB-VDC
+    type: familysearch
+  - id: gcom-hood-5832
+    title: "Genealogy.com Hood forum: children of Robert and Elizabeth Hood, incl. John Bain Hood and Isabella Miller (Jacquelyn Marshall, 6 Feb 2007)"
+    url: https://www.genealogy.com/forum/surnames/topics/hood/5832/
+    type: article
+  - id: gcom-hood-6120
+    title: "Genealogy.com Hood forum: Arthur Hood, parents Isabella Miller and John Bain Hood (Jacquelyn Marshall, 30 May 2008)"
+    url: https://www.genealogy.com/forum/surnames/topics/hood/6120/
+    type: article
+  - id: genforum-hood-5189
+    title: "Genforum Hood: obituary of John B. Hood, The Athens Post, 20 Mar 1863 (quoted by Vickie White, 11 Mar 2004)"
+    url: https://www.genforum.genealogy.com/forum/surnames/topics/hood/5189/
+    type: article
+  - id: fbc-tyler-sketch-1938
+    title: "Historical Sketch, First Baptist Church Tyler, Texas, 1848-1938, by R. A. Dean (East Texas Genealogical Society transcription)"
+    url: https://www.etgsaux.online/txsmith/churches/baptist/fbc/fbchist.shtml
+    type: article
+  - id: upson-marr-bookA-index-r
+    title: "Upson Co., Georgia, Marriage Book A (1825-1858), handwritten index, R page (Jossey site images)"
+    url: https://www.thehouseofjossey-josey.org/Upson%20Co,%20GA,%20Marriages,%201825-1915/Upson%20Co,%20GA,%20Marriages,%20Book%20A,%201825-1858/Index/R.jpg
+    type: image
