@@ -1,6 +1,6 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: elizabeth-melinda-riviere
-name: Elizabeth Melinda (Elliot?) Riviere
+name: Elizabeth Melinda (Elliott) Riviere
 sex: F
 living: false
 confidence: P
@@ -20,15 +20,63 @@ spouses:
       sources:
         - fs-MZYC-65N
         - fs-LZ5L-7CB
+parents:
+  father: andrew-elliott
+  mother: mary-elliott
+  confidence: P
+  sources:
+    - fs-img-upson-will-andrew-elliott-1857
+    - fs-img-upson-estate-andrew-elliott-1863
+    - wikitree-elliott-9788
 facts:
   - type: Census
     text: "1850 Pike Co., Georgia, household 718: Elisabeth, 40, born Georgia, in the Wilton Reviere household with Richard A., age 1."
     confidence: C
     sources:
       - fs-MZYC-65N
+  - type: Will
+    text: "Will of Andrew Elliott of Upson Co., Georgia, dated 5 Apr 1857, with codicils of 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862: item 7, 'I hereby constitute & appoint my beloved Son in law Milton Riviere Executor'. The residue goes equally to 'all of my children'. The will does not name the daughter who was Milton's wife."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
+  - type: Estate
+    text: "Executor's return for 1863 of the estate of Andrew Elliott, sworn 12 May 1864 by Milton Riviere, executor: equal shares paid to Malinda Driggers, J. M. Hicks, Tho. Hamilton, Marcena White, Mary Ann Hicks, Wm B. Smith and Milton Rivire, with smaller shares to Wm H. Dean, Aby Bins, Geo W. Bins and Jno F. Bins, and to Isaiah Elliott. Milton's share equals those of the daughters' husbands, so he received a child's share in right of his wife."
+    confidence: C
+    sources:
+      - fs-img-upson-estate-andrew-elliott-1863
+  - type: Estate
+    text: "Inventory of Andrew Elliott's estate, 15 Dec 1862 (FamilySearch OCR, image not viewed): accounts listed under 'Malinda Driggers', 'Elizabeth River' and 'Milton Rivine'. 'Elizabeth River' is probably Elizabeth (Elliott) Riviere (U reading)."
+    confidence: U
+    sources:
+      - fs-img-upson-estate-andrew-elliott-inv-1862
+  - type: Marriage search
+    text: "The typed Upson Co., Georgia, marriage list for Books A-B (1825-1860) has no marriage of Milton or Wilton Riviere and no Riviere-Elliott marriage. The Riviere entries are Thomas W. (1840), Thomas R. (1852), John M. (1854), William (1855) and James F. (1856)."
+    confidence: P
+    sources:
+      - upson-marr-booksAB-list
+  - type: Census (context)
+    text: "1860 Upson Co., Georgia, 494th District G.M., dwelling 967: Andrew Elliott 77 (born North Carolina) and Mary 70, with Driggers Malinda, 51, female, born Georgia, occupation 'Serving', and two others. The 1863 estate return shows Malinda Driggers receiving a full child's share, so she is a separate daughter of Andrew, not Elizabeth."
+    confidence: P
+    sources:
+      - uscensus-upson-1860-p659
+      - fs-img-upson-estate-andrew-elliott-1863
+  - type: Compiled tree
+    text: "WikiTree lists a Malinda Elliott among the children of Andrew Nelson Elliott and Mary (Paschall) Elliott (unsourced family tree). The estate records show Malinda as a daughter, but she is Malinda Driggers, a sister of Elizabeth, not Elizabeth herself."
+    confidence: U
+    sources:
+      - wikitree-elliott-9788
 open_questions:
-  - Maiden name Elliot is U (FamilySearch tree LZ5L-7XC only; unsourced). Elliott parents not added.
-notes: "Probable mother of Richard Andrews Riviere Sr. (P from the 1850 Pike household; census states no relationships). FamilySearch tree LZ5L-7XC gives birth 5 Feb 1809, Upson Co., Georgia, and maiden name Elliot (U)."
+  - "Which daughter of Andrew Elliott was Milton's wife is inferred, not stated: the will calls Milton a son-in-law and the estate pays him a child's share, but neither names her. Identification with Elizabeth Melinda rests on Milton being her husband (P)."
+  - "Whether 'Elizabeth River' in the 1862 inventory (OCR only) is this Elizabeth."
+conflicts:
+  - "Earlier passes treated the maiden name Elliot as U (FamilySearch tree LZ5L-7XC only). Andrew Elliott's will naming Milton Riviere as son-in-law now supports Elliott as her maiden name (P), though the will does not name her."
+notes: "Daughter of Andrew Elliott and Mary (Elliott) of Upson Co., Georgia (P): Andrew's 1857 will names son-in-law Milton Riviere as executor, and the 1863 estate return pays Milton a child's share. Probable mother of Richard Andrews Riviere Sr. (P from the 1850 Pike household; census states no relationships). FamilySearch tree LZ5L-7XC gives birth 5 Feb 1809, Upson Co., Georgia, and maiden name Elliot (now supported as Elliott, P)."
 sources:
   - fs-MZYC-65N
   - fs-LZ5L-7XC
+  - fs-img-upson-will-andrew-elliott-1857
+  - fs-img-upson-estate-andrew-elliott-1863
+  - fs-img-upson-estate-andrew-elliott-inv-1862
+  - upson-marr-booksAB-list
+  - uscensus-upson-1860-p659
+  - wikitree-elliott-9788

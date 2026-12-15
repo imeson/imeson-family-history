@@ -1,0 +1,72 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andrew-elliott
+name: Andrew (Nelson?) Elliott
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Andrew Elliott
+birth:
+  date: 13 Dec 1782
+  confidence: P
+  sources:
+    - fag-68360171
+    - upson-martin-cemetery
+death:
+  date: 4 Sep 1862
+  place: Upson Co., Georgia
+  confidence: P
+  sources:
+    - fag-68360171
+    - upson-martin-cemetery
+burial:
+  place: Martin Cemetery, Upson Co., Georgia
+  confidence: P
+  sources:
+    - fag-68360171
+spouses:
+  - person: mary-elliott
+facts:
+  - type: Census
+    text: "1830 Upson Co., Georgia, heads of households: Andw. W. Elliott. 1840 Upson index: Elliott, Andrew, p. 36."
+    confidence: P
+    sources:
+      - upson-1830-heads
+      - upson-1840-index
+  - type: Census
+    text: "1850 Upson Co., Georgia, household 162: Elliott, Andrew, 60, farmer, born Ga., with Mary 50."
+    confidence: C
+    sources:
+      - upson-1850-pt1
+  - type: Census
+    text: "1860 Upson Co., Georgia, 494th District G.M., dwelling 967: Elliott, Andrew, 77, farmer, born N Carolina, with Mary 70, born Georgia, and Driggers Malinda, 51, 'Serving'."
+    confidence: C
+    sources:
+      - uscensus-upson-1860-p659
+  - type: Will
+    text: "Will dated 5 Apr 1857, codicils 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862. Leaves his wife Mary the land and household goods during widowhood; makes bequests to his grandson Josiah Elliott (item 4) and mentions his daughter Margaret (item 8); appoints son-in-law Milton Riviere executor; residue equally to all his children."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
+  - type: Estate
+    text: "Executor's return for 1863, sworn by Milton Riviere 12 May 1864, pays shares to Wm H. Dean, Aby Bins, Geo W. Bins, Malinda Driggers, J. M. Hicks, Tho. Hamilton, Marcena White, Mary Ann Hicks, Wm B. Smith, Jno F. Bins, Isaiah Elliott and Milton Rivire."
+    confidence: C
+    sources:
+      - fs-img-upson-estate-andrew-elliott-1863
+conflicts:
+  - "Birthplace: Georgia (1850 census; Find a Grave) vs North Carolina (1860 census). WikiTree gives North Carolina."
+  - "Middle name Nelson appears on Find a Grave and WikiTree; not seen in the records checked."
+  - "Death 4 Sep 1862 (gravestone, Find a Grave) is consistent with the will being proved 6 Oct 1862."
+open_questions:
+  - Parents and origin unknown. Both reported birthplaces are in the United States, so no origin flag is given.
+  - "Identify the daughter Margaret named in item 8 of the will, and how the Bins, Dean and Isaiah Elliott payees relate to the children."
+notes: "Father-in-law of J. Milton Riviere per his 1857 will. Probable father of Elizabeth Melinda (Elliott) Riviere (P)."
+sources:
+  - fag-68360171
+  - upson-martin-cemetery
+  - upson-1850-pt1
+  - uscensus-upson-1860-p659
+  - upson-1830-heads
+  - upson-1840-index
+  - fs-img-upson-will-andrew-elliott-1857
+  - fs-img-upson-estate-andrew-elliott-1863
