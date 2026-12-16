@@ -82,10 +82,28 @@ facts:
     confidence: U
     sources:
       - fs-KZDF-4TJ
+  - type: Deed
+    text: "Lincoln Co., Georgia, deed of 8 May 1811 to Thomas Hemphill: 'Andrew Elliot and Polly Elliott his wife' (recorded 14 Apr 1821; ark 3:1:3Q9M-CS42-GQR8-8). Names Andrew's wife as Polly (C). An 1817 deed on the same image bounds 'land of Andrew Elliott & William Evans'."
+    confidence: C
+    sources:
+      - fs-img-lincoln-hemphill-deed-1811
+  - type: Land (circumstantial)
+    text: "3 Mar 1807 Lincoln Co. survey for William Paschall, chain bearers Andrew Elliott and Phillip Dill (ark 3:1:9392-V8BC-1). The 1811 Hemphill deed bounds William Paschall's land, and the 1813 Wilkes return of William Paschal's estate lists Andrew hiring a slave (ark 3:1:3QS7-L93L-TFPB). With the earlier Paschal estate abstracts, this puts Andrew repeatedly in the Paschal family circle, consistent with Polly being a Paschall daughter, but no record names her maiden name or parents."
+    confidence: P
+    sources:
+      - fs-img-lincoln-survey-1807
+      - fs-img-lincoln-hemphill-deed-1811
+      - fs-img-wilkes-paschal-estate-1813
+      - early-records-ga-wilkes-paschal-est
+  - type: Compiled tree
+    text: "FamilySearch Family Tree 9VSF-JB4, Mary Polly Paschall, gives her parents as William Paschall (PH43-XG3, 1753-1807) and Mary Hammock (GHW3-7GP). Unsourced (U)."
+    confidence: U
+    sources:
+      - fs-9VSF-JB4
 conflicts:
   - "Birth: 6 Jan 1789 (gravestone) vs 6 Jan 1791 (compiled Paschal genealogy)."
 open_questions:
-  - Maiden name Paschall is compiled only (U); no record seen that names her parents. Look for the division or returns of William Paschal Sr.'s estate naming heirs, or a deed from his heirs.
+  - Maiden name Paschall is compiled only (U). The circumstantial evidence (Andrew in the Paschal circle in Lincoln and Wilkes, 1807-1815) is consistent with it but names no relationship; no record seen names her parents. Look for the division or returns of William Paschal Sr.'s estate naming heirs, or a deed from his heirs.
   - Her link as mother of Elizabeth Melinda is P, inferred through her husband Andrew.
 notes: "Wife Mary of Andrew Elliott (C from his will). Probable mother of Elizabeth Melinda (Elliott) Riviere (P)."
 sources:
@@ -100,3 +118,7 @@ sources:
   - fs-MZMV-B73
   - fs-XHGB-K6H
   - fs-KZDF-4TJ
+  - fs-img-lincoln-hemphill-deed-1811
+  - fs-img-lincoln-survey-1807
+  - fs-img-wilkes-paschal-estate-1813
+  - fs-9VSF-JB4

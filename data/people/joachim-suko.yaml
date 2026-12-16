@@ -29,4 +29,19 @@ conflicts:
   - "Birth year: family scans 1809 vs WikiTree/Flegel secondary 1808—prefer 1808 as P."
   - "Father Yakum b. 1791 on the chart is chronologically implausible (about age 17 at Joachim's birth) and is flagged Unverified/probably wrong; WikiTree names Joachim Sucko × Maria Dorothea Rominger instead."
 notes: "Samuel's father. Secondary sources (WikiTree citing Drefs/Flegel) give b. 8 Aug 1808, m. Wilhelmine Friederike Brunsch 23 Feb 1831 Tarutino, d. 12 Dec 1849 (P)."
-sources: [wikitree-sucko-2, bonnie-roloff-ancestor-chart]
+facts:
+  - type: Marriage (index)
+    text: "Odessa3, 'Bessarabian Marriages 1815-1832 (R. Drefs)': 'Suko, Joachim 23 Feb 1831 Brunsch, Friederika Tarutino'. A Koblenz extraction quoted on Odessa3 names 'ancestor Joachim Sucko b. 8 Aug 18 9 in Wilhelmsdorf, Poland - wife Friedaricka Brinsch'."
+    confidence: P
+    sources:
+      - odessa3-bess-suko
+  - type: Emigration (possible father)
+    text: "Odessa3, Hopf list of German emigrants from Poland to Russia: 'Sucko (Suko), Joachim 1814 Col. Wilhelmsdorf/Ostrolenka/Lomza/ D of W Russia ... with family'. A Joachim emigrating with a family in 1814 could be an elder Joachim, possibly this Joachim's father (U). It does not name the relationship, and the parent link stays U."
+    confidence: U
+    sources:
+      - odessa3-hopf-emigrants
+sources:
+  - wikitree-sucko-2
+  - bonnie-roloff-ancestor-chart
+  - odessa3-bess-suko
+  - odessa3-hopf-emigrants

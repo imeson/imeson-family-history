@@ -2285,3 +2285,63 @@ sources:
     title: "1860 census, Upson Co., Georgia, p. 548, dwelling 67 (USGenWeb Census Project transcription): Elliott, A, 60, female, Serving, born N Carolina, Pauper"
     url: https://www.us-census.org/pub/usgenweb/census/ga/upson/1860/pg00539.txt
     type: census
+  - id: rockett-goodgame-sarah-probate
+    title: "Rockett Genealogy: abstract of the loose estate records of Sarah Crockett Goodgame, Shelby Co., Alabama, probate office, 1858-1861, naming 'Eliza Beard, deceased, wife of Oliver Beard' and her children"
+    url: https://rockettgenealogy.com/documents/Goodgame_SarahCrockett_Probate.pdf
+    type: compiled
+  - id: odessa3-bess-births-roloff
+    title: "Odessa3 search, Bessarabia collection, 'Roloff': Bessarabian Births 1815-1832 (R. Drefs), 'Roloff, Samuel 8 May 1832 Kulm Christian Selgo, Wilhelmine' (film 1766535-2, entry 102)"
+    url: https://www.odessa3.org/search.html
+    type: index
+  - id: odessa3-bess-suko
+    title: "Odessa3 search, Bessarabia collection, 'Suko'/'Sucko': Bessarabian Marriages 1815-1832, 'Suko, Joachim 23 Feb 1831 Brunsch, Friederika Tarutino'; Koblenz extraction naming Joachim Sucko b. 8 Aug 1808/9 Wilhelmsdorf"
+    url: https://www.odessa3.org/search.html
+    type: index
+  - id: odessa3-hopf-emigrants
+    title: "Odessa3 search, Immigration collection: Hopf List of German Emigrants from Poland to Russia, 'Sucko (Suko), Joachim 1814 Col. Wilhelmsdorf/Ostrolenka/Lomza ... with family'"
+    url: https://www.odessa3.org/search.html
+    type: index
+  - id: fs-img-lincoln-survey-1807
+    title: "FamilySearch: Lincoln Co., Georgia, survey for William Paschall, 3 Mar 1807, 23 acres on Little River, chain bearers Andrew Elliott and Phillip Dill (image 280)"
+    url: https://www.familysearch.org/ark:/61903/3:1:9392-V8BC-1
+    type: familysearch
+  - id: fs-img-lincoln-mortgage-1811
+    title: "FamilySearch: Lincoln Co., Georgia, Deed Book K, mortgage of 8 May 1811, Andrew Elliott of Lincoln to William Evans, 100 acres 'part of a tract of land, formerly granted to Benjamin Elliott deceased' (image 74)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR1-PSGN-K
+    type: familysearch
+  - id: fs-img-lincoln-hemphill-deed-1811
+    title: "FamilySearch: Lincoln Co., Georgia, deed of 8 May 1811, 'Andrew Elliot and Polly Elliott his wife' to Thomas Hemphill, 100 acres 'part of a tract originally granted to Benjamin Elliot decd', recorded 14 Apr 1821 (image 80)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS42-GQR8-8
+    type: familysearch
+  - id: fs-img-lincoln-road-1811
+    title: "FamilySearch: Lincoln Co., Georgia, Inferior Court, road hands list, 22 Jul 1811, including 'Andrew Elliott 2' (image 496)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-V9VQ-V
+    type: familysearch
+  - id: fs-img-lincoln-evans-will-1815
+    title: "FamilySearch: Lincoln Co., Georgia, probate, will of William Evans, 4 Sep 1815, witnessed by Andrew Elliott and Thomas Tyler (image 314)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93G-JF8F
+    type: familysearch
+  - id: fs-img-wilkes-paschal-estate-1813
+    title: "FamilySearch: Wilkes Co., Georgia, estate return of William Paschal, 1813: Mary Paschal rents a plantation; 'Andrew Elliott 1 Negro' hired (image 42)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-TFPB
+    type: familysearch
+  - id: fs-img-benjamin-elliott-inventory-1794
+    title: "FamilySearch: Wilkes Co., Georgia, inventory of Benjamin Elliott, appraised 28 Dec 1793, recorded 11 Feb 1794 (image 116)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-893L-P85X
+    type: familysearch
+  - id: fs-img-lincoln-graves-paschall-1794
+    title: "FamilySearch: Lincoln Co., Georgia, deed, Graves to Paschall, 1794, adjoining land of 'Thos Elliott' (image 301)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS42-8SBB-J
+    type: familysearch
+  - id: fs-img-lincoln-aw-elliott-deed
+    title: "FamilySearch: Lincoln Co., Georgia, later deed naming 'A W Elliott & Polly Elliott his wife'"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR1-PSGV-T
+    type: familysearch
+  - id: fs-9WKH-VSS
+    title: "FamilySearch Family Tree: Benjamin Elliott (9WKH-VSS), b. 1750 Surry Co., NC, d. 1793 Wilkes Co., GA (unsourced)"
+    url: https://www.familysearch.org/tree/person/details/9WKH-VSS
+    type: tree
+  - id: fs-9VSF-JB4
+    title: "FamilySearch Family Tree: Mary Polly Paschall (9VSF-JB4), parents given as William Paschall and Mary Hammock (unsourced)"
+    url: https://www.familysearch.org/tree/person/details/9VSF-JB4
+    type: tree
