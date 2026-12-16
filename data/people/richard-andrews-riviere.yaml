@@ -75,10 +75,17 @@ facts:
     confidence: C
     sources:
       - fs-img-riviere-probate-1906
-  - type: Census (open question)
-    text: "1860 Upson Co., Georgia, p. 561, 561st District, Thomaston PO, dwelling 183, family 163, image viewed: C M Riviere, 37, female, farmer, personal estate 1260, born Georgia; C E 16 F; Richd 14 M; Andrews 11 M; M V 7 F, all born Georgia. No Milton is in the household. Richard Andrews was born 19 Aug 1849, so he would be 10 in 1860, close to 'Andrews 11' but not to 'Richd 14'. C M, born about 1823, cannot be his mother Elizabeth (about 40 in 1850). The 1850 Pike Co. household of Wilton and Elisabeth with Richard A., age 1, remains the basis for his parents (P). Whether the 1860 household is related to Milton's family (for example a son's household) is unknown."
-    confidence: U
+  - type: Census (related household)
+    text: "1860 Upson Co., Georgia, p. 561, 561st District, Thomaston PO, dwelling 183, family 163, image viewed: C M Riviere, 37, female, farmer, personal estate 1260, born Georgia; C E 16 F; Richd 14 M; Andrews 11 M; M V 7 F, all born Georgia. No Milton is in the household. Richard Andrews was born 19 Aug 1849, so he would be 10 in 1860, close to 'Andrews 11' but not to 'Richd 14'. C M, born about 1823, cannot be his mother Elizabeth (about 40 in 1850). The 1850 Pike Co. household of Wilton and Elisabeth with Richard A., age 1, remains the basis for his parents (P). The household is now identified as that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere (P; see next fact), a different Riviere family."
+    confidence: P
     sources:
+      - fs-img-1860-upson-riviere
+  - type: Census (identification)
+    text: "The 1860 Upson Co., Georgia, 'C M Riviere' household (C M 37 F, C E 16, Richd 14, Andrews 11, M V 7) matches the 1850 Upson household 208: 'Reviere, T. W. 39 m Farmer Ga.; Caroline 24 f; Caroline E. 6 f; Richard 5 m; Andrew 2 m'. The children are the same ten years on (Caroline E. 6 to 16, Richard 5 to 14, Andrew 2 to 11); Caroline's age differs by three years (24 to 37). The Upson loose estate records list has '1159. Riviere, Caroline M. 1861-1891' and '1162. Riviere, Thomas W. 1861'. So C M is Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere (P), not Milton's widow or a daughter-in-law of Milton. This supports the earlier conclusion that the Upson Richard, son of Thomas W. and Caroline, is not this Richard Andrews (P)."
+    confidence: P
+    sources:
+      - upson-1850-pt1
+      - upson-loose-estates-list
       - fs-img-1860-upson-riviere
 conflicts:
   - "1880 age 27 (about 1853) vs grave birth 19 Aug 1849; the 1870 Neshoba age 20 fits 1849 better if that census is him (U)."
@@ -87,7 +94,7 @@ conflicts:
 open_questions:
   - "Parent link is P only: the 1850 Pike household lists Richard A., age 1, with Wilton and Elisabeth, but the census states no relationships. A record that names his parents would raise this to C."
   - 1900 Tyler census not found under any spelling variant (likely mis-indexed); parents' birthplaces otherwise open beyond the 1880 Georgia–Georgia report.
-  - "Identify the 1860 Upson 'C M Riviere' household (C M 37 F, C E 16, Richd 14, Andrews 11, M V 7). If its Andrews, 11, were Katie's Richard Andrews, his mother would be C M, not Elizabeth; nothing found so far supports that, and the lineage is left unchanged."
+  - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not this Richard Andrews's family. The lineage is unchanged."
 notes: "Parents now identified as probable: J. Milton \"Wilton\" Riviere/Reviere and Elizabeth Melinda (Elliot?) of the 1850 Pike Co., Georgia, household (P; census states no relationships; FamilySearch tree LZ5L-WCK agrees). 1880 census confirms Georgia birth and Georgia-born parents (C). Ruled out earlier (P): Francis Riviere × Elizebeth Bellah; Thomas W. Riviere and Caroline M. Andrews's son Richard (widowed farmer in Thomaston, Upson Co., GA, in 1880 while this Richard was in Tyler). Possible surname origin (U only): French Huguenot via the Revere/Riveer family of Lancaster Co., Virginia, ending in Peter Revere / \"Pierre Riviere\". Online trees that place that Peter’s parents in Blois and Sainte-Foy confuse this line with Paul Revere's unrelated Rivoire family."
 sources:
   - fag-64383216
@@ -103,6 +110,8 @@ sources:
   - fs-MFSK-2RS
   - gcom-riviere-ga
   - fs-img-1860-upson-riviere
+  - upson-1850-pt1
+  - upson-loose-estates-list
 origin:
   flag: fr
   confidence: U

@@ -23,5 +23,14 @@ parents:
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
 spouses:
   - person: justina-fredrich
+facts:
+  - type: Birth record (index)
+    text: "Odessa3, 'Bessarabian Births 1815-1832 (R. Drefs)': 'Roloff, Samuel 8 May 1832 Kulm Christian Selgo, Wilhelmine' (film 1766535-2, entry 102). This confirms the compiled parents Christian Roloff and Wilhelmine (Selcho) (P). Births of siblings to the same parents at Kulm: Maria 1825, Johann 1826, Georg Adam 1828 and Karl Gottlieb 1829."
+    confidence: P
+    sources:
+      - odessa3-bess-births-roloff
+conflicts:
+  - "Birth date: 6 May 1832 (compiled tree, brp-i15689) vs 8 May 1832 (Odessa3 Bessarabian births index)."
 sources:
   - brp-i15689
+  - odessa3-bess-births-roloff

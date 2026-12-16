@@ -85,6 +85,12 @@ facts:
     sources:
       - wikitree-crockett-597
       - hudson-beaird-2002
+  - type: Son's wife's family (Goodgame estate)
+    text: "Loose estate records of Sarah (Crockett) Goodgame, Shelby Co., Alabama, probate office (abstract posted on rockettgenealogy.com): the petition of 22 Oct 1858 lists among her descendants 'Eliza Beard, deceased, wife of Oliver Beard, whose children are: James M., John T., William, Mary, and Edmund, all of whom reside in Texas'. The list of heirs includes 'Children (9) of Eliza Beard, deceased', and a later entry (8 Jan 1861) names 'Edmund O. Beaird of Natchitoches Parish, LA'. So Eliza (Gildger) Goodgame, wife of Edmund's son Edmond Oliver, was a daughter of Sarah (Crockett) Goodgame and, presumably, her husband John Goodgame (P; transcribed abstract, original not seen). This links the Beaird family to Sarah's family but says nothing about Agnes (Crockett) McCullers's parentage."
+    confidence: P
+    sources:
+      - rockett-goodgame-sarah-probate
+      - hudson-beaird-2002
 conflicts:
   - "Birth about 1761 (1850 census age 89) vs 1749 (2000 forum posts); death 1851 or 1852, no record found in Bibb or Autauga (Hudson)."
   - "Online trees merge him with the older Edmond Beard of Wilkes/Burke Co., GA, whose wife was Keziah (Revolutionary soldier, d. before 1802). They are different men."
@@ -98,3 +104,4 @@ sources:
   - wayne-nc-walding-will-1789
   - fs-img-bibb-marr-index-551
   - wikitree-crockett-597
+  - rockett-goodgame-sarah-probate

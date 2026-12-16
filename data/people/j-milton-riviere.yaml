@@ -41,10 +41,12 @@ facts:
     sources:
       - fs-img-upson-estate-andrew-elliott-1863
   - type: Census (possible)
-    text: "1860 Upson Co., Georgia, p. 561, 561st District, Thomaston PO, dwelling 183, family 163, image viewed: C M Riviere, 37, female, farmer, personal estate 1260, born Georgia; C E 16 F; Richd 14 M; Andrews 11 M; M V 7 F, all born Georgia. No Milton is in the household. C M, born about 1823, is not Milton's wife Elizabeth (40 in 1850). Possibly a son's or other relative's household; identification unproven (U)."
-    confidence: U
+    text: "1860 Upson Co., Georgia, p. 561, 561st District, Thomaston PO, dwelling 183, family 163, image viewed: C M Riviere, 37, female, farmer, personal estate 1260, born Georgia; C E 16 F; Richd 14 M; Andrews 11 M; M V 7 F, all born Georgia. No Milton is in the household. C M, born about 1823, is not Milton's wife Elizabeth (40 in 1850). Now identified as the household of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere (P): it matches the 1850 Upson household 208 of T. W. and Caroline Reviere with children Caroline E. 6, Richard 5 and Andrew 2, and the Upson loose estate list has 'Riviere, Caroline M. 1861-1891' and 'Riviere, Thomas W. 1861'."
+    confidence: P
     sources:
       - fs-MZMV-465
+      - upson-1850-pt1
+      - upson-loose-estates-list
   - type: Marriage search
     text: "The typed Upson Co., Georgia, marriage list for Books A-B (1825-1860) has no marriage of Milton or Wilton Riviere; its Riviere entries are Thomas W. (1840), Thomas R. (1852), John M. (1854), William (1855) and James F. (1856)."
     confidence: P
@@ -75,7 +77,7 @@ conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
 open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
-  - "The 1860 Upson Co. 'C M Riviere' household image shows C M, female, 37, as head, with C E 16, Richd 14, Andrews 11 and M V 7, and no Milton. Identify C M and how this household relates to Milton."
+  - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's own death and estate remain unfound."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
@@ -94,6 +96,7 @@ sources:
   - upson-loose-estates-list
   - early-records-ga-wilkes-estates
   - fs-img-1860-upson-riviere
+  - upson-1850-pt1
 origin:
   flag: fr
   confidence: U
