@@ -66,10 +66,13 @@ facts:
     sources:
       - dddc-elder-david-family
   - type: Marriage index (context)
-    text: "Bibb Co., Alabama, marriage index (typed list, image 551 of DGS 005175923): 'Beard, Edmond O. to Gildger Goodgame' and 'Beard, Benjamin to Caroline McCullers', with no dates or book pages. The list has no Crockett entries. Benjamin and Caroline (McCullers) Beaird married in 1820, so the list is not limited to 1830 marriages. Gildger (Eliza) Goodgame was a daughter of John and Sarah (Crockett) Goodgame per the compiled Goodgame line (U)."
+    text: "Bibb Co., Alabama, marriage index (typed list, image 551 of DGS 005175923): 'Beard, Edmond O. to Gildger Goodgame' and 'Beard, Benjamin to Caroline McCullers', with no dates or book pages. The list has no Crockett entries. Benjamin and Caroline (McCullers) Beaird married in 1820, so the list is not limited to 1830 marriages. Gildger (Eliza) Goodgame was a daughter of John and Sarah (Crockett) Goodgame: the compiled Goodgame line says so (U), and Sarah's original estate papers call 'Mrs Beard child of Intestate' and name Eliza Beard, wife of Oliver Beard (C)."
     confidence: P
     sources:
       - fs-img-bibb-marr-index-551
+      - fs-img-goodgame-estate-petition-1858
+      - fs-img-goodgame-estate-deposition
+      - fs-img-goodgame-estate-decree-1860
   - type: Census (negative)
     text: "FamilySearch lookups (Dec 2026): Agnes is not found in the 1840 or 1850 census indexes, and no McCullers-Crockett marriage record was found. The 1840 Talladega Co. index entry 'McCULER 281' is David McCuler, not Agnes (see william-mccullers)."
     confidence: P
@@ -87,7 +90,7 @@ open_questions:
   - "Find Agnes's birth year and birthplace (1820-1840 Alabama census age brackets; a grave or Bible record) and her parents."
   - "Read the original Bibb Co. circuit court file of Sarah Goodgame vs John Goodgame (1830) for any statement of kinship with William or Agnes McCullers."
   - "Agnes was not found in the 1840 or 1850 census indexes (FamilySearch, Dec 2026). Her birth year, birthplace and parents remain unknown."
-  - "Sarah (Crockett) Goodgame's 1858 estate names her daughter Eliza, wife of Oliver Beard (P). Whether Agnes was Sarah's sister remains unproven; the estate abstract as posted does not mention Agnes or the McCullers."
+  - "Sarah (Crockett) Goodgame's original estate papers (1858-1861) name her daughter Eliza, wife of Oliver Beard (C). Whether Agnes was Sarah's sister remains unproven; the estate papers as read do not mention Agnes or the McCullers. Agnes's own parentage is unchanged."
 notes: Probable mother of Caroline C. (McCullers) Beaird (Gandrud note; East Texas Family Records query).
 conflicts:
   - "Sarah's birthplace: Virginia (gravestone; 1850 census as reported on the forum) vs Georgia (Goodspeed 1890)."
@@ -110,3 +113,8 @@ sources:
   - talladega-1840-index
   - french-armstrong-crockett-1928
   - rockett-goodgame-sarah-probate
+  - fs-img-goodgame-estate-petition-1858
+  - fs-img-goodgame-estate-deposition
+  - fs-img-goodgame-estate-settlement-1860
+  - fs-img-goodgame-estate-decree-1860
+  - fs-img-goodgame-estate-poa-1861

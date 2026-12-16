@@ -15,6 +15,12 @@ birth:
   sources:
     - fs-MZYC-65N
     - fs-LZ5L-7CB
+death:
+  date: 6 Nov 1891
+  place: Muscogee Co., Georgia
+  confidence: C
+  sources:
+    - fs-img-muscogee-reviere-probate-1891
 parents:
   father: richard-reviere-1753
   mother: dicey-gresham
@@ -73,11 +79,16 @@ facts:
     confidence: U
     sources:
       - fs-LZ5L-7CB
+  - type: Death and probate
+    text: "Muscogee Co., Georgia, Court of Ordinary, December term 1891 (ark 3:1:3QHV-D3C4-WKFB, image 133): the petition states 'Milton Reviere late of said County departed this life on Nov. 6th 1891 after having made his last will and testament wherein your petitioner [T. G. Brown] and William Revere were nominated as Executors.' Letters testamentary issued to T. G. Brown on 7 Dec 1891. Death on 6 Nov 1891 in Muscogee Co., testate (C, per the court petition). The text of the will was not read."
+    confidence: C
+    sources:
+      - fs-img-muscogee-reviere-probate-1891
 conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
 open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
-  - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's own death and estate remain unfound."
+  - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's death is now known: 6 Nov 1891, Muscogee Co., Georgia, testate (C)."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
@@ -97,6 +108,7 @@ sources:
   - early-records-ga-wilkes-estates
   - fs-img-1860-upson-riviere
   - upson-1850-pt1
+  - fs-img-muscogee-reviere-probate-1891
 origin:
   flag: fr
   confidence: U
