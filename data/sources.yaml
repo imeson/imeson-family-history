@@ -2245,3 +2245,43 @@ sources:
     title: "Janie Preston Collup French and Zella Armstrong, The Crockett Family and Connecting Lines (1928), HathiTrust uiug.30112124428779: full-text search reported no hits for McCullers, McCuller or Goodgame"
     url: https://babel.hathitrust.org/cgi/pt?id=uiug.30112124428779
     type: book
+  - id: fs-XHGB-K6H
+    title: "FamilySearch: 1830 census, Upson Co., Georgia, p. 99, 'Andw W Elliott' (ark 1:1:XHGB-K6H; image 3:1:33S7-9YY1-8RL, image 202)"
+    url: https://www.familysearch.org/ark:/61903/1:1:XHGB-K6H
+    type: familysearch
+  - id: fs-XHBN-PVZ
+    title: "FamilySearch: 1840 census, Upson Co., Georgia, District 494, p. 36, 'Andrew Elliot' (ark 1:1:XHBN-PVZ; image 3:1:33S7-9YTB-9Q5T, image 78)"
+    url: https://www.familysearch.org/ark:/61903/1:1:XHBN-PVZ
+    type: familysearch
+  - id: fs-img-upson-mortgage-andrew-elliott-1829
+    title: "FamilySearch: Upson Co., Georgia, mortgage, 1829, 'Andrew Elliott of the County of Upson', 238 acres in the 16th district (image 3:1:3Q9M-C3Q5-S9B6-Z)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-S9B6-Z
+    type: familysearch
+  - id: fs-KXJR-GFT
+    title: "FamilySearch: Upson Co., Georgia, marriage of Martha A. E. Elliott and Edmund Langford, 10 Dec 1854"
+    url: https://www.familysearch.org/ark:/61903/1:1:KXJR-GFT
+    type: familysearch
+  - id: fs-KXJR-XLQ
+    title: "FamilySearch: Upson Co., Georgia, marriage of Laura A. Elliott and Simeon L. Ballard, 29 Dec 1867"
+    url: https://www.familysearch.org/ark:/61903/1:1:KXJR-XLQ
+    type: familysearch
+  - id: fs-QV2D-T1MP
+    title: "FamilySearch: Find a Grave index, Andrew Elliott, Martin Cemetery, Upson Co., Georgia, born 13 Dec 1782, died 4 Sep 1862"
+    url: https://www.familysearch.org/ark:/61903/1:1:QV2D-T1MP
+    type: familysearch
+  - id: fs-KZDF-4TJ
+    title: "FamilySearch Family Tree: Andrew Nelson Elliott (KZDF-4TJ), parents given as Benjamin Elliott and Mary Fauquier (tree only)"
+    url: https://www.familysearch.org/tree/person/details/KZDF-4TJ
+    type: tree
+  - id: ga-1805-lottery-entitled-e
+    title: "1805 Georgia Land Lottery, Persons Entitled to Draws, Letter E: 'Andrew Elliott (1)'"
+    url: https://1805georgialandlottery.com/persons-entitled-to-draws/list-of-participants/letter-e/
+    type: index
+  - id: baldwin-1820-index
+    title: "1820 census index, Baldwin Co., Georgia (USGenWeb Archives): 'Elliott, Andrew, p. 62' and 'Elliott, Wm., 62'"
+    url: http://files.usgwarchives.net/ga/baldwin/census/1820/index/index.txt
+    type: index
+  - id: uscensus-upson-1860-p539
+    title: "1860 census, Upson Co., Georgia, p. 548, dwelling 67 (USGenWeb Census Project transcription): Elliott, A, 60, female, Serving, born N Carolina, Pauper"
+    url: https://www.us-census.org/pub/usgenweb/census/ga/upson/1860/pg00539.txt
+    type: census

@@ -44,7 +44,7 @@ facts:
     sources:
       - uscensus-upson-1860-p659
   - type: Will
-    text: "Will dated 5 Apr 1857, codicils 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862. Leaves his wife Mary the land and household goods during widowhood; makes bequests to his grandson Josiah Elliott (item 4) and mentions his daughter Margaret (item 8); appoints son-in-law Milton Riviere executor; residue equally to all his children."
+    text: "Will dated 5 Apr 1857, codicils 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862. Leaves his wife Mary the land and household goods during widowhood; makes bequests to his grandson Josiah Elliott and mentions his daughter Margaret; appoints son-in-law Milton Riviere executor; residue equally to all his children."
     confidence: C
     sources:
       - fs-img-upson-will-andrew-elliott-1857
@@ -69,13 +69,67 @@ facts:
     confidence: C
     sources:
       - fs-MZMV-B73
+  - type: Census
+    text: "1830 census, Upson Co., Georgia, p. 99: 'Andw W Elliott' (FamilySearch record ark 1:1:XHGB-K6H, image 3:1:33S7-9YY1-8RL). Males: 1 aged 40-50 and 2 aged 50-60. Females: 1 under 5, 2 aged 5-10, 2 aged 10-15, 1 aged 15-20, 1 aged 20-30 and 1 aged 40-50. Andrew was about 47 in 1830, so he is the male aged 40-50; the two males aged 50-60 are unexplained. The female aged 40-50 fits his wife Mary (about 41)."
+    confidence: C
+    sources:
+      - fs-XHGB-K6H
+  - type: Census
+    text: "1840 census, Upson Co., Georgia, District 494, p. 36: 'Andrew Elliot' (FamilySearch record ark 1:1:XHBN-PVZ, image 3:1:33S7-9YTB-9Q5T). Males: 1 aged 50-60. Females: 1 aged 10-15 and 1 aged 15-20, and probably 1 aged 20-30 and 1 aged 50-60 (those two brackets are uncertain). The FamilySearch lookup reports neighbours John N. Howell and the Byus family."
+    confidence: P
+    sources:
+      - fs-XHBN-PVZ
+  - type: Land
+    text: "Upson Co., Georgia, mortgage, 1829: 'Andrew Elliott of the County of Upson', 238 acres in the 16th district (FamilySearch image 3:1:3Q9M-C3Q5-S9B6-Z)."
+    confidence: P
+    sources:
+      - fs-img-upson-mortgage-andrew-elliott-1829
+  - type: Will (details)
+    text: "Will of Andrew Elliott, image 156 re-read: item 2 gives 'my beloved wife, Mary, my home wherein I now live, the home containing three hundred acres more or less'. A later item gives 'my Grandson Josiah Elliott my youngest daughter's first born One Hundred & fifty dollars'. The next item gives 'Philip J Byus Five Dollars'. Another item leaves the part of the estate of 'Margaret my daughter' to be divided among 'her four children to wit George W Byus, Francis M. Byus, John F Byus & Abi(g)ail? Byus'. So Margaret's married name was probably Byus, which explains the Bins payees in the 1863 estate return (P). Item numbers in earlier notes (Josiah item 4, Margaret item 8, executor item 7) do not match the numbering on this image."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
+  - type: Daughters' marriages (possible)
+    text: "Upson Co., Georgia, marriages reported by the FamilySearch lookup: Martha A. E. Elliott to Edmund Langford, 10 Dec 1854 (ark 1:1:KXJR-GFT), and Laura A. Elliott to Simeon L. Ballard, 29 Dec 1867 (ark 1:1:KXJR-XLQ). Martha and Laura are possibly daughters of Andrew (U and P respectively); neither is named in the will as read."
+    confidence: U
+    sources:
+      - fs-KXJR-GFT
+      - fs-KXJR-XLQ
+  - type: Grave
+    text: "Find a Grave memorial 68360171, Martin Cemetery, Upson Co., Georgia: born 13 Dec 1782, died 4 Sep 1862 (FamilySearch index ark 1:1:QV2D-T1MP)."
+    confidence: P
+    sources:
+      - fag-68360171
+      - fs-QV2D-T1MP
+  - type: Land lottery (possible)
+    text: "The 1805 Georgia land lottery list of persons entitled to draws includes one 'Andrew Elliott', with no county of residence on that page. In the Georgia lotteries, a draw generally required several years' residence in the state. Whether this is the Andrew Elliott of Upson is not established (U)."
+    confidence: U
+    sources:
+      - ga-1805-lottery-entitled-e
+  - type: Census (possible)
+    text: "1820 census index, Baldwin Co., Georgia: 'Elliott, Andrew, p. 62', listed next to 'Elliott, Wm., 62'. Andrew is not in the 1820 Wilkes index. Whether the Baldwin Andrew is the Andrew Elliott later of Upson is not established (U)."
+    confidence: U
+    sources:
+      - baldwin-1820-index
+  - type: Census (context)
+    text: "1860 census, Upson Co., Georgia, p. 548 (dwelling 67): 'Elliott, A', 60, female, occupation 'Serving', born North Carolina, marked 'Pauper', in the household of James H. Hays. She shares Andrew's North Carolina birthplace, but no relationship is stated (U)."
+    confidence: U
+    sources:
+      - uscensus-upson-1860-p539
+  - type: Compiled tree (parents)
+    text: "FamilySearch Family Tree KZDF-4TJ, 'Andrew Nelson Elliott', gives his parents as Benjamin Elliott and Mary Fauquier, and his marriage to Mary 'Polly' Paschall in 1807 in Wilkes Co., Georgia. Tree only; no record seen supports the parents (U)."
+    confidence: U
+    sources:
+      - fs-KZDF-4TJ
 conflicts:
   - "Birthplace: Georgia (1850 census, image checked; Find a Grave) vs North Carolina (1860 census, image checked). WikiTree gives North Carolina."
   - "Middle name Nelson appears on Find a Grave and WikiTree; not seen in the records checked."
   - "Death 4 Sep 1862 (gravestone, Find a Grave) is consistent with the will being proved 6 Oct 1862."
 open_questions:
   - Parents and origin unknown. Both reported birthplaces are in the United States, so no origin flag is given. No open source found names his parents.
-  - "Identify the daughter Margaret named in item 8 of the will, and how the Bins, Dean and Isaiah Elliott payees relate to the children."
+  - "Identify the daughter Margaret named in the will (her share went to her children George W., Francis M., John F. and Abi Byus), and how the Bins, Dean and Isaiah Elliott payees relate to the children."
+  - "Who were the two males aged 50-60 in Andrew's 1830 Upson household?"
+  - "Was the Baldwin Co. Andrew Elliott of 1820 (p. 62), or the Andrew Elliott on the 1805 lottery list, the same man? Check Lincoln Co. and Wilkes Co. records."
 notes: "Father-in-law of J. Milton Riviere per his 1857 will. Probable father of Elizabeth Melinda (Elliott) Riviere (P)."
 sources:
   - fag-68360171
@@ -90,3 +144,13 @@ sources:
   - wilkes-1820-index
   - fs-MZYX-4WD
   - fs-MZMV-B73
+  - fs-XHGB-K6H
+  - fs-XHBN-PVZ
+  - fs-img-upson-mortgage-andrew-elliott-1829
+  - fs-KXJR-GFT
+  - fs-KXJR-XLQ
+  - fs-QV2D-T1MP
+  - ga-1805-lottery-entitled-e
+  - baldwin-1820-index
+  - uscensus-upson-1860-p539
+  - fs-KZDF-4TJ

@@ -35,7 +35,7 @@ facts:
     sources:
       - fs-MZYC-65N
   - type: Will
-    text: "Will of Andrew Elliott of Upson Co., Georgia, dated 5 Apr 1857, with codicils of 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862: item 7, 'I hereby constitute & appoint my beloved Son in law Milton Riviere Executor'. The residue goes equally to 'all of my children'. The will does not name the daughter who was Milton's wife."
+    text: "Will of Andrew Elliott of Upson Co., Georgia, dated 5 Apr 1857, with codicils of 13 Jun 1860 and 21 Jul 1862, proved 6 Oct 1862: 'I hereby constitute & appoint my beloved Son in law Milton Riviere Executor'. The residue goes equally to 'all of my children'. The will does not name the daughter who was Milton's wife."
     confidence: C
     sources:
       - fs-img-upson-will-andrew-elliott-1857
@@ -65,6 +65,11 @@ facts:
     confidence: U
     sources:
       - wikitree-elliott-9788
+  - type: Will (siblings)
+    text: "Andrew Elliott's will calls Josiah Elliott 'my youngest daughter's first born', so Andrew had a daughter younger than the others. It also leaves daughter Margaret's share to her four Byus children. Neither item names Milton Riviere's wife."
+    confidence: C
+    sources:
+      - fs-img-upson-will-andrew-elliott-1857
 open_questions:
   - "Which daughter of Andrew Elliott was Milton's wife is inferred, not stated: the will calls Milton a son-in-law and the estate pays him a child's share, but neither names her. Identification with Elizabeth Melinda rests on Milton being her husband (P)."
   - "Whether the 'Elizabeth Riviere' charged in the 1862 inventory is this Elizabeth (likely, P: she is the only Elizabeth Riviere known in the family)."
