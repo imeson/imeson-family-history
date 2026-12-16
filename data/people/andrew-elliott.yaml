@@ -157,6 +157,43 @@ facts:
     confidence: U
     sources:
       - fs-9WKH-VSS
+  - type: Land (Benjamin Elliott)
+    text: "Wilkes Co., Georgia, court, 6 Jul 1784: warrant for 200 acres to Benjamin Elliott near Isaac Avera, adjoining one Murray, in lieu of an old warrant of Wm Holladay[?] (Georgia Headright and Bounty Documents, ark 3:1:33SQ-GYZY-CK6, image 131). Grant signed 25 Mar / dated 31 Mar 1786, Wilkes Co., butting Murray's land (Georgia Grant Records 1785-1786, ark 3:1:3Q9M-CSKJ-TPQP, image 384). This is the tract 'originally granted to Benjamin Elliot decd' from which Andrew and Polly sold 100 acres in 1811."
+    confidence: C
+    sources:
+      - fs-img-benjamin-elliott-warrant-1784
+      - fs-img-benjamin-elliott-grant-1786
+      - fs-img-lincoln-hemphill-deed-1811
+  - type: Estate (Benjamin Elliott)
+    text: "Inventory and appraisement of the estate of Benjamin Elliott, deceased, Wilkes Co., Georgia, Book LL: appraised 28 Dec 1793, recorded 11 Feb 1794 (ark 3:1:3QS7-893L-P85X, image 116; probate index image 40, ark 3:1:3QSQ-G93G-79MH). So Benjamin was deceased by December 1793 (C). No heirs or widow are named."
+    confidence: C
+    sources:
+      - fs-img-benjamin-elliott-inventory-1794
+      - fs-img-wilkes-benjamin-elliott-probate-index
+  - type: Research note (Benjamin Elliott heirs)
+    text: "No administration, returns, division or guardianship for Benjamin Elliott's estate was found, and no deeds by his heirs were found for 1794-1815. Andrew's 1811 sale of land from the tract granted to Benjamin suggests he was an heir or son (P), but no record names the relationship, and no parent link is added. A different, living Benjamin Elliott and his wife Margaret sold 5 acres on Little River to John Lyon in January 1806 (ark 3:1:3Q9M-CSR1-G3ZZ-X)."
+    confidence: P
+    sources:
+      - fs-img-benjamin-elliott-inventory-1794
+      - fs-img-wilkes-benjamin-elliott-probate-index
+      - fs-img-lincoln-mortgage-1811
+      - fs-img-lincoln-hemphill-deed-1811
+      - fs-img-lincoln-benjamin-elliott-lyon-1806
+  - type: Estate association (Paschal)
+    text: "Estate of William Paschal Senr, Wilkes Co., Georgia (administration bond 6 Jul 1807, Mary Paschal and William Paschal administrators, surety Thomas Gresham; ark 3:1:3QS7-L93L-T9H8-X, image 91; index image 116, ark 3:1:3QS7-893G-793W; estate sale 16 Sep 1807, ark 3:1:3QS7-L93G-6KXB): at the slave sale of 27 Dec 1815 Andrew Elliott was a buyer (ark 3:1:3QSQ-G93G-6JYL), and the 1817 return lists 'Andrew Elliott hire 1 Negro $20' (ark 3:1:3QS7-L93L-TFPB). This association supports Mary 'Polly' being a Paschall but does not prove it; no daughter Polly is named, so it stays U."
+    confidence: U
+    sources:
+      - fs-img-wilkes-paschal-admin-bond-1807
+      - fs-img-wilkes-paschal-estate-index
+      - fs-img-wilkes-paschal-sale-1807
+      - fs-img-wilkes-paschal-slave-sale-1815
+      - fs-img-wilkes-paschal-estate-1813
+  - type: Will (other Elliott)
+    text: "Will of Thomas Elliott Senr, Lincoln Co., Georgia, dated 21 Dec 1835, recorded 4 Jul 1836 (ark 3:1:3QSQ-G93G-JXVH, image 471): wife Peggy; sons William, Thomas, Jeremiah, Andrew and Eli ('two youngest sons Andrew & Eli'); daughters Elizabeth, Judy, Matilda and Cintha; executors son Thomas and William Paschal. Its Andrew was a youngest son living on the home tract in 1835, so he is probably a different man from the Upson Andrew (born 1782). Any kinship to our Andrew is U. Thomas witnessed in 1800 the 1794 Graves-to-Paschall deed signed by Benj Elliot (ark 3:1:3Q9M-CS42-8S13-G)."
+    confidence: U
+    sources:
+      - fs-img-lincoln-thomas-elliott-will-1835
+      - fs-img-lincoln-graves-paschall-1800-witness
 conflicts:
   - "Birthplace: Georgia (1850 census, image checked; Find a Grave) vs North Carolina (1860 census, image checked). WikiTree gives North Carolina."
   - "Middle name Nelson appears on Find a Grave and WikiTree; not seen in the records checked."
@@ -201,3 +238,13 @@ sources:
   - fs-img-lincoln-graves-paschall-1794
   - fs-img-lincoln-aw-elliott-deed
   - fs-9WKH-VSS
+  - fs-img-benjamin-elliott-warrant-1784
+  - fs-img-benjamin-elliott-grant-1786
+  - fs-img-wilkes-benjamin-elliott-probate-index
+  - fs-img-lincoln-benjamin-elliott-lyon-1806
+  - fs-img-wilkes-paschal-admin-bond-1807
+  - fs-img-wilkes-paschal-estate-index
+  - fs-img-wilkes-paschal-sale-1807
+  - fs-img-wilkes-paschal-slave-sale-1815
+  - fs-img-lincoln-thomas-elliott-will-1835
+  - fs-img-lincoln-graves-paschall-1800-witness

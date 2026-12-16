@@ -100,6 +100,15 @@ facts:
     confidence: U
     sources:
       - fs-9VSF-JB4
+  - type: Estate association (Paschal)
+    text: "Estate of William Paschal Senr, Wilkes Co., Georgia: administration bond 6 Jul 1807, Mary Paschal and William Paschal administrators (ark 3:1:3QS7-L93L-T9H8-X, image 91; index ark 3:1:3QS7-893G-793W); estate sale 16 Sep 1807 (ark 3:1:3QS7-L93G-6KXB); slave sale 27 Dec 1815, Andrew Elliott a buyer (ark 3:1:3QSQ-G93G-6JYL); 1817 return, 'Andrew Elliott hire 1 Negro $20' (ark 3:1:3QS7-L93L-TFPB). Andrew's dealings with the Paschal estate are an association that fits Mary 'Polly' being a Paschall daughter, but no daughter Polly is named, so her Paschall parentage stays U."
+    confidence: U
+    sources:
+      - fs-img-wilkes-paschal-admin-bond-1807
+      - fs-img-wilkes-paschal-estate-index
+      - fs-img-wilkes-paschal-sale-1807
+      - fs-img-wilkes-paschal-slave-sale-1815
+      - fs-img-wilkes-paschal-estate-1813
 conflicts:
   - "Birth: 6 Jan 1789 (gravestone) vs 6 Jan 1791 (compiled Paschal genealogy)."
 open_questions:
@@ -122,3 +131,7 @@ sources:
   - fs-img-lincoln-survey-1807
   - fs-img-wilkes-paschal-estate-1813
   - fs-9VSF-JB4
+  - fs-img-wilkes-paschal-admin-bond-1807
+  - fs-img-wilkes-paschal-estate-index
+  - fs-img-wilkes-paschal-sale-1807
+  - fs-img-wilkes-paschal-slave-sale-1815
