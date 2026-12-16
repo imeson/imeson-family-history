@@ -21,6 +21,11 @@ burial:
   place: Paxton, Ford Co., Illinois
   confidence: U
   sources: [fs-LZVY-W87]
+parents:
+  father: sven-jaensson
+  mother: britta-pettersdotter
+  confidence: C
+  sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
 spouses:
   - person: maja-stina-bjorklund
     marriage:
@@ -36,7 +41,7 @@ facts:
       - fs-img-olmstad-births-1832
       - fs-olmstad-ai15-img289
   - type: Research note (parents)
-    text: "Peter's parents are confirmed (C): the tenant (arrendator) Sven Jaensson [Jönsson], born 17 Apr 1797, and Britta Pettersdotter, born 13 Sep 1802, of Åmaryd Skattegård, Ölmstad, as shown by the April 1832 birth entry and the household examination AI:15, image 289, page 81, which lists 'S. Petter, 1832 30/4' with them. They are confirmed parents but not yet added as people, and no parent link is added."
+    text: "Peter's parents are confirmed (C) and linked as people: the tenant (arrendator) Sven Jaensson [Jönsson], born 17 Apr 1797, and Britta Pettersdotter, born 13 Sep 1802, of Åmaryd Skattegård, Ölmstad, as shown by the April 1832 birth entry and the household examination AI:15, image 289, page 81, which lists 'S. Petter, 1832 30/4' with them. Parent links are set at confidence C."
     confidence: C
     sources:
       - fs-img-olmstad-births-1832

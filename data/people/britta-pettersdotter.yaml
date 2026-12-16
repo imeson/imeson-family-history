@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: britta-pettersdotter
+name: Britta Pettersdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 13 Sep 1802
+  confidence: C
+  sources: [fs-olmstad-ai15-img289]
+spouses:
+  - person: sven-jaensson
+    marriage:
+      confidence: C
+      sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+facts:
+  - type: Household
+    text: "Ölmstad household examination AI:15, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8: 'H. Britta Pettersdotter, 1802 13/9', wife of 'Arrend. Sven Jaensson, 1797 17/4', with son 'S. Petter, 1832 30/4'."
+    confidence: C
+    sources: [fs-olmstad-ai15-img289]
+notes: "Confirmed mother (C) of Peter Svensson: named as wife Britta Pettersdotter (mother aged 30) on Peter's April 1832 Ölmstad birth entry at Åmaryd Skattegård, and listed with Petter in household examination AI:15, image 289. Born 1802 fits the mother's age of 30 in 1832."
+sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]

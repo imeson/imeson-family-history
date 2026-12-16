@@ -24,6 +24,13 @@ spouses:
       date: 27 Oct 1860
       place: Ölmstad, Jönköping, Sweden
       confidence: C
-      sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G]
+      sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-img-olmstad-marr-1860-johanna]
+facts:
+  - type: Marriage register
+    text: "Ölmstad parish, marriage book E I:1, image 57, page 105, entry No. 7, 1860 (ark 3:1:33SQ-GPZ6-SCZK): bride 'Pigan Johanna Svensdotter', born 1829; residence line ends 'under Udderyd'. Gives no birth day and no father's name. Supports the Udderyd connection but does not settle the day. Sven Persson and Maria Eriksdotter are not added as people."
+    confidence: C
+    sources: [fs-img-olmstad-marr-1860-johanna]
+conflicts:
+  - "Birth-date readings disagree; site keeps 29 Jul 1829 and does not change it. (1) Ölmstad birth book, image 627 (ark 3:1:33S7-9PZ6-SWPH): Udderyd, born 19 baptised 20 June 1829, Johanna, daughter of Bonden Sven Persson and Maria Eriksdotter (those parents not added as people). (2) Ölmstad household examination AI:21, 1881-1895, image 149 (ark 3:1:3Q9M-CSGC-KSF9-G): 'h. Johanna Svensdr.', 29 June 1829, birthplace Ölmstad. (3) Ölmstad family census 1876-1881, image 22 (ark 3:1:3Q9M-CSGC-KSJC-2): 'Hust. Johanna Svensdr.', 29 July 1829 — the date the site uses. The 1860 marriage (E I:1, image 57, No. 7) names 'Pigan Johanna Svensdotter', born 1829, residence ending 'under Udderyd', with no birth day and no father's name; it supports Udderyd but does not settle the day."
 notes: "Mother of Anna Sophia (Mörk) Peterson. Household examination QLGF-FQCF gives birth 29 Jul 1829 at Ölmstad (C), correcting the tree's \"Udderyd\" and 19 Jun. Named Johanna Svenson on Anna's 1889 Paxton marriage. Stayed in Sweden; 1906 death still tree-only."
-sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-Q292-HMTJ, fs-9ZWV-RVV]
+sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-Q292-HMTJ, fs-9ZWV-RVV, fs-img-olmstad-births-1829-johanna, fs-img-olmstad-ai21-img149, fs-img-olmstad-census-1876-img22, fs-img-olmstad-marr-1860-johanna]
