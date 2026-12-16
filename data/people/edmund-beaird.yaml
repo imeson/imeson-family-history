@@ -86,11 +86,22 @@ facts:
       - wikitree-crockett-597
       - hudson-beaird-2002
   - type: Son's wife's family (Goodgame estate)
-    text: "Loose estate records of Sarah (Crockett) Goodgame, Shelby Co., Alabama, probate office (abstract posted on rockettgenealogy.com): the petition of 22 Oct 1858 lists among her descendants 'Eliza Beard, deceased, wife of Oliver Beard, whose children are: James M., John T., William, Mary, and Edmund, all of whom reside in Texas'. The list of heirs includes 'Children (9) of Eliza Beard, deceased', and a later entry (8 Jan 1861) names 'Edmund O. Beaird of Natchitoches Parish, LA'. So Eliza (Gildger) Goodgame, wife of Edmund's son Edmond Oliver, was a daughter of Sarah (Crockett) Goodgame and, presumably, her husband John Goodgame (P; transcribed abstract, original not seen). This links the Beaird family to Sarah's family but says nothing about Agnes (Crockett) McCullers's parentage."
-    confidence: P
+    text: "Original estate papers of Sarah (Crockett) Goodgame, Shelby Co., Alabama, probate case file (DGS 7652051). The petition of 22 Oct 1858 to sell slaves names 'Elga [Eliza] Beard decd whose children ... James M Beard John J Beard William Beard Mary Beard and Edmond Beard all ... in the State of Texas' (ark 3:1:3Q9M-C957-ZSY7-5, image 447). A deposition of Vincent J. Gragg says 'Eliza Beard wife of Oliver Beard ... died & ... left children' (ark 3:1:3Q9M-C95W-ZQN1-3, image 266). The administrators' settlement sworn 27 Mar 1860 lists among the heirs the 'Children of Eliza Beard decd', including James M, Sarah M Brock wife of Larkin Brock, John F, Mary, William A, Edmond, Martha J Caudle decd and Emma E, a minor (ark 3:1:3Q9M-C957-ZS63-1, image 86). The probate minutes' final decree of 27 Mar 1860 says 'Mrs Beard child of Intestate has departed this life having nine children ... Edmd Beard of age' (ark 3:1:33SQ-GB3R-4ST, image 502). A power of attorney of 8 Jan 1861 reads 'I Edmund O Baird, of the parish of Natchitoches, ... Louisiana ... appoint Larkin Brock of ... Talladega ... monies coming to me from the Estate of my Grandmother Sarah Goodgame' (ark 3:1:3Q9M-C95W-ZQFG-F, image 285). So Eliza, wife of Oliver Beard and of Edmund's son Edmond Oliver, was a child of the intestate Sarah (Crockett) Goodgame (C, from the originals; earlier P from the rockettgenealogy abstract). The 1861 Edmund O. Baird of Natchitoches calls Sarah his grandmother, so he is Eliza's son, a grandson of Sarah (born about 1833). This links the Beaird family to Sarah's family but says nothing about Agnes (Crockett) McCullers's parentage."
+    confidence: C
     sources:
+      - fs-img-goodgame-estate-petition-1858
+      - fs-img-goodgame-estate-deposition
+      - fs-img-goodgame-estate-settlement-1860
+      - fs-img-goodgame-estate-decree-1860
+      - fs-img-goodgame-estate-poa-1861
       - rockett-goodgame-sarah-probate
       - hudson-beaird-2002
+  - type: Son's household (census)
+    text: "1850 census, Talladega Co., Alabama, Talladega District, dwelling 284, family 290 (ark 3:1:S3HT-D83W-6YM, image 41; Edmond person ark 1:1:MH54-J7S): Oliver Beard 56, born Tennessee; Eliza 43, born Tennessee; Z Mary 21, born Tennessee; Z Martha 18, born Alabama; Edmond 17, born Alabama; Mardis 15, born Alabama; Elizabeth M 6, born Alabama (C for the household). This is the household of Edmund's son Edmond (Oliver) and his wife Eliza. The ages imply Oliver born about 1794 and Eliza about 1807."
+    confidence: C
+    sources:
+      - fs-img-1850-talladega-beard
+      - fs-1850-talladega-edmond-beard
 conflicts:
   - "Birth about 1761 (1850 census age 89) vs 1749 (2000 forum posts); death 1851 or 1852, no record found in Bibb or Autauga (Hudson)."
   - "Online trees merge him with the older Edmond Beard of Wilkes/Burke Co., GA, whose wife was Keziah (Revolutionary soldier, d. before 1802). They are different men."
@@ -105,3 +116,10 @@ sources:
   - fs-img-bibb-marr-index-551
   - wikitree-crockett-597
   - rockett-goodgame-sarah-probate
+  - fs-img-goodgame-estate-petition-1858
+  - fs-img-goodgame-estate-deposition
+  - fs-img-goodgame-estate-settlement-1860
+  - fs-img-goodgame-estate-decree-1860
+  - fs-img-goodgame-estate-poa-1861
+  - fs-img-1850-talladega-beard
+  - fs-1850-talladega-edmond-beard
