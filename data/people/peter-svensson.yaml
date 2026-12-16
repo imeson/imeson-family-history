@@ -29,15 +29,22 @@ spouses:
       confidence: C
       sources: [fs-QLGK-515S, fs-QLGJ-1XRF, fs-Q292-HMTJ]
 facts:
-  - type: Birth register (probable)
-    text: "Ölmstad parish, Jönköping län, Sweden, birth book C:1-3, image 638 (book p. 253), heading 'April.', entry No 19 (ark 3:1:33S7-9PZ6-SW5F): 'Åmaryd Skattegård', born the 30th, boy child ('Gossebarn') of the tenant ('Arrendatorn') Sven Jaensson and his wife Britta Pettersdotter, mother aged 30, child named 'Petter'. The entry matches his recorded birth date, 30 Apr 1832, and his patronymic Svensson, and he is the only Peter born 25 Apr-5 May 1832 on that page. Identification P; a household examination cross-check is still needed to confirm it."
-    confidence: P
+  - type: Birth register
+    text: "Ölmstad parish, Jönköping län, Sweden, birth book C:1-3, image 638 (book p. 253), heading 'April.', entry No 19 (ark 3:1:33S7-9PZ6-SW5F): 'Åmaryd Skattegård', born the 30th, boy child ('Gossebarn') of the tenant ('Arrendatorn') Sven Jaensson and his wife Britta Pettersdotter, mother aged 30, child named 'Petter'. The entry matches his recorded birth date, 30 Apr 1832, and his patronymic Svensson, and he is the only Peter born 25 Apr-5 May 1832 on that page. The household examination cross-check now confirms it: Ölmstad household examination book AI:15, image group 004230372, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8, lists 'Arrend. Sven Jaensson, 1797 17/4', 'H. Britta Pettersdotter, 1802 13/9' and 'S. Petter, 1832 30/4', with 'Enkan Maria Nilsdotter, 1770 17/11'. The household matches the birth entry (same farm, same parents, same birth date, and Britta born 1802 fits the mother's age of 30). Identification C."
+    confidence: C
     sources:
       - fs-img-olmstad-births-1832
+      - fs-olmstad-ai15-img289
   - type: Research note (parents)
-    text: "If the April 1832 Ölmstad entry is his, Peter's parents were the tenant (arrendator) Sven Jaensson [Jönsson] and Britta Pettersdotter of Åmaryd Skattegård, Ölmstad (P). They are probable parents, not yet added as people; no parent link is added until a household examination confirms the identification."
-    confidence: P
+    text: "Peter's parents are confirmed (C): the tenant (arrendator) Sven Jaensson [Jönsson], born 17 Apr 1797, and Britta Pettersdotter, born 13 Sep 1802, of Åmaryd Skattegård, Ölmstad, as shown by the April 1832 birth entry and the household examination AI:15, image 289, page 81, which lists 'S. Petter, 1832 30/4' with them. They are confirmed parents but not yet added as people, and no parent link is added."
+    confidence: C
     sources:
       - fs-img-olmstad-births-1832
+      - fs-olmstad-ai15-img289
+  - type: Research note (move)
+    text: "Ölmstad household examination AI:15, image group 004230372, image 289, page 81, household 1/8: a bracket over Sven, Britta and Petter has, in the Flyttning (move) columns, Ifrån '31 Drefseryd' and Till '33. p. 125'. This is a reading of the handwriting, not a verified transcription. Where page 125 is has not been checked."
+    confidence: U
+    sources:
+      - fs-olmstad-ai15-img289
 notes: "Father of Carl Johan Rudolf Petersson. Sweden Household Examination Books name him head at Ölmstad with wife Maja Stina Björklund and son Karl Johan Rudolf (C). Named Peter Swenson / Maja S Bjorklund on his son's 1889 Paxton marriage. The 1912 Perdueville, Illinois, death remains FamilySearch Family Tree only (no indexed US death record opened)."
-sources: [fs-QLGK-3KZH, fs-QLGK-515S, fs-QLGV-H2J9, fs-Q292-HMTJ, fs-FHNP-58D, fs-LZVY-W87, fs-img-olmstad-births-1832]
+sources: [fs-QLGK-3KZH, fs-QLGK-515S, fs-QLGV-H2J9, fs-Q292-HMTJ, fs-FHNP-58D, fs-LZVY-W87, fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
