@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ingrid-alexandersdotter
+name: Ingrid Alexandersdotter
+sex: F
+living: false
+confidence: C
+birth:
+  place: Gränna, Jönköping, Sweden
+  confidence: P
+  sources: [ra-granna-c7-img102-lars]
+spouses:
+  - person: sven-modig
+notes: "Confirmed mother (C) of Lars Mörk from Lars's 1788 Gränna birth entry (wife of artilleryman Sven Modig)."
+sources: [ra-granna-c7-img102-lars]

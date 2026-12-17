@@ -2457,3 +2457,91 @@ sources:
     title: "FamilySearch: Muscogee Co., Georgia, Court Records 1891-1895, image 135: second copy of the will of Milton Reviere"
     url: https://www.familysearch.org/ark:/61903/3:1:3QHV-D3C4-WVNC
     type: familysearch
+
+  # Batch 8 — Irish civil register (Warke / Morrison), verified from register PDFs and indexes
+  - id: ie-birth-william-warke-1898
+    title: "IrishGenealogy GRO civil birth: William Warke, entry #123, p. 239, Raphoe RD, Strabane Union, Co. Donegal, born 23 Jun 1898 at St Johnston; father Robert Warke, Tailor; mother Elizabeth Warke formerly Morrison; registered 7 Jul 1898"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-8486567
+    type: record
+  - id: ie-img-birth-william-warke-1898
+    title: "IrishGenealogy GRO birth register image PDF: births 1898, Strabane/Raphoe, William Warke (23 Jun 1898, St Johnston)"
+    url: https://www.irishgenealogy.ie/files/civil/birth_returns/births_1898/02073/1791611.pdf
+    type: image
+  - id: ie-marr-robert-warke-morrison-1894
+    title: "IrishGenealogy GRO civil marriage: Robert Warke and Elizabeth Mackey Morrison, entry #136, p. 187, Londonderry RD, Parish of Templemore, 16 Jan 1894 at Great James Street Presbyterian Church, Derry"
+    url: https://www.irishgenealogy.ie/view/?record_id=cima-2140218
+    type: record
+  - id: ie-img-marr-robert-warke-morrison-1894
+    title: "IrishGenealogy GRO marriage register image PDF: marriages 1894, Londonderry, Robert Warke × Elizabeth Mackey Morrison (16 Jan 1894)"
+    url: https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1894/10552/5843822.pdf
+    type: image
+  - id: ie-birth-robert-warke-1896
+    title: "IrishGenealogy GRO civil birth index: Robert Warke, 1896, Strabane district"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-10942209
+    type: record
+  - id: ie-birth-james-warke-1900
+    title: "IrishGenealogy GRO civil birth: James Warke, 6 Feb 1900, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-138903
+    type: record
+  - id: ie-birth-john-warke-1902
+    title: "IrishGenealogy GRO civil birth: John Warke, 18 Feb 1902, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-7200488
+    type: record
+  - id: ie-birth-maggie-warke-1903
+    title: "IrishGenealogy GRO civil birth search: Maggie Warke, 3 Mar 1903, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=&lastname=Warke&location=Strabane&yearStart=1894&yearEnd=1915&event-birth=1
+    type: index
+  - id: ie-birth-emma-warke-1907
+    title: "IrishGenealogy GRO civil birth: Emma Warke, 8 Feb 1907, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-91674
+    type: record
+  - id: ie-birth-catherine-warke-1909
+    title: "IrishGenealogy GRO civil birth search: Catherine Warke, 11 May 1909, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/search/?church-or-civil=civil&firstname=Catherine&lastname=Warke&location=Strabane&yearStart=1909&yearEnd=1909&event-birth=1
+    type: index
+  - id: ie-birth-martha-warke-1912
+    title: "IrishGenealogy GRO civil birth: Martha Warke, 27 Dec 1912, Strabane, mother Morrison"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-1229618
+    type: record
+  - id: ie-birth-thomas-warke-1915
+    title: "IrishGenealogy GRO civil birth: Thomas Warke, 5 Aug 1915, Strabane, mother indexed MORRSION (Morrison)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-1421275
+    type: record
+
+  # Batch 8 — Riksarkivet Swedish church books (Mörk / Svensdotter / Jaensson lines)
+  - id: ra-granna-c7-img102-lars
+    title: "Riksarkivet: Gränna kyrkoarkiv C:7, births 1780–1805, image 102, entry 61: Lars, born 15 baptised 17 Aug 1788, son of artilleryman Sven Modig and Ingrid Alexandersdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021652_00102
+    type: record
+  - id: ra-granna-c7-img99-anna
+    title: "Riksarkivet: Gränna kyrkoarkiv C:7, births 1780–1805, image 99, entry 32: Anna, born 7 baptised 11 May 1788 at Lappatorpet, daughter of crofter Anders Pärsson and Ingrid Pettersdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021652_00099
+    type: record
+  - id: ra-olmstad-ai14-udderyd
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/14 (1831–35), p. 33, image 35, 3e Roten Udderyd: Sven Persson household with H. Marit[?] Eriksdotter and D. Johanna 1829"
+    url: https://sok.riksarkivet.se/bildvisning/C0023780_00035
+    type: record
+  - id: ra-olmstad-ai15-udderyd
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/15 (1836–40), p. 32, image 43, Udderyd: Torpare Sven Persson b. 6/1 1785; H. Marit Eriksdotter b. 18/1 1792 Ölmstad; D. Johanna 19/6[?] 1829"
+    url: https://sok.riksarkivet.se/bildvisning/C0023781_00043
+    type: record
+  - id: ra-lommaryd-c4-img240-sven
+    title: "Riksarkivet: Lommaryd kyrkoarkiv C:4, births 1776–1810, image 240: Sven, born 17 baptised 18 Apr 1797, son of farmer Jan Danielsson and Catrina Torstensdotter of V. Noby/Nedbyn (mother age 37)"
+    url: https://sok.riksarkivet.se/bildvisning/C0022490_00240
+    type: record
+  - id: ra-olmstad-ai13-ingebyd-p111
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/13, p. 111, image 122: Sven Jaensson at Ingebyd Sörgården; birthplace reads Lumared (P for Lommaryd)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023779_00122
+    type: record
+  - id: ra-olmstad-ai13-ingebyd-p114
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/13, p. 114, image 125: Sven Jaensson move within Ingebyd Sörgården"
+    url: https://sok.riksarkivet.se/bildvisning/C0023779_00125
+    type: record
+  - id: ra-olmstad-ai13-drefseryd-p126
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/13, p. 126, image 137: Sven Jaensson at Drefseryds Sörgården"
+    url: https://sok.riksarkivet.se/bildvisning/C0023779_00137
+    type: record
+  - id: ra-olmstad-ai14-amaryd-1831
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/14, image 85: Sven Jaensson move to Åmaryd 1831"
+    url: https://sok.riksarkivet.se/bildvisning/C0023780_00085
+    type: record

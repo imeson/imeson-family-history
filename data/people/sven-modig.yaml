@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sven-modig
+name: Sven Modig
+sex: M
+living: false
+confidence: C
+birth:
+  place: Gränna, Jönköping, Sweden
+  confidence: P
+  sources: [ra-granna-c7-img102-lars]
+spouses:
+  - person: ingrid-alexandersdotter
+facts:
+  - type: Occupation
+    text: "Artilleryman (artillerikarlen), named as father of Lars on Gränna C:7, image 102, entry 61 (15/17 Aug 1788)."
+    confidence: C
+    sources: [ra-granna-c7-img102-lars]
+notes: "Confirmed father (C) of Lars Mörk from Lars's 1788 Gränna birth entry."
+sources: [ra-granna-c7-img102-lars]

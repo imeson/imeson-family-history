@@ -5,12 +5,18 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: about 1900
-  place: County Donegal, Ireland
-  confidence: P
-  sources: [donegal-1901-stjohnston, sbn-warke-willie]
+  date: 6 Feb 1900
+  place: Strabane registration district (St Johnston), County Donegal, Ireland
+  confidence: C
+  sources: [ie-birth-james-warke-1900, donegal-1901-stjohnston]
 parents:
   father: robert-warke
   mother: lizzie-warke
   confidence: P
-sources: [donegal-1901-stjohnston]
+  sources: [ie-birth-james-warke-1900, donegal-1901-stjohnston]
+facts:
+  - type: Birth register
+    text: "GRO civil birth: James Warke, 6 Feb 1900, Strabane, mother Morrison. Matches son James in the 1901 St Johnston household (P)."
+    confidence: C
+    sources: [ie-birth-james-warke-1900]
+sources: [ie-birth-james-warke-1900, donegal-1901-stjohnston]

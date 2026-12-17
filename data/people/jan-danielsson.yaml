@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jan-danielsson
+name: Jan Danielsson
+sex: M
+living: false
+confidence: P
+birth:
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [ra-lommaryd-c4-img240-sven]
+spouses:
+  - person: catrina-torstensdotter
+facts:
+  - type: Occupation
+    text: "Farmer (bonde) of V. Noby / Nedbyn, Lommaryd, named as father of Sven on Lommaryd C:4, image 240 (born 17 baptised 18 Apr 1797)."
+    confidence: C
+    sources: [ra-lommaryd-c4-img240-sven]
+notes: "Probable father (P) of Sven Jaensson of Ölmstad: the Lommaryd C:4 birth of Sven to Jan Danielsson and Catrina Torstensdotter matches Sven's 17 Apr 1797 date and supplies the Jaensson/Jansson patronymic. Stays P pending Lommaryd household-book move-out confirmation to Ölmstad."
+sources: [ra-lommaryd-c4-img240-sven]

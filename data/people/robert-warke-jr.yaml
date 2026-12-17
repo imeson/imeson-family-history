@@ -5,12 +5,18 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: about 1897
-  place: County Donegal, Ireland
-  confidence: P
-  sources: [donegal-1901-stjohnston, sbn-warke-willie]
+  date: 1896
+  place: Strabane registration district (St Johnston), County Donegal, Ireland
+  confidence: C
+  sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]
 parents:
   father: robert-warke
   mother: lizzie-warke
   confidence: P
-sources: [donegal-1901-stjohnston]
+  sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]
+facts:
+  - type: Birth register (index)
+    text: "GRO civil birth index: Robert Warke, 1896, Strabane district (pre-1900 index gives no mother's surname). Probable identity with son Robert in the 1901 St Johnston household (P)."
+    confidence: C
+    sources: [ie-birth-robert-warke-1896]
+sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anders-parsson
+name: Anders Pärsson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Anders Persson
+birth:
+  place: Gränna, Jönköping, Sweden
+  confidence: P
+  sources: [ra-granna-c7-img99-anna]
+spouses:
+  - person: ingrid-pettersdotter
+facts:
+  - type: Occupation
+    text: "Crofter (torpare) of Lappatorpet, Gränna, named as father of Anna on Gränna C:7, image 99, entry 32 (7/11 May 1788)."
+    confidence: C
+    sources: [ra-granna-c7-img99-anna]
+notes: "Confirmed father (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry."
+sources: [ra-granna-c7-img99-anna]

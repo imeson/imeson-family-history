@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marit-eriksdotter
+name: Marit Eriksdotter
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Maria Eriksdotter
+birth:
+  date: 18 Jan 1792
+  place: Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai15-udderyd]
+spouses:
+  - person: sven-persson-1785
+facts:
+  - type: Household
+    text: "Ölmstad A I/15 (1836–40), p. 32, Udderyd: H. Marit Eriksdotter, b. 18/1 1792, birthplace 'ib' (Ölmstad). The first name is written Marit, not Maria."
+    confidence: C
+    sources: [ra-olmstad-ai15-udderyd]
+  - type: Household
+    text: "Ölmstad A I/14 (1831–35), p. 33, Udderyd: H. Marit[?] Eriksdotter (first name unclear in that book, U at the time; clarified as Marit in A I/15)."
+    confidence: P
+    sources: [ra-olmstad-ai14-udderyd]
+conflicts:
+  - "Earlier notes and the Ölmstad birth book for daughter Johanna (image 627) write Maria Eriksdotter; Ölmstad A I/15 p. 32 clearly reads H. Marit Eriksdotter (C). Same woman."
+notes: "Confirmed mother (C) of Johanna Svensdotter: wife of Sven Persson of Udderyd in Ölmstad household books A I/14–A I/15, and named (as Maria) on Johanna's 1829 birth entry."
+sources: [ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd, fs-img-olmstad-births-1829-johanna]

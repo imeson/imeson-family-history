@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-morrison
+name: James Morrison
+sex: M
+living: false
+confidence: C
+birth:
+  place: Derry / Londonderry, Ireland
+  confidence: P
+  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+facts:
+  - type: Occupation
+    text: "Van-Man, named as father of Elizabeth Mackey Morrison on her 16 Jan 1894 marriage to Robert Warke at Great James Street Presbyterian Church, Derry (entry #136)."
+    confidence: C
+    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register)."
+sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]

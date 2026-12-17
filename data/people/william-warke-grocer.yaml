@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-warke-grocer
+name: William Warke
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - William Warke (Grocer)
+birth:
+  place: Derry / Londonderry, Ireland
+  confidence: P
+  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+facts:
+  - type: Occupation
+    text: "Grocer, named as father of Robert Warke on Robert's 16 Jan 1894 marriage at Great James Street Presbyterian Church, Derry (entry #136)."
+    confidence: C
+    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+notes: "Father of tailor Robert Warke of Derry / St Johnston (C from the 1894 marriage register). Distinct from grandson William Warke (b. 23 Jun 1898, St Johnston)."
+sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]

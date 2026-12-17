@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ingrid-pettersdotter
+name: Ingrid Pettersdotter
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Ingrid Persdotter
+birth:
+  place: Gränna, Jönköping, Sweden
+  confidence: P
+  sources: [ra-granna-c7-img99-anna]
+spouses:
+  - person: anders-parsson
+conflicts:
+  - "Krister Sager's compiled tree writes Ingrid Persdotter; the Gränna C:7 birth entry for daughter Anna writes Pettersdotter. Per and Petter were used interchangeably; treated as the same woman (P)."
+notes: "Confirmed mother (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry (wife of crofter Anders Pärsson of Lappatorpet)."
+sources: [ra-granna-c7-img99-anna]

@@ -8,14 +8,24 @@ also_known_as:
   - Sven Jönsson
 birth:
   date: 17 Apr 1797
+  place: Lommaryd (written Lumared), Jönköping, Sweden
   confidence: C
-  sources: [fs-olmstad-ai15-img289]
+  sources: [fs-olmstad-ai15-img289, ra-lommaryd-c4-img240-sven, ra-olmstad-ai13-ingebyd-p111]
+parents:
+  father: jan-danielsson
+  mother: catrina-torstensdotter
+  confidence: P
+  sources: [ra-lommaryd-c4-img240-sven, ra-olmstad-ai13-ingebyd-p111]
 spouses:
   - person: britta-pettersdotter
     marriage:
       confidence: C
       sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
 facts:
+  - type: Birth register (probable identity)
+    text: "Lommaryd C:4, image 240: Sven, born 17 baptised 18 Apr 1797, son of farmer (bonde) Jan Danielsson and wife Catrina Torstensdotter of V. Noby / Nedbyn (mother age 37). Date matches Sven Jaensson exactly; Jan gives the patronymic Jaensson/Jansson. Identity of this birth with our Sven stays P until a Lommaryd household-book move-out to Ölmstad is confirmed."
+    confidence: P
+    sources: [ra-lommaryd-c4-img240-sven]
   - type: Occupation
     text: "Tenant (arrendator) of Åmaryd Skattegård, Ölmstad, Jönköping län, Sweden."
     confidence: C
@@ -24,5 +34,20 @@ facts:
     text: "Ölmstad household examination AI:15, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8: 'Arrend. Sven Jaensson, 1797 17/4', with wife 'H. Britta Pettersdotter, 1802 13/9' and son 'S. Petter, 1832 30/4'."
     confidence: C
     sources: [fs-olmstad-ai15-img289]
-notes: "Confirmed father (C) of Peter Svensson: named as the tenant ('Arrendatorn') Sven Jaensson of Åmaryd Skattegård on Peter's April 1832 Ölmstad birth entry, and listed with Petter in household examination AI:15, image 289."
-sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+  - type: Move chain
+    text: "Confirmed farmhand/tenant move chain 1828–1831 in Ölmstad household books: Ingebyd Sörgården p. 111 (birthplace written Lumared, P for Lommaryd) → p. 114 → Drefseryds Sörgården p. 126 → Åmaryd 1831."
+    confidence: C
+    sources:
+      - ra-olmstad-ai13-ingebyd-p111
+      - ra-olmstad-ai13-ingebyd-p114
+      - ra-olmstad-ai13-drefseryd-p126
+      - ra-olmstad-ai14-amaryd-1831
+notes: "Confirmed father (C) of Peter Svensson: named as the tenant ('Arrendatorn') Sven Jaensson of Åmaryd Skattegård on Peter's April 1832 Ölmstad birth entry, and listed with Petter in household examination AI:15, image 289. Probable parents (P) Jan Danielsson and Catrina Torstensdotter of V. Noby, Lommaryd, from the matching 17 Apr 1797 birth; pending move-out confirmation."
+sources:
+  - fs-img-olmstad-births-1832
+  - fs-olmstad-ai15-img289
+  - ra-lommaryd-c4-img240-sven
+  - ra-olmstad-ai13-ingebyd-p111
+  - ra-olmstad-ai13-ingebyd-p114
+  - ra-olmstad-ai13-drefseryd-p126
+  - ra-olmstad-ai14-amaryd-1831
