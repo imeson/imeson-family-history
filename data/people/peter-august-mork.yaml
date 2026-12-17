@@ -6,6 +6,7 @@ living: false
 confidence: C
 also_known_as:
   - Peter Mork
+  - Pär August Mörk
 birth:
   date: 7 Aug 1823
   place: Ölmstad, Jönköping, Sweden
@@ -16,6 +17,11 @@ death:
   place: Jönköping, Sweden
   confidence: U
   sources: [fs-9ZWV-RVJ]
+parents:
+  father: lars-mork
+  mother: anna-andersdotter
+  confidence: C
+  sources: [fs-img-olmstad-births-1823-mork]
 spouses:
   - person: johanna-svensdotter
     marriage:
@@ -25,11 +31,11 @@ spouses:
       sources: [fs-QLGV-5SRG, fs-QLGF-FQCF, fs-QLGV-M81G]
 facts:
   - type: Birth register
-    text: "Ölmstad parish, Jönköping län, Sweden, birth book C:1-3, image 610 (ark 3:1:33SQ-GPZ6-S4G1), last entry of August 1823, No 28: born the 27th, baptised the 28th, 'Pär August', son of the soldier Lars Mörk and his wife Anna Andersdotter of Tokeryd Skattegård. Those parents are named in the register only; they are not added as people or parent links here. Site birth date left at 7 Aug 1823."
+    text: "Ölmstad parish, Jönköping län, Sweden, birth book C:1-3, image 610 (ark 3:1:33SQ-GPZ6-S4G1), last entry of August 1823, No 28: born the 27th, baptised the 28th, 'Pär August', son of the soldier Lars Mörk and his wife Anna Andersdotter of Tokeryd Skattegård. Parents linked as people (C). Site birth date left at 7 Aug 1823."
     confidence: C
     sources: [fs-img-olmstad-births-1823-mork]
 conflicts:
   - "Birth day 7 Aug 1823 (1876-1881 household examination) vs 27 Aug 1823 (1895 household examination QLGK-N6ZD). Earlier books used here."
   - "Ölmstad birth book C:1-3, image 610 (No 28, August 1823): born 27 baptised 28 Aug 1823, 'Pär August', son of soldier Lars Mörk and Anna Andersdotter of Tokeryd Skattegård (fs-img-olmstad-births-1823-mork). Site still shows 7 Aug 1823; date not changed."
-notes: "Father of Anna Sophia (Mörk) Peterson. Sweden Household Examination Books name him head at Tokeryd, Ölmstad, with wife Johanna Svensdr. and daughter Anna Sofia (C). Stayed in Sweden. Named Peter Mork on Anna's 1889 Paxton marriage."
+notes: "Father of Anna Sophia (Mörk) Peterson. Sweden Household Examination Books name him head at Tokeryd, Ölmstad, with wife Johanna Svensdr. and daughter Anna Sofia (C). Stayed in Sweden. Named Peter Mork on Anna's 1889 Paxton marriage. Parents Lars Mörk and Anna Andersdotter confirmed (C) from his Ölmstad birth entry; their own Gränna 1788 births are linked."
 sources: [fs-QLGV-5SRG, fs-QLGV-M81G, fs-QLGK-N6ZD, fs-Q292-HMTJ, fs-9ZWV-RVJ, fs-img-olmstad-births-1823-mork]

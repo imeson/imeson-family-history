@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catrina-torstensdotter
+name: Catrina Torstensdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1760
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [ra-lommaryd-c4-img240-sven]
+spouses:
+  - person: jan-danielsson
+facts:
+  - type: Birth register
+    text: "Lommaryd C:4, image 240 (Apr 1797): mother of Sven, age 37, wife of farmer Jan Danielsson of V. Noby / Nedbyn — implies birth about 1760."
+    confidence: C
+    sources: [ra-lommaryd-c4-img240-sven]
+notes: "Probable mother (P) of Sven Jaensson: named with Jan Danielsson on the Lommaryd C:4 birth that matches Sven's 17 Apr 1797 date. Stays P pending Lommaryd household-book move-out confirmation to Ölmstad."
+sources: [ra-lommaryd-c4-img240-sven]

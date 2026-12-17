@@ -18,6 +18,14 @@ death:
   place: Ölmstad, Jönköping, Sweden
   confidence: U
   sources: [fs-9ZWV-RVV]
+parents:
+  father: sven-persson-1785
+  mother: marit-eriksdotter
+  confidence: C
+  sources:
+    - fs-img-olmstad-births-1829-johanna
+    - ra-olmstad-ai14-udderyd
+    - ra-olmstad-ai15-udderyd
 spouses:
   - person: peter-august-mork
     marriage:
@@ -27,10 +35,33 @@ spouses:
       sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-img-olmstad-marr-1860-johanna]
 facts:
   - type: Marriage register
-    text: "Ölmstad parish, marriage book E I:1, image 57, page 105, entry No. 7, 1860 (ark 3:1:33SQ-GPZ6-SCZK): bride 'Pigan Johanna Svensdotter', born 1829; residence line ends 'under Udderyd'. Gives no birth day and no father's name. Supports the Udderyd connection but does not settle the day. Sven Persson and Maria Eriksdotter are not added as people."
+    text: "Ölmstad parish, marriage book E I:1, image 57, page 105, entry No. 7, 1860 (ark 3:1:33SQ-GPZ6-SCZK): bride 'Pigan Johanna Svensdotter', born 1829; residence line ends 'under Udderyd'. Gives no birth day and no father's name. Supports the Udderyd connection but does not settle the day."
     confidence: C
     sources: [fs-img-olmstad-marr-1860-johanna]
+  - type: Household
+    text: "Ölmstad A I/15 (1836–40), p. 32, Udderyd (C0023781_00043): D. Johanna 19/6[?] 1829, birthplace 'ib', in the household of Torpare Sven Persson and H. Marit Eriksdotter. The 19/6 reading is P (digits small); it agrees with the birth-book 19 June 1829 and disagrees with later household dates 29 June and 29 July."
+    confidence: P
+    sources: [ra-olmstad-ai15-udderyd]
+  - type: Household
+    text: "Ölmstad A I/14 (1831–35), p. 33, Udderyd (C0023780_00035): D. Johanna 1829 (day ?9, month looks like 7) with Sven Persson and wife; siblings Anna, Johannes, Nils, Inga Maria, Stina, Karin, and later Maria Juliana."
+    confidence: C
+    sources: [ra-olmstad-ai14-udderyd]
+  - type: Children (siblings)
+    text: "Siblings at Udderyd under Sven Persson and Marit Eriksdotter (A I/14–A I/15): Anna 31/5 1813; Johannes 12/9 1815; Nils 5/11 1820; Inga Maria 27/4 1823; Stina 6/3 1825; Karin 24/2 1827; Maria Juliana 16/2 1835 (C as children in these books; not added as separate people pages)."
+    confidence: C
+    sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd]
 conflicts:
-  - "Birth-date readings disagree; site keeps 29 Jul 1829 and does not change it. (1) Ölmstad birth book, image 627 (ark 3:1:33S7-9PZ6-SWPH): Udderyd, born 19 baptised 20 June 1829, Johanna, daughter of Bonden Sven Persson and Maria Eriksdotter (those parents not added as people). (2) Ölmstad household examination AI:21, 1881-1895, image 149 (ark 3:1:3Q9M-CSGC-KSF9-G): 'h. Johanna Svensdr.', 29 June 1829, birthplace Ölmstad. (3) Ölmstad family census 1876-1881, image 22 (ark 3:1:3Q9M-CSGC-KSJC-2): 'Hust. Johanna Svensdr.', 29 July 1829 — the date the site uses. The 1860 marriage (E I:1, image 57, No. 7) names 'Pigan Johanna Svensdotter', born 1829, residence ending 'under Udderyd', with no birth day and no father's name; it supports Udderyd but does not settle the day."
-notes: "Mother of Anna Sophia (Mörk) Peterson. Household examination QLGF-FQCF gives birth 29 Jul 1829 at Ölmstad (C), correcting the tree's \"Udderyd\" and 19 Jun. Named Johanna Svenson on Anna's 1889 Paxton marriage. Stayed in Sweden; 1906 death still tree-only."
-sources: [fs-QLGF-FQCF, fs-QLGV-5SRG, fs-QLGV-M81G, fs-Q292-HMTJ, fs-9ZWV-RVV, fs-img-olmstad-births-1829-johanna, fs-img-olmstad-ai21-img149, fs-img-olmstad-census-1876-img22, fs-img-olmstad-marr-1860-johanna]
+  - "Birth-date readings disagree; site keeps 29 Jul 1829 and does not change it. (1) Ölmstad birth book, image 627 (ark 3:1:33S7-9PZ6-SWPH): Udderyd, born 19 baptised 20 June 1829, Johanna, daughter of Bonden Sven Persson and Maria Eriksdotter. (2) Ölmstad A I/15, p. 32: Johanna 19/6[?] 1829 (P). (3) Ölmstad household examination AI:21, 1881-1895, image 149: 'h. Johanna Svensdr.', 29 June 1829, birthplace Ölmstad. (4) Ölmstad family census 1876-1881, image 22: 'Hust. Johanna Svensdr.', 29 July 1829 — the date the site uses. The 1860 marriage (E I:1, image 57, No. 7) names 'Pigan Johanna Svensdotter', born 1829, residence ending 'under Udderyd', with no birth day and no father's name; it supports Udderyd but does not settle the day."
+notes: "Mother of Anna Sophia (Mörk) Peterson. Parents Sven Persson (b. 6 Jan 1785) and Marit Eriksdotter (b. 18 Jan 1792, Ölmstad) of Udderyd are confirmed (C) from the 1829 birth entry and Ölmstad household books A I/14–A I/15. Named Johanna Svenson on Anna's 1889 Paxton marriage. Stayed in Sweden; 1906 death still tree-only."
+sources:
+  - fs-QLGF-FQCF
+  - fs-QLGV-5SRG
+  - fs-QLGV-M81G
+  - fs-Q292-HMTJ
+  - fs-9ZWV-RVV
+  - fs-img-olmstad-births-1829-johanna
+  - fs-img-olmstad-ai21-img149
+  - fs-img-olmstad-census-1876-img22
+  - fs-img-olmstad-marr-1860-johanna
+  - ra-olmstad-ai14-udderyd
+  - ra-olmstad-ai15-udderyd

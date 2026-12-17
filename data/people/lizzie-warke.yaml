@@ -1,26 +1,63 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: lizzie-warke
-name: Lizzie (Elizabeth?) Warke
+name: Elizabeth "Lizzie" Mackey (Morrison) Warke
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
+  - Lizzie Warke
   - Elizabeth Warke
+  - Elizabeth Mackey Morrison
+  - Elizabeth Morrison
 birth:
   date: about 1872
   place: County Londonderry, Ireland
   confidence: U
   sources: [donegal-1901-stjohnston, sbn-warke-lizzie]
+parents:
+  father: james-morrison
+  confidence: C
+  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
 spouses:
   - person: robert-warke
+    marriage:
+      date: 16 Jan 1894
+      place: Great James Street Presbyterian Church, Derry / Londonderry, Ireland
+      confidence: C
+      sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
 facts:
+  - type: Marriage register
+    text: "GRO civil marriage, entry #136, p. 187, Registrar's District of Londonderry, Parish of Templemore: married 16 Jan 1894 at Great James Street Presbyterian Church, Derry, by Licence (Rev. J. Maxwell Rodgers). Bride Elizabeth Mackey Morrison, full age, spinster, Derry; father James Morrison, Van-Man. Witnesses Sarah Thompson and Thomas Arthur."
+    confidence: C
+    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
   - type: Census
     text: "1901 St Johnston: wife, Presbyterian, tailoress, age 28, born Londonderry."
     confidence: P
     sources: [donegal-1901-stjohnston]
+  - type: Children (civil births)
+    text: "William's eight Strabane-district civil-registered siblings (mother Morrison, or pre-1900 index without mother): Robert 1896; James 6 Feb 1900; John 18 Feb 1902; Maggie 3 Mar 1903; Emma 8 Feb 1907; Catherine 11 May 1909; Martha 27 Dec 1912; Thomas 5 Aug 1915 (index misspells mother MORRSION). Kept here in notes/facts rather than new people pages (except Robert Jr and James, who already have pages from the 1901 household). William's own 23 Jun 1898 St Johnston birth is on his page."
+    confidence: C
+    sources:
+      - ie-birth-robert-warke-1896
+      - ie-birth-james-warke-1900
+      - ie-birth-john-warke-1902
+      - ie-birth-maggie-warke-1903
+      - ie-birth-emma-warke-1907
+      - ie-birth-catherine-warke-1909
+      - ie-birth-martha-warke-1912
+      - ie-birth-thomas-warke-1915
+
 conflicts:
-  - "1911 index lists children as son/daughter of Kathlian Warke, with a daughter Kathlian ~1910 and no adult Lizzie indexed. Unresolved (indexing error, alternate name, or second wife)."
+  - "1911 index lists children as son/daughter of Kathlian Warke, with a daughter Kathlian ~1910 and no adult Lizzie indexed. Unresolved on the face of the index (indexing error, alternate name, or second wife)."
+  - "Probable resolution (P): the 1911 'Kathlian' is daughter Catherine Warke (b. 11 May 1909, Strabane, mother Morrison). The 'son/daughter of Kathlian' wording is very probably an indexing slip that copied her name into the relationship column. A Morrison mother kept registering children through Martha (1912) and Thomas (1915), which argues against a second wife, so Lizzie / Elizabeth Morrison was very probably alive and present in 1911. The original 1911 household form is still needed to make this C."
 open_questions:
-  - Maiden name and marriage record (~1893-94, Co. Londonderry).
-notes: "William's probable mother in the 1901 St Johnston household. Her maiden name is still unknown."
-sources: [donegal-1901-stjohnston, sbn-warke-lizzie]
+  - Confirm the 1911 St Johnstown household form image (census.nationalarchives.ie) to settle Kathlian vs Lizzie at C.
+notes: "Mother of evangelist William Warke. Maiden name Elizabeth Mackey Morrison confirmed (C) by the 16 Jan 1894 Derry marriage register and by William's 1898 St Johnston birth (mother formerly Morrison). Daughter of James Morrison, Van-Man (C)."
+sources:
+  - donegal-1901-stjohnston
+  - sbn-warke-lizzie
+  - ie-marr-robert-warke-morrison-1894
+  - ie-img-marr-robert-warke-morrison-1894
+  - ie-birth-william-warke-1898
+  - ie-img-birth-william-warke-1898
+  - ie-birth-catherine-warke-1909

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sven-persson-1785
+name: Sven Persson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 6 Jan 1785
+  place: Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd]
+spouses:
+  - person: marit-eriksdotter
+facts:
+  - type: Household
+    text: "Ölmstad A I/14 (1831–35), p. 33, Udderyd: Sven Persson, b. 1785 (6/1), with wife and daughters including Johanna 1829."
+    confidence: C
+    sources: [ra-olmstad-ai14-udderyd]
+  - type: Household
+    text: "Ölmstad A I/15 (1836–40), p. 32, Udderyd: Torpare Sven Persson, b. 6/1 1785; birthplace abbreviated/illegible (U; looks like Sundad/Skärstad)."
+    confidence: C
+    sources: [ra-olmstad-ai15-udderyd]
+  - type: Children (siblings of Johanna)
+    text: "Children listed with Sven Persson at Udderyd (A I/14 and A I/15): Anna 31/5 1813; Johannes 12/9 1815; Nils 5/11 1820; Inga Maria 27/4 1823; Stina 6/3 1825; Karin 24/2 1827; Johanna 1829; Maria Juliana 16/2 1835 (C as their children in these books)."
+    confidence: C
+    sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd]
+notes: "Confirmed father (C) of Johanna Svensdotter of Udderyd, Ölmstad: named Bonden Sven Persson on Johanna's June 1829 birth entry and listed with D. Johanna in Ölmstad household books A I/14 and A I/15."
+sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd, fs-img-olmstad-births-1829-johanna]

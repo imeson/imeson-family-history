@@ -3,15 +3,28 @@ id: robert-warke
 name: Robert Warke
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
   date: about 1872
   place: County Londonderry or County Donegal, Ireland
   confidence: U
   sources: [donegal-1901-stjohnston, sbn-warke-robert]
+parents:
+  father: william-warke-grocer
+  confidence: C
+  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
 spouses:
   - person: lizzie-warke
+    marriage:
+      date: 16 Jan 1894
+      place: Great James Street Presbyterian Church, Derry / Londonderry, Ireland
+      confidence: C
+      sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
 facts:
+  - type: Marriage register
+    text: "GRO civil marriage, entry #136, p. 187, Registrar's District of Londonderry, Parish of Templemore: married 16 Jan 1894 at Great James Street Presbyterian Church, Derry, by Licence (Rev. J. Maxwell Rodgers). Groom Robert Warke, full age, bachelor, Tailor, Derry; father William Warke, Grocer. Witnesses Sarah Thompson and Thomas Arthur."
+    confidence: C
+    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
   - type: Census
     text: "1901 St Johnston town, Taughboyne, Donegal, house 31: head, Presbyterian, tailor & clothier, age 28, born Londonderry; wife Lizzie; children Lilly, Robert, Willie (2), James."
     confidence: P
@@ -20,9 +33,23 @@ facts:
     text: Indexed again at St Johnstown in 1911 with children including Willie ~1899.
     confidence: P
     sources: [sbn-warke-robert, sbn-warke-willie]
+  - type: Children (civil births)
+    text: "Strabane-district Warke births 1896–1915 with mother Morrison form one family with this Robert and Elizabeth (Morrison) Warke (P as a set; C for each index/register entry). See Lizzie's page for the full sibling list and URLs."
+    confidence: P
+    sources:
+      - ie-birth-william-warke-1898
+      - ie-img-birth-william-warke-1898
+      - ie-birth-james-warke-1900
+      - ie-birth-catherine-warke-1909
 conflicts:
   - "Birthplace: Londonderry (1901) vs Co. Donegal (1911 index)."
 open_questions:
-  - Marriage to Lizzie ~1893-94 (likely GRONI, Co. Londonderry) and his own parents.
-notes: "Probable father of evangelist William Warke of Saint Johnston. The 1901 household is the only Warke family in St Johnston, and Willie's age matches a June 1898 birth. Robert worked as a tailor and clothier in a Presbyterian household a short walk from Sion Mills, where William later said he was converted."
-sources: [donegal-1901-stjohnston, sbn-warke-robert]
+  - Robert's own civil birth (~1872–74); index candidates exist (Londonderry 1874; Coleraine 1873) but are not yet tied to him.
+notes: "Father of evangelist William Warke of Saint Johnston. Confirmed (C) as the tailor who married Elizabeth Mackey Morrison in Derry on 16 Jan 1894, and as father on William's 23 Jun 1898 St Johnston birth. Son of William Warke, Grocer (C). The 1901 St Johnston household is the only Warke family there."
+sources:
+  - donegal-1901-stjohnston
+  - sbn-warke-robert
+  - ie-marr-robert-warke-morrison-1894
+  - ie-img-marr-robert-warke-morrison-1894
+  - ie-birth-william-warke-1898
+  - ie-img-birth-william-warke-1898
