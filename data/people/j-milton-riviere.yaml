@@ -84,14 +84,24 @@ facts:
     confidence: C
     sources:
       - fs-img-muscogee-reviere-probate-1891
+  - type: Will
+    text: "Muscogee Court Records 1891-1895, image 134 (ark 3:1:3QHV-D3C4-WKX5; second copy image 135, ark 3:1:3QHV-D3C4-WVNC): will of Milton Reviere, signed 22 Oct 1891, calls his wife 'my wife E. C. Riviere', names children William Revere, Alfred Riviere, Richard A. Riviere, Eliza Adams, Ann Moon, Mary Farr, Carrie Smith, Sallie Slaughter, and Fannie Smith, and nominates executors 'my friend J G Brown and son William Revere'. The petition on image 133 reads 'The Petition of J. G. Brown'. No rename or merge of the wife (site: Elizabeth Melinda (Elliott) Riviere). Death date left at 6 Nov 1891."
+    confidence: C
+    sources:
+      - fs-img-muscogee-reviere-will-1891
+      - fs-img-muscogee-reviere-will-1891-copy
+      - fs-img-muscogee-reviere-probate-1891
 conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
+  - "Will (images 134-135) calls his wife 'E. C. Riviere'; the site names her Elizabeth Melinda (Elliott) Riviere. E. C. does not match Melinda. No rename or merge."
+  - "Will and petition name executor/friend 'J G Brown' / 'J. G. Brown'; the existing Death and probate note on this page reads 'T. G. Brown'. Conflict noted; existing sentence left unchanged."
 open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
   - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's death is now known: 6 Nov 1891, Muscogee Co., Georgia, testate (C)."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
+  - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household; relationships not stated on the census)."
 sources:
   - fs-MZYC-65N
@@ -109,6 +119,8 @@ sources:
   - fs-img-1860-upson-riviere
   - upson-1850-pt1
   - fs-img-muscogee-reviere-probate-1891
+  - fs-img-muscogee-reviere-will-1891
+  - fs-img-muscogee-reviere-will-1891-copy
 origin:
   flag: fr
   confidence: U

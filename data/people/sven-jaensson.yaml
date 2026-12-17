@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sven-jaensson
+name: Sven Jaensson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Sven Jönsson
+birth:
+  date: 17 Apr 1797
+  confidence: C
+  sources: [fs-olmstad-ai15-img289]
+spouses:
+  - person: britta-pettersdotter
+    marriage:
+      confidence: C
+      sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+facts:
+  - type: Occupation
+    text: "Tenant (arrendator) of Åmaryd Skattegård, Ölmstad, Jönköping län, Sweden."
+    confidence: C
+    sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+  - type: Household
+    text: "Ölmstad household examination AI:15, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8: 'Arrend. Sven Jaensson, 1797 17/4', with wife 'H. Britta Pettersdotter, 1802 13/9' and son 'S. Petter, 1832 30/4'."
+    confidence: C
+    sources: [fs-olmstad-ai15-img289]
+notes: "Confirmed father (C) of Peter Svensson: named as the tenant ('Arrendatorn') Sven Jaensson of Åmaryd Skattegård on Peter's April 1832 Ölmstad birth entry, and listed with Petter in household examination AI:15, image 289."
+sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
