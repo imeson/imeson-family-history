@@ -255,6 +255,107 @@ function yearOf(d) {
   return m ? +m[1] : 9999;
 }
 
+const AMBIGUOUS_DATE = /\b(?:about|abt\.?|circa|c\.|before|bef\.?|after|aft\.?|between|bet\.?|or|by|estimated|est\.?|say|possibly|probably)\b|\?|\//;
+const MONTHS = {
+  jan: 1, january: 1, feb: 2, february: 2, mar: 3, march: 3, apr: 4, april: 4,
+  may: 5, jun: 6, june: 6, jul: 7, july: 7, aug: 8, august: 8,
+  sep: 9, sept: 9, september: 9, oct: 10, october: 10, nov: 11, november: 11,
+  dec: 12, december: 12,
+};
+
+/**
+ * Parse a date string into { year, month?, day? } when it is specific enough
+ * for an age. Rejects about/before/after/or/by ranges and multi-year strings.
+ */
+export function parseVerifiableDate(raw) {
+  const s = String(raw ?? '').trim();
+  if (!s || AMBIGUOUS_DATE.test(s)) return null;
+  const years = s.match(/\b(1[0-9]{3}|20[0-9]{2})\b/g);
+  if (!years || years.length !== 1) return null;
+  const year = +years[0];
+  let month = null, day = null;
+  const dmy = s.match(/^(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\.?,?\s+(\d{4})\b/);
+  const mdy = s.match(/^([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/);
+  if (dmy) {
+    const mo = MONTHS[dmy[2].toLowerCase()];
+    if (mo) { day = +dmy[1]; month = mo; }
+  } else if (mdy) {
+    const mo = MONTHS[mdy[1].toLowerCase()];
+    if (mo) { month = mo; day = +mdy[2]; }
+  }
+  if (month != null && (day < 1 || day > 31)) return { year };
+  return month != null && day != null ? { year, month, day } : { year };
+}
+
+/** Completed years of age at death when both dates are verifiable. */
+export function ageAtDeath(birthRaw, deathRaw) {
+  const b = parseVerifiableDate(birthRaw);
+  const d = parseVerifiableDate(deathRaw);
+  if (!b || !d) return null;
+  let age = d.year - b.year;
+  if (b.month != null && b.day != null && d.month != null && d.day != null) {
+    if (d.month < b.month || (d.month === b.month && d.day < b.day)) age--;
+  }
+  if (age < 0 || age > 120) return null;
+  return age;
+}
+
+export function computeOldestMember(people) {
+  let best = null;
+  for (const p of people.values()) {
+    if (p.living) continue;
+    const age = ageAtDeath(p.birth?.date, p.death?.date);
+    if (age == null) continue;
+    if (
+      !best
+      || age > best.age
+      || (age === best.age && String(p.name).localeCompare(String(best.name), 'en') < 0)
+    ) {
+      best = { id: p.id, name: p.name, age };
+    }
+  }
+  return best;
+}
+
+/**
+ * Parent pair (or single parent) with the most recorded children in `people`.
+ * Children and parents must all be present in the map (tab subset).
+ */
+export function computeLargestFamily(people) {
+  const buckets = new Map(); // key -> { parentIds, childIds: Set }
+  for (const p of people.values()) {
+    const f = p.parents?.father, m = p.parents?.mother;
+    const fOk = f && people.has(f);
+    const mOk = m && people.has(m);
+    if (!fOk && !mOk) continue;
+    let key, parentIds;
+    if (fOk && mOk) {
+      parentIds = [f, m].sort((a, b) => a.localeCompare(b));
+      key = parentIds.join('|');
+    } else {
+      parentIds = [fOk ? f : m];
+      key = parentIds[0];
+    }
+    let b = buckets.get(key);
+    if (!b) { b = { parentIds, childIds: new Set() }; buckets.set(key, b); }
+    b.childIds.add(p.id);
+  }
+  let best = null;
+  for (const b of buckets.values()) {
+    const count = b.childIds.size;
+    const parents = b.parentIds.map(id => ({ id, name: people.get(id).name }));
+    const label = parents.map(x => x.name).join(' & ');
+    if (
+      !best
+      || count > best.childCount
+      || (count === best.childCount && label.localeCompare(best.label, 'en') < 0)
+    ) {
+      best = { parents, childCount: count, label };
+    }
+  }
+  return best;
+}
+
 export function computeMilitary(people) {
   const confirmed = [];
   const possible = [];
@@ -415,13 +516,91 @@ export function averageAncestry(a, b) {
   return { nations, sum };
 }
 
+/** Deepest direct-ancestor generation above `rootId` (root = 0). */
+export function deepestGeneration(people, rootId) {
+  let max = 0;
+  function walk(id, g) {
+    const p = people.get(id);
+    if (!p) return;
+    if (g > max) max = g;
+    const f = p.parents?.father, m = p.parents?.mother;
+    if (f) walk(f, g + 1);
+    if (m) walk(m, g + 1);
+  }
+  if (people.has(rootId)) walk(rootId, 0);
+  return max;
+}
+
+function collectSourceIds(p, into) {
+  const add = (list) => { for (const s of list || []) if (s) into.add(s); };
+  add(p.sources);
+  for (const k of ['birth', 'death', 'burial']) if (p[k]) add(p[k].sources);
+  if (p.parents) add(p.parents.sources);
+  for (const s of p.spouses || []) if (s.marriage) add(s.marriage.sources);
+  for (const f of p.facts || []) add(f.sources);
+  for (const im of p.images || []) if (im.source) into.add(im.source);
+  for (const a of p.audio || []) if (a.source) into.add(a.source);
+  if (p.origin && typeof p.origin === 'object') add(p.origin.sources);
+}
+
+/**
+ * Overall Insights stats for one tab: headcount, confidence mix, generations,
+ * earliest deceased birth, unique sources, and pedigree-traced share.
+ */
+export function computeOverall(people, idSet, ancestry, generations) {
+  const subset = idSet ? filterPeople(people, idSet) : people;
+  const confidence = { C: 0, P: 0, U: 0 };
+  for (const p of subset.values()) {
+    const c = p.confidence === 'C' || p.confidence === 'P' || p.confidence === 'U' ? p.confidence : 'U';
+    confidence[c]++;
+  }
+  const personCount = subset.size;
+
+  let earliestBirth = null;
+  for (const p of subset.values()) {
+    if (p.living) continue;
+    const y = yearOf(p.birth?.date);
+    if (y === 9999) continue;
+    if (
+      !earliestBirth
+      || y < earliestBirth.year
+      || (y === earliestBirth.year && String(p.name).localeCompare(String(earliestBirth.name), 'en') < 0)
+    ) {
+      earliestBirth = { id: p.id, name: p.name, year: y };
+    }
+  }
+
+  const sourceIds = new Set();
+  for (const p of subset.values()) collectSourceIds(p, sourceIds);
+
+  const untraced = (ancestry?.nations || []).find(n => n.untraced);
+  const untracedPct = untraced ? untraced.pct : 0;
+  // Same rounded percents as the ancestry chart so 100 − untraced matches the UI.
+  const pedigreeTracedPct = Math.round((100 - untracedPct) * 100) / 100;
+  const tracedNationCount = (ancestry?.nations || []).filter(n => !n.untraced).length;
+
+  return {
+    personCount,
+    confidence,
+    generations,
+    earliestBirth,
+    sourcesCited: sourceIds.size,
+    pedigreeTracedPct,
+    tracedNationCount,
+    oldestMember: computeOldestMember(subset),
+    largestFamily: computeLargestFamily(subset),
+  };
+}
+
 export function computeInsights(people, origins, rootId, idSet = null) {
   const subset = idSet ? filterPeople(people, idSet) : people;
   const firstNames = computeFirstNames(subset);
   const surnames = computeSurnames(subset);
   const ancestry = computeAncestry(people, origins, rootId);
   const military = computeMilitary(subset);
-  return { firstNames, surnames, ancestry, military };
+  const generations = deepestGeneration(people, rootId);
+  const overall = computeOverall(people, idSet, ancestry, generations);
+  return { firstNames, surnames, ancestry, military, overall };
 }
 
 /**
@@ -435,11 +614,14 @@ export function computeSideInsights(people, origins, sides) {
   const insightA = computeInsights(people, origins, a.rootId, setA);
   const insightB = computeInsights(people, origins, b.rootId, setB);
   const combinedPeople = people; // everyone — current site-wide behavior
+  const gensCombined = Math.max(insightA.overall.generations, insightB.overall.generations);
+  const ancestryCombined = averageAncestry(insightA.ancestry, insightB.ancestry);
   const combined = {
     firstNames: computeFirstNames(combinedPeople),
     surnames: computeSurnames(combinedPeople),
-    ancestry: averageAncestry(insightA.ancestry, insightB.ancestry),
+    ancestry: ancestryCombined,
     military: computeMilitary(combinedPeople),
+    overall: computeOverall(people, null, ancestryCombined, gensCombined),
   };
   return {
     [a.key]: { ...insightA, label: a.label, rootId: a.rootId, personCount: setA.size },

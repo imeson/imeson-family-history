@@ -1,0 +1,168 @@
+# Curated "Interesting History" stories for the Insights page.
+# Edit freely. Use [[person-id]] in text so the build links names to person pages.
+# Each story lists which tabs show it: blake, katie, and/or combined.
+# Keep every sentence strictly accurate to data/people/*.yaml — no embellishment.
+
+stories:
+  # ---- Blake's side ----
+  - id: blaise-bakery-guild
+    sides: [blake, combined]
+    title: Baker versus the guild
+    people: [blaise-bellon-serre, marie-tiers]
+    text: >-
+      [[blaise-bellon-serre]] — named as a baker (boulanger) in the Neu-Isenburg French Reformed
+      marriage register — and his wife [[marie-tiers]] baked white bread at Dürrmenz, ran into a
+      dispute with the German bakers' guild there, and had his bakery utensils confiscated; letters
+      of complaint to the Waldensian deputation survive in the State Archives Stuttgart.
+
+  - id: victor-lawrence-welk
+    sides: [blake, combined]
+    title: Barn dances with Lawrence Welk
+    people: [victor-bellon]
+    text: >-
+      [[victor-bellon]]'s first home was a sod house; he later bought a 640-acre farm in Lehr and in
+      1932 built a barn with a hardwood floor that hosted weekend barn dances where Lawrence Welk
+      played. He lost the Lehr farm in 1940 during the Depression and moved on to Hardin, Montana,
+      then Lansing, Michigan.
+
+  - id: william-warke-evangelist
+    sides: [blake, combined]
+    title: From St Johnston to the Gospel Hall circuit
+    people: [william-warke, robert-warke, lizzie-warke]
+    text: >-
+      [[william-warke]], son of tailor [[robert-warke]] and [[lizzie-warke]], was born at St Johnston,
+      County Donegal, in 1898. He is probably the Plymouth Brethren evangelist of the same name who
+      converted at Sion Mills in 1916 and preached full-time across North America from 1924, with a
+      home assembly in Chicago from 1947 to 1950 — a strong circumstantial match, not proven by a
+      single identity document.
+
+  - id: johann-five-languages
+    sides: [blake, combined]
+    title: Five languages and a creamery wagon
+    people: [johann-bellon, maria-hildenbrand]
+    text: >-
+      [[johann-bellon]] left South Russia in the winter of 1893–94 with [[maria-hildenbrand]] and five
+      children, arriving in spring 1894 at Kulm, North Dakota. Family memories say he played accordion
+      in a South Russian marching band, spoke five languages (Turkish, Russian, German, Polish,
+      English), and later ran the Lehr creamery — walking beside the road pulling his express wagon
+      while Maria watched from the window until he came into view.
+
+  - id: samuel-earthen-home
+    sides: [blake]
+    title: From an earthen home to church elder
+    people: [samuel-bellon-wurmberg]
+    text: >-
+      [[samuel-bellon-wurmberg]] lived first in an earthen home, later in a two-room house; owned
+      fields and meadows, five sheep and a goat; earned money as a baker of white bread; and was
+      community secretary for years, very often a godfather, and a church elder until his death on
+      14 Mar 1740.
+
+  - id: andreas-agai-bellon
+    sides: [blake]
+    title: Sheep breeder called Agai-Bellon
+    people: [andreas-bellon]
+    text: >-
+      [[andreas-bellon]] emigrated to the Ukraine in 1832–33 and worked as a sheep breeder in the
+      Crimea. In 1879 he bought an abandoned sheep farm north of Eupatoria — elsewhere described as
+      the Agai farm of 4,200 acres with three of his sons — and was from then on called Agai-Bellon.
+
+  - id: blaise-cold-winter
+    sides: [blake]
+    title: A clothing list in a freezing winter
+    people: [blaise-bellon-serre, marie-tiers]
+    text: >-
+      After the Duke of Savoy expelled French-born Protestants in 1698, [[blaise-bellon-serre]]
+      spent the unusually cold winter of 1698–99 at Wilchingen in the canton of Schaffhausen. A
+      clothing-relief list of 43 refugees there names "Blaise Bellon, with Marie, born Thiers, and
+      son David" — three persons.
+
+  - id: alexander-dodds-emigrant
+    sides: [blake]
+    title: Coldstream to Bathurst, 1831
+    people: [alexander-dodds]
+    text: >-
+      [[alexander-dodds]], a Berwickshire emigrant, brought his family from Coldstream to Bathurst
+      Township in 1831 on a removal certificate dated May of that year. His Perth gravestone records
+      death on 29 Aug 1843 at age 62.
+
+  # ---- Katie's side ----
+  - id: ben-texas-ranger
+    sides: [katie, combined]
+    title: Texas Ranger — and the night Bonnie and Clyde slipped through
+    people: [ben-krueger]
+    text: >-
+      The Texas Ranger Hall of Fame confirms [[ben-krueger]] (Brenham PD, Highway Patrol, then Texas
+      Ranger 1947–69). In fall 1933, with Officer Arthur Sternberg, he told the occupants of a parked
+      black Chevy on the Houston Highway near Brenham to move on; the next morning they learned Bonnie
+      and Clyde had slipped through. A jailer later said Bonnie nearly shot him — machine gun under a
+      blanket — but held fire for fear of hitting Clyde or the driver.
+
+  - id: robert-hill-pastor
+    sides: [katie, combined]
+    title: Sixty years in the pulpit
+    people: [robert-hill]
+    text: >-
+      [[robert-hill]], born in Belfast, was a Presbyterian pastor for over sixty years: Westminster
+      Church in Dallas; First Presbyterian Church in Tyler from 1915 to 1946; then founder of Moore
+      Memorial (later Fifth Street) Presbyterian Church in Tyler. The 1898 Ministerial Directory
+      records his M.A. and divinity training at Southwestern Presbyterian University and his
+      ordination by Nashville Presbytery in 1895.
+
+  - id: james-sailes-minister
+    sides: [katie, combined]
+    title: Evangelist, author, and Grand Chaplain
+    people: [james-thomas-sailes]
+    text: >-
+      [[james-thomas-sailes]] was a Presbyterian minister and evangelist in Arkansas, Louisiana, and
+      Texas — Arcadia and Ruston, Cameron and Belton, later Monroe and Delhi. He wrote Baptism, its
+      doctrine and mode (1907) and served as Grand Chaplain of the Louisiana Grand Lodge of Masons in
+      1921.
+
+  - id: riviere-queen-anne
+    sides: [katie]
+    title: The Queen Anne house in Tyler
+    people: [richard-andrews-riviere, roy-reaves-riviere-sr]
+    text: >-
+      The Queen Anne style Riviere House in Tyler was built for [[richard-andrews-riviere]] in 1890
+      (demolished in 2021). He appears in Tyler records as a cotton broker, and the Texas death
+      certificate for his son [[roy-reaves-riviere-sr]] names father R. A. Riviere.
+
+  - id: wilhelm-bosse-civil-war
+    sides: [katie, combined]
+    title: Captured at Vicksburg
+    people: [wilhelm-bosse]
+    text: >-
+      [[wilhelm-bosse]] served as a private in Co. B, Waul's Texas Legion (CSA) — confirmed by the
+      National Park Service Civil War Soldiers and Sailors database and his Friedens grave listing.
+      A family abstract adds that he enlisted 16 Jun 1862 at Camp Waul, was captured and paroled at
+      Vicksburg on 4 Jul 1863, and was later paroled at Houston on 28 Jun 1865.
+
+  - id: krueger-gaston
+    sides: [katie]
+    title: Crossing on the Gaston
+    people: [christian-krueger, anna-marie-krueger]
+    text: >-
+      Family sources say [[christian-krueger]] came from Germany with [[anna-marie-krueger]] and their
+      children on the liner Gaston to Galveston in 1860 and settled on Cole Creek Branch in Washington
+      County, Texas. Bremen departure records confirm the Gaston left Bremen on 13 Oct 1860 with 86
+      passengers; passenger names for this family have not yet been seen. Christian was dead by
+      29 Aug 1863, and his grave was never found.
+
+  - id: ewald-bertha-remarriage
+    sides: [katie]
+    title: Divorced, then remarried at the farmhouse
+    people: [ewald-roloff, bertha-suko]
+    text: >-
+      [[ewald-roloff]] and [[bertha-suko]] married at Freudenfeld Congregational in 1918, divorced in
+      1943 while Ewald lived in Milton-Freewater, Oregon, remarried at the Roloff farmhouse between
+      Othello and Warden on 6 Sep 1945, and later rejoined the church. After retiring from farming in
+      1965, Ewald was remembered as a fisherman, bowler, and hunter.
+
+  - id: samuel-roloff-homestead
+    sides: [katie]
+    title: Homestead south of Warden
+    people: [samuel-roloff-1863]
+    text: >-
+      [[samuel-roloff-1863]], born at Kulm in Bessarabia, came to the United States in 1901 and
+      homesteaded 3.5 miles south of Warden. He was a charter member of Warden Congregational church,
+      as remembered in his 1944 Ritzville Journal-Times obituary.
