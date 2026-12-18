@@ -33,14 +33,33 @@ parents:
 spouses:
   - person: mary-hill
     marriage:
-      date: "1922"
-      confidence: P
+      date: 23 Sep 1922
+      confidence: C
       sources:
+        - tyler-courier-1920-24-index
         - fag-39756124
         - fag-208116710
+facts:
+  - type: Family business
+    text: >-
+      The Riviere family bottled mineral water and soft drinks on North Bois d'Arc Avenue in Tyler:
+      Riviere Mineral Water (listed 1914–15) → Riviere Bottling Works (1920, erecting a modern plant)
+      → Riviere Chero-Cola Bottling Co., successors to Riviere Mineral Water Co. (1922–23) → Riviere
+      Dr. Pepper Bottling Co. A 23 Sep 1949 Texas Jewish Post ad names "Mrs. Roy Riviere" and J. Carl
+      Lochner at the company (bottlers of Dr. Pepper and Delaware Punch). Roy's own role before his
+      6 Jul 1948 death is not yet directly documented. By May 1954, plant manager Carl Lochner had
+      purchased the Riviere Dr. Pepper Company.
+    confidence: C
+    sources:
+      - texas-state-gazetteer-1914-15-tyler
+      - tyler-courier-1920-24-index
+      - texas-jewish-post-1949-09-23
+      - sooner-mag-1954-05-lochner
 notes: '"Roy and Mary Riviere" are named as parents of Marie Riviere Gibson (born Tyler, 1923), whose brother was Rev. Dr. Roy Riviere. Find a Grave has two memorials for him (39756124 and 34961223). Texas death certificate names father R A Riviere and mother Mary C Beaird.'
 sources:
   - fag-39756124
   - fag-34961223
   - fs-K395-74M
   - marie-gibson-obit
+  - tyler-courier-1920-24-index
+  - texas-jewish-post-1949-09-23
