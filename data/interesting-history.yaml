@@ -15,28 +15,40 @@ stories:
       dispute with the German bakers' guild there, and had his bakery utensils confiscated; letters
       of complaint to the Waldensian deputation survive in the State Archives Stuttgart.
 
-  - id: blaise-cold-winter
-    sides: [blake]
-    title: A clothing list in a freezing winter
-    people: [blaise-bellon-serre, marie-tiers]
+  - id: victor-lawrence-welk
+    sides: [blake, combined]
+    title: Barn dances with Lawrence Welk
+    people: [victor-bellon]
     text: >-
-      After the Duke of Savoy expelled French-born Protestants in 1698, [[blaise-bellon-serre]]
-      spent the unusually cold winter of 1698–99 at Wilchingen in the canton of Schaffhausen. A
-      clothing-relief list of 43 refugees there names "Blaise Bellon, with Marie, born Thiers, and
-      son David" — three persons.
+      [[victor-bellon]]'s first home was a sod house; he later bought a 640-acre farm in Lehr and in
+      1932 built a barn with a hardwood floor that hosted weekend barn dances where Lawrence Welk
+      played. He lost the Lehr farm in 1940 during the Depression and moved on to Hardin, Montana,
+      then Lansing, Michigan.
 
-  - id: david-dispossessed
-    sides: [blake]
-    title: Property confiscated at Abriès
-    people: [david-bellon-serre]
+  - id: william-warke-evangelist
+    sides: [blake, combined]
+    title: From St Johnston to the Gospel Hall circuit
+    people: [william-warke, robert-warke, lizzie-warke]
     text: >-
-      [[david-bellon-serre]] was dispossessed — his property at Abriès was confiscated — and appears
-      in Swiss relief records from 1687 onward: at Schaffhausen in the inn "Raven," later at St. Gall
-      with his children, and last through St. Gall on 6 Apr 1694 with "eight persons from the
-      Palatinate."
+      [[william-warke]], son of tailor [[robert-warke]] and [[lizzie-warke]], was born at St Johnston,
+      County Donegal, in 1898. He is probably the Plymouth Brethren evangelist of the same name who
+      converted at Sion Mills in 1916 and preached full-time across North America from 1924, with a
+      home assembly in Chicago from 1947 to 1950 — a strong circumstantial match, not proven by a
+      single identity document.
+
+  - id: johann-five-languages
+    sides: [blake, combined]
+    title: Five languages and a creamery wagon
+    people: [johann-bellon, maria-hildenbrand]
+    text: >-
+      [[johann-bellon]] left South Russia in the winter of 1893–94 with [[maria-hildenbrand]] and five
+      children, arriving in spring 1894 at Kulm, North Dakota. Family memories say he played accordion
+      in a South Russian marching band, spoke five languages (Turkish, Russian, German, Polish,
+      English), and later ran the Lehr creamery — walking beside the road pulling his express wagon
+      while Maria watched from the window until he came into view.
 
   - id: samuel-earthen-home
-    sides: [blake, combined]
+    sides: [blake]
     title: From an earthen home to church elder
     people: [samuel-bellon-wurmberg]
     text: >-
@@ -54,37 +66,15 @@ stories:
       Crimea. In 1879 he bought an abandoned sheep farm north of Eupatoria — elsewhere described as
       the Agai farm of 4,200 acres with three of his sons — and was from then on called Agai-Bellon.
 
-  - id: johann-five-languages
-    sides: [blake, combined]
-    title: Five languages and a creamery wagon
-    people: [johann-bellon, maria-hildenbrand]
-    text: >-
-      [[johann-bellon]] left South Russia in the winter of 1893–94 with [[maria-hildenbrand]] and five
-      children, arriving in spring 1894 at Kulm, North Dakota. Family memories say he played accordion
-      in a South Russian marching band, spoke five languages (Turkish, Russian, German, Polish,
-      English), and later ran the Lehr creamery — walking beside the road pulling his express wagon
-      while Maria watched from the window until he came into view.
-
-  - id: victor-lawrence-welk
-    sides: [blake, combined]
-    title: Barn dances with Lawrence Welk
-    people: [victor-bellon]
-    text: >-
-      [[victor-bellon]]'s first home was a sod house; he later bought a 640-acre farm in Lehr and in
-      1932 built a barn with a hardwood floor that hosted weekend barn dances where Lawrence Welk
-      played. He lost the Lehr farm in 1940 during the Depression and moved on to Hardin, Montana,
-      then Lansing, Michigan.
-
-  - id: william-warke-evangelist
+  - id: blaise-cold-winter
     sides: [blake]
-    title: From St Johnston to the Gospel Hall circuit
-    people: [william-warke, robert-warke, lizzie-warke]
+    title: A clothing list in a freezing winter
+    people: [blaise-bellon-serre, marie-tiers]
     text: >-
-      [[william-warke]], son of tailor [[robert-warke]] and [[lizzie-warke]], was born at St Johnston,
-      County Donegal, in 1898. He is probably the Plymouth Brethren evangelist of the same name who
-      converted at Sion Mills in 1916 and preached full-time across North America from 1924, with a
-      home assembly in Chicago from 1947 to 1950 — a strong circumstantial match, not proven by a
-      single identity document.
+      After the Duke of Savoy expelled French-born Protestants in 1698, [[blaise-bellon-serre]]
+      spent the unusually cold winter of 1698–99 at Wilchingen in the canton of Schaffhausen. A
+      clothing-relief list of 43 refugees there names "Blaise Bellon, with Marie, born Thiers, and
+      son David" — three persons.
 
   - id: alexander-dodds-emigrant
     sides: [blake]
@@ -95,25 +85,47 @@ stories:
       Township in 1831 on a removal certificate dated May of that year. His Perth gravestone records
       death on 29 Aug 1843 at age 62.
 
-  - id: george-imeson-mill
-    sides: [blake]
-    title: Woolen mill manager in Alpena
-    people: [george-john-imeson]
-    text: >-
-      [[george-john-imeson]] moved from Lanark County woolen-mill life to Alpena, Michigan, in 1914
-      and managed — later led — a woolen mill there. The paper trail confirms the move and the
-      occupation; his mother's name still fractures across records and stays openly flagged.
-
   # ---- Katie's side ----
-  - id: ben-bonnie-clyde
+  - id: ben-texas-ranger
     sides: [katie, combined]
-    title: The night Bonnie and Clyde slipped through
+    title: Texas Ranger — and the night Bonnie and Clyde slipped through
     people: [ben-krueger]
     text: >-
-      In fall 1933, Texas peace officer [[ben-krueger]] and Officer Arthur Sternberg told the
-      occupants of a parked black Chevy on the Houston Highway near Brenham to move on; the next
-      morning they learned Bonnie and Clyde had slipped through. A jailer later said Bonnie nearly
-      shot him — machine gun under a blanket — but held fire for fear of hitting Clyde or the driver.
+      The Texas Ranger Hall of Fame confirms [[ben-krueger]] (Brenham PD, Highway Patrol, then Texas
+      Ranger 1947–69). In fall 1933, with Officer Arthur Sternberg, he told the occupants of a parked
+      black Chevy on the Houston Highway near Brenham to move on; the next morning they learned Bonnie
+      and Clyde had slipped through. A jailer later said Bonnie nearly shot him — machine gun under a
+      blanket — but held fire for fear of hitting Clyde or the driver.
+
+  - id: robert-hill-pastor
+    sides: [katie, combined]
+    title: Sixty years in the pulpit
+    people: [robert-hill]
+    text: >-
+      [[robert-hill]], born in Belfast, was a Presbyterian pastor for over sixty years: Westminster
+      Church in Dallas; First Presbyterian Church in Tyler from 1915 to 1946; then founder of Moore
+      Memorial (later Fifth Street) Presbyterian Church in Tyler. The 1898 Ministerial Directory
+      records his M.A. and divinity training at Southwestern Presbyterian University and his
+      ordination by Nashville Presbytery in 1895.
+
+  - id: james-sailes-minister
+    sides: [katie, combined]
+    title: Evangelist, author, and Grand Chaplain
+    people: [james-thomas-sailes]
+    text: >-
+      [[james-thomas-sailes]] was a Presbyterian minister and evangelist in Arkansas, Louisiana, and
+      Texas — Arcadia and Ruston, Cameron and Belton, later Monroe and Delhi. He wrote Baptism, its
+      doctrine and mode (1907) and served as Grand Chaplain of the Louisiana Grand Lodge of Masons in
+      1921.
+
+  - id: riviere-queen-anne
+    sides: [katie]
+    title: The Queen Anne house in Tyler
+    people: [richard-andrews-riviere, roy-reaves-riviere-sr]
+    text: >-
+      The Queen Anne style Riviere House in Tyler was built for [[richard-andrews-riviere]] in 1890
+      (demolished in 2021). He appears in Tyler records as a cotton broker, and the Texas death
+      certificate for his son [[roy-reaves-riviere-sr]] names father R. A. Riviere.
 
   - id: wilhelm-bosse-civil-war
     sides: [katie, combined]
@@ -154,42 +166,3 @@ stories:
       [[samuel-roloff-1863]], born at Kulm in Bessarabia, came to the United States in 1901 and
       homesteaded 3.5 miles south of Warden. He was a charter member of Warden Congregational church,
       as remembered in his 1944 Ritzville Journal-Times obituary.
-
-  - id: ferdinand-suko-warden
-    sides: [katie]
-    title: From Tarutino to Warden
-    people: [ferdinand-suko, anna-maria-widmer]
-    text: >-
-      [[ferdinand-suko]]'s children were still being born in Bessarabia through October 1900; Clara
-      was born at Warden in July 1902, fixing the family's arrival about 1901–02. After his first wife
-      Marie and an infant died, he remarried [[anna-maria-widmer]] at Tarutino and brought the family
-      to Washington.
-
-  - id: james-sailes-minister
-    sides: [katie, combined]
-    title: Evangelist, author, and Grand Chaplain
-    people: [james-thomas-sailes]
-    text: >-
-      [[james-thomas-sailes]] was a Presbyterian minister and evangelist in Arkansas, Louisiana, and
-      Texas — Arcadia and Ruston, Cameron and Belton, later Monroe and Delhi. He wrote Baptism, its
-      doctrine and mode (1907) and served as Grand Chaplain of the Louisiana Grand Lodge of Masons in
-      1921.
-
-  - id: richard-reviere-will
-    sides: [katie]
-    title: Coffins in the estate returns
-    people: [richard-reviere-1753, dicey-gresham]
-    text: >-
-      [[richard-reviere-1753]] of Wilkes County, Georgia, signed his will on 1 May 1816, leaving wife
-      [[dicey-gresham]] (Dysa) all property for life or widowhood. Estate returns for January 1818
-      paid John H. Reviere for making Richard's coffin and a coffin for Cordelia Reviere, one of the
-      legatees.
-
-  - id: ingrid-remarriage
-    sides: [katie]
-    title: Remarriage after a legal estate division
-    people: [ingrid-carlsdotter, sven-nilsson]
-    text: >-
-      On 12 Oct 1804 at Ölmstad, widow [[ingrid-carlsdotter]] at Håknarps torp married drängen
-      [[sven-nilsson]] from Örberga. The parish entry notes laga afvittring — a legal estate division —
-      for her four children from the previous marriage.

@@ -102,8 +102,8 @@ for (const t of config.trees || []) {
   }
   for (const side of ['blake', 'katie', 'combined']) {
     const n = sideCounts[side];
-    if (n < 6 || n > 10) {
-      warnings.push('interesting-history.yaml: ' + side + ' has ' + n + ' stories (expected 6–10)');
+    if (n < 7 || n > 10) {
+      warnings.push('interesting-history.yaml: ' + side + ' has ' + n + ' stories (expected 7–10)');
     }
   }
 }
@@ -323,6 +323,18 @@ function insightsPage() {
   const tocSurname = combined.surnames.list.length;
   const tocFirst = combined.firstNames.list.length;
 
+  function infoTip(id, label, bodyHtml) {
+    return '<button type="button" class="info-btn info-btn-sm" id="' + id + '-btn"'
+      + ' aria-expanded="false" aria-controls="' + id + '"'
+      + ' popovertarget="' + id + '">'
+      + '<span class="info-btn-mark" aria-hidden="true">i</span>'
+      + '<span class="visually-hidden">About ' + esc(label) + '</span>'
+      + '</button>'
+      + '<div id="' + id + '" class="info-popover info-popover-sm" popover="auto" role="note" aria-labelledby="' + id + '-btn">'
+      + bodyHtml
+      + '</div>';
+  }
+
   function renderOverall(sideKey, data) {
     const o = data.overall;
     const conf = o.confidence;
@@ -333,6 +345,10 @@ function insightsPage() {
       { key: 'P', label: 'Probable', count: conf.P || 0 },
       { key: 'U', label: 'Unverified', count: conf.U || 0 },
     ];
+    const tip = (key, label, body) => infoTip('overall-' + sideKey + '-' + key, label, body);
+    const gensWho = sideKey === 'combined'
+      ? 'Blake or Katie (whichever line goes deeper)'
+      : esc(data.label);
     let html = '';
     if (sideKey === 'combined') {
       html += '<p>Everyone in the dataset, with pedigree stats averaged 50/50 from Blake\'s and Katie\'s direct lines. Living relatives count in headcount and confidence only.</p>';
@@ -340,18 +356,61 @@ function insightsPage() {
       html += '<p>People on ' + esc(data.label) + '\'s side of the tree (ancestors, descendants of those ancestors, and spouses one hop out). Living relatives count in headcount and confidence only.</p>';
     }
     html += '<div class="overall-grid">';
-    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.personCount.toLocaleString('en-US') + '</span><span class="overall-stat-label">People tracked</span></div>';
-    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.generations + '</span><span class="overall-stat-label">Generations traced</span></div>';
+
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.personCount.toLocaleString('en-US') + '</span>'
+      + '<span class="overall-stat-label"><span class="overall-stat-label-row">People tracked</span></span></div>';
+
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.generations + '</span>'
+      + '<span class="overall-stat-label"><span class="overall-stat-label-row">Generations traced '
+      + tip('gens', 'Generations traced', '<p>Deepest direct-ancestor step above ' + gensWho + '. The root person is generation 0; each parent is one step further.</p>')
+      + '</span></span></div>';
+
     if (o.earliestBirth) {
-      html += '<div class="overall-stat"><span class="overall-stat-value">' + o.earliestBirth.year + '</span><span class="overall-stat-label">Earliest recorded birth<br>' + nameLink(o.earliestBirth.id) + '</span></div>';
+      html += '<div class="overall-stat"><span class="overall-stat-value">' + o.earliestBirth.year + '</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Earliest recorded birth '
+        + tip('earliest', 'Earliest recorded birth', '<p>Earliest known birth year among deceased people on this tab. Living relatives are omitted, and only the year is shown.</p>')
+        + '</span>' + nameLink(o.earliestBirth.id) + '</span></div>';
     } else {
-      html += '<div class="overall-stat"><span class="overall-stat-value">—</span><span class="overall-stat-label">Earliest recorded birth</span></div>';
+      html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Earliest recorded birth</span></span></div>';
     }
-    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.sourcesCited.toLocaleString('en-US') + '</span><span class="overall-stat-label">Sources cited</span></div>';
-    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.pedigreeTracedPct.toFixed(2) + '%</span><span class="overall-stat-label">Pedigree traced<br><span class="muted">' + o.tracedNationCount + ' nation' + (o.tracedNationCount === 1 ? '' : 's') + '</span></span></div>';
+
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.sourcesCited.toLocaleString('en-US') + '</span>'
+      + '<span class="overall-stat-label"><span class="overall-stat-label-row">Sources cited '
+      + tip('sources', 'Sources cited', '<p>Unique source records referenced on people, facts, events, images, or audio for this tab.</p>')
+      + '</span></span></div>';
+
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.pedigreeTracedPct.toFixed(2) + '%</span>'
+      + '<span class="overall-stat-label"><span class="overall-stat-label-row">Pedigree traced '
+      + tip('pedigree', 'Pedigree traced', '<p>Share of the direct-ancestor pedigree with a known nation: 100% minus &ldquo;Not yet traced&rdquo; on the ancestry chart. The nation count is how many known homelands appear in that chart.</p>')
+      + '</span><span class="muted">' + o.tracedNationCount + ' nation' + (o.tracedNationCount === 1 ? '' : 's') + '</span></span></div>';
+
+    if (o.oldestMember) {
+      html += '<div class="overall-stat"><span class="overall-stat-value">' + o.oldestMember.age + '</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Oldest family member '
+        + tip('oldest', 'Oldest family member', '<p>Longest-lived deceased person with clear birth and death dates (no &ldquo;about,&rdquo; &ldquo;before,&rdquo; or other uncertain ranges). Age is years completed at death.</p>')
+        + '</span>age at death<br>' + nameLink(o.oldestMember.id) + '</span></div>';
+    } else {
+      html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Oldest family member</span></span></div>';
+    }
+
+    if (o.largestFamily) {
+      const parentLinks = o.largestFamily.parents.map(p => nameLink(p.id)).join(' &amp; ');
+      html += '<div class="overall-stat"><span class="overall-stat-value">' + o.largestFamily.childCount + '</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Largest family '
+        + tip('largest', 'Largest family', '<p>Parent pair (or single parent, if only one is in the tree) with the most recorded children on this tab.</p>')
+        + '</span>children<br>' + parentLinks + '</span></div>';
+    } else {
+      html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
+        + '<span class="overall-stat-label"><span class="overall-stat-label-row">Largest family</span></span></div>';
+    }
+
     html += '</div>';
 
-    html += '<h3>Confidence breakdown</h3>';
+    html += '<div class="conf-heading"><h3>Confidence breakdown</h3>'
+      + tip('confidence', 'Confidence breakdown', '<p><b>C</b> confirmed, <b>P</b> probable, and <b>U</b> unverified &mdash; the same badges used on person pages. Living relatives are included in these counts.</p>')
+      + '</div>';
     html += '<div class="conf-breakdown" role="img" aria-label="Confidence breakdown">';
     html += '<div class="conf-bar" aria-hidden="true">';
     for (const row of confRows) {
@@ -365,9 +424,6 @@ function insightsPage() {
         + ' <span class="conf-legend-nums">' + pct(row.count) + '% <span class="muted">(' + row.count + ')</span></span></li>';
     }
     html += '</ul></div>';
-    html += '<p class="muted small">Generations count the deepest direct-ancestor step above '
-      + (sideKey === 'combined' ? 'Blake or Katie (whichever is deeper)' : esc(data.label))
-      + '. Earliest birth uses year only among deceased people. Pedigree traced is 100% minus &ldquo;Not yet traced&rdquo; on the ancestry chart, with the count of nations that have a known share.</p>';
     return html;
   }
 
@@ -381,7 +437,7 @@ function insightsPage() {
 
   function renderInteresting(sideKey) {
     const list = interestingStories.filter(st => (st.sides || []).includes(sideKey));
-    let html = '<p>Verified quirks, disputes, migrations, and vivid records drawn from the YAML research files &mdash; nothing invented.</p>';
+    let html = '<p>Notable people, quirky records, and memorable moments from the family tree, all backed by our sources.</p>';
     if (!list.length) {
       html += '<p class="muted">No stories curated for this tab yet.</p>';
       return html;
@@ -624,22 +680,23 @@ function insightsPage() {
     + 'const text=[...(list?list.querySelectorAll("[data-name]"):[])].map(li=>li.dataset.name).join("\\n");'
     + 'try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}'
     + 'btn.textContent="Copied";if(status)status.textContent="Copied";setTimeout(()=>{btn.textContent="Copy names";if(status)status.textContent=""},1500)}));'
-    + '(function ancestryHelp(){'
-    + 'const btn=document.getElementById("ancestry-help-btn");'
-    + 'const tip=document.getElementById("ancestry-help");'
-    + 'if(!btn||!tip)return;'
+    + '(function wireInfoPopovers(){'
+    + 'const fine=()=>window.matchMedia("(hover: hover) and (pointer: fine)").matches;'
+    + 'document.querySelectorAll(".info-btn[popovertarget], .info-btn[aria-controls]").forEach(btn=>{'
+    + 'const tipId=btn.getAttribute("popovertarget")||btn.getAttribute("aria-controls");'
+    + 'const tip=tipId&&document.getElementById(tipId);'
+    + 'if(!tip)return;'
     + 'const canPopover=typeof tip.showPopover==="function";'
     + 'let hoverOpen=false;let sticky=false;let leaveTimer=0;'
-    + 'const fine=()=>window.matchMedia("(hover: hover) and (pointer: fine)").matches;'
     + 'function setExpanded(open){btn.setAttribute("aria-expanded",open?"true":"false")}'
     + 'function isOpen(){return canPopover?tip.matches(":popover-open"):!tip.hasAttribute("hidden")}'
     + 'function place(){const r=btn.getBoundingClientRect();const pad=12;const gap=6;'
-    + 'const width=Math.min(tip.offsetWidth||448,window.innerWidth-pad*2);'
+    + 'const width=Math.min(tip.offsetWidth||320,window.innerWidth-pad*2);'
     + 'let left=Math.min(Math.max(pad,r.left),window.innerWidth-pad-width);'
     + 'const spaceBelow=window.innerHeight-r.bottom-gap-pad;'
     + 'const spaceAbove=r.top-gap-pad;'
-    + 'const preferBelow=spaceBelow>=Math.min(220,spaceAbove)||spaceBelow>=spaceAbove;'
-    + 'const maxH=Math.max(120,preferBelow?spaceBelow:spaceAbove);'
+    + 'const preferBelow=spaceBelow>=Math.min(160,spaceAbove)||spaceBelow>=spaceAbove;'
+    + 'const maxH=Math.max(100,preferBelow?spaceBelow:spaceAbove);'
     + 'tip.style.maxHeight=maxH+"px";tip.style.left=left+"px";tip.style.right="auto";'
     + 'if(preferBelow){tip.style.top=(r.bottom+gap)+"px";tip.style.bottom="auto"}'
     + 'else{tip.style.top="auto";tip.style.bottom=(window.innerHeight-r.top+gap)+"px"}}'
@@ -664,6 +721,7 @@ function insightsPage() {
     + 'window.addEventListener("resize",()=>{if(isOpen())place()});'
     + 'if(!canPopover)document.addEventListener("click",e=>{'
     + 'if(!isOpen())return;if(e.target===btn||btn.contains(e.target)||tip.contains(e.target))return;closeTip()});'
+    + '});'
     + '})();'
     + '})()<\/script>';
   h += '</main>';

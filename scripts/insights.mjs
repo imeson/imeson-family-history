@@ -255,6 +255,107 @@ function yearOf(d) {
   return m ? +m[1] : 9999;
 }
 
+const AMBIGUOUS_DATE = /\b(?:about|abt\.?|circa|c\.|before|bef\.?|after|aft\.?|between|bet\.?|or|by|estimated|est\.?|say|possibly|probably)\b|\?|\//;
+const MONTHS = {
+  jan: 1, january: 1, feb: 2, february: 2, mar: 3, march: 3, apr: 4, april: 4,
+  may: 5, jun: 6, june: 6, jul: 7, july: 7, aug: 8, august: 8,
+  sep: 9, sept: 9, september: 9, oct: 10, october: 10, nov: 11, november: 11,
+  dec: 12, december: 12,
+};
+
+/**
+ * Parse a date string into { year, month?, day? } when it is specific enough
+ * for an age. Rejects about/before/after/or/by ranges and multi-year strings.
+ */
+export function parseVerifiableDate(raw) {
+  const s = String(raw ?? '').trim();
+  if (!s || AMBIGUOUS_DATE.test(s)) return null;
+  const years = s.match(/\b(1[0-9]{3}|20[0-9]{2})\b/g);
+  if (!years || years.length !== 1) return null;
+  const year = +years[0];
+  let month = null, day = null;
+  const dmy = s.match(/^(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\.?,?\s+(\d{4})\b/);
+  const mdy = s.match(/^([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/);
+  if (dmy) {
+    const mo = MONTHS[dmy[2].toLowerCase()];
+    if (mo) { day = +dmy[1]; month = mo; }
+  } else if (mdy) {
+    const mo = MONTHS[mdy[1].toLowerCase()];
+    if (mo) { month = mo; day = +mdy[2]; }
+  }
+  if (month != null && (day < 1 || day > 31)) return { year };
+  return month != null && day != null ? { year, month, day } : { year };
+}
+
+/** Completed years of age at death when both dates are verifiable. */
+export function ageAtDeath(birthRaw, deathRaw) {
+  const b = parseVerifiableDate(birthRaw);
+  const d = parseVerifiableDate(deathRaw);
+  if (!b || !d) return null;
+  let age = d.year - b.year;
+  if (b.month != null && b.day != null && d.month != null && d.day != null) {
+    if (d.month < b.month || (d.month === b.month && d.day < b.day)) age--;
+  }
+  if (age < 0 || age > 120) return null;
+  return age;
+}
+
+export function computeOldestMember(people) {
+  let best = null;
+  for (const p of people.values()) {
+    if (p.living) continue;
+    const age = ageAtDeath(p.birth?.date, p.death?.date);
+    if (age == null) continue;
+    if (
+      !best
+      || age > best.age
+      || (age === best.age && String(p.name).localeCompare(String(best.name), 'en') < 0)
+    ) {
+      best = { id: p.id, name: p.name, age };
+    }
+  }
+  return best;
+}
+
+/**
+ * Parent pair (or single parent) with the most recorded children in `people`.
+ * Children and parents must all be present in the map (tab subset).
+ */
+export function computeLargestFamily(people) {
+  const buckets = new Map(); // key -> { parentIds, childIds: Set }
+  for (const p of people.values()) {
+    const f = p.parents?.father, m = p.parents?.mother;
+    const fOk = f && people.has(f);
+    const mOk = m && people.has(m);
+    if (!fOk && !mOk) continue;
+    let key, parentIds;
+    if (fOk && mOk) {
+      parentIds = [f, m].sort((a, b) => a.localeCompare(b));
+      key = parentIds.join('|');
+    } else {
+      parentIds = [fOk ? f : m];
+      key = parentIds[0];
+    }
+    let b = buckets.get(key);
+    if (!b) { b = { parentIds, childIds: new Set() }; buckets.set(key, b); }
+    b.childIds.add(p.id);
+  }
+  let best = null;
+  for (const b of buckets.values()) {
+    const count = b.childIds.size;
+    const parents = b.parentIds.map(id => ({ id, name: people.get(id).name }));
+    const label = parents.map(x => x.name).join(' & ');
+    if (
+      !best
+      || count > best.childCount
+      || (count === best.childCount && label.localeCompare(best.label, 'en') < 0)
+    ) {
+      best = { parents, childCount: count, label };
+    }
+  }
+  return best;
+}
+
 export function computeMilitary(people) {
   const confirmed = [];
   const possible = [];
@@ -486,6 +587,8 @@ export function computeOverall(people, idSet, ancestry, generations) {
     sourcesCited: sourceIds.size,
     pedigreeTracedPct,
     tracedNationCount,
+    oldestMember: computeOldestMember(subset),
+    largestFamily: computeLargestFamily(subset),
   };
 }
 
