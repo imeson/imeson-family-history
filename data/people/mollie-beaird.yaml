@@ -37,6 +37,14 @@ facts:
     sources:
       - fs-K393-5JZ
       - fs-K393-5J4
+  - type: Residence
+    text: >-
+      Architect Mark A. Thacker's 2021 Historic Tyler report records that the Queen Anne design concepts
+      for the 1890 Riviere House in Tyler were reportedly provided by Mollie. Whether she lived in the
+      house after Richard's death in 1903 is not documented.
+    confidence: P
+    sources:
+      - historictyler-riviere-report
   - type: Church
     text: "Listed as Mrs Mollie Riviere among the members from the 1888 roll still in First Baptist Church, Tyler, in the church's 1938 historical sketch."
     confidence: P
@@ -50,3 +58,4 @@ sources:
   - fs-K393-5JZ
   - fs-K393-5J4
   - fbc-tyler-sketch-1938
+  - historictyler-riviere-report

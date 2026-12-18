@@ -121,11 +121,14 @@ stories:
   - id: riviere-queen-anne
     sides: [katie]
     title: The Queen Anne house in Tyler
-    people: [richard-andrews-riviere, roy-reaves-riviere-sr]
+    people: [richard-andrews-riviere, mollie-beaird, roy-reaves-riviere-sr]
     text: >-
-      The Queen Anne style Riviere House in Tyler was built for [[richard-andrews-riviere]] in 1890
-      (demolished in 2021). He appears in Tyler records as a cotton broker, and the Texas death
-      certificate for his son [[roy-reaves-riviere-sr]] names father R. A. Riviere.
+      The Queen Anne Riviere House on North Bois d'Arc Avenue in Tyler was built about 1890 for
+      [[richard-andrews-riviere]]; design ideas were reportedly contributed by his wife [[mollie-beaird]].
+      In 1947 their granddaughter Carolyne was Tyler's first post-war Rose Queen, and the Queen's Tea
+      was hosted on the grounds. Badly damaged by fire in 2011, the house was documented by Historic
+      Tyler and demolished in early March 2021. [[roy-reaves-riviere-sr]] was their son; the Texas death
+      certificate names father R. A. Riviere.
 
   - id: wilhelm-bosse-civil-war
     sides: [katie, combined]

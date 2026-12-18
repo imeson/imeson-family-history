@@ -46,10 +46,55 @@ spouses:
         - fag-64383216
 facts:
   - type: Residence
-    text: The Queen Anne style Riviere House in Tyler was built for him in 1890 (demolished 2021).
-    confidence: P
+    text: >-
+      The Queen Anne Riviere House on North Bois d'Arc Avenue, Tyler, Texas, was built for him about
+      1890. It was long called one of Tyler's more exuberant structures and is listed among Tyler's
+      "premier high-style examples" of the Queen Anne style in the National Register multiple-property
+      survey. A 1979 Texas Historical Commission survey photograph shows the house; Historic Tyler later
+      documented it before demolition.
+    confidence: C
     sources:
       - tylerpaper-riviere-house
+      - historictyler-riviere-report
+      - historictyler-rivierehouse
+      - pth-riviere-home-1979
+      - nrhp-tyler-mps-riviere
+  - type: Residence
+    text: >-
+      The house's Queen Anne design concepts were reportedly provided by his wife Mollie
+      (Mark A. Thacker, Historic Tyler documentation report, 21 Jan 2021).
+    confidence: P
+    sources:
+      - historictyler-riviere-report
+  - type: Residence
+    text: >-
+      His eldest son Frank married Dolly in 1921 and they moved into the house, where they raised three
+      daughters (per the Thacker report).
+    confidence: P
+    sources:
+      - historictyler-riviere-report
+  - type: Residence
+    text: >-
+      In 1947 Frank's daughter Carolyne Riviere (granddaughter of Richard and Mollie) was the Texas Rose
+      Festival's first post-war Rose Queen, and the Queen's Tea was held on the grounds.
+    confidence: C
+    sources:
+      - tylerpaper-riviere-house
+      - tylerpaper-rose-queen-1947
+      - historictyler-riviere-report
+      - legacy-carolyne-grosserode
+  - type: Residence
+    text: >-
+      Restored about 1980 and converted to a law office; designated a Tyler historic landmark in 1980.
+      Landmark status was removed in October 2002 for severe neglect. The house was badly damaged by fire
+      on 31 Oct 2011, documented by Historic Tyler (Mark A. Thacker report, 21 Jan 2021), condemned, and
+      demolished in early March 2021.
+    confidence: C
+    sources:
+      - tylerpaper-riviere-house
+      - historictyler-riviere-report
+      - historictyler-rivierehouse
+      - kltv-historic-tyler-2021
   - type: Census
     text: "1850 Pike Co., Georgia, household 718: Richard A., age 1, in the household of Wilton Reviere 44 and Elisabeth 40 (ark MZYC-65R). The census states no relationships."
     confidence: C
