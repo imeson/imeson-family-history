@@ -369,7 +369,7 @@ function insightsPage() {
       html += '<div class="overall-stat"><span class="overall-stat-value">' + o.earliestBirth.year + '</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Earliest recorded birth '
         + tip('earliest', 'Earliest recorded birth', '<p>Earliest known birth year among deceased people on this tab. Living relatives are omitted, and only the year is shown.</p>')
-        + '</span>' + nameLink(o.earliestBirth.id) + '</span></div>';
+        + '</span><span class="overall-stat-meta">' + nameLink(o.earliestBirth.id) + '</span></span></div>';
     } else {
       html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Earliest recorded birth</span></span></div>';
@@ -383,13 +383,14 @@ function insightsPage() {
     html += '<div class="overall-stat"><span class="overall-stat-value">' + o.pedigreeTracedPct.toFixed(2) + '%</span>'
       + '<span class="overall-stat-label"><span class="overall-stat-label-row">Pedigree traced '
       + tip('pedigree', 'Pedigree traced', '<p>Share of the direct-ancestor pedigree with a known nation: 100% minus &ldquo;Not yet traced&rdquo; on the ancestry chart. The nation count is how many known homelands appear in that chart.</p>')
-      + '</span><span class="muted">' + o.tracedNationCount + ' nation' + (o.tracedNationCount === 1 ? '' : 's') + '</span></span></div>';
+      + '</span><span class="overall-stat-meta muted">' + o.tracedNationCount + ' nation' + (o.tracedNationCount === 1 ? '' : 's') + '</span></span></div>';
 
     if (o.oldestMember) {
       html += '<div class="overall-stat"><span class="overall-stat-value">' + o.oldestMember.age + '</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Oldest family member '
         + tip('oldest', 'Oldest family member', '<p>Longest-lived deceased person with clear birth and death dates (no &ldquo;about,&rdquo; &ldquo;before,&rdquo; or other uncertain ranges). Age is years completed at death.</p>')
-        + '</span>age at death<br>' + nameLink(o.oldestMember.id) + '</span></div>';
+        + '</span><span class="overall-stat-meta muted">age at death</span>'
+        + '<span class="overall-stat-meta">' + nameLink(o.oldestMember.id) + '</span></span></div>';
     } else {
       html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Oldest family member</span></span></div>';
@@ -400,7 +401,8 @@ function insightsPage() {
       html += '<div class="overall-stat"><span class="overall-stat-value">' + o.largestFamily.childCount + '</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Largest family '
         + tip('largest', 'Largest family', '<p>Parent pair (or single parent, if only one is in the tree) with the most recorded children on this tab.</p>')
-        + '</span>children<br>' + parentLinks + '</span></div>';
+        + '</span><span class="overall-stat-meta muted">children</span>'
+        + '<span class="overall-stat-meta">' + parentLinks + '</span></span></div>';
     } else {
       html += '<div class="overall-stat"><span class="overall-stat-value">—</span>'
         + '<span class="overall-stat-label"><span class="overall-stat-label-row">Largest family</span></span></div>';

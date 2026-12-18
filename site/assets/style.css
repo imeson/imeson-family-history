@@ -86,10 +86,11 @@ code{background:#eee;padding:1px 4px;border-radius:4px}
 .overall-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11.5rem,1fr));gap:10px;margin:.8em 0 1.2em}
 .overall-stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;min-height:6.25rem}
 .overall-stat-value{font-size:1.55rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
-.overall-stat-label{font-size:.88rem;color:var(--muted);line-height:1.35}
+.overall-stat-label{font-size:.88rem;color:var(--muted);line-height:1.35;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
 .overall-stat-label a{font-weight:600}
-.overall-stat-label-row{display:inline-flex;align-items:center;gap:.3em;flex-wrap:wrap;color:var(--muted);font-weight:600}
-.info-btn-sm{width:1.2rem;height:1.2rem;font-size:.68rem;border-width:1.25px}
+.overall-stat-label-row{display:inline-flex;align-items:center;gap:.35em;flex-wrap:wrap;color:var(--muted);font-weight:600}
+.overall-stat-meta{display:block;font-weight:400;line-height:1.35;max-width:100%}
+.info-btn-sm{width:1.2rem;height:1.2rem;font-size:.68rem;border-width:1.25px;flex:0 0 auto}
 .info-popover-sm{max-width:min(22rem,calc(100vw - 2rem));font-size:.9rem;padding:10px 12px}
 .info-popover-sm p{margin:0;line-height:1.45}
 .conf-heading{display:flex;align-items:center;gap:.4em;flex-wrap:wrap;margin:1.1em 0 .4em}
