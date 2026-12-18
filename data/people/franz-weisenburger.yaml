@@ -43,5 +43,9 @@ facts:
       - zim-f27927
       - sbn-weixel-3
       - zionhist
+  - type: Newspaper (road work)
+    text: "Die Eureka Post, 25 Jan 1912, p. 2: German Extra-Wegearbeit road-work report under overseer Gottlieb Joachim lists Fran[z] Weisenburger consecutively with Jacob Weixel ($4.50) and Pfeifle / Zimmermann neighbors (C for the newspaper text; P that this is the Friedenstal-to-Eureka cluster)."
+    confidence: P
+    sources: [loc-eureka-post-1912-01-25]
 notes: "\"At least 11 children\" (Find a Grave). Katherine's parentage is P-strong: compiled trees and Find a Grave family links; the parents' own records are confirmed."
-sources: []
+sources: [loc-eureka-post-1912-01-25]

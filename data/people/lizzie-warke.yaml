@@ -50,8 +50,16 @@ facts:
 conflicts:
   - "1911 index lists children as son/daughter of Kathlian Warke, with a daughter Kathlian ~1910 and no adult Lizzie indexed. Unresolved on the face of the index (indexing error, alternate name, or second wife)."
   - "Probable resolution (P): the 1911 'Kathlian' is daughter Catherine Warke (b. 11 May 1909, Strabane, mother Morrison). The 'son/daughter of Kathlian' wording is very probably an indexing slip that copied her name into the relationship column. A Morrison mother kept registering children through Martha (1912) and Thomas (1915), which argues against a second wife, so Lizzie / Elizabeth Morrison was very probably alive and present in 1911. The original 1911 household form is still needed to make this C."
+  - type: Research note (ruled-out births)
+    text: "Visually ruled out (C negative) — all three Londonderry RD Elizabeth/Lizzie Morrison births 1866–1876: (1) Elizabeth Morrison, 5 Feb 1873, Orchard Place (8717596), father William Morrison Plasterer, mother formerly Johnston; (2) Elizabeth Morrison, 3 Jan 1872, Campsie Faughanvale (10944038), father James Morrison Labourer, mother formerly Platt; (3) Lizzie Morrison, 25 Feb 1870, Little Diamond (7570030), father Charles Morrison Labourer, mother formerly McElwee. None has father James Morrison, Van-Man, or mother Mackey. Birth still unidentified (may be outside Londonderry RD, pre-1864, or under another forename)."
+    confidence: C
+    sources:
+      - ie-birth-elizabeth-morrison-1873-orchard
+      - ie-birth-elizabeth-morrison-1872-campsie
+      - ie-birth-lizzie-morrison-1870-diamond
 open_questions:
   - Confirm the 1911 St Johnstown household form image (census.nationalarchives.ie) to settle Kathlian vs Lizzie at C.
+  - Own civil birth still unidentified after ruling out the three Londonderry Elizabeth/Lizzie Morrison entries.
 notes: "Mother of evangelist William Warke. Maiden name Elizabeth Mackey Morrison confirmed (C) by the 16 Jan 1894 Derry marriage register and by William's 1898 St Johnston birth (mother formerly Morrison). Daughter of James Morrison, Van-Man (C)."
 sources:
   - donegal-1901-stjohnston
@@ -61,3 +69,6 @@ sources:
   - ie-birth-william-warke-1898
   - ie-img-birth-william-warke-1898
   - ie-birth-catherine-warke-1909
+  - ie-birth-elizabeth-morrison-1873-orchard
+  - ie-birth-elizabeth-morrison-1872-campsie
+  - ie-birth-lizzie-morrison-1870-diamond

@@ -8,10 +8,23 @@ birth:
   date: 6 Jan 1785
   place: Ölmstad, Jönköping, Sweden
   confidence: C
-  sources: [ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd]
+  sources: [ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd, ra-olmstad-ai12-udderyd-p22]
 spouses:
   - person: marit-eriksdotter
+    marriage:
+      date: 9 Feb 1812
+      place: Ölmstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-olmstad-ei1-1812-sven-marit]
 facts:
+  - type: Marriage
+    text: "Ölmstad E I/1, 1812 entry 1 (C0023792_00025): Enk. och H.man Sven Persson i Udderyd married Pig. Marith Ericsd. ibidem on 9 Feb 1812 (banns 12 Jan); bride had father's consent."
+    confidence: C
+    sources: [ra-olmstad-ei1-1812-sven-marit]
+  - type: Household
+    text: "Ölmstad A I/12 p. 22, Udderyd (C0023778_00031): M. Sven Persson, b. 6/1 1785, with H. Marit Ericsd. b. 1/2 1792."
+    confidence: C
+    sources: [ra-olmstad-ai12-udderyd-p22]
   - type: Household
     text: "Ölmstad A I/14 (1831–35), p. 33, Udderyd: Sven Persson, b. 1785 (6/1), with wife and daughters including Johanna 1829."
     confidence: C
@@ -24,5 +37,10 @@ facts:
     text: "Children listed with Sven Persson at Udderyd (A I/14 and A I/15): Anna 31/5 1813; Johannes 12/9 1815; Nils 5/11 1820; Inga Maria 27/4 1823; Stina 6/3 1825; Karin 24/2 1827; Johanna 1829; Maria Juliana 16/2 1835 (C as their children in these books)."
     confidence: C
     sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd]
-notes: "Confirmed father (C) of Johanna Svensdotter of Udderyd, Ölmstad: named Bonden Sven Persson on Johanna's June 1829 birth entry and listed with D. Johanna in Ölmstad household books A I/14 and A I/15."
-sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd, fs-img-olmstad-births-1829-johanna]
+notes: "Confirmed father (C) of Johanna Svensdotter of Udderyd, Ölmstad: named Bonden Sven Persson on Johanna's June 1829 birth entry and listed with D. Johanna in Ölmstad household books A I/14 and A I/15. Married Marit Eriksdotter 9 Feb 1812 (C)."
+sources:
+  - ra-olmstad-ai14-udderyd
+  - ra-olmstad-ai15-udderyd
+  - ra-olmstad-ai12-udderyd-p22
+  - ra-olmstad-ei1-1812-sven-marit
+  - fs-img-olmstad-births-1829-johanna

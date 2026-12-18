@@ -31,9 +31,26 @@ facts:
     confidence: C
     sources:
       - fs-img-marr-1898
+  - type: Research note (Kurikka/Laihia negative)
+    text: "SSHY Dec 1878 baptism pages for Kurikka (syntyneet 1877–1886 imgs 36–37) and Laihia (syntyneet 1877–1886 imgs 31–32) contain no Amalia (C negative). Emigrant Register passport hits for those parishes are therefore not Dec 1878 baptisms there."
+    confidence: C
+    sources:
+      - sshy-kurikka-syn-1878-36
+      - sshy-kurikka-syn-1878-37
+      - sshy-laihia-syn-1878-31
+      - sshy-laihia-syn-1878-32
+  - type: Research note (Kauhava lead)
+    text: "Unconfirmed lead (U/P): SSHY Kauhava baptism of Amalia, born 21 Dec 1875 at Annala Kankaanpää, daughter of torpare Isak Gabrielsson and Sanna Paulina Gustafsdotter. Parents' given names match Isaac/Iisakki and Sanna, but birth year is 1875 (not ~Dec 1878) and the croft is Kankaanpää, not Kangas. Needs the 1878–1899 communion book / emigration check before upgrading; do not add as confirmed identity."
+    confidence: U
+    sources: [sshy-kauhava-syn-1875-amalia]
 open_questions:
-  - Home parish still unknown. Lapua is the best candidate (Kangas + Annala farms; Iisakki/Isak and Sanna Kangas passport clusters), but she was not in Lapua baptisms for Dec 1878. Emigrant Register passport hits for Amalia Kangas in Kurikka (2) and Laihia (1) need a login for dates.
+  - Home parish still unknown. Lapua remains a candidate (Kangas + Annala farms); Kurikka and Laihia Dec 1878 baptisms are ruled out. Check whether the Kauhava Annala Kankaanpää Amalia (b. 21 Dec 1875) emigrated or married as Kangas.
   - Michigan death certificate may name parents and birthplace.
 sources:
   - fs-img-marr-1898
   - siirtolaisuus-kangas-amalia
+  - sshy-kurikka-syn-1878-36
+  - sshy-kurikka-syn-1878-37
+  - sshy-laihia-syn-1878-31
+  - sshy-laihia-syn-1878-32
+  - sshy-kauhava-syn-1875-amalia

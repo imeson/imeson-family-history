@@ -2545,3 +2545,135 @@ sources:
     title: "Riksarkivet: Ölmstad husförhörslängd A I/14, image 85: Sven Jaensson move to Åmaryd 1831"
     url: https://sok.riksarkivet.se/bildvisning/C0023780_00085
     type: record
+
+  # Batch 9 — Riksarkivet Swedish church books (Pass 8/9: Britta / Sven Jaensson / Marit)
+  - id: ra-lommaryd-ai6-wnoby
+    title: "Riksarkivet: Lommaryd husförhörslängd A I/6 (1795–1801), No. 151, Wästra Noby Nedbyn, image 41: Bonde Jan Danielsson (b. 1750 Lommaryd, m. 1775, died in period) and Hustru Cathrina Torstensdotter (b. 8 Oct 1757) with children including Sven Jaensson b. 17 Apr 1797"
+    url: https://sok.riksarkivet.se/bildvisning/C0022468_00041
+    type: record
+  - id: ra-lommaryd-ai7-wnoby
+    title: "Riksarkivet: Lommaryd husförhörslängd A I/7 (1801–1815), p. 295, V. Noby Nedbyn, image 155: widow Catrina Torstensdotter with children; on 6 Nov 1803 moved with Anna, Stina, Jan and Sven Jansson to Vireda"
+    url: https://sok.riksarkivet.se/bildvisning/C0022469_00155
+    type: record
+  - id: ra-olmstad-ei1-1831-sven-britta
+    title: "Riksarkivet: Ölmstad lysnings- och vigselbok E I/1 (1787–1860), p. 62, 1831 entry 8, image 39: marriage 9 Nov 1831 of Drängen Sven Jaensson from Drefseryd Sörgård (age 34) and Britta Pettersdotter from Ebbarbo (age 29); stepfather gave written consent"
+    url: https://sok.riksarkivet.se/bildvisning/C0023792_00039
+    type: record
+  - id: ra-olmstad-ai13-ebbesbo-p127
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/13 (1827–1830), p. 127, Drefseryds ägor T. Ebbesbo, image 138: Sven Nilsson (b. 17 Sep 1781), H. Ingrid Carlsdotter (b. 13/1 1771), St. Dottern Britta Pettersdotter (arrived 1830 from p. 34, moved 1831 to Drefseryd)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023779_00138
+    type: record
+  - id: ra-olmstad-c3-1802-britta
+    title: "Riksarkivet: Ölmstad födelse- och dopbok C:3 (1787–1844), April 1802 entry 9, image 48: Britta, born 13 baptised 15 Apr 1802, daughter of blacksmith Petter Liungren and Ingrid Carlsdotter at Håknarps torp"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00048
+    type: record
+  - id: ra-olmstad-ai13-p34-britta
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/13, p. 34, image 45: Britta Pettersdotter household page cited as her 1830 origin before Ebbesbo"
+    url: https://sok.riksarkivet.se/bildvisning/C0023779_00045
+    type: record
+  - id: ra-olmstad-ai12-ebbesbo-p116
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12 (1820–1827), p. 116, Drifseryds S/G Torp Ebbesbo, image 124: Sven Nilsson (b. 17/9 1781), H. Ingrid Carlsd. (b. 13/1 1771), D. Britta Pettersd. (b. 13/4 1802), D. Anna Svensd. (b. 28/5 1807), Pig. Stina Pettersd. (b. 16/4 1797)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00124
+    type: record
+  - id: ra-olmstad-ai8-haknarp-p54
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/8 (1798–1805), p. 54, Håkn. Torp Trägården, image 35: Peter Larsson / Petter Ljunggren (b. 1757 Rogberga, crossed out 1802), H. Ingrid Carlsdotter (b. 13 Jan 1771 Ölmstad), children Magnus 7 May 1795, Christina 16 Apr 1797, Fredrich 6 Apr 1799, Brita 13 Apr 1802"
+    url: https://sok.riksarkivet.se/bildvisning/C0023774_00035
+    type: record
+  - id: ra-olmstad-f1-1802-petter
+    title: "Riksarkivet: Ölmstad dödbok F/1 (1787–1860), June 1802 entry 8, image 25: blacksmith Petter Ljunggren died 9 Jun 1802 of hetsig feber, buried 14 Jun, aged 45"
+    url: https://sok.riksarkivet.se/bildvisning/C0023793_00025
+    type: record
+  - id: ra-olmstad-ei1-1804-sven-ingrid
+    title: "Riksarkivet: Ölmstad lysnings- och vigselbok E I/1, Oct 1804 entry 7, image 20: marriage 12 Oct 1804 of Drängen Sven Nilsson from Örberga and widow Ingrid Carlsdotter at Håknarps torp (laga afvittring for her 4 children from previous marriage)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023792_00020
+    type: record
+  - id: ra-olmstad-ai12-udderyd-p22
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12 (1820–1827), p. 22, Udderyd, image 31: M. Sven Persson (b. 6/1 1785) and H. Marit Ericsd. (b. 1/2 1792)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00031
+    type: record
+  - id: ra-olmstad-ei1-1812-sven-marit
+    title: "Riksarkivet: Ölmstad lysnings- och vigselbok E I/1, 1812 entry 1, image 25: marriage 9 Feb 1812 (banns 12 Jan) of Enk. och H.man Sven Persson i Udderyd and Pig. Marith Ericsd. ibidem; bride had father's consent"
+    url: https://sok.riksarkivet.se/bildvisning/C0023792_00025
+    type: record
+  - id: ra-olmstad-c3-1792-marit
+    title: "Riksarkivet: Ölmstad födelse- och dopbok C:3, February 1792 entry 5, image 21: Marit, born and baptised 1 Feb 1792, daughter of Erich Nilsson and Kierstin Håkansdotter at Ölmstad Stomgård"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00021
+    type: record
+  - id: ra-olmstad-ai9-stomgard
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/9 (1806–1810), p. 210–211, Ölmst. Stomg., image 112: Erik Nilsson (b. 26 Apr 1746 Skärstad) and H. Kerstin Håkansd. (b. 1749 Skärstad) with D. Marit (b. 1/2 1792 Ölmstad)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023775_00112
+    type: record
+  - id: ra-olmstad-ai12-ingeryd-p101
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12, p. 101, Ingeryd Sörgård, image 109: Dr. Sven Jansson, b. 17 Apr 1797 Lomaryd, arrived 1826 from p. 28"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00109
+    type: record
+  - id: ra-olmstad-ai12-bjorkeberg-p28
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12, p. 28, Björkeberg, image 37: Dr. Sven Jansson, b. 17 Apr 1797 Lomaryd, arrived 1825 from p. 49, moved 1826 to p. 101"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00037
+    type: record
+  - id: ra-olmstad-ai12-bjorstorp-p49
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12, p. 49, Björstorp, image 58: Dr. Sven Jansson, b. 17 Apr 1797 Lomaryd, arrived 1824 from p. 63, moved 1825 to p. 28"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00058
+    type: record
+  - id: ra-olmstad-ai12-bjornaryd-p63
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/12, p. 63, Björnaryd, image 71: Dr. Sven Janss., b. 17 Apr 1797 Lomar., arrived 1823 from Ängaskog, moved 1824 to p. 49"
+    url: https://sok.riksarkivet.se/bildvisning/C0023778_00071
+    type: record
+  - id: ra-skarstad-c3-1802-sep
+    title: "Riksarkivet: Skärstad födelse- och dopbok C:3 (1777–1816), September 1802, image 154: negative check — no Britta Pettersdotter born 13 Sep 1802"
+    url: https://sok.riksarkivet.se/bildvisning/C0023091_00154
+    type: record
+  - id: ra-olmstad-c3-1791-jan
+    title: "Riksarkivet: Ölmstad födelse- och dopbok C:3, January 1791, image 18: negative check — no Marit Eriksdotter born 18 Jan 1791"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00018
+    type: record
+  - id: ra-olmstad-c3-1793-jan
+    title: "Riksarkivet: Ölmstad födelse- och dopbok C:3, January 1793, image 23: negative check — no Marit Eriksdotter born 18 Jan 1793"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00023
+    type: record
+
+  # Batch 9 — South Dakota (Weixel / Weisenburger) and research-note sources
+  - id: loc-eureka-post-1912-01-25
+    title: "Library of Congress Chronicling America: Die Eureka Post (Eureka, S.D.), 25 Jan 1912, p. 2 — Extra-Wegearbeit road-work report under overseer Gottlieb Joachim listing Fran[z] Weisenburger and Jacob Weixel with Pfeifle and Zimmermann neighbors"
+    url: https://www.loc.gov/resource/sn99062854/1912-01-25/ed-1/?sp=2
+    type: article
+  - id: ie-birth-robert-wark-1874-burt
+    title: "IrishGenealogy GRO civil birth (ruled out): Robert James Wark, entry 113, Burt RD, Londonderry Union, Co. Donegal, born 2 Sep 1874 at Taminock, Burt; father Alexander Marshall Wark, Farmer; mother Isabella formerly James (Group Reg ID 8609273)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-8609273
+    type: record
+  - id: ie-birth-elizabeth-morrison-1873-orchard
+    title: "IrishGenealogy GRO civil birth (ruled out): Elizabeth Morrison, entry 259, Derry No. 1, born 5 Feb 1873 at Orchard Place, Derry; father William Morrison, Plasterer; mother formerly Johnston (Group Reg ID 8717596)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-8717596
+    type: record
+  - id: ie-birth-elizabeth-morrison-1872-campsie
+    title: "IrishGenealogy GRO civil birth (ruled out): Elizabeth Morrison, entry 301, Eglinton RD, born 3 Jan 1872 at Campsie, Faughanvale; father James Morrison, Labourer; mother formerly Platt (Group Reg ID 10944038)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-10944038
+    type: record
+  - id: ie-birth-lizzie-morrison-1870-diamond
+    title: "IrishGenealogy GRO civil birth (ruled out): Lizzie Morrison, entry 19, City of Derry, born 25 Feb 1870 at Little Diamond, Derry; father Charles Morrison, Labourer; mother formerly McElwee (Group Reg ID 7570030)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-7570030
+    type: record
+  - id: ie-marr-william-wark-stewart-1858
+    title: "IrishGenealogy GRO civil marriage (doubtful lead): William Wark, Labourer, son of Daniel Wark, married Eliza Stewart, daughter of Daniel Stewart, 2 Apr 1858 at 4th Presbyterian Church, Templemore, Londonderry (Group Reg ID cima-3282946)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cima-3282946
+    type: record
+  - id: sshy-kurikka-syn-1878-36
+    title: "SSHY Kurikka syntyneet 1877–1886, image 36 (pp. 70–71): December 1878 baptisms — negative check, no Amalia"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kurikka/syntyneet_1877-1886_mko41-48/36.htm
+    type: record
+  - id: sshy-kurikka-syn-1878-37
+    title: "SSHY Kurikka syntyneet 1877–1886, image 37 (p. 72): December 1878 baptisms — negative check, no Amalia"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kurikka/syntyneet_1877-1886_mko41-48/37.htm
+    type: record
+  - id: sshy-laihia-syn-1878-31
+    title: "SSHY Laihia syntyneet 1877–1886, image 31 (pp. 58–59): December 1878 baptisms — negative check, no Amalia"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/laihia/syntyneet_1877-1886_mko76-80/31.htm
+    type: record
+  - id: sshy-laihia-syn-1878-32
+    title: "SSHY Laihia syntyneet 1877–1886, image 32 (pp. 60–61): December 1878 baptisms — negative check, no Amalia"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/laihia/syntyneet_1877-1886_mko76-80/32.htm
+    type: record
+  - id: sshy-kauhava-syn-1875-amalia
+    title: "SSHY Kauhava syntyneet: Amalia, born 21 Dec baptised 27 Dec 1875 at Annala Kankaanpää, daughter of torpare Isak Gabrielsson and Sanna Paulina Gustafsdotter (unconfirmed lead for Amalia Kangas; birth year 1875 vs ~1878)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko607-616/196.htm
+    type: record

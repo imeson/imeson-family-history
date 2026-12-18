@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kerstin-hakansdotter
+name: Kerstin Håkansdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Kierstin Håkansdotter
+birth:
+  date: "1749"
+  place: Skärstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai9-stomgard]
+spouses:
+  - person: erik-nilsson-1746
+facts:
+  - type: Household
+    text: "Ölmstad A I/9 (1806–1810), Ölmst. Stomg.: H. Kerstin Håkansd. (b. 1749, Skärstad), wife of Erik Nilsson, with D. Marit (b. 1/2 1792)."
+    confidence: C
+    sources: [ra-olmstad-ai9-stomgard]
+  - type: Birth register (daughter)
+    text: "Ölmstad C:3, 1 Feb 1792: mother of Marit with husband Erich Nilsson at Ölmstad Stomgård."
+    confidence: C
+    sources: [ra-olmstad-c3-1792-marit]
+notes: "Probable mother (P) of Marit Eriksdotter of Udderyd: named with Erik Nilsson on the matching 1 Feb 1792 Ölmstad birth and still listed with D. Marit at Stomgård through 1810. Link stays P until the move to Udderyd is traced."
+sources: [ra-olmstad-ai9-stomgard, ra-olmstad-c3-1792-marit]

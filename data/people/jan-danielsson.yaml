@@ -3,17 +3,36 @@ id: jan-danielsson
 name: Jan Danielsson
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
+  date: "1750"
   place: Lommaryd, Jönköping, Sweden
-  confidence: P
-  sources: [ra-lommaryd-c4-img240-sven]
+  confidence: C
+  sources: [ra-lommaryd-ai6-wnoby]
+death:
+  date: by 1801
+  place: Lommaryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
 spouses:
   - person: catrina-torstensdotter
+    marriage:
+      date: "1775"
+      place: Lommaryd, Jönköping, Sweden
+      confidence: C
+      sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
 facts:
+  - type: Household
+    text: "Lommaryd A I/6 (1795–1801), No. 151, Wästra Noby Nedbyn (C0022468_00041): Bonde Jan Danielsson, b. 1750 in Lommaryd, married 1775, marked died (* +) in the Bortflyttadt column during this book period (C)."
+    confidence: C
+    sources: [ra-lommaryd-ai6-wnoby]
   - type: Occupation
     text: "Farmer (bonde) of V. Noby / Nedbyn, Lommaryd, named as father of Sven on Lommaryd C:4, image 240 (born 17 baptised 18 Apr 1797)."
     confidence: C
     sources: [ra-lommaryd-c4-img240-sven]
-notes: "Probable father (P) of Sven Jaensson of Ölmstad: the Lommaryd C:4 birth of Sven to Jan Danielsson and Catrina Torstensdotter matches Sven's 17 Apr 1797 date and supplies the Jaensson/Jansson patronymic. Stays P pending Lommaryd household-book move-out confirmation to Ölmstad."
-sources: [ra-lommaryd-c4-img240-sven]
+  - type: Children
+    text: "Children in Lommaryd A I/6–A I/7 (all born Lommaryd, C): Daniel 11 Mar 1778; Cathrina 22 Apr 1782; Marit 7 Dec 1784; Anna 11 Feb 1787; Stina 14 Mar 1792; Jan 21 Feb 1795; Sven Jaensson 17 Apr 1797."
+    confidence: C
+    sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
+notes: "Confirmed (C) as the Lommaryd farmer husband of Catrina Torstensdotter and father of the Sven Jaensson born 17 Apr 1797 at V. Noby Nedbyn. Link from that Lommaryd Sven to Katie's Ölmstad ancestor remains P until the Vireda (1803–1823) stretch is bridged."
+sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven]
