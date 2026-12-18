@@ -2705,3 +2705,23 @@ sources:
     title: "SSHY Kauhava syntyneet: Amalia, born 21 Dec baptised 27 Dec 1875 at Annala Kankaanpää, daughter of torpare Isak Gabrielsson and Sanna Paulina Gustafsdotter (unconfirmed lead for Amalia Kangas; birth year 1875 vs ~1878)"
     url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko607-616/196.htm
     type: record
+  - id: texas-state-gazetteer-1914-15-tyler
+    title: "Texas State Gazetteer and Business Directory, 1914–1915, Pt. 3: Tyler — Riviere Mineral Water (R A Riviere Propr.), bottlers of mineral water and soft drinks, N. Bois d'Arc av."
+    url: https://ldsgenealogy.com/TX/books/Texas-state-gazetteer-and-business-directory-1914-1915-Pt3-part-27.htm
+    type: book
+  - id: tyler-courier-1920-24-index
+    title: "Vicki Betts, Index to the Tyler Daily Courier-Times, 1920–1924 (UT Tyler ScholarWorks): Riviere Bottling Works / Chero-Cola; Roy Riviere married Mary Hill, 23 Sep 1922"
+    url: https://scholarworks.uttyler.edu/cgi/viewcontent.cgi?article=1008&context=indexes_bytitle
+    type: index
+  - id: texas-jewish-post-1949-09-23
+    title: "Texas Jewish Post, 23 Sep 1949, p. 60 (Tyler–El Paso Section): ad for Mrs. Roy Riviere / J. Carl Lochner, Riviere Dr. Pepper Bottling Co., bottlers of Dr. Pepper and Delaware Punch, N. Bois D'Arc, Tyler"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1532255/m1/60/
+    type: article
+  - id: sooner-mag-1954-05-lochner
+    title: "Sooner Magazine (Univ. of Oklahoma), May 1954: Carl Lochner, '42, Tyler, Texas, recently purchased the Riviere Dr. Pepper Company; plant manager for 7½ years"
+    url: https://journals.shareok.org/soonermagazine/ojs/soonermagazine/article/download/8400/8399/8106
+    type: article
+  - id: smith-v-riviere-1951
+    title: "Smith v. Riviere, 248 S.W.2d 526 (Tex. Civ. App.—Texarkana 1951): quotes Paul Riviere on selling his interest in Riviere Bottling & Mfg. Co."
+    url: https://case-law.vlex.com/vid/smith-v-riviere-no-891648573
+    type: record
