@@ -1,0 +1,39 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ingrid-carlsdotter
+name: Ingrid Carlsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 13 Jan 1771
+  place: Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai8-haknarp-p54, ra-olmstad-ai12-ebbesbo-p116]
+spouses:
+  - person: petter-ljunggren
+  - person: sven-nilsson
+    marriage:
+      date: 12 Oct 1804
+      place: Ölmstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-olmstad-ei1-1804-sven-ingrid]
+facts:
+  - type: Household
+    text: "Ölmstad A I/8 p. 54, Håkn. Torp Trägården: '17 13/1 71, Ölmst.' with husband Peter Larsson / Petter Ljunggren and children Magnus, Christina, Fredrich, Brita."
+    confidence: C
+    sources: [ra-olmstad-ai8-haknarp-p54]
+  - type: Remarriage
+    text: "Ölmstad E I/1, 12 Oct 1804: widow Ingrid Carlsdotter at Håknarps torp married Drängen Sven Nilsson from Örberga; the entry notes laga afvittring (legal estate division) for her 4 children from the previous marriage."
+    confidence: C
+    sources: [ra-olmstad-ei1-1804-sven-ingrid]
+  - type: Household
+    text: "Ölmstad A I/12 p. 116 and A I/13 p. 127, Torp Ebbesbo: H. Ingrid Carlsdotter (b. 13/1 1771) with second husband Sven Nilsson; stepdaughter Britta Pettersdotter and daughter Anna Svensdotter (b. 28/5 1807)."
+    confidence: C
+    sources: [ra-olmstad-ai12-ebbesbo-p116, ra-olmstad-ai13-ebbesbo-p127]
+notes: "Confirmed mother (C) of Britta Pettersdotter. After Petter Ljunggren's death (9 Jun 1802) she remarried Sven Nilsson on 12 Oct 1804; he is the stepfather who gave written consent to Britta's 1831 marriage."
+sources:
+  - ra-olmstad-ai8-haknarp-p54
+  - ra-olmstad-ai12-ebbesbo-p116
+  - ra-olmstad-ai13-ebbesbo-p127
+  - ra-olmstad-ei1-1804-sven-ingrid
+  - ra-olmstad-c3-1802-britta

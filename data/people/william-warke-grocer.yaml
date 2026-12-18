@@ -15,5 +15,9 @@ facts:
     text: "Grocer, named as father of Robert Warke on Robert's 16 Jan 1894 marriage at Great James Street Presbyterian Church, Derry (entry #136)."
     confidence: C
     sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+  - type: Research note (doubtful marriage)
+    text: "Only William Wark marriage in Londonderry RD 1845–1874 is William Wark × Eliza Stewart, 2 Apr 1858 (cima-3282946): groom Labourer, son of Daniel Wark. Doubtful (U) as this man's marriage — occupation does not match Grocer; do not re-pull as confirmed."
+    confidence: U
+    sources: [ie-marr-william-wark-stewart-1858]
 notes: "Father of tailor Robert Warke of Derry / St Johnston (C from the 1894 marriage register). Distinct from grandson William Warke (b. 23 Jun 1898, St Johnston)."
-sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, ie-marr-william-wark-stewart-1858]

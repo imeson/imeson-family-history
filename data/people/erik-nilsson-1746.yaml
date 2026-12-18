@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erik-nilsson-1746
+name: Erik Nilsson
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Erich Nilsson
+birth:
+  date: 26 Apr 1746
+  place: Skärstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai9-stomgard]
+spouses:
+  - person: kerstin-hakansdotter
+facts:
+  - type: Household
+    text: "Ölmstad A I/9 (1806–1810), p. 210–211, Ölmst. Stomg.: Erik Nilsson (b. 26/4 1746, Skärstad) with H. Kerstin Håkansd. (b. 1749, Skärstad) and children including D. Marit (b. 1/2 1792, Ölmstad — still at home through 1810)."
+    confidence: C
+    sources: [ra-olmstad-ai9-stomgard]
+  - type: Birth register (daughter)
+    text: "Ölmstad C:3, 1 Feb 1792: father of Marit with wife Kierstin Håkansdotter at Ölmstad Stomgård."
+    confidence: C
+    sources: [ra-olmstad-c3-1792-marit]
+notes: "Probable father (P) of Marit Eriksdotter of Udderyd: the Ölmstad Stomgård household and matching 1 Feb 1792 birth align with Udderyd Marit's corrected birth date, but the 1811–1812 move from Stomgård to Udderyd is not yet confirmed in A I/10."
+sources: [ra-olmstad-ai9-stomgard, ra-olmstad-c3-1792-marit]

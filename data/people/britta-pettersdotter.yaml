@@ -6,17 +6,61 @@ living: false
 confidence: C
 birth:
   date: 13 Sep 1802
+  place: Håknarps torp, Ölmstad, Jönköping, Sweden
   confidence: C
   sources: [fs-olmstad-ai15-img289]
+parents:
+  father: petter-ljunggren
+  mother: ingrid-carlsdotter
+  confidence: C
+  sources:
+    - ra-olmstad-c3-1802-britta
+    - ra-olmstad-ai8-haknarp-p54
+    - ra-olmstad-ai12-ebbesbo-p116
 spouses:
   - person: sven-jaensson
     marriage:
+      date: 9 Nov 1831
+      place: Ölmstad, Jönköping, Sweden
       confidence: C
-      sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+      sources: [ra-olmstad-ei1-1831-sven-britta]
 facts:
+  - type: Birth register
+    text: "Ölmstad C:3, April 1802 entry 9 (C0023791_00048): Britta, born 13 baptised 15 Apr 1802, daughter of blacksmith Petter Liungren and Ingrid Carlsdotter at Håknarps torp. Confirmed again as 13/4 1802 in A I/8 p. 54, A I/12 p. 116, and A I/13 p. 34 (C)."
+    confidence: C
+    sources:
+      - ra-olmstad-c3-1802-britta
+      - ra-olmstad-ai8-haknarp-p54
+      - ra-olmstad-ai12-ebbesbo-p116
+      - ra-olmstad-ai13-p34-britta
+  - type: Marriage
+    text: "Ölmstad E I/1, 1831 entry 8 (C0023792_00039): banns 16 Oct, married 9 Nov 1831 to Drängen Sven Jaensson from Drefseryd Sörgård (age 34); bride Torpare Dottern from Ebbarbo, age 29. Stepfather gave written consent."
+    confidence: C
+    sources: [ra-olmstad-ei1-1831-sven-britta]
   - type: Household
     text: "Ölmstad household examination AI:15, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8: 'H. Britta Pettersdotter, 1802 13/9', wife of 'Arrend. Sven Jaensson, 1797 17/4', with son 'S. Petter, 1832 30/4'."
     confidence: C
     sources: [fs-olmstad-ai15-img289]
-notes: "Confirmed mother (C) of Peter Svensson: named as wife Britta Pettersdotter (mother aged 30) on Peter's April 1832 Ölmstad birth entry at Åmaryd Skattegård, and listed with Petter in household examination AI:15, image 289. Born 1802 fits the mother's age of 30 in 1832."
-sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+  - type: Household (stepfather)
+    text: "Ölmstad A I/13 p. 127, T. Ebbesbo: listed as St. Dottern Britta Pettersdotter under Sven Nilsson and Ingrid Carlsdotter; arrived 1830 from p. 34, moved 1831 to Drefseryd (matching her marriage)."
+    confidence: C
+    sources: [ra-olmstad-ai13-ebbesbo-p127]
+  - type: Siblings
+    text: "Full siblings with Petter Ljunggren and Ingrid Carlsdotter (Ölmstad A I/8 p. 54, Håknarp torp; family arrived 1800 from Ingeryd): Magnus b. 7 May 1795; Christina (Stina) b. 16 Apr 1797; Fredrich b. 6 Apr 1799 (C). Half-sisters by Sven Nilsson include Ingrid (b. 29 Nov 1804) and Anna (b. 28 May 1807)."
+    confidence: C
+    sources: [ra-olmstad-ai8-haknarp-p54, ra-olmstad-ai12-ebbesbo-p116]
+  - type: Research note (birth month negative)
+    text: "Skärstad C:3 September 1802 (C0023091_00154) has no Britta Pettersdotter born 13 Sep 1802 (C negative), consistent with the true month being April."
+    confidence: C
+    sources: [ra-skarstad-c3-1802-sep]
+conflicts:
+  - "Displayed birth date left at 13 Sep 1802 (from later Ölmstad household books writing 13/9). Primary birth register and earlier household books confirm 13 Apr 1802 at Håknarps torp (C0023791_00048; A I/8 p. 54; A I/12 p. 116). The later 13/9 reading is a scribe misreading of 4 as 9 (C)."
+notes: "Confirmed mother (C) of Peter Svensson. Parents Petter Ljunggren (blacksmith) and Ingrid Carlsdotter confirmed (C). Stepfather Sven Nilsson gave written consent to her 9 Nov 1831 marriage to Sven Jaensson."
+sources:
+  - fs-img-olmstad-births-1832
+  - fs-olmstad-ai15-img289
+  - ra-olmstad-c3-1802-britta
+  - ra-olmstad-ei1-1831-sven-britta
+  - ra-olmstad-ai8-haknarp-p54
+  - ra-olmstad-ai12-ebbesbo-p116
+  - ra-olmstad-ai13-ebbesbo-p127

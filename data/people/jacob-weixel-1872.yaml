@@ -40,6 +40,10 @@ facts:
     confidence: C
     sources:
       - fs-M9VP-DG2
+  - type: Newspaper (road work)
+    text: "Die Eureka Post, 25 Jan 1912, p. 2: Jacob Weixel paid $4.50 for Extra-Wegearbeit in Gottlieb Joachim's Eureka-area road district, listed with Fran[z] Weisenburger and Pfeifle / Zimmermann neighbors (C for the newspaper text; P that this is our Friedenstal-to-Eureka Weixel/Weisenburger cluster rather than an unrelated Eureka Weixel)."
+    confidence: P
+    sources: [loc-eureka-post-1912-01-25]
 conflicts:
   - His own 1872 baptism is not in the Friedenstal indexes. A search summary claiming "born 1872 in Friedenstal" was not confirmed by any source.
   - "A different Jacob Weixel married Katherine Lang (children Alvin, Ella, Theodore, Adelia, Ireene); do not merge. Also distinct: Jacob J. Weixel, mayor of Eureka SD (1932)."
@@ -55,3 +59,4 @@ sources:
   - fs-MC8T-WXC
   - fs-XKV7-2P2
   - bellon-family-book
+  - loc-eureka-post-1912-01-25

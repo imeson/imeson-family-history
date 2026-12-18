@@ -6,6 +6,7 @@ living: false
 confidence: C
 also_known_as:
   - Sven Jönsson
+  - Sven Jansson
 birth:
   date: 17 Apr 1797
   place: Lommaryd (written Lumared), Jönköping, Sweden
@@ -15,17 +16,35 @@ parents:
   father: jan-danielsson
   mother: catrina-torstensdotter
   confidence: P
-  sources: [ra-lommaryd-c4-img240-sven, ra-olmstad-ai13-ingebyd-p111]
+  sources:
+    - ra-lommaryd-c4-img240-sven
+    - ra-lommaryd-ai6-wnoby
+    - ra-lommaryd-ai7-wnoby
+    - ra-olmstad-ai13-ingebyd-p111
 spouses:
   - person: britta-pettersdotter
     marriage:
+      date: 9 Nov 1831
+      place: Ölmstad, Jönköping, Sweden
       confidence: C
-      sources: [fs-img-olmstad-births-1832, fs-olmstad-ai15-img289]
+      sources: [ra-olmstad-ei1-1831-sven-britta]
 facts:
   - type: Birth register (probable identity)
-    text: "Lommaryd C:4, image 240: Sven, born 17 baptised 18 Apr 1797, son of farmer (bonde) Jan Danielsson and wife Catrina Torstensdotter of V. Noby / Nedbyn (mother age 37). Date matches Sven Jaensson exactly; Jan gives the patronymic Jaensson/Jansson. Identity of this birth with our Sven stays P until a Lommaryd household-book move-out to Ölmstad is confirmed."
+    text: "Lommaryd C:4, image 240: Sven, born 17 baptised 18 Apr 1797, son of farmer (bonde) Jan Danielsson and wife Catrina Torstensdotter of V. Noby / Nedbyn (mother age 37). Date matches Sven Jaensson exactly; Jan gives the patronymic Jaensson/Jansson. Identity of this birth with our Sven stays P until the Vireda (1803–1823) → Ölmstad bridge is closed."
     confidence: P
     sources: [ra-lommaryd-c4-img240-sven]
+  - type: Household (Lommaryd)
+    text: "Lommaryd A I/6 (1795–1801), Wästra Noby Nedbyn (C0022468_00041): listed as Sven Jaensson b. 17/4 1797 with parents Jan Danielsson and Cathrina Torstensdotter and siblings Daniel, Cathrina, Marit, Anna, Stina, Jan (C for this Lommaryd household)."
+    confidence: C
+    sources: [ra-lommaryd-ai6-wnoby]
+  - type: Move (Lommaryd → Vireda)
+    text: "Lommaryd A I/7 (1801–1815), p. 295 (C0022469_00155): on 6 Nov 1803 widow Catrina Torstensdotter moved to Vireda with youngest children including Sven Jansson b. 17 Apr 1797 (C)."
+    confidence: C
+    sources: [ra-lommaryd-ai7-wnoby]
+  - type: Marriage
+    text: "Ölmstad E I/1, 1831 entry 8 (C0023792_00039): Tilltr. Hem. Br. Drängen Sven Jaensson from Drefseryd Sörgård, age 34, married Britta Pettersdotter on 9 Nov 1831 (banns 16 Oct)."
+    confidence: C
+    sources: [ra-olmstad-ei1-1831-sven-britta]
   - type: Occupation
     text: "Tenant (arrendator) of Åmaryd Skattegård, Ölmstad, Jönköping län, Sweden."
     confidence: C
@@ -34,20 +53,28 @@ facts:
     text: "Ölmstad household examination AI:15, image 289, page 81, heading 'Åmaryd Skatteg.', household 1/8: 'Arrend. Sven Jaensson, 1797 17/4', with wife 'H. Britta Pettersdotter, 1802 13/9' and son 'S. Petter, 1832 30/4'."
     confidence: C
     sources: [fs-olmstad-ai15-img289]
-  - type: Move chain
-    text: "Confirmed farmhand/tenant move chain 1828–1831 in Ölmstad household books: Ingebyd Sörgården p. 111 (birthplace written Lumared, P for Lommaryd) → p. 114 → Drefseryds Sörgården p. 126 → Åmaryd 1831."
+  - type: Move chain (Ölmstad 1823–1831)
+    text: "Verified 6-move Ölmstad farmhand/tenant chain, every link recording birth 17/4 1797 Lommaryd/Lomaryd (C): 1823–24 Björnaryd (arrived from Ängaskog) → 1824–25 Björstorp → 1825–26 Björkeberg → 1826–28 Ingeryd Sörgård → 1828–29 Ingeryd p. 114 → 1829–31 Drefseryd Sörgård → Åmaryd 1831. Vireda stretch 1803–1823 still open (parents stay P)."
     confidence: C
     sources:
+      - ra-olmstad-ai12-bjornaryd-p63
+      - ra-olmstad-ai12-bjorstorp-p49
+      - ra-olmstad-ai12-bjorkeberg-p28
+      - ra-olmstad-ai12-ingeryd-p101
       - ra-olmstad-ai13-ingebyd-p111
       - ra-olmstad-ai13-ingebyd-p114
       - ra-olmstad-ai13-drefseryd-p126
       - ra-olmstad-ai14-amaryd-1831
-notes: "Confirmed father (C) of Peter Svensson: named as the tenant ('Arrendatorn') Sven Jaensson of Åmaryd Skattegård on Peter's April 1832 Ölmstad birth entry, and listed with Petter in household examination AI:15, image 289. Probable parents (P) Jan Danielsson and Catrina Torstensdotter of V. Noby, Lommaryd, from the matching 17 Apr 1797 birth; pending move-out confirmation."
+notes: "Confirmed father (C) of Peter Svensson. Married Britta Pettersdotter 9 Nov 1831 (C). Probable parents (P) Jan Danielsson and Catrina Torstensdotter of V. Noby, Lommaryd — Lommaryd household and 6 Nov 1803 move to Vireda are C; Ölmstad arrival from Ängaskog in 1823 is C; the intermediate Vireda years are not yet bridged."
 sources:
   - fs-img-olmstad-births-1832
   - fs-olmstad-ai15-img289
   - ra-lommaryd-c4-img240-sven
+  - ra-lommaryd-ai6-wnoby
+  - ra-lommaryd-ai7-wnoby
+  - ra-olmstad-ei1-1831-sven-britta
   - ra-olmstad-ai13-ingebyd-p111
   - ra-olmstad-ai13-ingebyd-p114
   - ra-olmstad-ai13-drefseryd-p126
   - ra-olmstad-ai14-amaryd-1831
+  - ra-olmstad-ai12-bjornaryd-p63

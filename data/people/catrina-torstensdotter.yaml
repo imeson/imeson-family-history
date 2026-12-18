@@ -3,18 +3,34 @@ id: catrina-torstensdotter
 name: Catrina Torstensdotter
 sex: F
 living: false
-confidence: P
+confidence: C
+also_known_as:
+  - Cathrina Torstensdotter
+  - Catrina Torstensdr
 birth:
-  date: about 1760
+  date: 8 Oct 1757
   place: Lommaryd, Jönköping, Sweden
-  confidence: P
-  sources: [ra-lommaryd-c4-img240-sven]
+  confidence: C
+  sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
 spouses:
   - person: jan-danielsson
+    marriage:
+      date: "1775"
+      place: Lommaryd, Jönköping, Sweden
+      confidence: C
+      sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
 facts:
+  - type: Household
+    text: "Lommaryd A I/6 (1795–1801), Wästra Noby Nedbyn (C0022468_00041): Hustru Cathrina Torstensdotter, b. 8 Oct 1757 in Lommaryd, married 1775 (C)."
+    confidence: C
+    sources: [ra-lommaryd-ai6-wnoby]
+  - type: Household (widow)
+    text: "Lommaryd A I/7 (1801–1815), p. 295 (C0022469_00155): Bon. Enk. Catrina Torstensdr, b. 8 Oct 1757; on 6 Nov 1803 moved to Vireda with youngest children Anna, Stina, Jan, and Sven Jansson b. 17 Apr 1797 (C)."
+    confidence: C
+    sources: [ra-lommaryd-ai7-wnoby]
   - type: Birth register
-    text: "Lommaryd C:4, image 240 (Apr 1797): mother of Sven, age 37, wife of farmer Jan Danielsson of V. Noby / Nedbyn — implies birth about 1760."
+    text: "Lommaryd C:4, image 240 (Apr 1797): mother of Sven, age 37, wife of farmer Jan Danielsson of V. Noby / Nedbyn."
     confidence: C
     sources: [ra-lommaryd-c4-img240-sven]
-notes: "Probable mother (P) of Sven Jaensson: named with Jan Danielsson on the Lommaryd C:4 birth that matches Sven's 17 Apr 1797 date. Stays P pending Lommaryd household-book move-out confirmation to Ölmstad."
-sources: [ra-lommaryd-c4-img240-sven]
+notes: "Confirmed (C) widow of Jan Danielsson and mother of the Lommaryd Sven Jaensson b. 17 Apr 1797 who moved with her to Vireda on 6 Nov 1803. Link to Katie's Ölmstad Sven Jaensson remains P pending the Vireda → Ölmstad bridge."
+sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven]
