@@ -31,8 +31,21 @@ const srcDoc = YAML.parse(fs.readFileSync(path.join(ROOT, 'data', 'sources.yaml'
 const sources = new Map();
 for (const s of srcDoc.sources || []) { if (sources.has(s.id)) errors.push('sources.yaml: duplicate id ' + s.id); sources.set(s.id, s); }
 
+const interestingPath = path.join(ROOT, 'data', 'interesting-history.yaml');
+let interestingStories = [];
+if (!fs.existsSync(interestingPath)) {
+  errors.push('interesting-history.yaml: file not found');
+} else {
+  let interestingDoc;
+  try { interestingDoc = YAML.parse(fs.readFileSync(interestingPath, 'utf8')) || {}; }
+  catch (e) { errors.push('interesting-history.yaml: YAML error: ' + e.message); interestingDoc = {}; }
+  interestingStories = Array.isArray(interestingDoc.stories) ? interestingDoc.stories : [];
+  if (!Array.isArray(interestingDoc.stories)) errors.push('interesting-history.yaml: missing stories list');
+}
+
 // ---------- validate ----------
 const CONF = new Set(['C', 'P', 'U']);
+const INTERESTING_SIDES = new Set(['blake', 'katie', 'combined']);
 const checkConf = (where, c) => { if (c !== undefined && !CONF.has(c)) errors.push(where + ': confidence must be C, P or U (got ' + c + ')'); };
 const checkSrc = (where, list) => { for (const s of list || []) if (!sources.has(s)) errors.push(where + ': unknown source id "' + s + '" (add it to data/sources.yaml)'); };
 for (const p of people.values()) {
@@ -56,6 +69,43 @@ for (const p of people.values()) {
 if (!people.has(config.rootPerson)) errors.push('site.config.json: rootPerson "' + config.rootPerson + '" not found');
 for (const t of config.trees || []) {
   if (!people.has(t.root)) errors.push('site.config.json: trees[].root "' + t.root + '" not found');
+}
+{
+  const seenStoryIds = new Set();
+  const sideCounts = { blake: 0, katie: 0, combined: 0 };
+  for (let i = 0; i < interestingStories.length; i++) {
+    const st = interestingStories[i] || {};
+    const where = 'interesting-history.yaml stories[' + i + ']' + (st.id ? ' (' + st.id + ')' : '');
+    if (!st.id || typeof st.id !== 'string') errors.push(where + ': missing id');
+    else if (seenStoryIds.has(st.id)) errors.push(where + ': duplicate id "' + st.id + '"');
+    else seenStoryIds.add(st.id);
+    if (!st.title || typeof st.title !== 'string') errors.push(where + ': missing title');
+    if (!st.text || typeof st.text !== 'string') errors.push(where + ': missing text');
+    if (!Array.isArray(st.sides) || !st.sides.length) errors.push(where + ': sides must be a non-empty list');
+    else {
+      for (const side of st.sides) {
+        if (!INTERESTING_SIDES.has(side)) errors.push(where + ': unknown side "' + side + '" (use blake, katie, or combined)');
+        else sideCounts[side]++;
+      }
+    }
+    const refs = new Set();
+    for (const pid of st.people || []) {
+      if (typeof pid !== 'string' || !pid) errors.push(where + ': people entries must be person ids');
+      else refs.add(pid);
+    }
+    const text = String(st.text || '');
+    for (const m of text.matchAll(/\[\[([a-z0-9-]+)\]\]/gi)) refs.add(m[1]);
+    for (const pid of refs) {
+      if (!people.has(pid)) errors.push(where + ': person id "' + pid + '" not found in data/people/');
+    }
+    if (!refs.size) errors.push(where + ': name at least one person in people: or [[person-id]] in text');
+  }
+  for (const side of ['blake', 'katie', 'combined']) {
+    const n = sideCounts[side];
+    if (n < 6 || n > 10) {
+      warnings.push('interesting-history.yaml: ' + side + ' has ' + n + ' stories (expected 6–10)');
+    }
+  }
 }
 const origins = computeOrigins(people);
 {
@@ -273,6 +323,77 @@ function insightsPage() {
   const tocSurname = combined.surnames.list.length;
   const tocFirst = combined.firstNames.list.length;
 
+  function renderOverall(sideKey, data) {
+    const o = data.overall;
+    const conf = o.confidence;
+    const total = o.personCount || 1;
+    const pct = (n) => total ? Math.round((n / total) * 1000) / 10 : 0;
+    const confRows = [
+      { key: 'C', label: 'Confirmed', count: conf.C || 0 },
+      { key: 'P', label: 'Probable', count: conf.P || 0 },
+      { key: 'U', label: 'Unverified', count: conf.U || 0 },
+    ];
+    let html = '';
+    if (sideKey === 'combined') {
+      html += '<p>Everyone in the dataset, with pedigree stats averaged 50/50 from Blake\'s and Katie\'s direct lines. Living relatives count in headcount and confidence only.</p>';
+    } else {
+      html += '<p>People on ' + esc(data.label) + '\'s side of the tree (ancestors, descendants of those ancestors, and spouses one hop out). Living relatives count in headcount and confidence only.</p>';
+    }
+    html += '<div class="overall-grid">';
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.personCount.toLocaleString('en-US') + '</span><span class="overall-stat-label">People tracked</span></div>';
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.generations + '</span><span class="overall-stat-label">Generations traced</span></div>';
+    if (o.earliestBirth) {
+      html += '<div class="overall-stat"><span class="overall-stat-value">' + o.earliestBirth.year + '</span><span class="overall-stat-label">Earliest recorded birth<br>' + nameLink(o.earliestBirth.id) + '</span></div>';
+    } else {
+      html += '<div class="overall-stat"><span class="overall-stat-value">—</span><span class="overall-stat-label">Earliest recorded birth</span></div>';
+    }
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.sourcesCited.toLocaleString('en-US') + '</span><span class="overall-stat-label">Sources cited</span></div>';
+    html += '<div class="overall-stat"><span class="overall-stat-value">' + o.pedigreeTracedPct.toFixed(2) + '%</span><span class="overall-stat-label">Pedigree traced<br><span class="muted">' + o.tracedNationCount + ' nation' + (o.tracedNationCount === 1 ? '' : 's') + '</span></span></div>';
+    html += '</div>';
+
+    html += '<h3>Confidence breakdown</h3>';
+    html += '<div class="conf-breakdown" role="img" aria-label="Confidence breakdown">';
+    html += '<div class="conf-bar" aria-hidden="true">';
+    for (const row of confRows) {
+      if (!row.count) continue;
+      html += '<span class="conf-bar-seg conf-bar-' + row.key + '" style="flex:' + row.count + '" title="' + esc(row.label) + ': ' + row.count + '"></span>';
+    }
+    html += '</div>';
+    html += '<ul class="conf-legend">';
+    for (const row of confRows) {
+      html += '<li>' + badge(row.key) + ' <span class="conf-legend-label">' + esc(row.label) + '</span>'
+        + ' <span class="conf-legend-nums">' + pct(row.count) + '% <span class="muted">(' + row.count + ')</span></span></li>';
+    }
+    html += '</ul></div>';
+    html += '<p class="muted small">Generations count the deepest direct-ancestor step above '
+      + (sideKey === 'combined' ? 'Blake or Katie (whichever is deeper)' : esc(data.label))
+      + '. Earliest birth uses year only among deceased people. Pedigree traced is 100% minus &ldquo;Not yet traced&rdquo; on the ancestry chart, with the count of nations that have a known share.</p>';
+    return html;
+  }
+
+  function linkifyStoryText(text) {
+    return esc(text).replace(/\[\[([a-z0-9-]+)\]\]/gi, (_, id) => {
+      const p = people.get(id);
+      if (!p) return esc(id);
+      return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>';
+    });
+  }
+
+  function renderInteresting(sideKey) {
+    const list = interestingStories.filter(st => (st.sides || []).includes(sideKey));
+    let html = '<p>Verified quirks, disputes, migrations, and vivid records drawn from the YAML research files &mdash; nothing invented.</p>';
+    if (!list.length) {
+      html += '<p class="muted">No stories curated for this tab yet.</p>';
+      return html;
+    }
+    html += '<ul class="insight-stories">';
+    for (const st of list) {
+      html += '<li class="insight-story"><h3>' + esc(st.title) + '</h3><p>' + linkifyStoryText(st.text) + '</p></li>';
+    }
+    html += '</ul>';
+    return html;
+  }
+
   function renderAncestry(sideKey, data) {
     let html = '';
     if (sideKey === 'combined') {
@@ -392,7 +513,7 @@ function insightsPage() {
   }
 
   let h = '<main class="list insights"><h1>Insights</h1>';
-  h += '<p>Names, origins and service drawn from the people in this tree. Switch between Blake\'s side, Katie\'s side, or both. Living relatives appear in name counts only.</p>';
+  h += '<p>Names, origins, overall stats and service drawn from the people in this tree. Switch between Blake\'s side, Katie\'s side, or both. Living relatives appear in name counts and confidence totals only.</p>';
 
   h += '<div class="insight-controls">';
   h += '<div class="insight-sides" role="tablist" aria-label="Family side">';
@@ -406,13 +527,19 @@ function insightsPage() {
   }
   h += '</div>';
   h += '<nav class="insight-toc" aria-label="On this page"><ul>';
+  h += '<li><a href="#overall">Overall</a></li>';
   h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
+  h += '<li><a href="#interesting-history">Interesting History</a></li>';
   h += '<li><a href="#military">Military &amp; conflicts</a></li>';
   h += '<li><a href="#surnames">Last names (<span data-toc-count="surnames">' + tocSurname + '</span>)</a></li>';
   h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
   h += '</ul></nav></div>';
 
   // Stable section ids; each section pre-renders Blake / Katie / Combined panels (Combined visible without JS).
+  h += '<section id="overall"><h2>Overall</h2>';
+  h += sidePanels((key, data) => renderOverall(key, data));
+  h += '</section>';
+
   h += '<section id="ancestry">';
   h += '<div class="section-title">';
   h += '<h2 id="ancestry-heading">Ancestry by nation</h2>';
@@ -437,6 +564,10 @@ function insightsPage() {
   h += sidePanels((key, data) => renderAncestry(key, data));
   h += '</section>';
 
+  h += '<section id="interesting-history"><h2>Interesting History</h2>';
+  h += sidePanels((key) => renderInteresting(key));
+  h += '</section>';
+
   h += '<section id="military"><h2>Military &amp; conflicts</h2>';
   h += sidePanels((key, data) => renderMilitary(data));
   h += '</section>';
@@ -458,7 +589,7 @@ function insightsPage() {
     + 'const raw=(location.hash||"").replace(/^#/,"");'
     + 'const m=raw.match(/^side=(blake|katie|combined)$/i);return m?m[1].toLowerCase():"combined"}'
     + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
-    + 'return /^(ancestry|military|surnames|first-names)$/.test(raw)?raw:""}'
+    + 'return /^(overall|ancestry|interesting-history|military|surnames|first-names)$/.test(raw)?raw:""}'
     + 'function setUrl(side,section){const url=new URL(location.href);'
     + 'if(side==="combined")url.searchParams.delete("side");else url.searchParams.set("side",side);'
     + 'const path=url.pathname+url.search+(section?"#"+section:"");'
@@ -719,7 +850,7 @@ let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every sou
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ title: 'Sources | ' + config.title, body: sb }));
-write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: 'First names, surnames, ancestry by nation, and military service in this family history.', body: insightsPage() }));
+write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
 const about = fs.readFileSync(path.join(ROOT, 'site', 'about.html'), 'utf8');
 write('about/index.html', page({ title: 'About | ' + config.title, body: '<main class="list">' + about + '</main>' }));
 write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the tree</a></p></main>' }));

@@ -415,13 +415,89 @@ export function averageAncestry(a, b) {
   return { nations, sum };
 }
 
+/** Deepest direct-ancestor generation above `rootId` (root = 0). */
+export function deepestGeneration(people, rootId) {
+  let max = 0;
+  function walk(id, g) {
+    const p = people.get(id);
+    if (!p) return;
+    if (g > max) max = g;
+    const f = p.parents?.father, m = p.parents?.mother;
+    if (f) walk(f, g + 1);
+    if (m) walk(m, g + 1);
+  }
+  if (people.has(rootId)) walk(rootId, 0);
+  return max;
+}
+
+function collectSourceIds(p, into) {
+  const add = (list) => { for (const s of list || []) if (s) into.add(s); };
+  add(p.sources);
+  for (const k of ['birth', 'death', 'burial']) if (p[k]) add(p[k].sources);
+  if (p.parents) add(p.parents.sources);
+  for (const s of p.spouses || []) if (s.marriage) add(s.marriage.sources);
+  for (const f of p.facts || []) add(f.sources);
+  for (const im of p.images || []) if (im.source) into.add(im.source);
+  for (const a of p.audio || []) if (a.source) into.add(a.source);
+  if (p.origin && typeof p.origin === 'object') add(p.origin.sources);
+}
+
+/**
+ * Overall Insights stats for one tab: headcount, confidence mix, generations,
+ * earliest deceased birth, unique sources, and pedigree-traced share.
+ */
+export function computeOverall(people, idSet, ancestry, generations) {
+  const subset = idSet ? filterPeople(people, idSet) : people;
+  const confidence = { C: 0, P: 0, U: 0 };
+  for (const p of subset.values()) {
+    const c = p.confidence === 'C' || p.confidence === 'P' || p.confidence === 'U' ? p.confidence : 'U';
+    confidence[c]++;
+  }
+  const personCount = subset.size;
+
+  let earliestBirth = null;
+  for (const p of subset.values()) {
+    if (p.living) continue;
+    const y = yearOf(p.birth?.date);
+    if (y === 9999) continue;
+    if (
+      !earliestBirth
+      || y < earliestBirth.year
+      || (y === earliestBirth.year && String(p.name).localeCompare(String(earliestBirth.name), 'en') < 0)
+    ) {
+      earliestBirth = { id: p.id, name: p.name, year: y };
+    }
+  }
+
+  const sourceIds = new Set();
+  for (const p of subset.values()) collectSourceIds(p, sourceIds);
+
+  const untraced = (ancestry?.nations || []).find(n => n.untraced);
+  const untracedPct = untraced ? untraced.pct : 0;
+  // Same rounded percents as the ancestry chart so 100 − untraced matches the UI.
+  const pedigreeTracedPct = Math.round((100 - untracedPct) * 100) / 100;
+  const tracedNationCount = (ancestry?.nations || []).filter(n => !n.untraced).length;
+
+  return {
+    personCount,
+    confidence,
+    generations,
+    earliestBirth,
+    sourcesCited: sourceIds.size,
+    pedigreeTracedPct,
+    tracedNationCount,
+  };
+}
+
 export function computeInsights(people, origins, rootId, idSet = null) {
   const subset = idSet ? filterPeople(people, idSet) : people;
   const firstNames = computeFirstNames(subset);
   const surnames = computeSurnames(subset);
   const ancestry = computeAncestry(people, origins, rootId);
   const military = computeMilitary(subset);
-  return { firstNames, surnames, ancestry, military };
+  const generations = deepestGeneration(people, rootId);
+  const overall = computeOverall(people, idSet, ancestry, generations);
+  return { firstNames, surnames, ancestry, military, overall };
 }
 
 /**
@@ -435,11 +511,14 @@ export function computeSideInsights(people, origins, sides) {
   const insightA = computeInsights(people, origins, a.rootId, setA);
   const insightB = computeInsights(people, origins, b.rootId, setB);
   const combinedPeople = people; // everyone — current site-wide behavior
+  const gensCombined = Math.max(insightA.overall.generations, insightB.overall.generations);
+  const ancestryCombined = averageAncestry(insightA.ancestry, insightB.ancestry);
   const combined = {
     firstNames: computeFirstNames(combinedPeople),
     surnames: computeSurnames(combinedPeople),
-    ancestry: averageAncestry(insightA.ancestry, insightB.ancestry),
+    ancestry: ancestryCombined,
     military: computeMilitary(combinedPeople),
+    overall: computeOverall(people, null, ancestryCombined, gensCombined),
   };
   return {
     [a.key]: { ...insightA, label: a.label, rootId: a.rootId, personCount: setA.size },
