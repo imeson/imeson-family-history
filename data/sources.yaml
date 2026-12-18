@@ -1125,6 +1125,34 @@ sources:
     title: "Tyler Morning Telegraph: Historic home in Tyler's history preserved (Riviere House, 2021)"
     url: https://tylerpaper.com/2021/03/08/historic-home-in-tylers-history-preserved/
     type: article
+  - id: historictyler-riviere-report
+    title: "Historic Tyler, Inc. / Mark A. Thacker, AIA: Riviere House, 1604 Bois D'Arc, Tyler, Texas, Building Observation Report Prior to Demolition (21 Jan 2021)"
+    url: https://www.historictyler.org/s/Riviere-House-Report-1-21-2021.pdf
+    type: article
+  - id: historictyler-rivierehouse
+    title: "Historic Tyler: Riviere House project page"
+    url: https://www.historictyler.org/projects/rivierehouse
+    type: web
+  - id: pth-riviere-home-1979
+    title: "Portal to Texas History: [Riviere Home], Tyler, Texas, Dec 1979 (THC Historic Resources Survey)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth667613/
+    type: image
+  - id: nrhp-tyler-mps-riviere
+    title: "NRHP Multiple Property Documentation Form: Historic and Architectural Resources of Tyler, Texas (2000)"
+    url: https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500654_text
+    type: article
+  - id: tylerpaper-rose-queen-1947
+    title: "Tyler Morning Telegraph: 1947 Rose Queen Carolyne Riviere Grosserode honored at Thursday luncheon (2017)"
+    url: https://tylerpaper.com/2017/10/20/1947-rose-queen-carolyne-riviere-grosserode-honored-at-thursday-luncheon/
+    type: article
+  - id: legacy-carolyne-grosserode
+    title: "Legacy / Tulsa World: Carolyne Grosserode obituary"
+    url: https://www.legacy.com/us/obituaries/tulsaworld/name/carolyne-grosserode-obituary?id=54728351
+    type: obituary
+  - id: kltv-historic-tyler-2021
+    title: "KLTV: Historic Tyler continues with historic preservation projects through pandemic (9 May 2021)"
+    url: https://www.kltv.com/2021/05/09/historic-tyler-continues-with-historic-preservation-projects-through-pandemic/
+    type: article
   - id: brp-i16077
     title: "Ancestors of Brenda & Glen (TNG, compiled tree): Ewald Roloff"
     url: https://www.brpedersen.com/genealogy/getperson.php?personID=I16077&tree=Ancestors
