@@ -1,0 +1,731 @@
+/* Interactive migrations map. Data: #mig-data JSON; basemap: /maps/*.geojson */
+(function () {
+  'use strict';
+
+  const dataEl = document.getElementById('mig-data');
+  if (!dataEl) return;
+  const DATA = JSON.parse(dataEl.textContent);
+  const hubById = new Map(DATA.hubs.map((h) => [h.id, h]));
+
+  // Viewport in lon/lat (family footprint)
+  const WORLD = { lon0: -130, lon1: 55, lat0: 20, lat1: 68 };
+  const VB = { w: 1000, h: 620, pad: 18 };
+
+  const COLORS = {
+    blake: DATA.colors?.blake || '#2f6db5',
+    katie: DATA.colors?.katie || '#c45c26',
+  };
+
+  // Equirectangular projection into viewBox
+  function project(lon, lat) {
+    const x = VB.pad + ((lon - WORLD.lon0) / (WORLD.lon1 - WORLD.lon0)) * (VB.w - 2 * VB.pad);
+    const y = VB.pad + ((WORLD.lat1 - lat) / (WORLD.lat1 - WORLD.lat0)) * (VB.h - 2 * VB.pad);
+    return [x, y];
+  }
+
+  function ringToPath(ring) {
+    if (!ring || ring.length < 2) return '';
+    let d = '';
+    for (let i = 0; i < ring.length; i++) {
+      const [lon, lat] = ring[i];
+      if (lon < WORLD.lon0 - 5 || lon > WORLD.lon1 + 5 || lat < WORLD.lat0 - 5 || lat > WORLD.lat1 + 5) {
+        // keep points just outside for clipping continuity
+      }
+      const [x, y] = project(lon, lat);
+      d += (i === 0 ? 'M' : 'L') + x.toFixed(2) + ',' + y.toFixed(2);
+    }
+    return d + 'Z';
+  }
+
+  function geomToPath(geom) {
+    if (!geom) return '';
+    const parts = [];
+    if (geom.type === 'Polygon') {
+      for (const ring of geom.coordinates) parts.push(ringToPath(ring));
+    } else if (geom.type === 'MultiPolygon') {
+      for (const poly of geom.coordinates) for (const ring of poly) parts.push(ringToPath(ring));
+    }
+    return parts.join('');
+  }
+
+  // Curved arc between two hubs; offset for dual-side parallel curves
+  function arcPath(fromHub, toHub, offsetSign) {
+    const [x1, y1] = project(fromHub.lon, fromHub.lat);
+    const [x2, y2] = project(toHub.lon, toHub.lat);
+    const dx = x2 - x1, dy = y2 - y1;
+    const dist = Math.hypot(dx, dy) || 1;
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    const nx = -dy / dist, ny = dx / dist;
+    const bend = Math.min(90, 18 + dist * 0.12) * (offsetSign || 1);
+    const cx = mx + nx * bend;
+    const cy = my + ny * bend;
+    // Shorten end slightly so arrowhead sits cleanly
+    const t = 0.92;
+    const ex = (1 - t) * (1 - t) * x1 + 2 * (1 - t) * t * cx + t * t * x2;
+    const ey = (1 - t) * (1 - t) * y1 + 2 * (1 - t) * t * cy + t * t * y2;
+    return {
+      d: 'M' + x1.toFixed(2) + ',' + y1.toFixed(2) + ' Q' + cx.toFixed(2) + ',' + cy.toFixed(2) + ' ' + ex.toFixed(2) + ',' + ey.toFixed(2),
+      end: [ex, ey],
+      angle: Math.atan2(
+        2 * (1 - t) * (cy - y1) + 2 * t * (y2 - cy),
+        2 * (1 - t) * (cx - x1) + 2 * t * (x2 - cx)
+      ),
+    };
+  }
+
+  function arrowHead(x, y, angle, color) {
+    const size = 7;
+    const a = angle;
+    const x1 = x - size * Math.cos(a - 0.45);
+    const y1 = y - size * Math.sin(a - 0.45);
+    const x2 = x - size * Math.cos(a + 0.45);
+    const y2 = y - size * Math.sin(a + 0.45);
+    return '<polygon points="' + x.toFixed(1) + ',' + y.toFixed(1) + ' ' + x1.toFixed(1) + ',' + y1.toFixed(1) + ' ' + x2.toFixed(1) + ',' + y2.toFixed(1) + '" fill="' + color + '" class="arrowhead"/>';
+  }
+
+  // State
+  const state = {
+    side: 'combined', // combined | blake | katie
+    showAll: true,
+    year: DATA.yearRange.max,
+    includeU: false,
+    story: null,
+    selected: null, // { type:'hop'|'hub', id }
+    hover: null,
+    view: { x: 0, y: 0, k: 1 },
+  };
+
+  const els = {
+    svg: document.getElementById('mig-svg'),
+    gWorld: null,
+    gLand: null,
+    gArcs: null,
+    gHubs: null,
+    gLegend: null,
+    tooltip: document.getElementById('mig-tooltip'),
+    inspector: document.getElementById('mig-inspector'),
+    yearRange: document.getElementById('mig-year'),
+    yearOut: document.getElementById('mig-year-out'),
+    showAll: document.getElementById('mig-show-all'),
+    includeU: document.getElementById('mig-include-u'),
+    play: document.getElementById('mig-play'),
+    caption: document.getElementById('mig-story-caption'),
+    mapWrap: document.getElementById('mig-map-wrap'),
+  };
+
+  let playTimer = null;
+
+  function confOk(c) {
+    if (c === 'U') return state.includeU;
+    return c === 'C' || c === 'P';
+  }
+
+  function personOnSide(pe) {
+    if (state.side === 'combined') return true;
+    if (pe.side === 'both' || pe.side === state.side) return true;
+    return false;
+  }
+
+  function filterPeople(list) {
+    return list.filter((pe) => confOk(pe.confidence) && personOnSide(pe) && (
+      state.showAll || pe.year == null || pe.year <= state.year
+    ));
+  }
+
+  function hopVisible(hop) {
+    const people = filterPeople(hop.people);
+    return people.length > 0;
+  }
+
+  function hopInStory(hop) {
+    if (!state.story) return true;
+    const hubs = new Set(state.story.hubs);
+    return hubs.has(hop.from) && hubs.has(hop.to);
+  }
+
+  function strokeForCount(n) {
+    return Math.min(5.5, 1.2 + Math.log2(1 + n) * 1.15);
+  }
+
+  function bestConf(people) {
+    let best = 'U';
+    const rank = { C: 3, P: 2, U: 1 };
+    for (const p of people) if (rank[p.confidence] > rank[best]) best = p.confidence;
+    return best;
+  }
+
+  function dashForConf(c) {
+    return c === 'C' ? '' : '5 4';
+  }
+
+  // ----- basemap -----
+  async function loadBasemap() {
+    const [land, countries, admin1] = await Promise.all([
+      fetch('/maps/land.geojson').then((r) => r.json()),
+      fetch('/maps/countries.geojson').then((r) => r.json()),
+      fetch('/maps/admin1.geojson').then((r) => r.json()),
+    ]);
+    const landG = els.gLand;
+    for (const f of land.features || []) {
+      const d = geomToPath(f.geometry);
+      if (!d) continue;
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('class', 'land');
+      landG.appendChild(p);
+    }
+    for (const f of countries.features || []) {
+      const d = geomToPath(f.geometry);
+      if (!d) continue;
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('class', 'country');
+      landG.appendChild(p);
+    }
+    for (const f of admin1.features || []) {
+      const d = geomToPath(f.geometry);
+      if (!d) continue;
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('class', 'admin1');
+      landG.appendChild(p);
+    }
+  }
+
+  // Preferred label anchors for dense clusters (ox, oy, anchor)
+  const LABEL_PREFER = {
+    'scotland-central': [14, -14, 'start'],
+    berwickshire: [-12, -16, 'end'],
+    northumberland: [16, 14, 'start'],
+    yorkshire: [-14, 16, 'end'],
+    'england-general': [18, 4, 'start'],
+    ulster: [-16, -6, 'end'],
+    'upper-peninsula': [-14, -16, 'end'],
+    'michigan-general': [18, 18, 'start'],
+    'mid-michigan': [12, 20, 'start'],
+    alpena: [16, -14, 'start'],
+    'lanark-on': [-16, -14, 'end'],
+    'wakefield-qc': [14, -16, 'start'],
+    'lower-st-lawrence': [16, -10, 'start'],
+    'central-quebec': [-14, 16, 'end'],
+    'washington-co-tx': [-16, -14, 'end'],
+    'east-texas': [16, 16, 'start'],
+    'north-texas': [-14, 20, 'end'],
+  };
+
+  // Label placement: preferred nudges + greedy fallback to avoid overlaps
+  function placeLabels(activeHubIds) {
+    const placed = [];
+    const labels = [];
+    const priority = [...activeHubIds].map((id) => hubById.get(id)).filter(Boolean);
+    const traffic = new Map();
+    for (const hop of DATA.hops) {
+      if (!hopVisible(hop)) continue;
+      traffic.set(hop.from, (traffic.get(hop.from) || 0) + hop.count);
+      traffic.set(hop.to, (traffic.get(hop.to) || 0) + hop.count);
+    }
+    priority.sort((a, b) => (traffic.get(b.id) || 0) - (traffic.get(a.id) || 0));
+
+    const defaultOffsets = [
+      [7, -5], [7, 11], [-7, -5], [-7, 11], [0, -13], [0, 15], [16, 3], [-44, 3],
+      [14, -14], [-14, 14], [22, 8], [-22, -8],
+    ];
+    for (const h of priority) {
+      const [x, y] = project(h.lon, h.lat);
+      const short = h.label.replace(/, (Sweden|Finland|England|Scotland|Ireland|France|Germany|ON|QC|MI|TX)$/, '');
+      const pref = LABEL_PREFER[h.id];
+      const tryList = pref
+        ? [[pref[0], pref[1], pref[2]], ...defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start'])]
+        : defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start']);
+      let chosen = null;
+      for (const [ox, oy, anchor] of tryList) {
+        const lx = x + ox, ly = y + oy;
+        const w = short.length * 5.1;
+        const box = {
+          x: anchor === 'end' ? lx - w - 2 : lx - 2,
+          y: ly - 9,
+          w: w + 4,
+          h: 12,
+        };
+        const hit = placed.some((p) => !(box.x + box.w < p.x || p.x + p.w < box.x || box.y + box.h < p.y || p.y + p.h < box.y));
+        if (!hit) { chosen = { lx, ly, box, anchor }; break; }
+      }
+      if (!chosen) {
+        const [ox, oy, anchor] = tryList[0];
+        const lx = x + ox, ly = y + oy;
+        const w = short.length * 5.1;
+        chosen = {
+          lx, ly, anchor,
+          box: { x: anchor === 'end' ? lx - w - 2 : lx - 2, y: ly - 9, w: w + 4, h: 12 },
+        };
+      }
+      placed.push(chosen.box);
+      labels.push({ hub: h, ...chosen, text: short });
+    }
+    return labels;
+  }
+
+  function renderArcsAndHubs() {
+    const arcsG = els.gArcs;
+    const hubsG = els.gHubs;
+    arcsG.innerHTML = '';
+    hubsG.innerHTML = '';
+
+    const activeHubs = new Set();
+    const visibleHops = DATA.hops.filter(hopVisible);
+
+    // Dual arcs when both sides share a corridor in combined view
+    for (const hop of visibleHops) {
+      const people = filterPeople(hop.people);
+      if (!people.length) continue;
+      activeHubs.add(hop.from);
+      activeHubs.add(hop.to);
+      const from = hubById.get(hop.from);
+      const to = hubById.get(hop.to);
+      if (!from || !to) continue;
+
+      const dim = isDimmed(hop) || !hopInStory(hop);
+      const blakeP = people.filter((p) => p.side === 'blake' || p.side === 'both');
+      const katieP = people.filter((p) => p.side === 'katie' || p.side === 'both');
+
+      const drawOne = (color, offsetSign, sidePeople) => {
+        if (!sidePeople.length) return;
+        const conf = bestConf(sidePeople);
+        const width = strokeForCount(sidePeople.length);
+        const dash = dashForConf(conf);
+        const arc = arcPath(from, to, offsetSign);
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.setAttribute('data-hop', hop.id);
+        g.setAttribute('class', 'arc-group' + (dim ? ' is-dim' : '') + (state.selected?.type === 'hop' && state.selected.id === hop.id ? ' is-hot' : ''));
+        const hit = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        hit.setAttribute('d', arc.d);
+        hit.setAttribute('class', 'arc-hit');
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', arc.d);
+        path.setAttribute('class', 'arc' + (dim ? ' is-dim' : ''));
+        path.setAttribute('stroke', color);
+        path.setAttribute('stroke-width', String(width));
+        if (dash) path.setAttribute('stroke-dasharray', dash);
+        g.appendChild(hit);
+        g.appendChild(path);
+        g.insertAdjacentHTML('beforeend', arrowHead(arc.end[0], arc.end[1], arc.angle, color));
+        g.addEventListener('mouseenter', (e) => onHopHover(hop, sidePeople, e));
+        g.addEventListener('mousemove', (e) => moveTip(e));
+        g.addEventListener('mouseleave', hideTip);
+        g.addEventListener('click', (e) => { e.stopPropagation(); selectHop(hop); });
+        arcsG.appendChild(g);
+      };
+
+      // One colour per ancestral side present after filters — never paint Blake people orange.
+      if (state.side === 'blake') drawOne(COLORS.blake, 1, blakeP);
+      else if (state.side === 'katie') drawOne(COLORS.katie, -1, katieP);
+      else if (blakeP.length && katieP.length) {
+        drawOne(COLORS.blake, 1, blakeP);
+        drawOne(COLORS.katie, -1, katieP);
+      } else if (katieP.length) drawOne(COLORS.katie, -1, katieP);
+      else drawOne(COLORS.blake, 1, blakeP);
+    }
+
+    const labels = placeLabels(activeHubs);
+    for (const id of activeHubs) {
+      const h = hubById.get(id);
+      if (!h) continue;
+      const [x, y] = project(h.lon, h.lat);
+      const dim = (state.story && !state.story.hubs.includes(id))
+        || (state.selected?.type === 'hub' && state.selected.id !== id && !(
+          // keep hubs on the selected hop bright
+          false
+        ));
+      const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      c.setAttribute('cx', x.toFixed(2));
+      c.setAttribute('cy', y.toFixed(2));
+      c.setAttribute('r', state.selected?.type === 'hub' && state.selected.id === id ? '5.5' : '3.6');
+      c.setAttribute('class', 'hub' + (dim ? ' is-dim' : '') + (state.selected?.type === 'hub' && state.selected.id === id ? ' is-hot' : ''));
+      c.setAttribute('data-hub', id);
+      c.addEventListener('mouseenter', (e) => onHubHover(h, e));
+      c.addEventListener('mousemove', (e) => moveTip(e));
+      c.addEventListener('mouseleave', hideTip);
+      c.addEventListener('click', (e) => { e.stopPropagation(); selectHub(h); });
+      hubsG.appendChild(c);
+    }
+    for (const lab of labels) {
+      const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('x', lab.lx.toFixed(1));
+      t.setAttribute('y', lab.ly.toFixed(1));
+      t.setAttribute('text-anchor', lab.anchor);
+      t.setAttribute('class', 'hub-label' + (state.story && !state.story.hubs.includes(lab.hub.id) ? ' is-dim' : ''));
+      t.textContent = lab.text;
+      hubsG.appendChild(t);
+    }
+    renderLegend();
+  }
+
+  function isDimmed(hop) {
+    if (state.selected?.type === 'hop') return state.selected.id !== hop.id;
+    if (state.selected?.type === 'hub') {
+      return hop.from !== state.selected.id && hop.to !== state.selected.id;
+    }
+    return false;
+  }
+
+  function renderLegend() {
+    const g = els.gLegend;
+    g.innerHTML = '';
+    const x = 16, y = 16, w = 210, h = 88;
+    g.innerHTML =
+      '<rect class="legend-box" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="6"/>'
+      + '<text class="map-title" x="' + (x + 10) + '" y="' + (y + 18) + '">Family migrations</text>'
+      + '<line x1="' + (x + 10) + '" y1="' + (y + 32) + '" x2="' + (x + 36) + '" y2="' + (y + 32) + '" stroke="' + COLORS.blake + '" stroke-width="3"/>'
+      + '<text class="legend-text" x="' + (x + 42) + '" y="' + (y + 35) + '">Blake\'s side</text>'
+      + '<line x1="' + (x + 110) + '" y1="' + (y + 32) + '" x2="' + (x + 136) + '" y2="' + (y + 32) + '" stroke="' + COLORS.katie + '" stroke-width="3"/>'
+      + '<text class="legend-text" x="' + (x + 142) + '" y="' + (y + 35) + '">Katie\'s side</text>'
+      + '<line x1="' + (x + 10) + '" y1="' + (y + 50) + '" x2="' + (x + 36) + '" y2="' + (y + 50) + '" stroke="#445" stroke-width="2"/>'
+      + '<text class="legend-text" x="' + (x + 42) + '" y="' + (y + 53) + '">Confirmed (C)</text>'
+      + '<line x1="' + (x + 110) + '" y1="' + (y + 50) + '" x2="' + (x + 136) + '" y2="' + (y + 50) + '" stroke="#445" stroke-width="2" stroke-dasharray="5 4"/>'
+      + '<text class="legend-text" x="' + (x + 142) + '" y="' + (y + 53) + '">Probable (P)</text>'
+      + '<line x1="' + (x + 10) + '" y1="' + (y + 68) + '" x2="' + (x + 22) + '" y2="' + (y + 68) + '" stroke="#445" stroke-width="1.5"/>'
+      + '<line x1="' + (x + 28) + '" y1="' + (y + 68) + '" x2="' + (x + 44) + '" y2="' + (y + 68) + '" stroke="#445" stroke-width="4"/>'
+      + '<text class="legend-text" x="' + (x + 50) + '" y="' + (y + 71) + '">Thicker = more people on the route</text>';
+  }
+
+  // ----- tooltip / inspector -----
+  function moveTip(e) {
+    const tip = els.tooltip;
+    if (tip.hidden) return;
+    const wrap = els.mapWrap.getBoundingClientRect();
+    tip.style.left = (e.clientX - wrap.left) + 'px';
+    tip.style.top = (e.clientY - wrap.top) + 'px';
+  }
+  function hideTip() {
+    els.tooltip.hidden = true;
+  }
+  function showTip(html, e) {
+    els.tooltip.innerHTML = html;
+    els.tooltip.hidden = false;
+    if (e) moveTip(e);
+  }
+
+  function onHopHover(hop, people, e) {
+    const from = hubById.get(hop.from);
+    const to = hubById.get(hop.to);
+    const years = people.map((p) => p.year).filter((y) => y != null);
+    const span = years.length ? (Math.min(...years) + '–' + Math.max(...years)) : 'years unknown';
+    showTip(
+      '<strong>' + esc(from.label) + ' → ' + esc(to.label) + '</strong><br>'
+      + people.length + ' people · ' + span,
+      e
+    );
+  }
+  function onHubHover(hub, e) {
+    const related = DATA.hops.filter((h) => hopVisible(h) && (h.from === hub.id || h.to === hub.id));
+    const n = related.reduce((s, h) => s + filterPeople(h.people).length, 0);
+    showTip('<strong>' + esc(hub.label) + '</strong><br>' + related.length + ' routes · ' + n + ' people', e);
+  }
+
+  function selectHop(hop) {
+    state.selected = { type: 'hop', id: hop.id };
+    renderArcsAndHubs();
+    const people = filterPeople(hop.people);
+    const from = hubById.get(hop.from);
+    const to = hubById.get(hop.to);
+    renderInspector(
+      from.label + ' → ' + to.label,
+      people.length + ' people · confidence shown per person',
+      people,
+      true
+    );
+  }
+
+  function selectHub(hub) {
+    state.selected = { type: 'hub', id: hub.id };
+    renderArcsAndHubs();
+    const peopleMap = new Map();
+    for (const hop of DATA.hops) {
+      if (!hopVisible(hop)) continue;
+      if (hop.from !== hub.id && hop.to !== hub.id) continue;
+      for (const pe of filterPeople(hop.people)) {
+        if (!peopleMap.has(pe.id)) peopleMap.set(pe.id, { ...pe, route: hop.from + '→' + hop.to });
+      }
+    }
+    const people = [...peopleMap.values()].sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.name.localeCompare(b.name));
+    renderInspector(hub.label, people.length + ' people on routes touching this hub', people);
+  }
+
+  function personLi(pe) {
+    return '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
+      + ' <span class="conf conf-' + esc(pe.confidence) + '" title="' + esc(pe.confidence) + '">' + esc(pe.confidence) + '</span>'
+      + (pe.year != null ? '<span class="year">~' + pe.year + '</span>' : '')
+      + '</li>';
+  }
+
+  function renderInspector(title, meta, people, groupBySide) {
+    let h = '<h2>' + esc(title) + '</h2><p class="meta">' + esc(meta) + '</p>';
+    if (!people.length) {
+      h += '<p class="empty">No people match the current filters.</p>';
+    } else if (groupBySide && state.side === 'combined') {
+      const blake = people.filter((p) => p.side === 'blake' || p.side === 'both');
+      const katie = people.filter((p) => p.side === 'katie' || p.side === 'both');
+      if (blake.length) {
+        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-blake)">Blake\'s side (' + blake.length + ')</p>';
+        h += '<ul class="mig-people">' + blake.map(personLi).join('') + '</ul>';
+      }
+      if (katie.length) {
+        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-katie)">Katie\'s side (' + katie.length + ')</p>';
+        h += '<ul class="mig-people">' + katie.map(personLi).join('') + '</ul>';
+      }
+    } else {
+      h += '<ul class="mig-people">' + people.map(personLi).join('') + '</ul>';
+    }
+    els.inspector.innerHTML = h;
+  }
+
+  function clearSelection() {
+    state.selected = null;
+    renderArcsAndHubs();
+    els.inspector.innerHTML = '<h2>Inspect a route</h2><p class="empty">Click an arrow or hub on the map to list the people who made that move. Hover for a quick summary.</p>';
+  }
+
+  function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  // ----- pan / zoom -----
+  function applyView() {
+    const { x, y, k } = state.view;
+    els.gWorld.setAttribute('transform', 'translate(' + x + ',' + y + ') scale(' + k + ')');
+  }
+  function zoomBy(factor, cx, cy) {
+    const wrap = els.mapWrap.getBoundingClientRect();
+    const px = cx == null ? wrap.width / 2 : cx;
+    const py = cy == null ? wrap.height / 2 : cy;
+    // Convert screen to svg coords roughly via viewBox
+    const sx = (px / wrap.width) * VB.w;
+    const sy = (py / wrap.height) * VB.h;
+    const { x, y, k } = state.view;
+    const nk = Math.min(8, Math.max(0.6, k * factor));
+    state.view.x = sx - (sx - x) * (nk / k);
+    state.view.y = sy - (sy - y) * (nk / k);
+    state.view.k = nk;
+    applyView();
+  }
+  function resetView() {
+    state.view = { x: 0, y: 0, k: 1 };
+    applyView();
+  }
+  function presetView(name) {
+    const presets = {
+      all: { lon0: -130, lon1: 55, lat0: 20, lat1: 68 },
+      na: { lon0: -125, lon1: -65, lat0: 25, lat1: 55 },
+      eu: { lon0: -15, lon1: 55, lat0: 35, lat1: 68 },
+    };
+    const p = presets[name] || presets.all;
+    // Fit preset bbox into viewBox via scale/translate of the world group
+    // Base project already maps WORLD -> VB. Scale so p fills VB.
+    const [x0, y1p] = project(p.lon0, p.lat0);
+    const [x1, y0] = project(p.lon1, p.lat1);
+    const bw = x1 - x0, bh = y1p - y0;
+    const k = Math.min((VB.w - 40) / bw, (VB.h - 40) / bh);
+    state.view.k = k;
+    state.view.x = (VB.w - (x0 + x1) * k) / 2;
+    state.view.y = (VB.h - (y0 + y1p) * k) / 2;
+    applyView();
+  }
+
+  function wirePanZoom() {
+    const wrap = els.mapWrap;
+    let dragging = false, lx = 0, ly = 0;
+    wrap.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.arc-hit, .hub, .mig-toolbar')) return;
+      dragging = true;
+      lx = e.clientX; ly = e.clientY;
+      wrap.classList.add('is-panning');
+      wrap.setPointerCapture(e.pointerId);
+    });
+    wrap.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const wrapR = wrap.getBoundingClientRect();
+      const dx = (e.clientX - lx) * (VB.w / wrapR.width);
+      const dy = (e.clientY - ly) * (VB.h / wrapR.height);
+      state.view.x += dx; state.view.y += dy;
+      lx = e.clientX; ly = e.clientY;
+      applyView();
+    });
+    wrap.addEventListener('pointerup', () => { dragging = false; wrap.classList.remove('is-panning'); });
+    wrap.addEventListener('pointercancel', () => { dragging = false; wrap.classList.remove('is-panning'); });
+    wrap.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+      const r = wrap.getBoundingClientRect();
+      zoomBy(factor, e.clientX - r.left, e.clientY - r.top);
+    }, { passive: false });
+    document.getElementById('mig-zin').addEventListener('click', () => zoomBy(1.25));
+    document.getElementById('mig-zout').addEventListener('click', () => zoomBy(1 / 1.25));
+    document.getElementById('mig-zreset').addEventListener('click', resetView);
+    document.getElementById('mig-preset-all').addEventListener('click', () => presetView('all'));
+    document.getElementById('mig-preset-na').addEventListener('click', () => presetView('na'));
+    document.getElementById('mig-preset-eu').addEventListener('click', () => presetView('eu'));
+    els.svg.addEventListener('click', () => clearSelection());
+  }
+
+  // ----- controls -----
+  function syncYearUi() {
+    els.yearRange.disabled = state.showAll;
+    els.play.disabled = state.showAll;
+    els.yearOut.textContent = state.showAll ? 'all years' : String(state.year);
+    if (state.showAll) stopPlay();
+  }
+
+  function redraw() {
+    syncYearUi();
+    renderArcsAndHubs();
+    if (state.selected?.type === 'hop') {
+      const hop = DATA.hops.find((h) => h.id === state.selected.id);
+      if (hop && hopVisible(hop)) selectHop(hop);
+      else clearSelection();
+    } else if (state.selected?.type === 'hub') {
+      const hub = hubById.get(state.selected.id);
+      if (hub) selectHub(hub);
+      else clearSelection();
+    }
+  }
+
+  function stopPlay() {
+    if (playTimer) { clearInterval(playTimer); playTimer = null; }
+    els.play.textContent = 'Play';
+    els.play.setAttribute('aria-pressed', 'false');
+  }
+
+  function startPlay() {
+    if (state.showAll) return;
+    stopPlay();
+    els.play.textContent = 'Pause';
+    els.play.setAttribute('aria-pressed', 'true');
+    const min = DATA.yearRange.min;
+    const max = DATA.yearRange.max;
+    if (state.year >= max) state.year = min;
+    playTimer = setInterval(() => {
+      state.year = Math.min(max, state.year + 2);
+      els.yearRange.value = String(state.year);
+      redraw();
+      if (state.year >= max) stopPlay();
+    }, 120);
+  }
+
+  function wireControls() {
+    document.querySelectorAll('.mig-side-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.side = btn.dataset.side;
+        document.querySelectorAll('.mig-side-tab').forEach((b) => b.setAttribute('aria-selected', b === btn ? 'true' : 'false'));
+        redraw();
+      });
+    });
+    els.showAll.addEventListener('change', () => {
+      state.showAll = els.showAll.checked;
+      if (!state.showAll) state.year = +els.yearRange.value;
+      redraw();
+    });
+    els.yearRange.addEventListener('input', () => {
+      state.year = +els.yearRange.value;
+      if (state.showAll) {
+        state.showAll = false;
+        els.showAll.checked = false;
+      }
+      redraw();
+    });
+    els.includeU.addEventListener('change', () => {
+      state.includeU = els.includeU.checked;
+      redraw();
+    });
+    els.play.addEventListener('click', () => {
+      if (playTimer) stopPlay();
+      else startPlay();
+    });
+    document.querySelectorAll('.mig-story').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.story;
+        const story = DATA.stories.find((s) => s.id === id);
+        if (state.story?.id === id) {
+          state.story = null;
+          btn.setAttribute('aria-pressed', 'false');
+          els.caption.hidden = true;
+        } else {
+          state.story = story;
+          state.selected = null;
+          document.querySelectorAll('.mig-story').forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          els.caption.hidden = false;
+          els.caption.textContent = story.caption;
+          els.inspector.innerHTML = '<h2>' + esc(story.label) + '</h2><p class="empty">' + esc(story.caption) + '</p><p class="empty">Click a highlighted route for the people on that hop.</p>';
+        }
+        redraw();
+      });
+    });
+    document.getElementById('mig-print').addEventListener('click', () => window.print());
+    document.getElementById('mig-download').addEventListener('click', downloadSvg);
+  }
+
+  function downloadSvg() {
+    // Serialize current SVG with inline styles for print shops
+    const clone = els.svg.cloneNode(true);
+    clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink');
+    const style = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+    style.textContent = [
+      '.land{fill:#f4f1ea;stroke:#c5bba8;stroke-width:0.4}',
+      '.country{fill:none;stroke:#aeb6bf;stroke-width:0.35}',
+      '.admin1{fill:none;stroke:#b7c0c9;stroke-width:0.28;opacity:.85}',
+      '.hub{fill:#22303f;stroke:#fff;stroke-width:1.2}',
+      '.hub-label{font-family:Georgia,serif;font-size:9px;fill:#3a4550;paint-order:stroke;stroke:#f7f4ec;stroke-width:3px;stroke-linejoin:round}',
+      '.arc{fill:none;stroke-linecap:round}',
+      '.legend-box{fill:#fff;stroke:#d9d4c7;stroke-width:1}',
+      '.legend-text{font-family:system-ui,sans-serif;font-size:10px;fill:#3a4550}',
+      '.map-title{font-family:Georgia,serif;font-size:14px;font-weight:700;fill:#22303f}',
+      '.is-dim{opacity:.15}',
+    ].join('');
+    clone.insertBefore(style, clone.firstChild);
+    // Remove hit areas
+    clone.querySelectorAll('.arc-hit').forEach((n) => n.remove());
+    const blob = new Blob([clone.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'imeson-family-migrations.svg';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  // ----- init -----
+  async function init() {
+    const svg = els.svg;
+    svg.setAttribute('viewBox', '0 0 ' + VB.w + ' ' + VB.h);
+    els.gWorld = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    els.gWorld.setAttribute('id', 'mig-world');
+    els.gLand = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    els.gLand.setAttribute('class', 'basemap');
+    els.gArcs = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    els.gArcs.setAttribute('class', 'arcs');
+    els.gHubs = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    els.gHubs.setAttribute('class', 'hubs');
+    els.gLegend = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    els.gLegend.setAttribute('class', 'svg-legend');
+    els.gWorld.appendChild(els.gLand);
+    els.gWorld.appendChild(els.gArcs);
+    els.gWorld.appendChild(els.gHubs);
+    svg.appendChild(els.gWorld);
+    svg.appendChild(els.gLegend);
+
+    els.yearRange.min = String(DATA.yearRange.min);
+    els.yearRange.max = String(DATA.yearRange.max);
+    els.yearRange.value = String(DATA.yearRange.max);
+    state.year = DATA.yearRange.max;
+
+    await loadBasemap();
+    wireControls();
+    wirePanZoom();
+    clearSelection();
+    redraw();
+  }
+
+  init().catch((err) => {
+    console.error(err);
+    els.inspector.innerHTML = '<h2>Map error</h2><p class="empty">Could not load the basemap. Try refreshing.</p>';
+  });
+})();

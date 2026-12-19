@@ -1,0 +1,716 @@
+# Regional hubs for the Migrations map.
+# match: case-insensitive substrings, or /regex/ for anchored patterns.
+# First matching hub wins. exclude is checked first (never draw false arrows).
+# Living people are omitted from the map entirely in scripts/migrations.mjs.
+
+exclude:
+  # Ambiguous dual places
+  - Ontario (or England)
+  - England (or Ontario)
+  - Waterloo or Crimea
+  - Crimea or Waterloo
+  - Piedmont or Switzerland
+  - Pennsylvania or California
+  - North Carolina, Tennessee, or Virginia
+  - Michigan (or Wisconsin)
+  - County Londonderry or County Donegal
+  - '"Poland" / "Mogoweitz'
+  # Bare continents / countries with no regional hub
+  - /^United States$/i
+  - /^USA$/i
+  - /^U\.S\.A\.?$/i
+  - /^Canada$/i
+  - /^Russia$/i
+  - /^Russia \[sic\]$/i
+  - /^South Russia$/i
+  - /^Texas$/i
+  # Unreadable / non-places
+  - (not baptised
+  - '"Strik'
+  - lived Schönenberg
+  - St-Laurent-du-Lamentin
+  - Louisbourg
+  - Martinique
+
+hubs:
+  # --- Europe: Nordic ---
+  - id: smaland
+    label: Småland, Sweden
+    region: Europe
+    lat: 57.45
+    lon: 14.55
+    match:
+      - Ölmstad
+      - Olmstad
+      - Tofteryd
+      - Gränna
+      - Granna
+      - Skärstad
+      - Skarstad
+      - Lommaryd
+      - Lumared
+      - Lappatorpet
+      - Håknarps
+      - Rogberga
+      - Jönköping
+      - Jonkoping
+      - Småland
+      - Smaland
+      - /^Sweden$/i
+
+  - id: ostrobothnia
+    label: Ostrobothnia, Finland
+    region: Europe
+    lat: 63.85
+    lon: 23.15
+    match:
+      - Lohtaja
+      - Lohtea
+      - Kaarlela
+      - Korplax
+      - Räiha
+      - Raiha
+      - Ostrobothnia
+      - /^Finland$/i
+
+  # --- Europe: British Isles ---
+  - id: yorkshire
+    label: Yorkshire, England
+    region: Europe
+    lat: 53.76
+    lon: -0.87
+    match:
+      - Howden
+      - Yorkshire
+      - East Riding
+
+  - id: northumberland
+    label: Northumberland, England
+    region: Europe
+    lat: 55.68
+    lon: -2.02
+    match:
+      - Northumberland
+      - Carham
+      - Norham
+      - Berwick-upon-Tweed
+      - Tweedmouth
+      - Ford, Northumberland
+
+  - id: england-general
+    label: England
+    region: Europe
+    lat: 52.5
+    lon: -1.5
+    match:
+      - /^England$/i
+
+  - id: berwickshire
+    label: Berwickshire, Scotland
+    region: Europe
+    lat: 55.72
+    lon: -2.75
+    match:
+      - Berwickshire
+      - Channelkirk
+
+  - id: scotland-central
+    label: Central Scotland
+    region: Europe
+    lat: 55.95
+    lon: -3.2
+    match:
+      - Dundee
+      - Glasgow
+      - Lanarkshire
+      - Bothwell
+      - Bellshill
+      - Airdrie
+      - Forgan
+      - Fife
+      - St Andrews
+      - Eastwood
+      - Renfrewshire
+      - Midlothian
+      - Edinburgh
+      - Angus, Scotland
+      - /^Scotland$/i
+
+  - id: ulster
+    label: Ulster, Ireland
+    region: Europe
+    lat: 54.72
+    lon: -6.8
+    match:
+      - Donegal
+      - Belfast
+      - Derry
+      - Londonderry
+      - Tyrone
+      - Antrim
+      - Ballycarry
+      - St Johnston
+      - Strabane
+      - Ulster
+      - /^Ireland$/i
+
+  # --- Europe: France / Waldensian ---
+  - id: queyras
+    label: Dauphiné / Queyras, France
+    region: Europe
+    lat: 44.8
+    lon: 6.9
+    match:
+      - Abriès
+      - Abries
+      - Queyras
+      - Dauphiné
+      - Dauphine
+      - Les Meyriès
+      - Meyries
+      - Bobbio Pellice
+      - Piedmont
+      - /^France$/i
+
+  # --- Europe: German lands ---
+  - id: wurttemberg
+    label: Württemberg, Germany
+    region: Europe
+    lat: 48.78
+    lon: 8.95
+    match:
+      - Württemberg
+      - Wuerttemberg
+      - Schönenberg
+      - Schonenberg
+      - Dürrmenz
+      - Duerrmenz
+      - Ötisheim
+      - Otisheim
+      - Sindelfingen
+      - Dobel
+      - Neuenbürg
+      - Neuenburg
+      - Boll, Württemberg
+      - Bad Boll
+      - Zaisersweiher
+      - Egenhausen
+      - Feldrennach
+      - Göppingen
+      - Goppingen
+      - Füllmenbacherhof
+      - Marschalkenzimmern
+      - Sengach
+      - Wurmberg
+      - Neu-Isenburg
+      - Kirchfembach
+      - Wilhelmsdorf
+      - New Schauerberg
+
+  - id: palatinate
+    label: Palatinate / Rhine
+    region: Europe
+    lat: 49.18
+    lon: 8.27
+    match:
+      - Neuburg am Rhein
+      - Pfalz
+      - Germersheim
+      - Zweibrücken
+      - Zweibrucken
+      - Ottweiler
+      - Saarland
+
+  - id: wehdem
+    label: Wehdem / Westphalia
+    region: Europe
+    lat: 52.28
+    lon: 8.55
+    match:
+      - Wehdem
+
+  - id: germany-other
+    label: Germany (other)
+    region: Europe
+    lat: 51.0
+    lon: 10.0
+    match:
+      - Adersbach
+      - Baden
+      - Gutach
+      - Elzach
+      - Drohndorf
+      - Anhalt
+      - Bavaria
+      - Selbitz
+      - Königshetz
+      - Konigshetz
+      - Brinkendorf
+      - Prussia
+      - /^Germany$/i
+      - /^Poland$/i
+      - Wubudna
+      - Czarnków
+      - Czarnkaw
+      - Dembau
+      - Dębowo
+      - Posen
+      - Mogoweitz
+
+  # --- Europe / Black Sea: colonists ---
+  - id: bessarabia
+    label: Bessarabia
+    region: Black Sea
+    lat: 46.0
+    lon: 29.2
+    match:
+      - Bessarabia
+      - Friedenstal
+      - Tarutino
+      - Kulm, Akkerman
+      - Kulm, Bessarabia
+      - Borodino
+      - Wittenberg
+      - Wittenburg
+      - Vittenberg
+      - Arzis
+      - Beresina
+      - Teplitz
+      - Nikolajewka
+      - Klöstitz
+      - Klostitz
+      - Rohrbach
+      - Akkerman
+
+  - id: crimea
+    label: Crimea / Black Sea
+    region: Black Sea
+    lat: 45.0
+    lon: 34.0
+    match:
+      - Crimea
+      - Neusatz
+      - Waterloo, near Odessa
+      - Waterloo, Odessa
+      - /^Waterloo$/i
+      - Alexanderhilf
+      - Großliebental
+      - Grossliebental
+      - Güldendorf
+      - Guldendorf
+      - Novorossiysk
+      - Novorossijsk
+      - Agai-Bellon
+      - Otar, Crimea
+      - Worms / Crimea
+      - Worms, Odessa
+      - /^Worms$/i
+      - Odessa Province
+      - Odessa region
+
+  - id: caucasus
+    label: North Caucasus
+    region: Black Sea
+    lat: 43.25
+    lon: 46.6
+    match:
+      - North Caucasus
+      - Caucasus
+      - Dagestan
+      - Hoffnungfeld
+      - Khasavyurt
+      - Schiss-Khutor
+      - Schiß
+
+  # --- North America: Canada ---
+  - id: lanark-on
+    label: Lanark County, ON
+    region: North America
+    lat: 45.0
+    lon: -76.25
+    match:
+      - Lanark
+      - Bathurst
+      - Drummond
+      - Perth, Ontario
+      - Perth, Lanark
+      - Smiths Falls
+      - Glen Tay
+      - Elmwood Cemetery, Perth
+      - Owen Sound
+      - /^Ontario$/i
+
+  - id: lower-st-lawrence
+    label: Lower St. Lawrence, QC
+    region: North America
+    lat: 48.45
+    lon: -68.52
+    match:
+      - Rimouski
+      - Le Bic
+      - Bic, Quebec
+      - Sainte-Cécile-du-Bic
+      - Baie-des-Sables
+      - Kamouraska
+      - Rivière-Ouelle
+      - L'Islet
+      - St-Charles-de-Bellechasse
+      - Montmagny
+
+  - id: central-quebec
+    label: Central Quebec
+    region: North America
+    lat: 46.55
+    lon: -72.3
+    match:
+      - Maskinongé
+      - Maskinonge
+      - Sainte-Ursule
+      - Ste-Ursule
+      - Louiseville
+      - L'Ancienne-Lorette
+      - Notre-Dame de Québec
+      - Notre-Dame de Montréal
+      - Notre-Dame-de-l'Annonciation
+      - Ste-Marie-de-Beauce
+      - St-François-de-Beauce
+      - St-François-d'Assise
+      - Beauceville
+      - Nicolet
+      - St-Roch
+      - Québec
+      - Quebec, Canada
+      - /^Quebec$/i
+
+  - id: wakefield-qc
+    label: Wakefield, QC
+    region: North America
+    lat: 45.64
+    lon: -75.93
+    match:
+      - Wakefield
+
+  # --- North America: Michigan ---
+  - id: upper-peninsula
+    label: Upper Peninsula, MI
+    region: North America
+    lat: 46.5
+    lon: -87.4
+    match:
+      - Ishpeming
+      - Negaunee
+      - Marquette
+      - Iron Mountain
+      - Hermansville
+      - Foster City
+      - Breen
+      - Hardwood
+      - Ontonagon
+      - Mass City
+      - Greenland
+      - Gwinn
+      - Palmer, Marquette
+      - Palmer, Michigan
+      - Norway, Michigan
+      - Rudyard
+      - Sault Ste. Marie
+      - Chippewa Co
+      - Menominee Co
+      - Dickinson Co
+      - Spalding
+      - Escanaba
+      - Quinnesec
+      - Meyer Twp
+      - Meyer Township
+      - Kinross
+      - Omaway
+      - Cemetery Park
+
+  - id: alpena
+    label: Alpena, MI
+    region: North America
+    lat: 45.06
+    lon: -83.43
+    match:
+      - Alpena
+
+  - id: mid-michigan
+    label: Lansing / Mid-Michigan
+    region: North America
+    lat: 42.73
+    lon: -84.55
+    match:
+      - Lansing
+      - East Lansing
+      - Grand Rapids
+      - Wyoming, Kent
+      - Wyoming, Michigan
+      - Big Rapids
+      - Gratiot
+      - Bethany Township
+      - Saint Louis, Gratiot
+      - Clinton Co., Michigan
+      - Chapel Hill Memorial
+      - Evergreen Cemetery, Lansing
+      - St. Joseph Catholic Cemetery, Lansing
+      - Saint Joseph Catholic Cemetery, Lansing
+      - Mecosta
+      - Ingham
+      - Michigan (Grand Rapids
+
+  - id: michigan-general
+    label: Michigan
+    region: North America
+    lat: 44.3
+    lon: -85.5
+    match:
+      - /^Michigan$/i
+
+  # --- North America: Plains & West ---
+  - id: dakotas
+    label: North & South Dakota
+    region: North America
+    lat: 46.2
+    lon: -99.0
+    match:
+      - North Dakota
+      - South Dakota
+      - Lehr
+      - Venturia
+      - Eureka, South Dakota
+      - Streeter
+      - Jamestown, North Dakota
+      - Yankton
+      - Napoleon, Logan
+      - Wishek
+      - McIntosh Co
+      - Stutsman
+      - McPherson Co
+      - Logan Co., North Dakota
+      - Brilliant, North Dakota
+      - near Lehr
+      - Ebenezer Church Cemetery
+      - Germania Evangelical
+      - Friedens Lutheran Cemetery, near Eureka
+
+  - id: eastern-washington
+    label: Eastern Washington
+    region: North America
+    lat: 46.97
+    lon: -119.04
+    match:
+      - Warden
+      - Othello
+      - Grant Co., Washington
+      - Adams Co., Washington
+      - Walla Walla
+      - Ilwaco
+      - Ralston, Washington
+      - Freudenfeld
+      - Sunset Memorial Gardens
+      - Seattle, Washington
+      - /,\s*Washington$/i
+      - /Washington(?!,?\s*(?:Co\.?|County|Texas))/i
+
+  - id: nebraska
+    label: Nebraska
+    region: North America
+    lat: 41.43
+    lon: -97.37
+    match:
+      - Columbus, Platte
+      - Platte Co., Nebraska
+      - Nebraska
+
+  - id: iowa
+    label: Iowa
+    region: North America
+    lat: 42.78
+    lon: -94.9
+    match:
+      - Albert City
+      - Buena Vista Co
+      - Laurens
+      - Pocahontas Co
+      - Fort Dodge
+      - Webster Co., Iowa
+      - Fairfield Cemetery
+      - Iowa
+
+  - id: illinois
+    label: Illinois
+    region: North America
+    lat: 40.46
+    lon: -88.1
+    match:
+      - Paxton
+      - Ford Co., Illinois
+      - Perdueville
+      - Chicago
+      - Cook Co
+      - Oak Forest
+      - Willow Springs
+      - Fairmount-Willow
+      - Mount Hope Cemetery, Chicago
+      - Glen Cemetery
+      - Illinois
+
+  # --- North America: South ---
+  - id: washington-co-tx
+    label: Washington County, TX
+    region: North America
+    lat: 30.21
+    lon: -96.4
+    match:
+      - Washington Co., Texas
+      - Washington County, Texas
+      - Washington, Texas
+      - Washington, Washington Co
+      - Graball
+      - Salem area, Texas
+      - Salem, Washington Co
+      - Berlin, Washington Co
+      - Whitman Community
+      - Friedens UCC
+      - Friedens Church of Washington
+      - Prairie Hill
+
+  - id: east-texas
+    label: Tyler / East Texas
+    region: North America
+    lat: 32.35
+    lon: -95.3
+    match:
+      - Tyler
+      - Smith Co., Texas
+      - Athens, Texas
+      - Rose Hill Cemetery, Tyler
+      - Oakwood Cemetery, Tyler
+
+  - id: north-texas
+    label: North / Central Texas
+    region: North America
+    lat: 32.75
+    lon: -97.15
+    match:
+      - Dallas
+      - Fort Worth
+      - Tarrant Co
+      - Denton Co
+      - Bell Co., Texas
+      - Belton
+      - Nolanville
+      - Houston, Harris
+      - Rest Haven Cemetery
+
+  - id: georgia
+    label: Georgia
+    region: North America
+    lat: 33.0
+    lon: -83.5
+    match:
+      - Wilkes Co
+      - Upson Co
+      - Hancock Co., Georgia
+      - Muscogee
+      - Martin Cemetery
+      - /^Georgia$/i
+      - Georgia (
+
+  - id: alabama
+    label: Alabama
+    region: North America
+    lat: 32.8
+    lon: -86.8
+    match:
+      - Bibb Co
+      - Autauga
+      - Mulberry Baptist
+      - Alabama
+
+  - id: tennessee
+    label: Tennessee
+    region: North America
+    lat: 35.7
+    lon: -86.0
+    match:
+      - Knox Co., Tennessee
+      - Blount Co., Tennessee
+      - McMinn
+      - Polk Co., Tennessee
+      - Chattanooga
+      - Athens, McMinn
+      - /^Tennessee$/i
+
+  - id: virginia
+    label: Virginia
+    region: North America
+    lat: 37.7
+    lon: -76.45
+    match:
+      - Lancaster Co., Virginia
+      - Christ Church Parish
+      - /^Virginia$/i
+
+  - id: north-carolina
+    label: North Carolina
+    region: North America
+    lat: 35.5
+    lon: -78.5
+    match:
+      - Wayne Co., North Carolina
+      - /^North Carolina$/i
+
+  - id: pennsylvania
+    label: Pennsylvania
+    region: North America
+    lat: 40.4
+    lon: -79.9
+    match:
+      - Philadelphia
+      - Pittsburgh
+      - Allegheny Co
+      - Homestead
+      - Butler, Pennsylvania
+      - Ligonier
+      - Bethlen Home
+      - North Side Cemetery
+      - /^Pennsylvania$/i
+
+  - id: florida
+    label: Florida
+    region: North America
+    lat: 28.5
+    lon: -81.4
+    match:
+      - Orlando
+      - Florida
+      - Dunedin
+      - New Port Richey
+
+  - id: california
+    label: California
+    region: North America
+    lat: 37.8
+    lon: -122.3
+    match:
+      - Oakland
+      - Alameda Co
+      - Palo Alto
+      - Santa Clara
+      - El Cerrito
+      - Sunset View Cemetery
+      - California
+
+  - id: missouri
+    label: Missouri / Louisiana
+    region: North America
+    lat: 37.3
+    lon: -89.5
+    match:
+      - Cape Girardeau
+      - Jackson, Cape
+      - Ouachita
+      - Monroe, Ouachita
+      - Louisiana
+      - Missouri

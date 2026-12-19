@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
 import { computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
+import { validatePlaces, computeMigrations } from './migrations.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -41,6 +42,16 @@ if (!fs.existsSync(interestingPath)) {
   catch (e) { errors.push('interesting-history.yaml: YAML error: ' + e.message); interestingDoc = {}; }
   interestingStories = Array.isArray(interestingDoc.stories) ? interestingDoc.stories : [];
   if (!Array.isArray(interestingDoc.stories)) errors.push('interesting-history.yaml: missing stories list');
+}
+
+const placesPath = path.join(ROOT, 'data', 'places.yaml');
+let placesDoc = null;
+let placesValidation = null;
+if (!fs.existsSync(placesPath)) {
+  errors.push('places.yaml: file not found');
+} else {
+  try { placesDoc = YAML.parse(fs.readFileSync(placesPath, 'utf8')); }
+  catch (e) { errors.push('places.yaml: YAML error: ' + e.message); }
 }
 
 // ---------- validate ----------
@@ -106,6 +117,9 @@ for (const t of config.trees || []) {
       warnings.push('interesting-history.yaml: ' + side + ' has ' + n + ' stories (expected 7–10)');
     }
   }
+}
+if (placesDoc) {
+  placesValidation = validatePlaces(placesDoc, people, errors, warnings);
 }
 const origins = computeOrigins(people);
 {
@@ -303,8 +317,58 @@ const linkify = t => esc(t).replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" rel=
 function page({ title, body, desc = '', extraHead = '' }) {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + extraHead + '</head><body>'
-    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/insights/">Insights</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
+    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/insights/">Insights</a><a href="/migrations/">Migrations</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
     + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
+}
+
+function migrationsPage(migData) {
+  const y0 = migData.yearRange.min, y1 = migData.yearRange.max;
+  let h = '<main class="migrations">';
+  h += '<div class="mig-head"><h1>Migrations</h1>';
+  h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unverified (U) stays hidden unless you opt in.</p></div>';
+  h += '<div class="mig-layout"><div class="mig-stage">';
+  h += '<div class="mig-toolbar" role="toolbar" aria-label="Migration map controls">';
+  h += '<div class="group" role="tablist" aria-label="Family side">';
+  h += '<button type="button" class="mig-side-tab" data-side="blake" aria-selected="false">Blake</button>';
+  h += '<button type="button" class="mig-side-tab" data-side="katie" aria-selected="false">Katie</button>';
+  h += '<button type="button" class="mig-side-tab" data-side="combined" aria-selected="true">Combined</button>';
+  h += '</div>';
+  h += '<div class="group">';
+  h += '<label>Year <input id="mig-year" type="range" min="' + y0 + '" max="' + y1 + '" value="' + y1 + '" aria-valuemin="' + y0 + '" aria-valuemax="' + y1 + '"> <span class="mig-year-readout" id="mig-year-out">all years</span></label>';
+  h += '<label><input id="mig-show-all" type="checkbox" checked> Show all</label>';
+  h += '<button type="button" class="mig-btn" id="mig-play" disabled>Play</button>';
+  h += '</div>';
+  h += '<div class="group">';
+  h += '<label><input id="mig-include-u" type="checkbox"> Include unverified</label>';
+  h += '<button type="button" class="mig-btn no-print" id="mig-print">Print / Save PDF</button>';
+  h += '<button type="button" class="mig-btn no-print" id="mig-download">Download SVG</button>';
+  h += '</div>';
+  h += '<div class="group mig-view-controls no-print" role="group" aria-label="Map view">';
+  h += '<button type="button" class="mig-btn" id="mig-zin" title="Zoom in" aria-label="Zoom in">+</button>';
+  h += '<button type="button" class="mig-btn" id="mig-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>';
+  h += '<button type="button" class="mig-btn" id="mig-zreset" title="Reset view" aria-label="Reset view">Reset</button>';
+  h += '<span class="mig-view-sep" aria-hidden="true"></span>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-all">All</button>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-na">North America</button>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-eu">Europe &amp; Black Sea</button>';
+  h += '</div></div>';
+  h += '<div class="mig-stories" role="group" aria-label="Featured story routes">';
+  for (const s of migData.stories) {
+    h += '<button type="button" class="mig-story" data-story="' + esc(s.id) + '" aria-pressed="false">' + esc(s.label) + '</button>';
+  }
+  h += '</div>';
+  h += '<p class="mig-story-caption" id="mig-story-caption" hidden></p>';
+  h += '<div class="mig-map-wrap" id="mig-map-wrap">';
+  h += '<svg class="map" id="mig-svg" role="img" aria-label="World map of family migrations" viewBox="0 0 1000 620"></svg>';
+  h += '<div class="mig-tooltip" id="mig-tooltip" hidden></div>';
+  h += '</div></div>';
+  h += '<aside class="mig-inspector" id="mig-inspector" aria-live="polite"></aside>';
+  h += '</div>';
+  h += '<p class="mig-legend-inline no-print"><span><i class="swatch blake"></i>Blake\'s side</span><span><i class="swatch katie"></i>Katie\'s side</span><span><i class="swatch dashed"></i>Dashed = probable</span><span><i class="swatch thick blake"></i>Thicker = more people</span></p>';
+  h += '</main>';
+  h += '<script id="mig-data" type="application/json">' + JSON.stringify(migData).replace(/</g, '\\u003c') + '</script>';
+  h += '<script src="/assets/migrations.js"><\/script>';
+  return h;
 }
 function insightsPage() {
   const katieRoot = (config.trees || []).find(t => t.root)?.root || 'katie-imeson';
@@ -911,6 +975,20 @@ for (const t of types) { const list = [...sources.values()].filter(s => (s.type 
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ title: 'Sources | ' + config.title, body: sb }));
 write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
+{
+  if (!placesValidation?.places) {
+    console.error('error: places.yaml validation failed; cannot build migrations page');
+    process.exit(1);
+  }
+  const migData = computeMigrations(people, placesValidation.places, config);
+  write('migrations/index.html', page({
+    title: 'Migrations | ' + config.title,
+    desc: 'Interactive map of family migrations across Europe, the Black Sea, and North America.',
+    body: migrationsPage(migData),
+    extraHead: '<link rel="stylesheet" href="/assets/migrations.css">',
+  }));
+  console.log('Migrations: ' + migData.hubs.length + ' hubs, ' + migData.hops.length + ' routes, years ' + migData.yearRange.min + '–' + migData.yearRange.max + '.');
+}
 const about = fs.readFileSync(path.join(ROOT, 'site', 'about.html'), 'utf8');
 write('about/index.html', page({ title: 'About | ' + config.title, body: '<main class="list">' + about + '</main>' }));
 write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the tree</a></p></main>' }));
