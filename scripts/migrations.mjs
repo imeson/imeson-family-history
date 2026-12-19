@@ -1,9 +1,22 @@
 // Migrations map: place hubs, hop derivation, and validation.
 // Living people are omitted entirely. Confidence C/P/U follows CONTRIBUTING.md.
-
-import { collectSide } from './insights.mjs';
+// Side colours use direct-ancestor sets only (not Insights' collateral collectSide).
 
 const CONF_RANK = { C: 3, P: 2, U: 1 };
+
+/** Direct ancestors of rootId, including the root (root = generation 0). */
+export function collectAncestors(people, rootId) {
+  const set = new Set();
+  function walk(id) {
+    if (!id || !people.has(id) || set.has(id)) return;
+    set.add(id);
+    const p = people.get(id);
+    walk(p.parents?.father);
+    walk(p.parents?.mother);
+  }
+  if (people.has(rootId)) walk(rootId);
+  return set;
+}
 export const weakerConf = (a, b) => {
   if (!a) return b || 'U';
   if (!b) return a || 'U';
@@ -207,8 +220,9 @@ export function computeMigrations(people, placesApi, config) {
 
   const blakeRoot = config.rootPerson;
   const katieRoot = (config.trees || []).find((t) => t.root)?.root || 'katie-imeson';
-  const blakeSide = collectSide(people, blakeRoot);
-  const katieSide = collectSide(people, katieRoot);
+  // Ancestor-only: Blake's vs Katie's ancestral lines (no collaterals / in-law spill).
+  const blakeSide = collectAncestors(people, blakeRoot);
+  const katieSide = collectAncestors(people, katieRoot);
 
   function sideOf(id) {
     const b = blakeSide.has(id);
@@ -247,6 +261,9 @@ export function computeMigrations(people, placesApi, config) {
     if (!hubById.has(from) || !hubById.has(to)) return;
     const p = people.get(personId);
     if (!p || p.living) return;
+    const side = sideOf(personId);
+    // Map colours are ancestral lines only — skip collaterals / unrelated.
+    if (side === 'neither') return;
     const key = from + '->' + to;
     let hop = hopMap.get(key);
     if (!hop) {
@@ -261,7 +278,7 @@ export function computeMigrations(people, placesApi, config) {
       year: year ?? null,
       confidence: confidence || 'U',
       kind,
-      side: sideOf(personId),
+      side,
       note: note || null,
     };
     if (existing) {

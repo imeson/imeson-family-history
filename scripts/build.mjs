@@ -342,6 +342,15 @@ function migrationsPage(migData) {
   h += '<label><input id="mig-include-u" type="checkbox"> Include unverified</label>';
   h += '<button type="button" class="mig-btn no-print" id="mig-print">Print / Save PDF</button>';
   h += '<button type="button" class="mig-btn no-print" id="mig-download">Download SVG</button>';
+  h += '</div>';
+  h += '<div class="group mig-view-controls no-print" role="group" aria-label="Map view">';
+  h += '<button type="button" class="mig-btn" id="mig-zin" title="Zoom in" aria-label="Zoom in">+</button>';
+  h += '<button type="button" class="mig-btn" id="mig-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>';
+  h += '<button type="button" class="mig-btn" id="mig-zreset" title="Reset view" aria-label="Reset view">Reset</button>';
+  h += '<span class="mig-view-sep" aria-hidden="true"></span>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-all">All</button>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-na">North America</button>';
+  h += '<button type="button" class="mig-btn" id="mig-preset-eu">Europe &amp; Black Sea</button>';
   h += '</div></div>';
   h += '<div class="mig-stories" role="group" aria-label="Featured story routes">';
   for (const s of migData.stories) {
@@ -352,16 +361,7 @@ function migrationsPage(migData) {
   h += '<div class="mig-map-wrap" id="mig-map-wrap">';
   h += '<svg class="map" id="mig-svg" role="img" aria-label="World map of family migrations" viewBox="0 0 1000 620"></svg>';
   h += '<div class="mig-tooltip" id="mig-tooltip" hidden></div>';
-  h += '<div class="mig-zoom-bar no-print">';
-  h += '<button type="button" class="mig-btn" id="mig-zin" title="Zoom in" aria-label="Zoom in">+</button>';
-  h += '<button type="button" class="mig-btn" id="mig-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>';
-  h += '<button type="button" class="mig-btn" id="mig-zreset" title="Reset view" aria-label="Reset view">Reset</button>';
-  h += '</div>';
-  h += '<div class="mig-presets no-print">';
-  h += '<button type="button" class="mig-btn" id="mig-preset-all">All</button>';
-  h += '<button type="button" class="mig-btn" id="mig-preset-na">North America</button>';
-  h += '<button type="button" class="mig-btn" id="mig-preset-eu">Europe &amp; Black Sea</button>';
-  h += '</div></div></div>';
+  h += '</div></div>';
   h += '<aside class="mig-inspector" id="mig-inspector" aria-live="polite"></aside>';
   h += '</div>';
   h += '<p class="mig-legend-inline no-print"><span><i class="swatch blake"></i>Blake\'s side</span><span><i class="swatch katie"></i>Katie\'s side</span><span><i class="swatch dashed"></i>Dashed = probable</span><span><i class="swatch thick blake"></i>Thicker = more people</span></p>';

@@ -159,27 +159,19 @@ main.migrations {
   height: 100%;
   overflow: hidden;
 }
-.mig-zoom-bar {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  z-index: 3;
-}
-.mig-zoom-bar .mig-btn { min-width: 2.2em; padding: 6px 8px; background: rgba(255,255,255,.92); }
-.mig-presets {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  display: flex;
+.mig-view-controls {
+  display: inline-flex;
   flex-wrap: wrap;
-  gap: 4px;
-  z-index: 4;
-  max-width: calc(100% - 70px);
+  align-items: center;
+  gap: 6px;
 }
-.mig-presets .mig-btn { background: rgba(255,255,255,.94); font-size: .8rem; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.mig-view-controls .mig-btn { min-width: 2.1em; }
+.mig-view-sep {
+  width: 1px;
+  height: 1.2em;
+  background: var(--line);
+  margin: 0 2px;
+}
 .mig-tooltip {
   position: absolute;
   z-index: 5;
@@ -289,8 +281,9 @@ main.migrations {
   font-size: 9px;
   fill: #3a4550;
   paint-order: stroke;
-  stroke: rgba(244,241,234,.85);
-  stroke-width: 2.5px;
+  stroke: #f7f4ec;
+  stroke-width: 3px;
+  stroke-linejoin: round;
   pointer-events: none;
 }
 .map .hub-label.is-dim { opacity: .2; }
@@ -336,7 +329,7 @@ main.migrations {
 @media print {
   @page { size: landscape; margin: 10mm; }
   header.top, footer.foot, .mig-toolbar, .mig-stories, .mig-story-caption,
-  .mig-zoom-bar, .mig-presets, .mig-tooltip, .mig-inspector, .mig-head .lede,
+  .mig-tooltip, .mig-inspector, .mig-head .lede,
   .no-print { display: none !important; }
   body { background: #fff; }
   main.migrations { padding: 0; min-height: 0; }

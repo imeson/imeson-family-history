@@ -147,17 +147,6 @@
     return Math.min(5.5, 1.2 + Math.log2(1 + n) * 1.15);
   }
 
-  function colorForHop(hop, people) {
-    const sides = new Set(people.map((p) => p.side));
-    const hasB = [...sides].some((s) => s === 'blake' || s === 'both');
-    const hasK = [...sides].some((s) => s === 'katie' || s === 'both');
-    if (state.side === 'blake') return COLORS.blake;
-    if (state.side === 'katie') return COLORS.katie;
-    if (hasB && hasK) return null; // dual — draw two offsets
-    if (hasK && !hasB) return COLORS.katie;
-    return COLORS.blake;
-  }
-
   function bestConf(people) {
     let best = 'U';
     const rank = { C: 3, P: 2, U: 1 };
@@ -203,13 +192,32 @@
     }
   }
 
-  // Label placement: avoid overlaps with simple greedy N/E/S/W offsets
+  // Preferred label anchors for dense clusters (ox, oy, anchor)
+  const LABEL_PREFER = {
+    'scotland-central': [8, -10, 'start'],
+    berwickshire: [-6, -12, 'end'],
+    northumberland: [8, 12, 'start'],
+    yorkshire: [-8, 10, 'end'],
+    'england-general': [10, 2, 'start'],
+    ulster: [-10, -4, 'end'],
+    'upper-peninsula': [-8, -12, 'end'],
+    'michigan-general': [10, 14, 'start'],
+    'mid-michigan': [8, 12, 'start'],
+    alpena: [10, -8, 'start'],
+    'lanark-on': [-10, -10, 'end'],
+    'wakefield-qc': [8, -12, 'start'],
+    'lower-st-lawrence': [10, -6, 'start'],
+    'central-quebec': [-8, 12, 'end'],
+    'washington-co-tx': [-10, -10, 'end'],
+    'east-texas': [10, 12, 'start'],
+    'north-texas': [-8, 14, 'end'],
+  };
+
+  // Label placement: preferred nudges + greedy fallback to avoid overlaps
   function placeLabels(activeHubIds) {
     const placed = [];
     const labels = [];
-    const priority = [...activeHubIds].map((id) => hubById.get(id)).filter(Boolean)
-      .sort((a, b) => a.label.length - b.label.length);
-    // Prefer hubs with more traffic
+    const priority = [...activeHubIds].map((id) => hubById.get(id)).filter(Boolean);
     const traffic = new Map();
     for (const hop of DATA.hops) {
       if (!hopVisible(hop)) continue;
@@ -218,22 +226,38 @@
     }
     priority.sort((a, b) => (traffic.get(b.id) || 0) - (traffic.get(a.id) || 0));
 
-    const offsets = [
-      [6, -4], [6, 10], [-6, -4], [-6, 10], [0, -12], [0, 14], [14, 2], [-40, 2],
+    const defaultOffsets = [
+      [7, -5], [7, 11], [-7, -5], [-7, 11], [0, -13], [0, 15], [16, 3], [-44, 3],
+      [14, -14], [-14, 14], [22, 8], [-22, -8],
     ];
     for (const h of priority) {
       const [x, y] = project(h.lon, h.lat);
       const short = h.label.replace(/, (Sweden|Finland|England|Scotland|Ireland|France|Germany|ON|QC|MI|TX)$/, '');
+      const pref = LABEL_PREFER[h.id];
+      const tryList = pref
+        ? [[pref[0], pref[1], pref[2]], ...defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start'])]
+        : defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start']);
       let chosen = null;
-      for (const [ox, oy] of offsets) {
+      for (const [ox, oy, anchor] of tryList) {
         const lx = x + ox, ly = y + oy;
-        const box = { x: lx - 2, y: ly - 9, w: short.length * 5.2, h: 11 };
+        const w = short.length * 5.1;
+        const box = {
+          x: anchor === 'end' ? lx - w - 2 : lx - 2,
+          y: ly - 9,
+          w: w + 4,
+          h: 12,
+        };
         const hit = placed.some((p) => !(box.x + box.w < p.x || p.x + p.w < box.x || box.y + box.h < p.y || p.y + p.h < box.y));
-        if (!hit) { chosen = { lx, ly, box, anchor: ox < 0 ? 'end' : 'start' }; break; }
+        if (!hit) { chosen = { lx, ly, box, anchor }; break; }
       }
       if (!chosen) {
-        const [ox, oy] = offsets[0];
-        chosen = { lx: x + ox, ly: y + oy, box: { x: x + ox, y: y + oy - 9, w: short.length * 5, h: 11 }, anchor: 'start' };
+        const [ox, oy, anchor] = tryList[0];
+        const lx = x + ox, ly = y + oy;
+        const w = short.length * 5.1;
+        chosen = {
+          lx, ly, anchor,
+          box: { x: anchor === 'end' ? lx - w - 2 : lx - 2, y: ly - 9, w: w + 4, h: 12 },
+        };
       }
       placed.push(chosen.box);
       labels.push({ hub: h, ...chosen, text: short });
@@ -260,13 +284,15 @@
       const to = hubById.get(hop.to);
       if (!from || !to) continue;
 
-      const conf = bestConf(people);
-      const width = strokeForCount(people.length);
-      const dash = dashForConf(conf);
-      const col = colorForHop(hop, people);
       const dim = isDimmed(hop) || !hopInStory(hop);
+      const blakeP = people.filter((p) => p.side === 'blake' || p.side === 'both');
+      const katieP = people.filter((p) => p.side === 'katie' || p.side === 'both');
 
-      const drawOne = (color, offsetSign, keySuffix) => {
+      const drawOne = (color, offsetSign, sidePeople) => {
+        if (!sidePeople.length) return;
+        const conf = bestConf(sidePeople);
+        const width = strokeForCount(sidePeople.length);
+        const dash = dashForConf(conf);
         const arc = arcPath(from, to, offsetSign);
         const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         g.setAttribute('data-hop', hop.id);
@@ -280,26 +306,24 @@
         path.setAttribute('stroke', color);
         path.setAttribute('stroke-width', String(width));
         if (dash) path.setAttribute('stroke-dasharray', dash);
-        path.setAttribute('marker-end', '');
         g.appendChild(hit);
         g.appendChild(path);
         g.insertAdjacentHTML('beforeend', arrowHead(arc.end[0], arc.end[1], arc.angle, color));
-        g.addEventListener('mouseenter', (e) => onHopHover(hop, people, e));
+        g.addEventListener('mouseenter', (e) => onHopHover(hop, sidePeople, e));
         g.addEventListener('mousemove', (e) => moveTip(e));
         g.addEventListener('mouseleave', hideTip);
         g.addEventListener('click', (e) => { e.stopPropagation(); selectHop(hop); });
         arcsG.appendChild(g);
       };
 
-      if (col) {
-        drawOne(col, state.side === 'katie' ? -1 : 1, '');
-      } else {
-        // both colors: blake +katie offset curves
-        const blakeP = people.filter((p) => p.side === 'blake' || p.side === 'both');
-        const katieP = people.filter((p) => p.side === 'katie' || p.side === 'both');
-        if (blakeP.length) drawOne(COLORS.blake, 1, 'b');
-        if (katieP.length) drawOne(COLORS.katie, -1, 'k');
-      }
+      // One colour per ancestral side present after filters — never paint Blake people orange.
+      if (state.side === 'blake') drawOne(COLORS.blake, 1, blakeP);
+      else if (state.side === 'katie') drawOne(COLORS.katie, -1, katieP);
+      else if (blakeP.length && katieP.length) {
+        drawOne(COLORS.blake, 1, blakeP);
+        drawOne(COLORS.katie, -1, katieP);
+      } else if (katieP.length) drawOne(COLORS.katie, -1, katieP);
+      else drawOne(COLORS.blake, 1, blakeP);
     }
 
     const labels = placeLabels(activeHubs);
@@ -407,7 +431,8 @@
     renderInspector(
       from.label + ' → ' + to.label,
       people.length + ' people · confidence shown per person',
-      people
+      people,
+      true
     );
   }
 
@@ -426,19 +451,30 @@
     renderInspector(hub.label, people.length + ' people on routes touching this hub', people);
   }
 
-  function renderInspector(title, meta, people) {
+  function personLi(pe) {
+    return '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
+      + ' <span class="conf conf-' + esc(pe.confidence) + '" title="' + esc(pe.confidence) + '">' + esc(pe.confidence) + '</span>'
+      + (pe.year != null ? '<span class="year">~' + pe.year + '</span>' : '')
+      + '</li>';
+  }
+
+  function renderInspector(title, meta, people, groupBySide) {
     let h = '<h2>' + esc(title) + '</h2><p class="meta">' + esc(meta) + '</p>';
     if (!people.length) {
       h += '<p class="empty">No people match the current filters.</p>';
-    } else {
-      h += '<ul class="mig-people">';
-      for (const pe of people) {
-        h += '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
-          + ' <span class="conf conf-' + esc(pe.confidence) + '" title="' + esc(pe.confidence) + '">' + esc(pe.confidence) + '</span>'
-          + (pe.year != null ? '<span class="year">~' + pe.year + '</span>' : '')
-          + '</li>';
+    } else if (groupBySide && state.side === 'combined') {
+      const blake = people.filter((p) => p.side === 'blake' || p.side === 'both');
+      const katie = people.filter((p) => p.side === 'katie' || p.side === 'both');
+      if (blake.length) {
+        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-blake)">Blake\'s side (' + blake.length + ')</p>';
+        h += '<ul class="mig-people">' + blake.map(personLi).join('') + '</ul>';
       }
-      h += '</ul>';
+      if (katie.length) {
+        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-katie)">Katie\'s side (' + katie.length + ')</p>';
+        h += '<ul class="mig-people">' + katie.map(personLi).join('') + '</ul>';
+      }
+    } else {
+      h += '<ul class="mig-people">' + people.map(personLi).join('') + '</ul>';
     }
     els.inspector.innerHTML = h;
   }
@@ -499,7 +535,7 @@
     const wrap = els.mapWrap;
     let dragging = false, lx = 0, ly = 0;
     wrap.addEventListener('pointerdown', (e) => {
-      if (e.target.closest('.mig-zoom-bar, .mig-presets, .arc-hit, .hub')) return;
+      if (e.target.closest('.arc-hit, .hub, .mig-toolbar')) return;
       dragging = true;
       lx = e.clientX; ly = e.clientY;
       wrap.classList.add('is-panning');
@@ -638,7 +674,7 @@
       '.country{fill:none;stroke:#aeb6bf;stroke-width:0.35}',
       '.admin1{fill:none;stroke:#b7c0c9;stroke-width:0.28;opacity:.85}',
       '.hub{fill:#22303f;stroke:#fff;stroke-width:1.2}',
-      '.hub-label{font-family:Georgia,serif;font-size:9px;fill:#3a4550;paint-order:stroke;stroke:rgba(244,241,234,.9);stroke-width:2.5px}',
+      '.hub-label{font-family:Georgia,serif;font-size:9px;fill:#3a4550;paint-order:stroke;stroke:#f7f4ec;stroke-width:3px;stroke-linejoin:round}',
       '.arc{fill:none;stroke-linecap:round}',
       '.legend-box{fill:#fff;stroke:#d9d4c7;stroke-width:1}',
       '.legend-text{font-family:system-ui,sans-serif;font-size:10px;fill:#3a4550}',
