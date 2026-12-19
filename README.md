@@ -2,7 +2,7 @@
 
 A family-history website built from plain YAML files: an interactive zoomable tree (home page),
 a page per person, an Insights page (first names, surnames, ancestry by nation, military service),
-a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
+a Migrations map (`/migrations/`), a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
 
 * **Data:** `data/people/*.yaml` (one per person) and `data/sources.yaml`
 * **Build:** `npm ci && npm run build` writes static files to `dist/`

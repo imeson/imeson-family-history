@@ -1,0 +1,4 @@
+Basemap polygons are derived from Natural Earth (public domain):
+https://www.naturalearthdata.com/
+110m land, admin-0 countries, and admin-1 states/provinces (US & Canada),
+clipped and simplified for this site’s migrations map.

@@ -10,6 +10,7 @@ website.
 |---|---|
 | One file per person | `data/people/<id>.yaml` (for example `data/people/roger-imeson.yaml`) |
 | Every source (record, obituary, census, book, website) | `data/sources.yaml` |
+| Regional place hubs for the Migrations map | `data/places.yaml` |
 | Small images of key records | `static/records/` |
 | Site title, start person, family-line colours | `site.config.json` |
 
