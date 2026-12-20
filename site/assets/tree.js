@@ -210,7 +210,42 @@
   });
   res.addEventListener('mousedown', function (e) { var li = e.target.closest('li[data-i]'); if (li) { e.preventDefault(); choose(+li.dataset.i); } });
   document.addEventListener('click', function (e) { if (!e.target.closest('.searchbox')) res.hidden = true; });
-  var tt; function toast(h) { var t = document.getElementById('toast'); t.innerHTML = h; t.hidden = false; clearTimeout(tt); tt = setTimeout(function () { t.hidden = true; }, 6000); }
+  var tt, toastEl = document.getElementById('toast');
+  function hideToast() {
+    if (!toastEl || toastEl.hidden) return;
+    toastEl.hidden = true;
+    clearTimeout(tt);
+  }
+  function toast(h) {
+    toastEl.innerHTML = h;
+    toastEl.hidden = false;
+    toastEl.setAttribute('role', 'button');
+    toastEl.setAttribute('tabindex', '0');
+    toastEl.setAttribute('aria-label', 'Dismiss tip');
+    clearTimeout(tt);
+    tt = setTimeout(hideToast, 6000);
+  }
+  // Tap/click/keyboard dismiss — pointerdown so mobile taps are not lost to pan handlers.
+  toastEl.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('a')) return;
+    e.preventDefault();
+    e.stopPropagation();
+    hideToast();
+  });
+  toastEl.addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;
+    e.preventDefault();
+    e.stopPropagation();
+    hideToast();
+  });
+  toastEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      hideToast();
+    } else if (e.key === 'Escape') {
+      hideToast();
+    }
+  });
   // start — always fit/center after layout so the first paint is not stuck at origin
   function initialView() {
     var focus = params.get('focus');
