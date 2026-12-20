@@ -1,4 +1,10 @@
 Basemap polygons are derived from Natural Earth (public domain):
 https://www.naturalearthdata.com/
-110m land, admin-0 countries, and admin-1 states/provinces (US & Canada),
-clipped and simplified for this site’s migrations map.
+
+Processed layers in this directory:
+- land.geojson / countries.geojson — world-atlas 50m (Natural Earth)
+- admin1.geojson — us-atlas 10m US states + Natural Earth 50m Canadian provinces
+- lakes.geojson — Natural Earth 50m lakes (Great Lakes and other major lakes)
+
+Clipped to lon [-135, 60], lat [18, 72] and lightly simplified for the
+Migrations map. Regenerate with: node scripts/prepare-maps.mjs

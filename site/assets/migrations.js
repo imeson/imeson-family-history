@@ -7,8 +7,9 @@
   const DATA = JSON.parse(dataEl.textContent);
   const hubById = new Map(DATA.hubs.map((h) => [h.id, h]));
 
-  // Viewport in lon/lat (family footprint)
-  const WORLD = { lon0: -130, lon1: 55, lat0: 20, lat1: 68 };
+  // Viewport in lon/lat (family footprint). Every basemap vertex and every hub
+  // pin is projected through the same Web Mercator project(lon, lat).
+  const WORLD = { lon0: -128, lon1: 52, lat0: 23, lat1: 67 };
   const VB = { w: 1000, h: 620, pad: 18 };
 
   const COLORS = {
@@ -16,10 +17,23 @@
     katie: DATA.colors?.katie || '#c45c26',
   };
 
-  // Equirectangular projection into viewBox
+  function mercatorY(latDeg) {
+    const lat = Math.max(-85.05112878, Math.min(85.05112878, latDeg));
+    const rad = (lat * Math.PI) / 180;
+    return Math.log(Math.tan(Math.PI / 4 + rad / 2));
+  }
+
+  const MERC = {
+    x0: WORLD.lon0,
+    x1: WORLD.lon1,
+    y0: mercatorY(WORLD.lat0),
+    y1: mercatorY(WORLD.lat1),
+  };
+
+  // Shared Web Mercator projection into the SVG viewBox (lon east+, lat north+).
   function project(lon, lat) {
-    const x = VB.pad + ((lon - WORLD.lon0) / (WORLD.lon1 - WORLD.lon0)) * (VB.w - 2 * VB.pad);
-    const y = VB.pad + ((WORLD.lat1 - lat) / (WORLD.lat1 - WORLD.lat0)) * (VB.h - 2 * VB.pad);
+    const x = VB.pad + ((lon - MERC.x0) / (MERC.x1 - MERC.x0)) * (VB.w - 2 * VB.pad);
+    const y = VB.pad + ((MERC.y1 - mercatorY(lat)) / (MERC.y1 - MERC.y0)) * (VB.h - 2 * VB.pad);
     return [x, y];
   }
 
@@ -159,37 +173,30 @@
   }
 
   // ----- basemap -----
+  function appendFeatures(landG, features, className) {
+    for (const f of features || []) {
+      const d = geomToPath(f.geometry);
+      if (!d) continue;
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('class', className);
+      landG.appendChild(p);
+    }
+  }
+
   async function loadBasemap() {
-    const [land, countries, admin1] = await Promise.all([
+    const [land, lakes, countries, admin1] = await Promise.all([
       fetch('/maps/land.geojson').then((r) => r.json()),
+      fetch('/maps/lakes.geojson').then((r) => r.json()),
       fetch('/maps/countries.geojson').then((r) => r.json()),
       fetch('/maps/admin1.geojson').then((r) => r.json()),
     ]);
     const landG = els.gLand;
-    for (const f of land.features || []) {
-      const d = geomToPath(f.geometry);
-      if (!d) continue;
-      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-      p.setAttribute('d', d);
-      p.setAttribute('class', 'land');
-      landG.appendChild(p);
-    }
-    for (const f of countries.features || []) {
-      const d = geomToPath(f.geometry);
-      if (!d) continue;
-      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-      p.setAttribute('d', d);
-      p.setAttribute('class', 'country');
-      landG.appendChild(p);
-    }
-    for (const f of admin1.features || []) {
-      const d = geomToPath(f.geometry);
-      if (!d) continue;
-      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-      p.setAttribute('d', d);
-      p.setAttribute('class', 'admin1');
-      landG.appendChild(p);
-    }
+    // Land fill, then lakes as water (so Great Lakes punch through), then borders.
+    appendFeatures(landG, land.features, 'land');
+    appendFeatures(landG, lakes.features, 'lake');
+    appendFeatures(landG, countries.features, 'country');
+    appendFeatures(landG, admin1.features, 'admin1');
   }
 
   // Preferred label anchors for dense clusters (ox, oy, anchor)
@@ -514,9 +521,9 @@
   }
   function presetView(name) {
     const presets = {
-      all: { lon0: -130, lon1: 55, lat0: 20, lat1: 68 },
+      all: { lon0: -128, lon1: 52, lat0: 23, lat1: 67 },
       na: { lon0: -125, lon1: -65, lat0: 25, lat1: 55 },
-      eu: { lon0: -15, lon1: 55, lat0: 35, lat1: 68 },
+      eu: { lon0: -15, lon1: 52, lat0: 35, lat1: 67 },
     };
     const p = presets[name] || presets.all;
     // Fit preset bbox into viewBox via scale/translate of the world group
@@ -661,6 +668,49 @@
     });
     document.getElementById('mig-print').addEventListener('click', () => window.print());
     document.getElementById('mig-download').addEventListener('click', downloadSvg);
+
+    // Print / Save PDF always shows the full Combined + Show all atlas view.
+    let printRestore = null;
+    window.addEventListener('beforeprint', () => {
+      printRestore = {
+        side: state.side,
+        showAll: state.showAll,
+        year: state.year,
+        includeU: state.includeU,
+        story: state.story,
+        selected: state.selected,
+        view: { ...state.view },
+      };
+      state.side = 'combined';
+      state.showAll = true;
+      state.story = null;
+      state.selected = null;
+      document.querySelectorAll('.mig-side-tab').forEach((b) => {
+        b.setAttribute('aria-selected', b.dataset.side === 'combined' ? 'true' : 'false');
+      });
+      document.querySelectorAll('.mig-story').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      if (els.caption) els.caption.hidden = true;
+      if (els.showAll) els.showAll.checked = true;
+      resetView();
+      redraw();
+    });
+    window.addEventListener('afterprint', () => {
+      if (!printRestore) return;
+      state.side = printRestore.side;
+      state.showAll = printRestore.showAll;
+      state.year = printRestore.year;
+      state.includeU = printRestore.includeU;
+      state.story = printRestore.story;
+      state.selected = printRestore.selected;
+      state.view = printRestore.view;
+      document.querySelectorAll('.mig-side-tab').forEach((b) => {
+        b.setAttribute('aria-selected', b.dataset.side === state.side ? 'true' : 'false');
+      });
+      if (els.showAll) els.showAll.checked = state.showAll;
+      applyView();
+      redraw();
+      printRestore = null;
+    });
   }
 
   function downloadSvg() {
@@ -671,8 +721,9 @@
     const style = document.createElementNS('http://www.w3.org/2000/svg', 'style');
     style.textContent = [
       '.land{fill:#f4f1ea;stroke:#c5bba8;stroke-width:0.4}',
-      '.country{fill:none;stroke:#aeb6bf;stroke-width:0.35}',
-      '.admin1{fill:none;stroke:#b7c0c9;stroke-width:0.28;opacity:.85}',
+      '.lake{fill:#c5d8e8;stroke:#9eb6c9;stroke-width:0.35}',
+      '.country{fill:none;stroke:#8fa0ae;stroke-width:0.4}',
+      '.admin1{fill:none;stroke:#8f9eab;stroke-width:0.35;opacity:.95}',
       '.hub{fill:#22303f;stroke:#fff;stroke-width:1.2}',
       '.hub-label{font-family:Georgia,serif;font-size:9px;fill:#3a4550;paint-order:stroke;stroke:#f7f4ec;stroke-width:3px;stroke-linejoin:round}',
       '.arc{fill:none;stroke-linecap:round}',

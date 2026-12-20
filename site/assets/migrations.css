@@ -30,7 +30,7 @@ main.migrations {
 }
 .mig-stage {
   position: relative;
-  background: #e8eef4;
+  background: #c5d8e8;
   border: 1px solid var(--line);
   border-radius: 10px;
   overflow: hidden;
@@ -259,14 +259,16 @@ main.migrations {
   --mig-katie: #c45c26;
   --mig-land: #f4f1ea;
   --mig-land-stroke: #c5bba8;
-  --mig-water: transparent;
-  --mig-admin: #b7c0c9;
+  --mig-water: #c5d8e8;
+  --mig-water-stroke: #9eb6c9;
+  --mig-admin: #8f9eab;
 }
 
 /* SVG map internals */
 .map .land { fill: var(--mig-land); stroke: var(--mig-land-stroke); stroke-width: 0.4; }
-.map .country { fill: none; stroke: #aeb6bf; stroke-width: 0.35; }
-.map .admin1 { fill: none; stroke: var(--mig-admin); stroke-width: 0.28; opacity: .85; }
+.map .lake { fill: var(--mig-water); stroke: var(--mig-water-stroke); stroke-width: 0.35; }
+.map .country { fill: none; stroke: #8fa0ae; stroke-width: 0.4; }
+.map .admin1 { fill: none; stroke: var(--mig-admin); stroke-width: 0.35; opacity: .95; }
 .map .hub {
   fill: #22303f;
   stroke: #fff;
@@ -346,7 +348,7 @@ main.migrations {
   .mig-map-wrap {
     min-height: 0;
     height: calc(100vh - 18mm);
-    background: #eaf0f5 !important;
+    background: #c5d8e8 !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
