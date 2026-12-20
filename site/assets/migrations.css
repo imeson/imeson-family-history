@@ -326,7 +326,16 @@ main.migrations {
 @media (max-width: 900px) {
   .mig-layout { grid-template-columns: 1fr; }
   .mig-inspector { max-height: none; order: 2; }
-  .mig-stage { min-height: 520px; }
+  /* Match the SVG viewBox (1000×620) so portrait doesn't stretch into empty Arctic. */
+  .mig-stage {
+    min-height: 0;
+  }
+  .mig-map-wrap {
+    flex: 0 0 auto;
+    min-height: 0;
+    width: 100%;
+    aspect-ratio: 1000 / 620;
+  }
 }
 
 @media print {

@@ -359,7 +359,7 @@ function migrationsPage(migData) {
   h += '</div>';
   h += '<p class="mig-story-caption" id="mig-story-caption" hidden></p>';
   h += '<div class="mig-map-wrap" id="mig-map-wrap">';
-  h += '<svg class="map" id="mig-svg" role="img" aria-label="World map of family migrations" viewBox="0 0 1000 620"></svg>';
+  h += '<svg class="map" id="mig-svg" role="img" aria-label="World map of family migrations" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid meet"></svg>';
   h += '<div class="mig-tooltip" id="mig-tooltip" hidden></div>';
   h += '</div></div>';
   h += '<aside class="mig-inspector" id="mig-inspector" aria-live="polite"></aside>';
