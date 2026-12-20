@@ -103,6 +103,95 @@ function geomOverlaps(geom) {
   return false;
 }
 
+/**
+ * Split rings that cross the antimeridian (|Δlon| > 180) into separate rings
+ * that stay on one side of ±180°. Without this, Sutherland–Hodgman clipping to
+ * a non-wrapping bbox joins the cut edges with horizontal chords across the
+ * whole map (beige fill bands through the Arctic / North Atlantic).
+ */
+function splitRingAtAntimeridian(ring) {
+  if (!ring || ring.length < 4) return [];
+  const closed =
+    ring[0][0] === ring[ring.length - 1][0] && ring[0][1] === ring[ring.length - 1][1];
+  const pts = closed ? ring.slice(0, -1) : ring.slice();
+  if (pts.length < 3) return [];
+
+  let hasCross = false;
+  for (let i = 0; i < pts.length; i++) {
+    const a = pts[i];
+    const b = pts[(i + 1) % pts.length];
+    if (Math.abs(b[0] - a[0]) > 180) {
+      hasCross = true;
+      break;
+    }
+  }
+  if (!hasCross) {
+    const out = pts.slice();
+    out.push([out[0][0], out[0][1]]);
+    return [out];
+  }
+
+  // Interpolate latitude where the short path from a→b crosses ±180.
+  function cutLat(a, b) {
+    const aEdge = a[0] >= 0 ? 180 : -180;
+    const longSpan = Math.abs(b[0] - a[0]); // > 180
+    const shortGap = 360 - longSpan;
+    const toEdge = Math.abs(aEdge - a[0]);
+    const t = toEdge / (shortGap || 1e-12);
+    return { aEdge, bEdge: -aEdge, lat: a[1] + t * (b[1] - a[1]) };
+  }
+
+  const chains = [];
+  let chain = [];
+  for (let i = 0; i < pts.length; i++) {
+    const a = pts[i];
+    const b = pts[(i + 1) % pts.length];
+    chain.push(a);
+    if (Math.abs(b[0] - a[0]) > 180) {
+      const { aEdge, bEdge, lat } = cutLat(a, b);
+      chain.push([aEdge, lat]);
+      chains.push(chain);
+      chain = [[bEdge, lat]];
+    }
+  }
+  if (chain.length) {
+    if (chains.length) chains[0] = chain.concat(chains[0]);
+    else chains.push(chain);
+  }
+
+  const rings = [];
+  for (const c of chains) {
+    if (c.length < 3) continue;
+    const out = c.slice();
+    const first = out[0];
+    const last = out[out.length - 1];
+    if (first[0] !== last[0] || first[1] !== last[1]) out.push([first[0], first[1]]);
+    if (out.length >= 4) rings.push(out);
+  }
+  return rings;
+}
+
+/** True if a clipped ring still has a near-full-width longitude jump (artifact). */
+function ringHasHugeLonJump(ring, maxJump = 90) {
+  for (let i = 1; i < ring.length; i++) {
+    if (Math.abs(ring[i][0] - ring[i - 1][0]) > maxJump) return true;
+  }
+  return false;
+}
+
+/** True if ring vertices sit on both the west and east clip edges (W–E band). */
+function ringTouchesOppositeLonEdges(ring) {
+  const eps = 1e-3;
+  let west = false;
+  let east = false;
+  for (const [lon] of ring) {
+    if (Math.abs(lon - BBOX.lon0) < eps) west = true;
+    if (Math.abs(lon - BBOX.lon1) < eps) east = true;
+    if (west && east) return true;
+  }
+  return false;
+}
+
 /** Clip a ring to the bbox by inserting edge intersections (Sutherland–Hodgman). */
 function clipRing(ring) {
   const edges = [
@@ -234,34 +323,75 @@ function stripClipEdgeRuns(ring) {
   return out;
 }
 
-function processRing(ring, tol, { stripClipEdges = false } = {}) {
+function processOneRing(ring, tol, { stripClipEdges = false } = {}) {
   const clipped = clipRing(ring);
   if (!clipped) return null;
+  // Antimeridian leftovers become full-width horizontal fill bands — drop them.
+  if (ringTouchesOppositeLonEdges(clipped) || ringHasHugeLonJump(clipped)) return null;
   let simplified = simplifyRing(clipped, tol);
   if (stripClipEdges) simplified = stripClipEdgeRuns(simplified);
+  if (!simplified || simplified.length < 4) return null;
+  if (ringTouchesOppositeLonEdges(simplified) || ringHasHugeLonJump(simplified)) return null;
   return simplified.map(([lon, lat]) => [roundCoord(lon), roundCoord(lat)]);
+}
+
+/** Split on antimeridian, then clip/simplify each piece. Returns 0+ rings. */
+function processRing(ring, tol, opts = {}) {
+  const pieces = splitRingAtAntimeridian(ring);
+  const out = [];
+  for (const piece of pieces) {
+    const r = processOneRing(piece, tol, opts);
+    if (r) out.push(r);
+  }
+  return out;
+}
+
+/** Rough point-in-ring (ray cast) for assigning holes after an outer ring splits. */
+function pointInRing(lon, lat, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if ((yi > lat) !== (yj > lat) && lon < ((xj - xi) * (lat - yi)) / (yj - yi + 1e-18) + xi) {
+      inside = !inside;
+    }
+  }
+  return inside;
+}
+
+function processPolygonParts(poly, tol, opts = {}) {
+  if (!poly || !poly.length) return [];
+  const outers = processRing(poly[0], tol, opts);
+  if (!outers.length) return [];
+  const holeRings = [];
+  for (let i = 1; i < poly.length; i++) {
+    for (const h of processRing(poly[i], tol, opts)) holeRings.push(h);
+  }
+  if (outers.length === 1) {
+    return [[outers[0], ...holeRings]];
+  }
+  // Outer split (antimeridian): attach each hole to an outer that contains it.
+  return outers.map((outer) => {
+    const holes = holeRings.filter((h) => {
+      const [lon, lat] = h[0];
+      return pointInRing(lon, lat, outer);
+    });
+    return [outer, ...holes];
+  });
 }
 
 function processGeom(geom, tol, opts = {}) {
   if (!geom) return null;
   if (geom.type === 'Polygon') {
-    const rings = [];
-    for (const ring of geom.coordinates) {
-      const r = processRing(ring, tol, opts);
-      if (r) rings.push(r);
-    }
-    if (!rings.length) return null;
-    return { type: 'Polygon', coordinates: rings };
+    const polys = processPolygonParts(geom.coordinates, tol, opts);
+    if (!polys.length) return null;
+    if (polys.length === 1) return { type: 'Polygon', coordinates: polys[0] };
+    return { type: 'MultiPolygon', coordinates: polys };
   }
   if (geom.type === 'MultiPolygon') {
     const polys = [];
     for (const poly of geom.coordinates) {
-      const rings = [];
-      for (const ring of poly) {
-        const r = processRing(ring, tol, opts);
-        if (r) rings.push(r);
-      }
-      if (rings.length) polys.push(rings);
+      for (const part of processPolygonParts(poly, tol, opts)) polys.push(part);
     }
     if (!polys.length) return null;
     if (polys.length === 1) return { type: 'Polygon', coordinates: polys[0] };
@@ -407,8 +537,9 @@ async function main() {
       '- admin1.geojson — us-atlas 10m US states + Natural Earth 50m Canadian provinces',
       '- lakes.geojson — Natural Earth 50m lakes (Great Lakes and other major lakes)',
       '',
-      'Clipped to lon [-140, 65], lat [14, 75] (outside the visible viewport) and',
-      'lightly simplified for the Migrations map. Regenerate with:',
+      'Antimeridian-crossing rings are split before clipping to lon [-140, 65],',
+      'lat [14, 75] (outside the visible viewport), then lightly simplified.',
+      'Regenerate with:',
       '  npm run prepare-maps',
       '',
     ].join('\n')

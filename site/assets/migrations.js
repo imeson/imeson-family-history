@@ -39,6 +39,10 @@
 
   function ringToPath(ring) {
     if (!ring || ring.length < 2) return '';
+    // Skip antimeridian / clip-artifact rings that jump across the viewport.
+    for (let i = 1; i < ring.length; i++) {
+      if (Math.abs(ring[i][0] - ring[i - 1][0]) > 90) return '';
+    }
     let d = '';
     for (let i = 0; i < ring.length; i++) {
       const [lon, lat] = ring[i];
