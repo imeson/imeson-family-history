@@ -19,8 +19,9 @@ const ROOT = join(__dirname, '..');
 const OUT = join(ROOT, 'static', 'maps');
 const CACHE = join(ROOT, '.cache', 'natural-earth');
 
-// Family footprint with padding (lon/lat degrees)
-const BBOX = { lon0: -135, lon1: 60, lat0: 18, lat1: 72 };
+// Clip window — intentionally larger than the Migrations WORLD viewport
+// (lon -128..52, lat 23..67) so clip-rectangle chords fall outside the visible map.
+const BBOX = { lon0: -140, lon1: 65, lat0: 14, lat1: 75 };
 
 const SOURCES = {
   land: {
@@ -199,19 +200,54 @@ function roundCoord(n) {
   return Math.round(n * 1e4) / 1e4;
 }
 
-function processRing(ring, tol) {
+/**
+ * Drop consecutive vertices that lie on the same clip-rectangle edge so
+ * country/admin strokes don't draw a visible bounding box.
+ */
+function stripClipEdgeRuns(ring) {
+  if (!ring || ring.length < 4) return ring;
+  const eps = 1e-4;
+  const onEdge = ([lon, lat]) => {
+    if (Math.abs(lon - BBOX.lon0) < eps) return 'w';
+    if (Math.abs(lon - BBOX.lon1) < eps) return 'e';
+    if (Math.abs(lat - BBOX.lat0) < eps) return 's';
+    if (Math.abs(lat - BBOX.lat1) < eps) return 'n';
+    return null;
+  };
+  const closed =
+    ring[0][0] === ring[ring.length - 1][0] && ring[0][1] === ring[ring.length - 1][1];
+  const pts = closed ? ring.slice(0, -1) : ring.slice();
+  const out = [];
+  for (let i = 0; i < pts.length; i++) {
+    const prev = pts[(i - 1 + pts.length) % pts.length];
+    const cur = pts[i];
+    const next = pts[(i + 1) % pts.length];
+    const e0 = onEdge(prev);
+    const e1 = onEdge(cur);
+    const e2 = onEdge(next);
+    // Interior point of a clip-edge run: skip it.
+    if (e1 && e1 === e0 && e1 === e2) continue;
+    out.push(cur);
+  }
+  if (out.length < 3) return ring;
+  if (closed) out.push(out[0]);
+  return out;
+}
+
+function processRing(ring, tol, { stripClipEdges = false } = {}) {
   const clipped = clipRing(ring);
   if (!clipped) return null;
-  const simplified = simplifyRing(clipped, tol);
+  let simplified = simplifyRing(clipped, tol);
+  if (stripClipEdges) simplified = stripClipEdgeRuns(simplified);
   return simplified.map(([lon, lat]) => [roundCoord(lon), roundCoord(lat)]);
 }
 
-function processGeom(geom, tol) {
+function processGeom(geom, tol, opts = {}) {
   if (!geom) return null;
   if (geom.type === 'Polygon') {
     const rings = [];
     for (const ring of geom.coordinates) {
-      const r = processRing(ring, tol);
+      const r = processRing(ring, tol, opts);
       if (r) rings.push(r);
     }
     if (!rings.length) return null;
@@ -222,7 +258,7 @@ function processGeom(geom, tol) {
     for (const poly of geom.coordinates) {
       const rings = [];
       for (const ring of poly) {
-        const r = processRing(ring, tol);
+        const r = processRing(ring, tol, opts);
         if (r) rings.push(r);
       }
       if (rings.length) polys.push(rings);
@@ -297,7 +333,7 @@ async function main() {
   const countryFeatures = [];
   for (const f of countriesFc.features) {
     if (!geomOverlaps(f.geometry)) continue;
-    const pg = processGeom(f.geometry, 0.025);
+    const pg = processGeom(f.geometry, 0.025, { stripClipEdges: true });
     if (!pg) continue;
     countryFeatures.push({
       type: 'Feature',
@@ -317,7 +353,7 @@ async function main() {
     const tol = /Michigan|Wisconsin|Minnesota|Illinois|Indiana|Ohio|Pennsylvania|New York|Texas|Florida|California|Washington|Georgia|Alabama|North Dakota|South Dakota/.test(name)
       ? 0.008
       : 0.018;
-    const pg = processGeom(f.geometry, tol);
+    const pg = processGeom(f.geometry, tol, { stripClipEdges: true });
     if (!pg) continue;
     adminFeatures.push({
       type: 'Feature',
@@ -330,7 +366,7 @@ async function main() {
     if (!geomOverlaps(f.geometry)) continue;
     const name = f.properties.name || f.properties.name_en || '';
     const tol = /Ontario|Québec|Quebec|Manitoba|Saskatchewan/.test(name) ? 0.015 : 0.04;
-    const pg = processGeom(f.geometry, tol);
+    const pg = processGeom(f.geometry, tol, { stripClipEdges: true });
     if (!pg) continue;
     adminFeatures.push({
       type: 'Feature',
@@ -371,8 +407,9 @@ async function main() {
       '- admin1.geojson — us-atlas 10m US states + Natural Earth 50m Canadian provinces',
       '- lakes.geojson — Natural Earth 50m lakes (Great Lakes and other major lakes)',
       '',
-      'Clipped to lon [-135, 60], lat [18, 72] and lightly simplified for the',
-      'Migrations map. Regenerate with: node scripts/prepare-maps.mjs',
+      'Clipped to lon [-140, 65], lat [14, 75] (outside the visible viewport) and',
+      'lightly simplified for the Migrations map. Regenerate with:',
+      '  npm run prepare-maps',
       '',
     ].join('\n')
   );

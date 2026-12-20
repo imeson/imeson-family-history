@@ -6,5 +6,6 @@ Processed layers in this directory:
 - admin1.geojson — us-atlas 10m US states + Natural Earth 50m Canadian provinces
 - lakes.geojson — Natural Earth 50m lakes (Great Lakes and other major lakes)
 
-Clipped to lon [-135, 60], lat [18, 72] and lightly simplified for the
-Migrations map. Regenerate with: node scripts/prepare-maps.mjs
+Clipped to lon [-140, 65], lat [14, 75] (outside the visible viewport) and
+lightly simplified for the Migrations map. Regenerate with:
+  npm run prepare-maps

@@ -199,28 +199,32 @@
     appendFeatures(landG, admin1.features, 'admin1');
   }
 
-  // Preferred label anchors for dense clusters (ox, oy, anchor)
+  // Preferred label anchors for dense clusters (ox, oy, anchor).
+  // Keep offsets small so labels stay next to their own hub (never drift onto another state).
   const LABEL_PREFER = {
-    'scotland-central': [14, -14, 'start'],
-    berwickshire: [-12, -16, 'end'],
-    northumberland: [16, 14, 'start'],
-    yorkshire: [-14, 16, 'end'],
-    'england-general': [18, 4, 'start'],
-    ulster: [-16, -6, 'end'],
-    'upper-peninsula': [-14, -16, 'end'],
-    'michigan-general': [18, 18, 'start'],
-    'mid-michigan': [12, 20, 'start'],
-    alpena: [16, -14, 'start'],
-    'lanark-on': [-16, -14, 'end'],
-    'wakefield-qc': [14, -16, 'start'],
-    'lower-st-lawrence': [16, -10, 'start'],
-    'central-quebec': [-14, 16, 'end'],
-    'washington-co-tx': [-16, -14, 'end'],
-    'east-texas': [16, 16, 'start'],
-    'north-texas': [-14, 20, 'end'],
+    'scotland-central': [8, -8, 'start'],
+    berwickshire: [-8, -9, 'end'],
+    northumberland: [8, 9, 'start'],
+    yorkshire: [-8, 9, 'end'],
+    'england-general': [9, 3, 'start'],
+    ulster: [-9, -4, 'end'],
+    'upper-peninsula': [-8, -9, 'end'],
+    'michigan-general': [7, -9, 'start'],
+    'mid-michigan': [6, -9, 'start'],
+    alpena: [7, -8, 'start'],
+    'lanark-on': [7, -8, 'start'],
+    'wakefield-qc': [7, -8, 'start'],
+    'lower-st-lawrence': [7, -6, 'start'],
+    'central-quebec': [6, 9, 'start'],
+    'washington-co-tx': [6, -8, 'start'],
+    'east-texas': [7, 8, 'start'],
+    'north-texas': [6, -8, 'start'],
+    pennsylvania: [6, -7, 'start'],
+    illinois: [2, -11, 'start'],
+    'north-carolina': [6, -8, 'start'],
   };
 
-  // Label placement: preferred nudges + greedy fallback to avoid overlaps
+  // Label placement: tight nudges only — never jump far enough to land on another state.
   function placeLabels(activeHubIds) {
     const placed = [];
     const labels = [];
@@ -233,38 +237,57 @@
     }
     priority.sort((a, b) => (traffic.get(b.id) || 0) - (traffic.get(a.id) || 0));
 
+    // Compact ring around the pin. Prefer start-anchor (text to the right of the
+    // hub) so long names like "Pennsylvania" don't stretch west across states.
     const defaultOffsets = [
-      [7, -5], [7, 11], [-7, -5], [-7, 11], [0, -13], [0, 15], [16, 3], [-44, 3],
-      [14, -14], [-14, 14], [22, 8], [-22, -8],
+      [6, -4, 'start'], [6, 9, 'start'], [0, -10, 'start'], [0, 11, 'start'],
+      [8, -8, 'start'], [8, 8, 'start'], [10, 2, 'start'],
+      [-6, -4, 'end'], [-6, 9, 'end'], [-8, 8, 'end'], [-8, -8, 'end'], [-10, 2, 'end'],
     ];
+    function labelBox(lx, ly, anchor, text) {
+      const w = text.length * 4.4;
+      return {
+        x: anchor === 'end' ? lx - w - 1 : lx - 1,
+        y: ly - 7,
+        w: w + 2,
+        h: 10,
+      };
+    }
+    // Keep the label's text block from drifting into a neighboring state:
+    // allow long names to extend east of the hub, but never more than ~14px west
+    // or ~16px vertically away from the pin.
+    function placementOk(box, hx, hy) {
+      if (box.x + box.w < hx - 4) return false; // wholly west of hub
+      if (box.x < hx - 14) return false; // reaches too far west
+      if (box.y + box.h < hy - 16 || box.y > hy + 16) return false;
+      return true;
+    }
     for (const h of priority) {
       const [x, y] = project(h.lon, h.lat);
       const short = h.label.replace(/, (Sweden|Finland|England|Scotland|Ireland|France|Germany|ON|QC|MI|TX)$/, '');
       const pref = LABEL_PREFER[h.id];
+      // Prefer start-anchor slots first (text to the east of the pin).
       const tryList = pref
-        ? [[pref[0], pref[1], pref[2]], ...defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start'])]
-        : defaultOffsets.map(([ox, oy]) => [ox, oy, ox < 0 ? 'end' : 'start']);
+        ? [[pref[0], pref[1], pref[2]], ...defaultOffsets]
+        : defaultOffsets.slice();
       let chosen = null;
+      let fallback = null;
       for (const [ox, oy, anchor] of tryList) {
         const lx = x + ox, ly = y + oy;
-        const w = short.length * 5.1;
-        const box = {
-          x: anchor === 'end' ? lx - w - 2 : lx - 2,
-          y: ly - 9,
-          w: w + 4,
-          h: 12,
-        };
+        const box = labelBox(lx, ly, anchor, short);
+        if (!placementOk(box, x, y)) continue;
+        if (!fallback) fallback = { lx, ly, box, anchor };
         const hit = placed.some((p) => !(box.x + box.w < p.x || p.x + p.w < box.x || box.y + box.h < p.y || p.y + p.h < box.y));
         if (!hit) { chosen = { lx, ly, box, anchor }; break; }
       }
       if (!chosen) {
-        const [ox, oy, anchor] = tryList[0];
-        const lx = x + ox, ly = y + oy;
-        const w = short.length * 5.1;
-        chosen = {
-          lx, ly, anchor,
-          box: { x: anchor === 'end' ? lx - w - 2 : lx - 2, y: ly - 9, w: w + 4, h: 12 },
-        };
+        if (fallback) {
+          chosen = fallback;
+        } else {
+          // Absolute last resort: short nudge east of the hub (start anchor).
+          const lx = x + 6, ly = y - 4;
+          chosen = { lx, ly, anchor: 'start', box: labelBox(lx, ly, 'start', short) };
+        }
       }
       placed.push(chosen.box);
       labels.push({ hub: h, ...chosen, text: short });
@@ -720,12 +743,12 @@
     clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink');
     const style = document.createElementNS('http://www.w3.org/2000/svg', 'style');
     style.textContent = [
-      '.land{fill:#f4f1ea;stroke:#c5bba8;stroke-width:0.4}',
+      '.land{fill:#f4f1ea;stroke:none}',
       '.lake{fill:#c5d8e8;stroke:#9eb6c9;stroke-width:0.35}',
       '.country{fill:none;stroke:#8fa0ae;stroke-width:0.4}',
       '.admin1{fill:none;stroke:#8f9eab;stroke-width:0.35;opacity:.95}',
       '.hub{fill:#22303f;stroke:#fff;stroke-width:1.2}',
-      '.hub-label{font-family:Georgia,serif;font-size:9px;fill:#3a4550;paint-order:stroke;stroke:#f7f4ec;stroke-width:3px;stroke-linejoin:round}',
+      '.hub-label{font-family:Georgia,serif;font-size:8.5px;fill:#3a4550;paint-order:stroke;stroke:#f7f4ec;stroke-width:3px;stroke-linejoin:round}',
       '.arc{fill:none;stroke-linecap:round}',
       '.legend-box{fill:#fff;stroke:#d9d4c7;stroke-width:1}',
       '.legend-text{font-family:system-ui,sans-serif;font-size:10px;fill:#3a4550}',
@@ -747,6 +770,9 @@
   async function init() {
     const svg = els.svg;
     svg.setAttribute('viewBox', '0 0 ' + VB.w + ' ' + VB.h);
+    // No rectangular clipPath on the basemap — that cut a hard lat/lon frame
+    // through Greenland/Canada/Finland. Clip-edge chords are already stripped
+    // from stroked layers in prepare-maps, and .land has stroke:none.
     els.gWorld = document.createElementNS('http://www.w3.org/2000/svg', 'g');
     els.gWorld.setAttribute('id', 'mig-world');
     els.gLand = document.createElementNS('http://www.w3.org/2000/svg', 'g');

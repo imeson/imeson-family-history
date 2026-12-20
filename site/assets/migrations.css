@@ -265,7 +265,8 @@ main.migrations {
 }
 
 /* SVG map internals */
-.map .land { fill: var(--mig-land); stroke: var(--mig-land-stroke); stroke-width: 0.4; }
+/* Land fill only — no stroke, so clipped-bbox chords never draw a grey frame. */
+.map .land { fill: var(--mig-land); stroke: none; }
 .map .lake { fill: var(--mig-water); stroke: var(--mig-water-stroke); stroke-width: 0.35; }
 .map .country { fill: none; stroke: #8fa0ae; stroke-width: 0.4; }
 .map .admin1 { fill: none; stroke: var(--mig-admin); stroke-width: 0.35; opacity: .95; }
@@ -280,7 +281,7 @@ main.migrations {
 .map .hub.is-hot, .map .hub:hover { fill: var(--accent); }
 .map .hub-label {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 9px;
+  font-size: 8.5px;
   fill: #3a4550;
   paint-order: stroke;
   stroke: #f7f4ec;
