@@ -25,12 +25,12 @@ facts:
     confidence: C
     sources: [ra-lommaryd-ai6-wnoby]
   - type: Household (widow)
-    text: "Lommaryd A I/7 (1801–1815), p. 295 (C0022469_00155): Bon. Enk. Catrina Torstensdr, b. 8 Oct 1757; on 6 Nov 1803 moved to Vireda with youngest children Anna, Stina, Jan, and Sven Jansson b. 17 Apr 1797 (C)."
+    text: "Lommaryd A I/7 (1801–1815), p. 295 (C0022469_00155): Bon. Enk. Catrina Torstensdr, b. 8 Oct 1757; on 6 Nov 1803 moved to Vireda with youngest children Anna, Stina, Jan, and Sven Jansson b. 17 Apr 1797 (C). Husband Jan Danielsson's death on 12 Feb 1799 (Lommaryd F/1) confirms the widowhood before this move."
     confidence: C
-    sources: [ra-lommaryd-ai7-wnoby]
+    sources: [ra-lommaryd-ai7-wnoby, ra-lommaryd-f1-1799-jan]
   - type: Birth register
     text: "Lommaryd C:4, image 240 (Apr 1797): mother of Sven, age 37, wife of farmer Jan Danielsson of V. Noby / Nedbyn."
     confidence: C
     sources: [ra-lommaryd-c4-img240-sven]
-notes: "Confirmed (C) widow of Jan Danielsson and mother of the Lommaryd Sven Jaensson b. 17 Apr 1797 who moved with her to Vireda on 6 Nov 1803. Link to Katie's Ölmstad Sven Jaensson remains P pending the Vireda → Ölmstad bridge."
-sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven]
+notes: "Confirmed (C) widow of Jan Danielsson (d. 12 Feb 1799) and mother of the Lommaryd Sven Jaensson b. 17 Apr 1797 who moved with her to Vireda on 6 Nov 1803. Link to Katie's Ölmstad Sven Jaensson remains P pending the Vireda → Ängaskog bridge."
+sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven, ra-lommaryd-f1-1799-jan]

@@ -15,8 +15,13 @@ birth:
 parents:
   father: erik-nilsson-1746
   mother: kerstin-hakansdotter
-  confidence: P
-  sources: [ra-olmstad-c3-1792-marit, ra-olmstad-ai9-stomgard, ra-olmstad-ai12-udderyd-p22]
+  confidence: C
+  sources:
+    - ra-olmstad-ai10-stomgard-p104
+    - ra-olmstad-ai10-udderyd-p16
+    - ra-olmstad-c3-1792-marit
+    - ra-olmstad-ai9-stomgard
+    - ra-olmstad-ai12-udderyd-p22
 spouses:
   - person: sven-persson-1785
     marriage:
@@ -37,26 +42,35 @@ facts:
     text: "Ölmstad A I/12 p. 22, Udderyd (C0023778_00031): H. Marit Ericsd., born 1/2 1792 (1 February 1792), wife of M. Sven Persson b. 6/1 1785 (C). Later books misread 1/2 as 18/1."
     confidence: C
     sources: [ra-olmstad-ai12-udderyd-p22]
+  - type: Household (parents confirmed)
+    text: "Ölmstad A I/10 (1811–1815), fol. 104, Ölmsta Storgård (C0023776_00114): D. Marit (b. 1/2 1792) living with parents Erik Nilsson (b. 28/4 1746, Skärstad) and Kerstin Håkansdotter (b. 1749, Skärstad); moved to Udderyd (fol. 16, C0023776_00024), where she married Sven Persson on 9 Feb 1812 (C). Parent link upgraded P → C."
+    confidence: C
+    sources:
+      - ra-olmstad-ai10-stomgard-p104
+      - ra-olmstad-ai10-udderyd-p16
+      - ra-olmstad-ei1-1812-sven-marit
   - type: Marriage
     text: "Ölmstad E I/1, 1812 entry 1 (C0023792_00025): married 9 Feb 1812 (banns 12 Jan) — Enk. och H.man Sven Persson i Udderyd and Pig. Marith Ericsd. ibidem Udderyd; bride had father's consent (Hon Faderns tillst.)."
     confidence: C
     sources: [ra-olmstad-ei1-1812-sven-marit]
-  - type: Birth register (probable identity)
-    text: "Ölmstad C:3, February 1792 entry 5 (C0023791_00021): Marit, born and baptised 1 Feb 1792, daughter of Erich Nilsson and Kierstin Håkansdotter at Ölmstad Stomgård. Matches the A I/12 Udderyd birth date (C for the entry; P as identity with Udderyd Marit until the 1811–12 move is confirmed)."
-    confidence: P
-    sources: [ra-olmstad-c3-1792-marit, ra-olmstad-ai9-stomgard]
+  - type: Birth register
+    text: "Ölmstad C:3, February 1792 entry 5 (C0023791_00021): Marit, born and baptised 1 Feb 1792, daughter of Erich Nilsson and Kierstin Håkansdotter at Ölmstad Stomgård. Matches the A I/12 Udderyd birth date; identity with Udderyd Marit confirmed (C) by the A I/10 Storgård → Udderyd move."
+    confidence: C
+    sources: [ra-olmstad-c3-1792-marit, ra-olmstad-ai9-stomgard, ra-olmstad-ai10-stomgard-p104]
   - type: Research note (18 Jan negative)
     text: "Ölmstad C:3 January 1791, 1792, and 1793 contain no Marit Eriksdotter born on 18 January (C negative). January 1792 has only four births (1, 27, 28, 29)."
     confidence: C
     sources: [ra-olmstad-c3-1792-marit, ra-olmstad-c3-1791-jan, ra-olmstad-c3-1793-jan]
 conflicts:
   - "Earlier notes and the Ölmstad birth book for daughter Johanna (image 627) write Maria Eriksdotter; Ölmstad A I/15 p. 32 clearly reads H. Marit Eriksdotter (C). Same woman."
-  - "Displayed birth date left at 18 Jan 1792 (from later household books writing 18/1). Ölmstad A I/12 p. 22 lists 1/2 1792, and C:3 has Marit born 1 Feb 1792 to Erich Nilsson and Kierstin Håkansdotter at Stomgård. The later 18/1 reading is a scribe misreading of 1/2 (C for the corrected date; P for the parent link)."
-notes: "Confirmed mother (C) of Johanna Svensdotter: wife of Sven Persson of Udderyd in Ölmstad household books A I/14–A I/15, and named (as Maria) on Johanna's 1829 birth entry. Married Sven Persson 9 Feb 1812 (C). Probable parents (P) Erik Nilsson and Kerstin Håkansdotter of Ölmstad Stomgård."
+  - "Displayed birth date left at 18 Jan 1792 (from later household books writing 18/1). Ölmstad A I/12 p. 22 lists 1/2 1792, and C:3 has Marit born 1 Feb 1792 to Erich Nilsson and Kierstin Håkansdotter at Stomgård. The later 18/1 reading is a scribe misreading of 1/2 (C)."
+notes: "Confirmed mother (C) of Johanna Svensdotter: wife of Sven Persson of Udderyd in Ölmstad household books A I/14–A I/15, and named (as Maria) on Johanna's 1829 birth entry. Married Sven Persson 9 Feb 1812 (C). Parents Erik Nilsson and Kerstin Håkansdotter confirmed (C) via Ölmstad A I/10 Storgård → Udderyd."
 sources:
   - ra-olmstad-ai15-udderyd
   - ra-olmstad-ai14-udderyd
   - ra-olmstad-ai12-udderyd-p22
+  - ra-olmstad-ai10-stomgard-p104
+  - ra-olmstad-ai10-udderyd-p16
   - ra-olmstad-ei1-1812-sven-marit
   - ra-olmstad-c3-1792-marit
   - fs-img-olmstad-births-1829-johanna

@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gustaf-mattsson-annala
+name: Gustaf Mattsson Annala
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1792"
+  place: Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1839-annala-75]
+spouses:
+  - person: lisa-johansdotter-annala
+facts:
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1839–1846, image 75: Gustaf Mattsson (b. 1792) with Lisa Johansdotter (b. 1803, from Pernoja) and daughter Sanna Paulina (b. 17 Sep 1835) (C for this Kauhava household)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1839-annala-75]
+  - type: Birth register (daughter)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 320: father of Sanna Paulina, born 17 Sep baptised 20 Sep 1835, with wife Lisa Johansdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1835-sanna]
+notes: "Kauhava Annala household head (C on SSHY records). Linked as probable grandfather (P) of Amalia Kangas pending 1879–1899 emigration confirmation."
+sources: [sshy-kauhava-rk-1839-annala-75, sshy-kauhava-syn-1835-sanna]

@@ -3,24 +3,52 @@ id: kerstin-hakansdotter
 name: Kerstin Håkansdotter
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Kierstin Håkansdotter
+  - Kjerstin Håkansdr
 birth:
-  date: "1749"
-  place: Skärstad, Jönköping, Sweden
+  date: 2 Nov 1749
+  place: Berghem Hallagård, Skärstad, Jönköping, Sweden
   confidence: C
-  sources: [ra-olmstad-ai9-stomgard]
+  sources: [ra-skarstad-c2-1749-kerstin, ra-olmstad-ai9-stomgard]
+parents:
+  father: hakan-persson
+  mother: karin-berghem
+  confidence: C
+  sources: [ra-skarstad-c2-1749-kerstin]
 spouses:
   - person: erik-nilsson-1746
+    marriage:
+      date: 5 Jun 1775
+      place: Skärstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-skarstad-c2-1775-erik-kerstin]
 facts:
+  - type: Birth register
+    text: "Skärstad C:2, p. 108 (C0023090_00102): Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and Karin (C for given name/motherhood; Karin's patronymic unclear, U)."
+    confidence: C
+    sources: [ra-skarstad-c2-1749-kerstin]
+  - type: Marriage
+    text: "Skärstad C:2, p. 71 (C0023090_00043): married 5 June 1775 — Drängen Eric Nilsson i Berghem Östergård and Kjerstin Håkansdr i Berghem Hallagård (C)."
+    confidence: C
+    sources: [ra-skarstad-c2-1775-erik-kerstin]
   - type: Household
     text: "Ölmstad A I/9 (1806–1810), Ölmst. Stomg.: H. Kerstin Håkansd. (b. 1749, Skärstad), wife of Erik Nilsson, with D. Marit (b. 1/2 1792)."
     confidence: C
     sources: [ra-olmstad-ai9-stomgard]
+  - type: Household
+    text: "Ölmstad A I/10 (1811–1815), fol. 104, Ölmsta Storgård (C0023776_00114): H. Kerstin Håkansdotter (b. 1749, Skärstad) with husband Erik Nilsson and D. Marit (b. 1/2 1792); Marit moved to Udderyd (C)."
+    confidence: C
+    sources: [ra-olmstad-ai10-stomgard-p104, ra-olmstad-ai10-udderyd-p16]
   - type: Birth register (daughter)
     text: "Ölmstad C:3, 1 Feb 1792: mother of Marit with husband Erich Nilsson at Ölmstad Stomgård."
     confidence: C
     sources: [ra-olmstad-c3-1792-marit]
-notes: "Probable mother (P) of Marit Eriksdotter of Udderyd: named with Erik Nilsson on the matching 1 Feb 1792 Ölmstad birth and still listed with D. Marit at Stomgård through 1810. Link stays P until the move to Udderyd is traced."
-sources: [ra-olmstad-ai9-stomgard, ra-olmstad-c3-1792-marit]
+notes: "Confirmed mother (C) of Marit Eriksdotter of Udderyd via Ölmstad A I/10 Storgård → Udderyd household link. Parents Håkan Persson and Karin confirmed (C) from Skärstad C:2."
+sources:
+  - ra-olmstad-ai9-stomgard
+  - ra-olmstad-ai10-stomgard-p104
+  - ra-olmstad-c3-1792-marit
+  - ra-skarstad-c2-1749-kerstin
+  - ra-skarstad-c2-1775-erik-kerstin

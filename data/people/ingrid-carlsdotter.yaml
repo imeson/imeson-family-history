@@ -11,6 +11,11 @@ birth:
   sources: [ra-olmstad-ai8-haknarp-p54, ra-olmstad-ai12-ebbesbo-p116]
 spouses:
   - person: petter-ljunggren
+    marriage:
+      date: 27 Dec 1794
+      place: Ölmstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-olmstad-ei1-1794-petter-ingrid]
   - person: sven-nilsson
     marriage:
       date: 12 Oct 1804
@@ -18,6 +23,10 @@ spouses:
       confidence: C
       sources: [ra-olmstad-ei1-1804-sven-ingrid]
 facts:
+  - type: Marriage
+    text: "Ölmstad E I/1, 1794 entry 8 (C0023792_00013): married 27 Dec 1794 — Drängen Petter Liungren and pigan Ingrid Carlsdotter i Ölmsta Norregård (C)."
+    confidence: C
+    sources: [ra-olmstad-ei1-1794-petter-ingrid]
   - type: Household
     text: "Ölmstad A I/8 p. 54, Håkn. Torp Trägården: '17 13/1 71, Ölmst.' with husband Peter Larsson / Petter Ljunggren and children Magnus, Christina, Fredrich, Brita."
     confidence: C
@@ -30,8 +39,15 @@ facts:
     text: "Ölmstad A I/12 p. 116 and A I/13 p. 127, Torp Ebbesbo: H. Ingrid Carlsdotter (b. 13/1 1771) with second husband Sven Nilsson; stepdaughter Britta Pettersdotter and daughter Anna Svensdotter (b. 28/5 1807)."
     confidence: C
     sources: [ra-olmstad-ai12-ebbesbo-p116, ra-olmstad-ai13-ebbesbo-p127]
-notes: "Confirmed mother (C) of Britta Pettersdotter. After Petter Ljunggren's death (9 Jun 1802) she remarried Sven Nilsson on 12 Oct 1804; he is the stepfather who gave written consent to Britta's 1831 marriage."
+  - type: Research note (birth negative)
+    text: "Negative check in Ölmstad C:2 for January 1770–January 1772: no matching birth entry yet found for Ingrid Carlsdotter born 13 Jan 1771 (C negative for that span). Next lead is Ölmstad A I/7 at Ölmstad Norregård."
+    confidence: C
+    sources: [ra-olmstad-ei1-1794-petter-ingrid]
+open_questions:
+  - Locate Ingrid's birth in Ölmstad C:2 or earlier; check Ölmstad A I/7 household at Ölmstad Norregård.
+notes: "Confirmed mother (C) of Britta Pettersdotter. Married Petter Ljunggren 27 Dec 1794 (C). After his death (9 Jun 1802) she remarried Sven Nilsson on 12 Oct 1804; he is the stepfather who gave written consent to Britta's 1831 marriage."
 sources:
+  - ra-olmstad-ei1-1794-petter-ingrid
   - ra-olmstad-ai8-haknarp-p54
   - ra-olmstad-ai12-ebbesbo-p116
   - ra-olmstad-ai13-ebbesbo-p127

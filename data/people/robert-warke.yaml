@@ -41,18 +41,29 @@ facts:
       - ie-img-birth-william-warke-1898
       - ie-birth-james-warke-1900
       - ie-birth-catherine-warke-1909
-conflicts:
-  - "Birthplace: Londonderry (1901) vs Co. Donegal (1911 index)."
   - type: Research note (ruled-out birth)
-    text: "Visually ruled out (C negative): only Robert Wark/Warke birth indexed in Londonderry RD 1868–1876 is Robert James Wark, 2 Sep 1874, Taminock Burt (Group Reg ID 8609273) — father Alexander Marshall Wark, Farmer, mother Isabella formerly James; not William Warke, Grocer. Fallback index candidates (Coleraine 1873/1868, Irvinestown 1869, Newtownlimavady 1871) remain unopened."
+    text: "Visually ruled out (C negative): only Robert Wark/Warke birth indexed in Londonderry RD 1868–1876 is Robert James Wark, 2 Sep 1874, Taminock Burt (Group Reg ID 8609273) — father Alexander Marshall Wark, Farmer, mother Isabella formerly James; not William Warke, Grocer."
     confidence: C
     sources: [ie-birth-robert-wark-1874-burt]
   - type: Research note (doubtful father marriage)
     text: "Only William Wark marriage in Londonderry RD 1845–1874 is William Wark × Eliza Stewart, 2 Apr 1858 at 4th Presbyterian Church, Templemore (cima-3282946): groom a Labourer, son of Daniel Wark. Names and place fit but occupation does not prove identity with William Warke (Grocer); leave as U / doubtful so future passes do not re-pull it as confirmed."
     confidence: U
     sources: [ie-marr-william-wark-stewart-1858]
+  - type: Research note (Ulster directories negative)
+    text: "Pass 10 negative check (C) across 1868–1910 Ulster/Londonderry street directories (Lennon Wylie 1868 and 1894; Library Ireland Ulster Directory 1910 Londonderry): zero entries for William Warke (Grocer) or James Morrison (Van-Man)."
+    confidence: C
+    sources:
+      - lennonwylie-pt-l-1868
+      - lennonwylie-pt-l-1894
+      - libraryireland-ulster-1910-londonderry
+  - type: Research note (non-Londonderry birth PDFs)
+    text: "Checked five non-Londonderry Robert Wark birth PDFs (1868–1876) on irishgenealogy.ie: none had father William Warke, Grocer. Closest unverified lead (U) is Newtownlimavady 1871 (Group Reg ID 11876073, b. 29 Jun 1871, Cloonaghmore, Tamlaghtfinlagan; father William Wark, Farmer)."
+    confidence: U
+    sources: [ie-birth-robert-wark-1871-newtownlimavady]
+conflicts:
+  - "Birthplace: Londonderry (1901) vs Co. Donegal (1911 index)."
 open_questions:
-  - Robert's own civil birth (~1872–74); Londonderry 1874 (8609273) is ruled out; check Coleraine / Irvinestown / Newtownlimavady fallbacks.
+  - Robert's own civil birth (~1872–74); Londonderry 1874 (8609273) is ruled out; Newtownlimavady 1871 (11876073) father is Farmer not Grocer — keep searching Coleraine / Irvinestown and other fallbacks.
 notes: "Father of evangelist William Warke of Saint Johnston. Confirmed (C) as the tailor who married Elizabeth Mackey Morrison in Derry on 16 Jan 1894, and as father on William's 23 Jun 1898 St Johnston birth. Son of William Warke, Grocer (C). The 1901 St Johnston household is the only Warke family there."
 sources:
   - donegal-1901-stjohnston
@@ -63,3 +74,7 @@ sources:
   - ie-img-birth-william-warke-1898
   - ie-birth-robert-wark-1874-burt
   - ie-marr-william-wark-stewart-1858
+  - lennonwylie-pt-l-1868
+  - lennonwylie-pt-l-1894
+  - libraryireland-ulster-1910-londonderry
+  - ie-birth-robert-wark-1871-newtownlimavady

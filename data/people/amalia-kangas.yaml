@@ -7,6 +7,7 @@ confidence: C
 also_known_as:
   - Millie
   - Amelia Johnson (on Ione's 1924 marriage)
+  - Amalia Isaksdotter Kankaanpää (Kauhava candidate)
 birth:
   date: about Dec 1878 (1876-78)
   place: Finland
@@ -39,12 +40,29 @@ facts:
       - sshy-kurikka-syn-1878-37
       - sshy-laihia-syn-1878-31
       - sshy-laihia-syn-1878-32
-  - type: Research note (Kauhava lead)
-    text: "Unconfirmed lead (U/P): SSHY Kauhava baptism of Amalia, born 21 Dec 1875 at Annala Kankaanpää, daughter of torpare Isak Gabrielsson and Sanna Paulina Gustafsdotter. Parents' given names match Isaac/Iisakki and Sanna, but birth year is 1875 (not ~Dec 1878) and the croft is Kankaanpää, not Kangas. Needs the 1878–1899 communion book / emigration check before upgrading; do not add as confirmed identity."
-    confidence: U
-    sources: [sshy-kauhava-syn-1875-amalia]
+  - type: Research note (Kauhava Dec 1877–1879 negative)
+    text: "Visually inspected all Kauhava baptisms for Dec 1877 (imgs 249–250), Dec 1878 (imgs 278–280), and Dec 1879 (imgs 35–37), plus Kauhava's Kangas torp communion page (img 634): zero Amalias born to Isak & Sanna in Dec 1877–1879 (C negative)."
+    confidence: C
+    sources:
+      - sshy-kauhava-syn-1877-dec-249
+      - sshy-kauhava-syn-1877-dec-250
+      - sshy-kauhava-syn-1878-dec-278
+      - sshy-kauhava-syn-1878-dec-279
+      - sshy-kauhava-syn-1878-dec-280
+      - sshy-kauhava-syn-1879-dec-35
+      - sshy-kauhava-syn-1879-dec-36
+      - sshy-kauhava-syn-1879-dec-37
+      - sshy-kauhava-rk-1869-kangas-torp
+  - type: Research note (Kauhava candidate)
+    text: "Strongest primary candidate (P identity; C Kauhava records): Amalia Isaksdotter Kankaanpää, born 21 Dec 1875 at Annala Kankaanpää, Alakylä, Kauhava — confirmed alive through 1878 with no death or moving-out mark (rippikirja 1869–1878 img 278). Matches given name Amalia, December birth, father Isak at croft Kankaanpää (commonly shortened to Kangas), and mother Sanna Paulina from Annala. Public SSHY Kauhava communion books stop at 1878 (1879–1899 are member-only)."
+    confidence: P
+    sources:
+      - sshy-kauhava-syn-1875-amalia
+      - sshy-kauhava-rk-1869-kankaanpaa-278
+conflicts:
+  - "Displayed birth left at about Dec 1878 (1876–78) from US records. Strongest Kauhava candidate Amalia Isaksdotter Kankaanpää was born 21 Dec 1875 (C for that baptism; P as identity with Michigan Amalia Kangas). Do not change the displayed date until emigration confirms the match."
 open_questions:
-  - Home parish still unknown. Lapua remains a candidate (Kangas + Annala farms); Kurikka and Laihia Dec 1878 baptisms are ruled out. Check whether the Kauhava Annala Kankaanpää Amalia (b. 21 Dec 1875) emigrated or married as Kangas.
+  - Confirm whether Amalia Isaksdotter Kankaanpää (b. 21 Dec 1875) emigrated or married as Kangas in 1879–1899 (SSHY member-only books) and matches the 1898 Ishpeming bride.
   - Michigan death certificate may name parents and birthplace.
 sources:
   - fs-img-marr-1898
@@ -54,3 +72,8 @@ sources:
   - sshy-laihia-syn-1878-31
   - sshy-laihia-syn-1878-32
   - sshy-kauhava-syn-1875-amalia
+  - sshy-kauhava-rk-1869-kankaanpaa-278
+  - sshy-kauhava-syn-1877-dec-249
+  - sshy-kauhava-syn-1878-dec-278
+  - sshy-kauhava-syn-1879-dec-35
+  - sshy-kauhava-rk-1869-kangas-torp

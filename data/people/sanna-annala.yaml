@@ -4,8 +4,46 @@ name: Sanna (Susanna) Annala
 sex: F
 living: false
 confidence: P
+also_known_as:
+  - Sanna Annala
+  - Susanna Paulina Gustafsdotter Haapala
+  - Sanna Paulina Gustafsdotter Annala
+birth:
+  date: 17 Sep 1835
+  place: Kauhava, Finland
+  confidence: P
+  sources: [sshy-kauhava-syn-1835-sanna, sshy-kauhava-rk-1839-annala-75]
+parents:
+  father: gustaf-mattsson-annala
+  mother: lisa-johansdotter-annala
+  confidence: P
+  sources: [sshy-kauhava-syn-1835-sanna, sshy-kauhava-rk-1839-annala-75]
 spouses:
   - person: isaac-kangas
-notes: 'Named "Sanna Annala" (index: "Sauna Annala") in the 1898 marriage register. Annala is probably a farm name (it occurs in Lapua).'
+    marriage:
+      date: 19 Dec 1859
+      place: Kauhava, Finland
+      confidence: P
+      sources: [sshy-kauhava-vih-1859-isak-sanna]
+facts:
+  - type: Birth register (Kauhava candidate)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 320: Sanna Paulina, born 17 Sep baptised 20 Sep 1835, daughter of Gustaf Mattsson Annala and Lisa Johansdotter (C for this Kauhava entry; P as identity with Sanna Annala named on Amalia's 1898 Ishpeming marriage)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1835-sanna]
+  - type: Marriage (Kauhava candidate)
+    text: "SSHY Kauhava vihityt 1846–1885, image 26: Susanna Paulina Gustafsdotter Haapala married Isak Gabrielsson Sippola on 19 Dec 1859 (C for the Kauhava marriage; P as this woman = Sanna Annala)."
+    confidence: P
+    sources: [sshy-kauhava-vih-1859-isak-sanna]
+  - type: Household (Kauhava candidate)
+    text: "SSHY Kauhava rippikirja 1869–1878, image 278: at Annala Kankaanpää with husband Isak Gabrielsson and daughter Amalia (b. 21 Dec 1875) (C for the household; P identity with Michigan Sanna Annala)."
+    confidence: P
+    sources: [sshy-kauhava-rk-1869-kankaanpaa-278]
+notes: "Named 'Sanna Annala' (index: 'Sauna Annala') in the 1898 marriage register. Strongest parish candidate (P) is Susanna Paulina Gustafsdotter of Annala / Haapala, Kauhava — Annala is her birth farm name. Identity stays P until emigration confirmation."
+open_questions:
+  - Confirm 1879–1899 move/emigration from Kauhava with husband Isak and daughter Amalia.
 sources:
   - fs-img-marr-1898
+  - sshy-kauhava-syn-1835-sanna
+  - sshy-kauhava-vih-1859-isak-sanna
+  - sshy-kauhava-rk-1869-kankaanpaa-278
+  - sshy-kauhava-rk-1839-annala-75
