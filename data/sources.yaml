@@ -2725,3 +2725,117 @@ sources:
     title: "Smith v. Riviere, 248 S.W.2d 526 (Tex. Civ. App.—Texarkana 1951): quotes Paul Riviere on selling his interest in Riviere Bottling & Mfg. Co."
     url: https://case-law.vlex.com/vid/smith-v-riviere-no-891648573
     type: record
+
+  # Batch 10 — Pass 10: Skärstad / Rogberga / Lommaryd (Riksarkivet) + Kauhava (SSHY) + Ulster research notes
+  - id: ra-olmstad-ai10-stomgard-p104
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 104, Ölmsta Storgård, image 114: Erik Nilsson (b. 28/4 1746 Skärstad), H. Kerstin Håkansdotter (b. 1749 Skärstad), D. Marit (b. 1/2 1792); Marit moved to Udderyd"
+    url: https://sok.riksarkivet.se/bildvisning/C0023776_00114
+    type: record
+  - id: ra-olmstad-ai10-udderyd-p16
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24: destination page for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
+    url: https://sok.riksarkivet.se/bildvisning/C0023776_00024
+    type: record
+  - id: ra-skarstad-c2-1775-erik-kerstin
+    title: "Riksarkivet: Skärstad vigselbok C:2 (1742–1814), p. 71, image 43: marriage 5 June 1775 of Drängen Eric Nilsson i Berghem Östergård and Kjerstin Håkansdr i Berghem Hallagård"
+    url: https://sok.riksarkivet.se/bildvisning/C0023090_00043
+    type: record
+  - id: ra-skarstad-c2-1746-erik
+    title: "Riksarkivet: Skärstad födelse- och dopbok C:2 (1742–1814), p. 84, image 90: Eric, born 28 Apr baptised 4 May 1746 at Gillinge Skattegård, son of Nils Eriksson and Maria Persdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023090_00090
+    type: record
+  - id: ra-skarstad-c2-1749-kerstin
+    title: "Riksarkivet: Skärstad födelse- och dopbok C:2 (1742–1814), p. 108, image 102: Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and Karin"
+    url: https://sok.riksarkivet.se/bildvisning/C0023090_00102
+    type: record
+  - id: ra-olmstad-ei1-1794-petter-ingrid
+    title: "Riksarkivet: Ölmstad lysnings- och vigselbok E I/1 (1787–1860), 1794 entry 8, image 13: marriage 27 Dec 1794 of Drängen Petter Liungren and pigan Ingrid Carlsdotter i Ölmsta Norregård"
+    url: https://sok.riksarkivet.se/bildvisning/C0023792_00013
+    type: record
+  - id: ra-rogberga-c2-1757-petter
+    title: "Riksarkivet: Rogberga födelse- och dopbok C:2, p. 236, image 131: Petter, born 1 Sep baptised 4 Sep 1757, son of Mäster Lars Ljunggren and Kierstin Nilsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0022971_00131
+    type: record
+  - id: ra-rogberga-c2-1754-sven
+    title: "Riksarkivet: Rogberga födelse- och dopbok C:2, image 119: Sven, born 3 Mar 1754, son of Mäster Lars Ljunggren and Kierstin Nilsdotter (older brother of Petter Ljunggren)"
+    url: https://sok.riksarkivet.se/bildvisning/C0022971_00119
+    type: record
+  - id: ra-lommaryd-f1-1799-jan
+    title: "Riksarkivet: Lommaryd dödbok F/1, image 140: Jan Danielsson died 12 Feb 1799, buried 24 Feb 1799, aged 49, Lommaryd"
+    url: https://sok.riksarkivet.se/bildvisning/C0022494_00140
+    type: record
+  - id: sshy-kauhava-syn-1877-dec-249
+    title: "SSHY Kauhava syntyneet 1868–1878, image 249: December 1877 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko15-24/249.htm
+    type: record
+  - id: sshy-kauhava-syn-1877-dec-250
+    title: "SSHY Kauhava syntyneet 1868–1878, image 250: December 1877 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko15-24/250.htm
+    type: record
+  - id: sshy-kauhava-syn-1878-dec-278
+    title: "SSHY Kauhava syntyneet 1868–1878, image 278: December 1878 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko15-24/278.htm
+    type: record
+  - id: sshy-kauhava-syn-1878-dec-279
+    title: "SSHY Kauhava syntyneet 1868–1878, image 279: December 1878 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko15-24/279.htm
+    type: record
+  - id: sshy-kauhava-syn-1878-dec-280
+    title: "SSHY Kauhava syntyneet 1868–1878, image 280: December 1878 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1868-1878_mko15-24/280.htm
+    type: record
+  - id: sshy-kauhava-syn-1879-dec-35
+    title: "SSHY Kauhava syntyneet 1879–1884, image 35: December 1879 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1879-1884_mko25-33/35.htm
+    type: record
+  - id: sshy-kauhava-syn-1879-dec-36
+    title: "SSHY Kauhava syntyneet 1879–1884, image 36: December 1879 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1879-1884_mko25-33/36.htm
+    type: record
+  - id: sshy-kauhava-syn-1879-dec-37
+    title: "SSHY Kauhava syntyneet 1879–1884, image 37: December 1879 baptisms — negative check, no Amalia daughter of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1879-1884_mko25-33/37.htm
+    type: record
+  - id: sshy-kauhava-rk-1869-kangas-torp
+    title: "SSHY Kauhava rippikirja 1869–1878, image 634: Kangas torp household — negative check, no Amalia of Isak & Sanna"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1869-1878_mko73-106/634.htm
+    type: record
+  - id: sshy-kauhava-rk-1869-kankaanpaa-278
+    title: "SSHY Kauhava rippikirja 1869–1878, image 278: Annala Kankaanpää, Alakylä — Amalia Isaksdotter (b. 21 Dec 1875) alive through 1878 with no death or moving-out mark; parents Isak Gabrielsson and Sanna Paulina"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1869-1878_mko73-106/278.htm
+    type: record
+  - id: sshy-kauhava-vih-1859-isak-sanna
+    title: "SSHY Kauhava vihityt 1846–1885, image 26: marriage 19 Dec 1859 of Isak Gabrielsson Sippola and Susanna Paulina Gustafsdotter Haapala"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/vihityt_1846-1885_mko771-775/26.htm
+    type: record
+  - id: sshy-kauhava-syn-1834-isak
+    title: "SSHY Kauhava syntyneet 1812–1842, image 294: Isak, born 4 Sep baptised 7 Sep 1834, son of Gabriel Andersson Sippola and Lisa Isaksdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1812-1842_uk132/294.htm
+    type: record
+  - id: sshy-kauhava-rk-1839-sippola-42
+    title: "SSHY Kauhava rippikirja 1839–1846, image 42: Sippola household — Gabriel Andersson (b. 15 Apr 1795), Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela), son Isak (b. 4 Sep 1834); probable grandparents Anders Hemmingsson (b. 1 Feb 1764) and Anna Jacobsdotter (b. 14 Dec 1761) on same page"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1839-1846_uk127-128/42.htm
+    type: record
+  - id: sshy-kauhava-syn-1835-sanna
+    title: "SSHY Kauhava syntyneet 1812–1842, image 320: Sanna Paulina, born 17 Sep baptised 20 Sep 1835, daughter of Gustaf Mattsson Annala and Lisa Johansdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1812-1842_uk132/320.htm
+    type: record
+  - id: sshy-kauhava-rk-1839-annala-75
+    title: "SSHY Kauhava rippikirja 1839–1846, image 75: Annala household — Gustaf Mattsson (b. 1792), Lisa Johansdotter (b. 1803, from Pernoja), daughter Sanna Paulina (b. 17 Sep 1835)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1839-1846_uk127-128/75.htm
+    type: record
+  - id: lennonwylie-pt-l-1868
+    title: "Lennon Wylie: Belfast / Province of Ulster Directory 1868, Londonderry street directory — negative check, no William Warke (Grocer) or James Morrison (Van-Man)"
+    url: https://www.lennonwylie.co.uk/PT_Lpage1868.htm
+    type: index
+  - id: lennonwylie-pt-l-1894
+    title: "Lennon Wylie: Belfast / Province of Ulster Directory 1894, Londonderry street directory — negative check, no William Warke (Grocer) or James Morrison (Van-Man)"
+    url: https://www.lennonwylie.co.uk/PT_L1894.htm
+    type: index
+  - id: libraryireland-ulster-1910-londonderry
+    title: "Library Ireland: Ulster Directory 1910, Londonderry — negative check, no William Warke (Grocer) or James Morrison (Van-Man)"
+    url: https://www.libraryireland.com/UlsterDirectory1910/Londonderry.php
+    type: index
+  - id: ie-birth-robert-wark-1871-newtownlimavady
+    title: "IrishGenealogy GRO civil birth (unverified lead): Robert Wark, Group Reg ID 11876073, born 29 Jun 1871 at Cloonaghmore, Tamlaghtfinlagan, Newtownlimavady RD; father William Wark, Farmer (not Grocer)"
+    url: https://www.irishgenealogy.ie/view/?record_id=cibi-11876073
+    type: record

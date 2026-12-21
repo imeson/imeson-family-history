@@ -7,11 +7,45 @@ confidence: P
 also_known_as:
   - Iisakki Kangas
   - Isak Kangas
+  - Isak Gabrielsson Sippola
+  - Isak Gabrielsson Kankaanpää
+birth:
+  date: 4 Sep 1834
+  place: Kauhava, Finland
+  confidence: P
+  sources: [sshy-kauhava-syn-1834-isak, sshy-kauhava-rk-1839-sippola-42]
+parents:
+  father: gabriel-andersson-sippola
+  mother: lisa-isaksdotter-sippola
+  confidence: P
+  sources: [sshy-kauhava-syn-1834-isak, sshy-kauhava-rk-1839-sippola-42]
 spouses:
   - person: sanna-annala
-notes: Named as the bride's father in the 1898 Ishpeming marriage register. An "Iisakki Ollinpoika Kangas" went to the United States in 1891 as a Laestadian minister; the name is the only link (U). Lapua is the best parish to test (Kangas and Annala farms; passport clusters) but unproven.
+    marriage:
+      date: 19 Dec 1859
+      place: Kauhava, Finland
+      confidence: P
+      sources: [sshy-kauhava-vih-1859-isak-sanna]
+facts:
+  - type: Birth register (Kauhava candidate)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 294: Isak, born 4 Sep baptised 7 Sep 1834, son of Gabriel Andersson Sippola and Lisa Isaksdotter (C for this Kauhava entry; P as identity with Isaac Kangas named on Amalia's 1898 Ishpeming marriage)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1834-isak]
+  - type: Marriage (Kauhava candidate)
+    text: "SSHY Kauhava vihityt 1846–1885, image 26: Isak Gabrielsson Sippola married Susanna Paulina Gustafsdotter Haapala on 19 Dec 1859 (C for the Kauhava marriage; P as this couple = Isaac Kangas & Sanna Annala)."
+    confidence: P
+    sources: [sshy-kauhava-vih-1859-isak-sanna]
+  - type: Household (Kauhava candidate)
+    text: "SSHY Kauhava rippikirja 1869–1878, image 278: at Annala Kankaanpää (croft name commonly shortened to Kangas) with wife Sanna Paulina and daughter Amalia (b. 21 Dec 1875) (C for the household; P identity with Michigan Isaac Kangas)."
+    confidence: P
+    sources: [sshy-kauhava-rk-1869-kankaanpaa-278]
+notes: "Named as the bride's father in the 1898 Ishpeming marriage register (C for that naming). Strongest parish candidate (P) is Isak Gabrielsson of Sippola / Kankaanpää, Kauhava — matches given name Isak, croft Kangas/Kankaanpää, and wife Sanna Paulina from Annala. Identity stays P until a 1879–1899 emigration or US record closes the gap. An earlier 'Iisakki Ollinpoika Kangas' Laestadian-minister lead remains U and is not this man."
 open_questions:
-  - Confirm parish (Lapua / Kurikka / Laihia leads) and whether he emigrated.
+  - Confirm 1879–1899 move/emigration from Kauhava (SSHY member-only communion books) and US arrival as Kangas.
 sources:
   - fs-img-marr-1898
   - siirtolaisuus-kangas-amalia
+  - sshy-kauhava-syn-1834-isak
+  - sshy-kauhava-vih-1859-isak-sanna
+  - sshy-kauhava-rk-1869-kankaanpaa-278
+  - sshy-kauhava-rk-1839-sippola-42

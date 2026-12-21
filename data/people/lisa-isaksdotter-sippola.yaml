@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lisa-isaksdotter-sippola
+name: Lisa Isaksdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Lisa Isaksdotter (from Hannuksela)
+birth:
+  date: 6 Nov 1796
+  place: Hannuksela, Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1839-sippola-42]
+spouses:
+  - person: gabriel-andersson-sippola
+facts:
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1839–1846, image 42: Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela), wife of Gabriel Andersson Sippola, mother of Isak (b. 4 Sep 1834) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1839-sippola-42]
+  - type: Birth register (son)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 294: mother of Isak, born 4 Sep baptised 7 Sep 1834 (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1834-isak]
+notes: "Kauhava Sippola mother (C on SSHY records). Linked as probable grandmother (P) of Amalia Kangas pending emigration confirmation."
+sources: [sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak]

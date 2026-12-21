@@ -3,24 +3,55 @@ id: erik-nilsson-1746
 name: Erik Nilsson
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Erich Nilsson
+  - Eric Nilsson
 birth:
   date: 26 Apr 1746
   place: Skärstad, Jönköping, Sweden
   confidence: C
-  sources: [ra-olmstad-ai9-stomgard]
+  sources: [ra-olmstad-ai9-stomgard, ra-skarstad-c2-1746-erik]
+parents:
+  father: nils-eriksson
+  mother: maria-persdotter
+  confidence: C
+  sources: [ra-skarstad-c2-1746-erik]
 spouses:
   - person: kerstin-hakansdotter
+    marriage:
+      date: 5 Jun 1775
+      place: Skärstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-skarstad-c2-1775-erik-kerstin]
 facts:
+  - type: Birth register
+    text: "Skärstad C:2, p. 84 (C0023090_00090): Eric, born 28 Apr baptised 4 May 1746 at Gillinge Skattegård, Skärstad, son of Nils Eriksson and Maria Persdotter (C)."
+    confidence: C
+    sources: [ra-skarstad-c2-1746-erik]
+  - type: Marriage
+    text: "Skärstad C:2, p. 71 (C0023090_00043): married 5 June 1775 — Drängen Eric Nilsson i Berghem Östergård and Kjerstin Håkansdr i Berghem Hallagård (C)."
+    confidence: C
+    sources: [ra-skarstad-c2-1775-erik-kerstin]
   - type: Household
     text: "Ölmstad A I/9 (1806–1810), p. 210–211, Ölmst. Stomg.: Erik Nilsson (b. 26/4 1746, Skärstad) with H. Kerstin Håkansd. (b. 1749, Skärstad) and children including D. Marit (b. 1/2 1792, Ölmstad — still at home through 1810)."
     confidence: C
     sources: [ra-olmstad-ai9-stomgard]
+  - type: Household
+    text: "Ölmstad A I/10 (1811–1815), fol. 104, Ölmsta Storgård (C0023776_00114): Erik Nilsson (b. 28/4 1746, Skärstad) with H. Kerstin Håkansdotter (b. 1749, Skärstad) and D. Marit (b. 1/2 1792); Marit moved to Udderyd (fol. 16, C0023776_00024) where she married Sven Persson on 9 Feb 1812 (C)."
+    confidence: C
+    sources: [ra-olmstad-ai10-stomgard-p104, ra-olmstad-ai10-udderyd-p16, ra-olmstad-ei1-1812-sven-marit]
   - type: Birth register (daughter)
     text: "Ölmstad C:3, 1 Feb 1792: father of Marit with wife Kierstin Håkansdotter at Ölmstad Stomgård."
     confidence: C
     sources: [ra-olmstad-c3-1792-marit]
-notes: "Probable father (P) of Marit Eriksdotter of Udderyd: the Ölmstad Stomgård household and matching 1 Feb 1792 birth align with Udderyd Marit's corrected birth date, but the 1811–1812 move from Stomgård to Udderyd is not yet confirmed in A I/10."
-sources: [ra-olmstad-ai9-stomgard, ra-olmstad-c3-1792-marit]
+conflicts:
+  - "Displayed birth date left at 26 Apr 1746 (from Ölmstad A I/9 writing 26/4 1746). Skärstad C:2 birth register and Ölmstad A I/10 list 28 Apr 1746 (C). Same man."
+notes: "Confirmed father (C) of Marit Eriksdotter of Udderyd: Ölmstad A I/10 shows D. Marit still at Ölmsta Storgård with parents, then moving to Udderyd before her 1812 marriage. Parents Nils Eriksson and Maria Persdotter confirmed (C) from Skärstad C:2."
+sources:
+  - ra-olmstad-ai9-stomgard
+  - ra-olmstad-ai10-stomgard-p104
+  - ra-olmstad-ai10-udderyd-p16
+  - ra-olmstad-c3-1792-marit
+  - ra-skarstad-c2-1746-erik
+  - ra-skarstad-c2-1775-erik-kerstin

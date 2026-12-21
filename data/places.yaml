@@ -70,6 +70,15 @@ hubs:
       - Korplax
       - Räiha
       - Raiha
+      - Kauhava
+      - Annala
+      - Kankaanpää
+      - Kankaanpaa
+      - Sippola
+      - Hannuksela
+      - Alakylä
+      - Alakyla
+      - Pernoja
       - Ostrobothnia
       - /^Finland$/i
 
@@ -151,6 +160,9 @@ hubs:
       - Ballycarry
       - St Johnston
       - Strabane
+      - Newtownlimavady
+      - Cloonaghmore
+      - Tamlaghtfinlagan
       - Ulster
       - /^Ireland$/i
 

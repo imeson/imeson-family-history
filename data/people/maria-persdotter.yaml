@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-persdotter
+name: Maria Persdotter
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: nils-eriksson
+facts:
+  - type: Birth register (son)
+    text: "Skärstad C:2, p. 84 (C0023090_00090): named as mother of Eric, born 28 Apr baptised 4 May 1746 at Gillinge Skattegård, with husband Nils Eriksson."
+    confidence: C
+    sources: [ra-skarstad-c2-1746-erik]
+notes: "Confirmed mother (C) of Erik Nilsson of Skärstad / Ölmstad Stomgård."
+sources: [ra-skarstad-c2-1746-erik]

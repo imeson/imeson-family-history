@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gabriel-andersson-sippola
+name: Gabriel Andersson Sippola
+sex: M
+living: false
+confidence: P
+birth:
+  date: 15 Apr 1795
+  place: Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1839-sippola-42]
+spouses:
+  - person: lisa-isaksdotter-sippola
+facts:
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1839–1846, image 42: Gabriel Andersson (b. 15 Apr 1795) with Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela) and son Isak (b. 4 Sep 1834) (C for this Kauhava household)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1839-sippola-42]
+  - type: Birth register (son)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 294: father of Isak, born 4 Sep baptised 7 Sep 1834, with wife Lisa Isaksdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1834-isak]
+  - type: Research note (probable parents)
+    text: "Same communion-book page lists Anders Hemmingsson (b. 1 Feb 1764) and Anna Jacobsdotter (b. 14 Dec 1761) as probable parents (P); not added as people pending a clearer birth/marriage link."
+    confidence: P
+    sources: [sshy-kauhava-rk-1839-sippola-42]
+notes: "Kauhava Sippola household head (C on SSHY records). Linked as probable grandfather (P) of Amalia Kangas pending 1879–1899 emigration confirmation that Isaac Kangas is Isak Gabrielsson of Kankaanpää."
+sources: [sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak]

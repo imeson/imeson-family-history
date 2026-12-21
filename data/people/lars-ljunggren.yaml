@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lars-ljunggren
+name: Mäster Lars Ljunggren
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Lars Ljunggren
+  - Master smith Lars Ljunggren
+spouses:
+  - person: kierstin-nilsdotter
+facts:
+  - type: Occupation
+    text: "Master smith (mäster) at Rogberga. Explains both son's patronymic Peter Larsson and surname Petter Ljunggren."
+    confidence: C
+    sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven]
+  - type: Birth register (son)
+    text: "Rogberga C:2, p. 236 (C0022971_00131): named as father of Petter, born 1 Sep baptised 4 Sep 1757, with wife Kierstin Nilsdotter."
+    confidence: C
+    sources: [ra-rogberga-c2-1757-petter]
+  - type: Children
+    text: "Older son Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C)."
+    confidence: C
+    sources: [ra-rogberga-c2-1754-sven]
+notes: "Confirmed father (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad."
+sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven]

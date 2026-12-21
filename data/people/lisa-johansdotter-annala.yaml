@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lisa-johansdotter-annala
+name: Lisa Johansdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Lisa Johansdotter (from Pernoja)
+birth:
+  date: "1803"
+  place: Pernoja, Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1839-annala-75]
+spouses:
+  - person: gustaf-mattsson-annala
+facts:
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1839–1846, image 75: Lisa Johansdotter (b. 1803, from Pernoja), wife of Gustaf Mattsson Annala, mother of Sanna Paulina (b. 17 Sep 1835) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1839-annala-75]
+  - type: Birth register (daughter)
+    text: "SSHY Kauhava syntyneet 1812–1842, image 320: mother of Sanna Paulina, born 17 Sep baptised 20 Sep 1835 (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1835-sanna]
+notes: "Kauhava Annala mother (C on SSHY records). Linked as probable grandmother (P) of Amalia Kangas pending emigration confirmation."
+sources: [sshy-kauhava-rk-1839-annala-75, sshy-kauhava-syn-1835-sanna]

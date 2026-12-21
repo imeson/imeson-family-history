@@ -9,18 +9,40 @@ also_known_as:
   - Petter Liungren
   - Smeden Petter Ljunggren
 birth:
-  date: "1757"
+  date: 1 Sep 1757
   place: Rogberga, Jönköping, Sweden
   confidence: C
-  sources: [ra-olmstad-ai8-haknarp-p54]
+  sources: [ra-rogberga-c2-1757-petter, ra-olmstad-ai8-haknarp-p54]
 death:
   date: 9 Jun 1802
   place: Håknarps torp, Ölmstad, Jönköping, Sweden
   confidence: C
   sources: [ra-olmstad-f1-1802-petter, ra-olmstad-ai8-haknarp-p54]
+parents:
+  father: lars-ljunggren
+  mother: kierstin-nilsdotter
+  confidence: C
+  sources: [ra-rogberga-c2-1757-petter]
 spouses:
   - person: ingrid-carlsdotter
+    marriage:
+      date: 27 Dec 1794
+      place: Ölmstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-olmstad-ei1-1794-petter-ingrid]
 facts:
+  - type: Birth register
+    text: "Rogberga C:2, p. 236 (C0022971_00131): Petter, born 1 Sep baptised 4 Sep 1757, son of Mäster Lars Ljunggren and Kierstin Nilsdotter (C). Master-smith father explains both patronymic Peter Larsson and surname Petter Ljunggren."
+    confidence: C
+    sources: [ra-rogberga-c2-1757-petter]
+  - type: Siblings
+    text: "Older brother Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C)."
+    confidence: C
+    sources: [ra-rogberga-c2-1754-sven]
+  - type: Marriage
+    text: "Ölmstad E I/1, 1794 entry 8 (C0023792_00013): married 27 Dec 1794 — Drängen Petter Liungren and pigan Ingrid Carlsdotter i Ölmsta Norregård (C)."
+    confidence: C
+    sources: [ra-olmstad-ei1-1794-petter-ingrid]
   - type: Occupation
     text: "Blacksmith (smeden) at Håknarps torp Trägården, Ölmstad. Named 'Smeden Petter Liungren' on daughter Britta's April 1802 birth entry."
     confidence: C
@@ -33,5 +55,11 @@ facts:
     text: "Full children with Ingrid Carlsdotter at Håknarp torp (Ölmstad A I/8 p. 54; family arrived 1800 from Ingeryd): Magnus b. 7 May 1795; Christina (Stina) b. 16 Apr 1797; Fredrich b. 6 Apr 1799; Britta b. 13 Apr 1802 (C)."
     confidence: C
     sources: [ra-olmstad-ai8-haknarp-p54]
-notes: "Confirmed father (C) of Britta Pettersdotter: named as blacksmith Petter Liungren on her Ölmstad C:3 birth and as Peter Larsson (b. 1757 Rogberga) in Ölmstad A I/8 p. 54."
-sources: [ra-olmstad-ai8-haknarp-p54, ra-olmstad-f1-1802-petter, ra-olmstad-c3-1802-britta]
+notes: "Confirmed father (C) of Britta Pettersdotter: named as blacksmith Petter Liungren on her Ölmstad C:3 birth and as Peter Larsson (b. 1757 Rogberga) in Ölmstad A I/8 p. 54. Exact birth 1 Sep 1757 and parents Mäster Lars Ljunggren & Kierstin Nilsdotter confirmed (C) from Rogberga C:2."
+sources:
+  - ra-rogberga-c2-1757-petter
+  - ra-rogberga-c2-1754-sven
+  - ra-olmstad-ei1-1794-petter-ingrid
+  - ra-olmstad-ai8-haknarp-p54
+  - ra-olmstad-f1-1802-petter
+  - ra-olmstad-c3-1802-britta

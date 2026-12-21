@@ -19,5 +19,18 @@ facts:
     text: "Only William Wark marriage in Londonderry RD 1845–1874 is William Wark × Eliza Stewart, 2 Apr 1858 (cima-3282946): groom Labourer, son of Daniel Wark. Doubtful (U) as this man's marriage — occupation does not match Grocer; do not re-pull as confirmed."
     confidence: U
     sources: [ie-marr-william-wark-stewart-1858]
+  - type: Research note (Ulster directories negative)
+    text: "Pass 10 negative check (C) across 1868–1910 Ulster/Londonderry street directories (Lennon Wylie 1868 and 1894; Library Ireland Ulster Directory 1910 Londonderry): zero entries for William Warke (Grocer) or James Morrison (Van-Man)."
+    confidence: C
+    sources:
+      - lennonwylie-pt-l-1868
+      - lennonwylie-pt-l-1894
+      - libraryireland-ulster-1910-londonderry
 notes: "Father of tailor Robert Warke of Derry / St Johnston (C from the 1894 marriage register). Distinct from grandson William Warke (b. 23 Jun 1898, St Johnston)."
-sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, ie-marr-william-wark-stewart-1858]
+sources:
+  - ie-marr-robert-warke-morrison-1894
+  - ie-img-marr-robert-warke-morrison-1894
+  - ie-marr-william-wark-stewart-1858
+  - lennonwylie-pt-l-1868
+  - lennonwylie-pt-l-1894
+  - libraryireland-ulster-1910-londonderry

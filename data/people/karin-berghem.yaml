@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karin-berghem
+name: Karin
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Karin (patronymic unclear)
+spouses:
+  - person: hakan-persson
+facts:
+  - type: Birth register (daughter)
+    text: "Skärstad C:2, p. 108 (C0023090_00102): named as mother (Karin) of Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, with husband Håkan Persson. Given name and motherhood confirmed (C); patronymic not readable on this entry (U)."
+    confidence: C
+    sources: [ra-skarstad-c2-1749-kerstin]
+notes: "Confirmed mother (C) of Kerstin Håkansdotter. Patronymic left unknown (U) pending a clearer household or marriage entry."
+open_questions:
+  - Recover Karin's patronymic from a Skärstad household or marriage book.
+sources: [ra-skarstad-c2-1749-kerstin]
