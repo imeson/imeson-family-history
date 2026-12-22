@@ -9,6 +9,7 @@ also_known_as:
   - Peter Reveer
   - Peter Rivers
   - Peter Rever
+  - Peter Reviere Senr
 birth:
   date: about 1678
   confidence: U
@@ -32,16 +33,40 @@ spouses:
         - fs-K8JQ-1XG
 facts:
   - type: Land
-    text: "Owned land in Lancaster Co., Virginia, 1704–1726 (Lancaster Deed Book 11, as cited on WikiTree Rivoire-1): 50 acres in 1704; 210 acres from Daniel McCarty in 1719; on 24 Dec 1725 deeded land to son and heir apparent Peter Rivers Jr., with remainder to John Rivers (second son) and Wm Rivers (third son)."
+    text: "24 Dec 1725 deed of gift (Lancaster Co., Virginia, Deed Book 11, pp. 277–278; FamilySearch film 007820284, image 152), visually verified: \"Peter Reviere Senr of St. Marys White Chappel parish in the County of Lancaster, Planter\" (signed with his mark X) to \"Peter Reviere Junr of the parish and County aforesaid, Taylor, Son & Heir apparent\", 100 acres of Peter Sr.'s home tract for life and to the heirs of his body, with remainder to \"John Reviere Second Son\" then \"Wm Reviere Third Son\". Witnesses Giles Robinson (his mark) and Nathaniel Carpenter. Livery & Seizin (turf and twig) same day on p. 278. Acknowledged by Peter Reviere Sr. in open Lancaster County Court on 12 January 1725/6 (Test T. Edwards Cl Cur)."
+    confidence: C
+    sources:
+      - fs-img-lancaster-deed-1725-gift
+  - type: Court
+    text: "Appeared in open Lancaster County Court on 12 January 1725/6 to acknowledge the 24 Dec 1725 deed of gift to Peter Reviere Junr (Deed Book 11, p. 278). Confirms he was alive after 1 Dec 1725."
+    confidence: C
+    sources:
+      - fs-img-lancaster-deed-1725-gift
+  - type: Land
+    text: "9 Nov 1725 purchase (Lancaster Co., Virginia, Deed Book 11, p. 279; FamilySearch film 007820284, image 153), visually verified (\"Alderson's deed to Rivers\"): John Alderson of St. Mary's White Chapel Parish sold 120 acres in that parish (part of a 1671 Thomas Chetwood patent, adjoining \"the sd Peter Riviere\") to Peter Riviere of St. Mary's White Chapel Parish for £20 4s. Accounts for 120 of the previously missing 153 acres in Lonnie H. Lee's 413-acre total."
+    confidence: C
+    sources:
+      - fs-img-lancaster-deed-1725-alderson
+  - type: Land
+    text: "Other Lancaster Co. land cited on WikiTree Rivoire-1 and by Lonnie H. Lee (Deed Book 11): 50 acres in 1704; 210 acres from Daniel McCarty in 1719. Together with the verified 120-acre Alderson purchase (260 + 120 = 380), about 33 acres of Lee's 413-acre total remain unaccounted for in opened images (pp. 125-126, 174-175, 227-228 not yet read)."
     confidence: P
     sources:
       - wikitree-rivoire-1
+      - lee-huguenot-rappahannock
+      - fs-img-lancaster-deed-1725-alderson
+  - type: Estate (son)
+    text: "Son Peter Reviere/Revere Junr died intestate by Oct 1737: Lancaster Order Book 8 (image 300), 14 Oct 1737, appraisement of the estate of \"Peter Riviere Junr decd\" returned by George Brent admr and ordered recorded; Wills & Inventories 13 (image 42), 19 Oct / 11 Nov 1737, inventory totaled £37-14-2 including \"To ye widow for Coffin & Funl Expen... £1-10-0\"; Edwin Conway & Wm Tayloe settled £26-11-6 due from the estate to Wm Kirk dec'd. Visually verified on FamilySearch."
+    confidence: C
+    sources:
+      - fs-img-lancaster-ob8-1737-riviere
+      - fs-img-lancaster-wi13-1737-riviere
   - type: Origin and identity
-    text: "Huguenot historian Lonnie H. Lee lists \"Pierre Riviere\" as a refugee landowner who acquired 413 acres in Lancaster through purchases between 1705 and 1726, citing Lancaster County Deed Book 11, pp. 125-126, 174-175, 227-228 and 279-280. No record yet found states that he was born in France."
+    text: "Huguenot historian Lonnie H. Lee lists \"Pierre Riviere\" as a refugee landowner who acquired 413 acres in Lancaster through purchases between 1705 and 1726, citing Lancaster County Deed Book 11, pp. 125-126, 174-175, 227-228 and 279-280. No record yet found states that he was born in France. The verified 1725 deeds place him in St. Mary's White Chapel Parish (not Christ Church Parish), occupation Planter, signing with a mark."
     confidence: U
     sources:
       - lee-huguenot-rappahannock
       - wikitree-rivoire-1
+      - fs-img-lancaster-deed-1725-gift
   - type: Possible first record
     text: "A \"Pierre Rivers\" signed the French refugees' petition from Manakin Town to Governor Nicholson (undated, about 1700-1701; Huguenot Emigration to Virginia, p. 59). Same name, period and refugee community, but nothing yet ties the signer to Lancaster County."
     confidence: U
@@ -54,14 +79,19 @@ facts:
       - nnvhs-magazine-index
       - fswiki-lancaster-genealogies
 conflicts:
+  - "Death date: some online trees give 1 Dec 1725. He acknowledged a deed in open Lancaster County Court on 12 January 1725/6, so he was alive then. Displayed death remains about 1725/26 (P)."
   - "Arrival: a WikiTree profile (seen as a search summary only) says he left Southampton in July 1700 and arrived 20 Oct 1700. No Riviere or Rivers was found on the three surviving 1700-1701 ship lists, and the ship of 20 Oct 1700 has no known list, so the claim cannot be checked."
   - "Birth: about 1678 (FamilySearch tree) vs 1664 (WikiTree). No record found for either."
 open_questions:
   - Get Bryant's 2009 article and book; they should cite the records for his origin, wife and children.
-  - Read the four Deed Book 11 entries. The purchases noted above (50 and 210 acres) account for only 260 of the 413 acres.
+  - Read Deed Book 11, pp. 125-126, 174-175 and 227-228 (about 33 acres of Lee's 413-acre total still unaccounted for after the verified 120-acre Alderson purchase).
   - Birth in France is not stated in any opened record (U only).
-notes: "Earliest known man of the Lancaster Co., Virginia, Revere/Riveer/Rivers family. Online trees that give him parents in Blois and Sainte-Foy-la-Grande come from confusion with Paul Revere's unrelated Rivoire family of Boston (Sainte-Foy-la-Grande was Apollos Rivoire's hometown). Treat that parentage as U, probably wrong. FamilySearch tree PWGQ-MCC."
+notes: "Earliest known man of the Lancaster Co., Virginia, Revere/Riveer/Rivers family. Online trees that give him parents in Blois and Sainte-Foy-la-Grande come from confusion with Paul Revere's unrelated Rivoire family of Boston (Sainte-Foy-la-Grande was Apollos Rivoire's hometown). Treat that parentage as U, probably wrong. FamilySearch tree PWGQ-MCC. Parish of record in 1725 was St. Mary's White Chapel, not Christ Church."
 sources:
+  - fs-img-lancaster-deed-1725-gift
+  - fs-img-lancaster-deed-1725-alderson
+  - fs-img-lancaster-ob8-1737-riviere
+  - fs-img-lancaster-wi13-1737-riviere
   - huguenotmanakin-ship-lists
   - wikitree-rivoire-1
   - lee-huguenot-rappahannock
