@@ -9,5 +9,6 @@ svg .couple{stroke:#7d6436}svg .pc,svg .pc.fan{stroke:#a08a5a}svg .rowline{strok
 .genlabel{color:#6d5c3e;border-color:#cdb98a}.genlabel b{color:#4c3d25}
 .controls button{background:#fffaf0;border-color:var(--gold);color:var(--ink);font-family:inherit}
 .legend{background:#fffaf0;border-color:var(--gold);border-radius:3px;font-size:16px;line-height:1.35}.bl small{font-size:14px}
+.legend-close{color:#6d5c3e;border-radius:3px}.legend-close:hover,.legend-close:focus-visible{background:rgba(139,105,20,.1);color:var(--ink)}.legend-close:focus-visible{outline-color:var(--accent)}
 .treelink,#toast{background:var(--accent);color:#fff8e8}.treelink{border-radius:3px}.treelink:hover{background:#6f2219;color:#fff8e8}#toast a{color:#ffe2a0}#toast{font-size:16px}
 @media (max-width:640px){body.treepage header.top .brand{width:auto;flex:1;font-size:21px}body.treepage .searchbox{flex:1 0 100%}}

@@ -170,6 +170,53 @@
     e.preventDefault();
   });
   // legend
+  var legend = document.getElementById('legend');
+  var legendSummary = legend ? legend.querySelector('summary') : null;
+  var legendClose = legend ? legend.querySelector('.legend-close') : null;
+  function setLegendOpen(open) {
+    if (!legend) return;
+    legend.open = !!open;
+  }
+  function syncLegendExpanded() {
+    if (!legend || !legendSummary) return;
+    legendSummary.setAttribute('aria-expanded', legend.open ? 'true' : 'false');
+  }
+  function closeLegend(returnFocus) {
+    if (!legend || !legend.open) return;
+    setLegendOpen(false);
+    syncLegendExpanded();
+    if (returnFocus && legendSummary) legendSummary.focus();
+  }
+  if (legend && legendSummary) {
+    syncLegendExpanded();
+    legend.addEventListener('toggle', syncLegendExpanded);
+    // Close button in the panel corner.
+    if (legendClose) {
+      legendClose.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        closeLegend(true);
+      });
+    }
+    // Tap/click the open panel body (not interactive controls) to dismiss.
+    legend.addEventListener('click', function (e) {
+      if (!legend.open) return;
+      if (e.target.closest('summary, a, button, input, label, select, textarea')) return;
+      closeLegend(true);
+    });
+    // Outside click/tap closes the legend. Summary toggle-again is native.
+    document.addEventListener('pointerdown', function (e) {
+      if (!legend.open) return;
+      if (legend.contains(e.target)) return;
+      closeLegend(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && legend.open) {
+        e.preventDefault();
+        closeLegend(true);
+      }
+    });
+  }
   var sibs = document.getElementById('sibs'); sibs.checked = mode === 'full';
   sibs.onchange = function () { mode = sibs.checked ? 'full' : 'compact'; localStorage.setItem('fh-mode', mode); render(); if (highlighted && D.layouts[mode].nodes.some(function (n) { return n.id === highlighted; })) center(highlighted, T.k, false); else fit(false); };
   // Photos on cards: default OFF. Only turn on when localStorage explicitly stores '1'.

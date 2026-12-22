@@ -27,8 +27,14 @@ svg .rowline{stroke:#e3ddcf;stroke-width:1;stroke-dasharray:2 10}
 .controls{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;z-index:15}
 .controls button{width:46px;height:46px;border-radius:50%;border:1px solid #cbc3b2;background:#fff;font-size:20px;font-weight:600;color:#22303f;box-shadow:0 2px 6px rgba(0,0,0,.15);cursor:pointer}
 .controls button#zfit,.controls button#zroot{font-size:12.5px}
-.legend{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15;background:rgba(255,255,255,.96);border:1px solid #d8d1c2;border-radius:10px;padding:8px 12px;max-width:min(340px,calc(100vw - 90px));font-size:13.5px;box-shadow:0 2px 10px rgba(0,0,0,.12);max-height:70vh;overflow:auto}
-.legend summary{cursor:pointer;font-weight:650}.legend .opt{display:block;margin:8px 0}
+.legend{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15;background:rgba(255,255,255,.96);border:1px solid #d8d1c2;border-radius:10px;padding:8px 12px;max-width:min(340px,calc(100vw - 90px));font-size:13.5px;box-shadow:0 2px 10px rgba(0,0,0,.12);max-height:70vh;overflow:hidden}
+.legend[open]{cursor:pointer}
+.legend summary{cursor:pointer;font-weight:650;list-style-position:outside;padding-right:40px}.legend summary::-webkit-details-marker{margin-inline-end:6px}
+.legend-body{overflow:auto;max-height:calc(70vh - 2.75rem);overscroll-behavior:contain;margin-right:-4px;padding-right:4px}
+.legend .opt{display:block;margin:8px 0;cursor:pointer}
+.legend-close{position:absolute;top:2px;right:2px;z-index:2;width:40px;height:40px;padding:0;margin:0;border:0;border-radius:8px;background:transparent;color:#5d5546;font:inherit;font-size:26px;font-weight:400;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.legend-close:hover,.legend-close:focus-visible{background:rgba(0,0,0,.06);color:#22303f;outline:2px solid transparent}
+.legend-close:focus-visible{outline:2px solid #22303f;outline-offset:1px}
 .bl{display:grid;grid-template-columns:14px 1fr;column-gap:8px;align-items:center;color:var(--ink);text-decoration:none;margin:5px 0}.bl i{width:14px;height:14px;border-radius:3px;background:var(--bc);grid-row:span 2}.bl small{color:var(--muted);font-size:11.5px}
 .confkey{margin-top:8px}.confkey .conf{margin-left:6px}
 .searchbox{position:relative;flex:1;min-width:150px;max-width:380px}
