@@ -62,6 +62,11 @@ facts:
     confidence: C
     sources:
       - ontario-perth-methodist-marriages-imeson
+  - type: Census
+    text: "1950 U.S. Census, Alpena, Alpena Co., Michigan, ED 4-14, Sheet 3 (3 Apr 1950), Sample Line 18: George John Imeson, age 87, Father-in-law, Widowed, born Canada (not naturalized), unable to work; living with daughter Jean B. (Imeson) Reicks (50, born Canada) and son-in-law Humphrey H. Reicks (54, Electrician, Power Co.). Sample line confirms same residence in 1949, both parents born in Canada, and highest grade completed S4 (4th grade)."
+    confidence: C
+    sources:
+      - census1950-alpena-imeson-reicks
 conflicts:
   - "Birthplace: Drummond vs Perth (both Lanark Co.)."
   - 'Parents: John Imeson and Mary Smith (1950 death certificate KF4P-W47); John Imeson and "Donnda Smith" (1888 marriage); three son-side records name Smith/Dorinda; Willis only in compiled sources (Find a Grave / Lanark Origins). Father John is probable (P); mother unresolved (U).'
@@ -69,3 +74,4 @@ notes: "From Lanark County woolen-mill life to Alpena, Michigan: George John man
 sources:
   - fs-KF4P-W47
   - ontario-perth-methodist-marriages-imeson
+  - census1950-alpena-imeson-reicks

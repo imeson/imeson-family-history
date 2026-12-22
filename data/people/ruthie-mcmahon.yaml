@@ -20,12 +20,21 @@ burial:
   confidence: C
   sources:
     - gbuff-ruthie
+also_known_as:
+  - Ruth E. McMahon
 parents:
   father: john-mcmahon
   mother: mary-dufrisne
   confidence: C
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950), Sample Line 18: Ruth E. McMahon, age 24, daughter in John M. and Mary J. McMahon household; same residence in 1949, both parents born U.S., completed high school (S12)."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 sources:
   - gbuff-ruthie
   - gbuff-george
   - nora-obit
   - verne-obit
+  - census1950-breen-mcmahon

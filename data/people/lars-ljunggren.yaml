@@ -7,6 +7,16 @@ confidence: C
 also_known_as:
   - Lars Ljunggren
   - Master smith Lars Ljunggren
+birth:
+  date: "1720"
+  place: Ljungarum, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai7-norregard-ljunggren]
+death:
+  date: "1793"
+  place: Ölmstad, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai7-norregard-ljunggren]
 spouses:
   - person: kierstin-nilsdotter
 facts:
@@ -19,8 +29,12 @@ facts:
     confidence: C
     sources: [ra-rogberga-c2-1757-petter]
   - type: Children
-    text: "Older son Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C)."
+    text: "Older son Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C). Daughter Catarina Ljunggren, born 1758 at Bankeryd, Jönköping County (C, Ölmstad A I/7)."
     confidence: C
-    sources: [ra-rogberga-c2-1754-sven]
-notes: "Confirmed father (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad."
-sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven]
+    sources: [ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]
+  - type: Household
+    text: "Ölmstad A I/7, Ölmstad Norregård (C0023773_00179): Lars Ljunggren born 1720 in Ljungarum, arrived 1781 from Skärstad, died 1793 in Ölmstad (C)."
+    confidence: C
+    sources: [ra-olmstad-ai7-norregard-ljunggren]
+notes: "Confirmed father (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad; also of Sven (1754) and Catarina (1758, Bankeryd)."
+sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]

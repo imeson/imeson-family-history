@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catarina-ljunggren-1758
+name: Catarina Ljunggren
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1758"
+  place: Bankeryd, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai7-norregard-ljunggren]
+parents:
+  father: lars-ljunggren
+  mother: kierstin-nilsdotter
+  confidence: C
+  sources: [ra-olmstad-ai7-norregard-ljunggren]
+facts:
+  - type: Household
+    text: "Ölmstad A I/7, Ölmstad Norregård (C0023773_00179): Catarina Ljunggren (b. 1758, Bankeryd) listed with parents Lars Ljunggren and Kierstin Nilsdotter; in 1796 moved to Skärstad with newlyweds Petter Ljunggren & Ingrid Carlsdotter and mother Kierstin (C)."
+    confidence: C
+    sources: [ra-olmstad-ai7-norregard-ljunggren]
+notes: "Confirmed sister (C) of Petter Ljunggren / Peter Larsson."
+sources: [ra-olmstad-ai7-norregard-ljunggren]

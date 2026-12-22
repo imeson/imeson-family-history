@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-morrison-1868
+name: John Morrison
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1867–1868
+  place: County Londonderry, Ireland
+  confidence: C
+  sources: [nai-1901-bishop-street-morrison]
+parents:
+  father: james-morrison
+  confidence: C
+  sources: [nai-1901-bishop-street-morrison]
+facts:
+  - type: Census
+    text: "1901 Irish Census (NAI Form A nai000621439): Bishop Street, Londonderry — John Morrison, age 33, son, Plumber, Married, Presbyterian, in father James Morrison's household with sister Margaret."
+    confidence: C
+    sources: [nai-1901-bishop-street-morrison]
+notes: "Confirmed brother (C) of Elizabeth Mackey (Morrison) Warke via the 1901 Bishop Street household of their father James Morrison, Van Man."
+sources: [nai-1901-bishop-street-morrison]

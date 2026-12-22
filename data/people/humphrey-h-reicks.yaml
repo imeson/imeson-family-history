@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: humphrey-h-reicks
+name: Humphrey H. Reicks
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1895–1896
+  place: Alpena, Michigan
+  confidence: P
+  sources: [census1950-alpena-imeson-reicks]
+spouses:
+  - person: jean-imeson
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Alpena, Alpena Co., Michigan, ED 4-14, Sheet 3 (3 Apr 1950): Humphrey H. Reicks, age 54, Electrician, Power Co.; head of household with wife Jean B. (50, born Canada) and father-in-law George John Imeson (87)."
+    confidence: C
+    sources: [census1950-alpena-imeson-reicks]
+notes: "Son-in-law of George John Imeson; husband of Jean B. (Imeson) Reicks (C from the 1950 Alpena household)."
+sources: [census1950-alpena-imeson-reicks]

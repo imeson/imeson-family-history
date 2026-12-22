@@ -8,12 +8,12 @@ spouses:
   - person: karin-berghem
 facts:
   - type: Birth register (daughter)
-    text: "Skärstad C:2, p. 108 (C0023090_00102): named as father of Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, with wife Karin."
+    text: "Skärstad C:2, p. 108 (C0023090_00102): named as father of Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, with wife H. Karin Biörnsd: (Karin Björnsdotter)."
     confidence: C
     sources: [ra-skarstad-c2-1749-kerstin]
   - type: Marriage (daughter)
     text: "Skärstad C:2, p. 71 (C0023090_00043): daughter's 5 June 1775 marriage entry places the bride at Berghem Hallagård."
     confidence: C
     sources: [ra-skarstad-c2-1775-erik-kerstin]
-notes: "Confirmed father (C) of Kerstin Håkansdotter of Berghem Hallagård, Skärstad."
-sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1775-erik-kerstin]
+notes: "Confirmed father (C) of Kerstin Håkansdotter of Berghem Hallagård, Skärstad; wife Karin Björnsdotter (C)."
+sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent, ra-skarstad-c2-1775-erik-kerstin]

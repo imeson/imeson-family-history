@@ -4,10 +4,24 @@ name: Billy McMahon
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - William J. McMahon
+birth:
+  date: about 1922–1923
+  place: Michigan
+  confidence: C
+  sources:
+    - census1950-breen-mcmahon
 parents:
   father: john-mcmahon
   mother: mary-dufrisne
   confidence: C
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950): William J. McMahon, age 27, son, auto machine operator, in John M. and Mary J. McMahon household."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 open_questions:
   - Possibly William J. McMahon (1923-1965, USNR WWII) of Foster City Cemetery; not verified.
 sources:
@@ -15,3 +29,4 @@ sources:
   - gbuff-george
   - nora-obit
   - verne-obit
+  - census1950-breen-mcmahon

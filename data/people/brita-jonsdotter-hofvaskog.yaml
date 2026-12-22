@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: brita-jonsdotter-hofvaskog
+name: Brita Jonsdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 27 Dec 1724
+  place: Ölmstad, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai6-hofvaskog]
+spouses:
+  - person: carl-jonsson-soldat
+facts:
+  - type: Household
+    text: "Ölmstad A I/6, image 33 (C0023772_00033): Brita Jonsdotter (b. 27 Dec 1724), wife of Soldaten Carl Jönsson at Höfvaskog (C for this household)."
+    confidence: C
+    sources: [ra-olmstad-ai6-hofvaskog]
+  - type: Birth register (daughter)
+    text: "Ölmstad C:2, image 175 (C0023790_00175): mother of Ingrid, born 3 Apr baptised 7 Apr 1771 at Höfvaskogs Soldatetorp (C for that baptism; P as mother of Ingrid Carlsdotter b. 13 Jan 1771)."
+    confidence: C
+    sources: [ra-olmstad-c2-1771-ingrid]
+notes: "Probable mother (P) of Ingrid Carlsdotter (b. 13 Jan 1771 per husförhör). Pending Höfvaskog backstuga check in A I/7."
+sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid]

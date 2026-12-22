@@ -38,6 +38,12 @@ facts:
     confidence: C
     sources:
       - fs-MSMV-L1Y
+  - type: Residence
+    text: "Pennsylvania stopover before Michigan: son James P. McMahon reported born Pennsylvania and aged 73 in the 1950 Breen Township household of brother John M. McMahon — Patrick & Nora lived in Pennsylvania ca. 1876–1877 before settling in Norway/Hardwood, Michigan (C)."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 open_questions:
   - Irish county of origin, immigration and marriage.
-sources: []
+sources:
+  - census1950-breen-mcmahon

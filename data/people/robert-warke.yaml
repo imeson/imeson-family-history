@@ -6,9 +6,9 @@ living: false
 confidence: C
 birth:
   date: about 1872
-  place: County Londonderry or County Donegal, Ireland
-  confidence: U
-  sources: [donegal-1901-stjohnston, sbn-warke-robert]
+  place: County Londonderry, Ireland
+  confidence: C
+  sources: [nai-1901-st-johnstown-warke]
 parents:
   father: william-warke-grocer
   confidence: C
@@ -26,13 +26,17 @@ facts:
     confidence: C
     sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
   - type: Census
-    text: "1901 St Johnston town, Taughboyne, Donegal, house 31: head, Presbyterian, tailor & clothier, age 28, born Londonderry; wife Lizzie; children Lilly, Robert, Willie (2), James."
-    confidence: P
-    sources: [donegal-1901-stjohnston]
+    text: "1901 Irish Census (NAI Form A nai000689913): St. Johnstown, County Donegal, house 34 — Robert Warke, age 28, Head, Presbyterian, Tailor and Clothier, born County Derry; wife Lizzie (28, Tailoress, b. Co. Derry); children Lilly (6, b. Co. Derry), Robert (4), Willie (2), James (1); visitor Madgie McGovern (13). Primary NAI form upgrades the earlier Donegal Genealogy transcription (U → C)."
+    confidence: C
+    sources: [nai-1901-st-johnstown-warke]
   - type: Census
-    text: Indexed again at St Johnstown in 1911 with children including Willie ~1899.
-    confidence: P
-    sources: [sbn-warke-robert, sbn-warke-willie]
+    text: "1911 Irish Census (NAI Form A nai002128585): St. Johnstown Town, County Donegal, house 38 — Robert Warke, age 39, Father, Tailor, Married, with eight living children: Lilly (16), Robert (14, Tailor), Willie (12), James (11), Maggie (8), Annie (6), Emily (4), and Kathlian (1, Daughter). Wife Elizabeth was visiting her father in Londonderry that night. Kathlian = daughter Catherine Warke (b. 11 May 1909)."
+    confidence: C
+    sources: [nai-1911-st-johnstown-warke, nai-1911-creggan-road-morrison-warke, ie-birth-catherine-warke-1909]
+  - type: Census
+    text: "1926 Census of Ireland (C negative): zero Warke/Wark households remained in County Donegal / St. Johnstown — the family had left by 1926."
+    confidence: C
+    sources: [nai-1926-donegal-warke-neg]
   - type: Children (civil births)
     text: "Strabane-district Warke births 1896–1915 with mother Morrison form one family with this Robert and Elizabeth (Morrison) Warke (P as a set; C for each index/register entry). See Lizzie's page for the full sibling list and URLs."
     confidence: P
@@ -61,11 +65,16 @@ facts:
     confidence: U
     sources: [ie-birth-robert-wark-1871-newtownlimavady]
 conflicts:
-  - "Birthplace: Londonderry (1901) vs Co. Donegal (1911 index)."
+  - "Resolved (C): 1911 'Kathlian' (age 1, Daughter) is Catherine Warke (b. 11 May 1909), not a second wife — Elizabeth was visiting James Morrison in Londonderry on census night."
+  - "Birthplace: County Derry on the primary 1901 NAI form (C); earlier secondary index noise about Donegal is superseded."
 open_questions:
   - Robert's own civil birth (~1872–74); Londonderry 1874 (8609273) is ruled out; Newtownlimavady 1871 (11876073) father is Farmer not Grocer — keep searching Coleraine / Irvinestown and other fallbacks.
-notes: "Father of evangelist William Warke of Saint Johnston. Confirmed (C) as the tailor who married Elizabeth Mackey Morrison in Derry on 16 Jan 1894, and as father on William's 23 Jun 1898 St Johnston birth. Son of William Warke, Grocer (C). The 1901 St Johnston household is the only Warke family there."
+notes: "Father of evangelist William Warke of Saint Johnston. Confirmed (C) as the tailor who married Elizabeth Mackey Morrison in Derry on 16 Jan 1894, and as father on William's 23 Jun 1898 St Johnston birth. Son of William Warke, Grocer (C). Primary NAI 1901/1911 forms; gone from Donegal by the 1926 census."
 sources:
+  - nai-1901-st-johnstown-warke
+  - nai-1911-st-johnstown-warke
+  - nai-1911-creggan-road-morrison-warke
+  - nai-1926-donegal-warke-neg
   - donegal-1901-stjohnston
   - sbn-warke-robert
   - ie-marr-robert-warke-morrison-1894

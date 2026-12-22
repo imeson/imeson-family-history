@@ -38,10 +38,16 @@ facts:
     confidence: C
     sources:
       - fs-XQYZ-5N6
+  - type: Census
+    text: "1950 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950): John M. McMahon (66, b. Michigan) with wife Mary J. (60, b. Michigan), daughter Ruth E. (24), son William J. (27, auto machine operator), and unmarried older brother James P. McMahon (73, born Pennsylvania)."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
   - type: News
     text: 'Iron Mountain Daily News, 20 Sep 1923: deputies destroyed a still on "the farm of John McMahon" near Foster City.'
     confidence: U
     sources:
       - dcl-fcnews
 notes: 12 children per the obituaries of his children.
-sources: []
+sources:
+  - census1950-breen-mcmahon

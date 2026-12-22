@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-t-whitman
+name: William T. Whitman
+sex: M
+living: false
+confidence: C
+birth:
+  date: about 1927–1928
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources: [census1950-tyler-sheet16-mary]
+parents:
+  mother: ella-hill-whitman
+  confidence: C
+  sources: [census1950-tyler-sheet16-mary]
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Tyler, Smith Co., Texas, N. Bois d'Arc (no street number), ED 212-31, Sheet 16 (7 Apr 1950): William T. Whitman, age 22, nephew in aunt Mary (Hill) Riviere's household; truck driver at the bottling works."
+    confidence: C
+    sources: [census1950-tyler-sheet16-mary, census1950-tyler-mary-riviere]
+notes: "Nephew of Mary (Hill) Riviere; son of her widowed sister Ella H. Whitman (C from the 1950 Tyler household)."
+sources:
+  - census1950-tyler-sheet16-mary
+  - census1950-tyler-mary-riviere

@@ -26,9 +26,9 @@ spouses:
       sources: [ra-skarstad-c2-1775-erik-kerstin]
 facts:
   - type: Birth register
-    text: "Skärstad C:2, p. 108 (C0023090_00102): Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and Karin (C for given name/motherhood; Karin's patronymic unclear, U)."
+    text: "Skärstad C:2, p. 108 (C0023090_00102): Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and H. Karin Biörnsd: (Karin Björnsdotter, C)."
     confidence: C
-    sources: [ra-skarstad-c2-1749-kerstin]
+    sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent]
   - type: Marriage
     text: "Skärstad C:2, p. 71 (C0023090_00043): married 5 June 1775 — Drängen Eric Nilsson i Berghem Östergård and Kjerstin Håkansdr i Berghem Hallagård (C)."
     confidence: C
@@ -45,10 +45,11 @@ facts:
     text: "Ölmstad C:3, 1 Feb 1792: mother of Marit with husband Erich Nilsson at Ölmstad Stomgård."
     confidence: C
     sources: [ra-olmstad-c3-1792-marit]
-notes: "Confirmed mother (C) of Marit Eriksdotter of Udderyd via Ölmstad A I/10 Storgård → Udderyd household link. Parents Håkan Persson and Karin confirmed (C) from Skärstad C:2."
+notes: "Confirmed mother (C) of Marit Eriksdotter of Udderyd via Ölmstad A I/10 Storgård → Udderyd household link. Parents Håkan Persson and Karin Björnsdotter confirmed (C) from Skärstad C:2 (1749 baptism + 1751 godparent)."
 sources:
   - ra-olmstad-ai9-stomgard
   - ra-olmstad-ai10-stomgard-p104
   - ra-olmstad-c3-1792-marit
   - ra-skarstad-c2-1749-kerstin
+  - ra-skarstad-c2-1751-karin-godparent
   - ra-skarstad-c2-1775-erik-kerstin

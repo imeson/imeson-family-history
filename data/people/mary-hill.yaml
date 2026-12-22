@@ -6,6 +6,7 @@ living: false
 confidence: C
 also_known_as:
   - Mary Hill Riviere
+  - Mrs. Roy Riviere
 birth:
   date: 30 Oct 1900
   place: Tyler, Smith Co., Texas
@@ -28,6 +29,14 @@ parents:
   mother: elizabeth-sailes
   confidence: C
 spouses:
+  - person: roy-reaves-riviere-sr
+    marriage:
+      date: 23 Sep 1922
+      confidence: C
+      sources:
+        - tyler-courier-1920-24-index
+        - fag-39756124
+        - fag-208116710
   - name: Wilbert Welby Edwards (1903-1981)
     marriage:
       date: "1961"
@@ -39,13 +48,39 @@ facts:
     text: >-
       A 23 Sep 1949 Texas Jewish Post advertisement for Riviere Dr. Pepper Bottling Co. (North Bois
       d'Arc Avenue, Tyler; bottlers of Dr. Pepper and Delaware Punch) names "Mrs. Roy Riviere"
-      alongside J. Carl Lochner — very probably Mary after Roy's July 1948 death.
-    confidence: P
+      alongside J. Carl Lochner.
+    confidence: C
     sources:
       - texas-jewish-post-1949-09-23
+      - census1950-tyler-sheet16-mary
+  - type: Census
+    text: >-
+      1950 U.S. Census, Tyler, Smith Co., Texas, N. Bois d'Arc (no street number), ED 212-31, Sheet 16,
+      Line 2 (7 Apr 1950): Mary Riviere, age 49, widowed, worked 55 hrs/week as bookkeeper at
+      "Bottling wks" in her own business (O) — confirming that "Mrs. Roy Riviere" in the Sep 1949 ad
+      was Mary (Hill) Riviere (C). Household also includes widowed sister Ella H. Whitman (45, clerk
+      at draft board) and nephew William T. Whitman (22, truck driver at the bottling works).
+    confidence: C
+    sources:
+      - census1950-tyler-mary-riviere
+      - census1950-tyler-sheet16-mary
+  - type: Census
+    text: >-
+      1950 U.S. Census, same ED 212-31, Sheet 15, Line 28: immediately next door on N. Bois d'Arc —
+      J. Carl Lochner (33, b. Oklahoma), mgr. of bottling wks, private employee (P) for Bottling Co,
+      54 hrs/week — proving Mary owned the bottling works in April 1950 while Lochner was her
+      salaried manager before later buying it (C; purchased by May 1954 per Sooner Magazine).
+    confidence: C
+    sources:
+      - census1950-tyler-sheet15-lochner
+      - sooner-mag-1954-05-lochner
 notes: Marie Riviere Gibson's obituary names her grandfather as Dr. Robert Hill, Presbyterian pastor in Dallas and Tyler, which matches Find a Grave's parent links for Mary. Married Roy Reaves Riviere Sr. on 23 Sep 1922 (C, Tyler Daily Courier-Times 1920–24 index).
 sources:
   - fag-208116710
   - marie-gibson-obit
   - texas-jewish-post-1949-09-23
   - tyler-courier-1920-24-index
+  - census1950-tyler-mary-riviere
+  - census1950-tyler-sheet16-mary
+  - census1950-tyler-sheet15-lochner
+  - sooner-mag-1954-05-lochner

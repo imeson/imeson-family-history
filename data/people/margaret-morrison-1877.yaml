@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaret-morrison-1877
+name: Margaret Morrison
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1876–1877
+  place: County Londonderry, Ireland
+  confidence: C
+  sources: [nai-1901-bishop-street-morrison]
+parents:
+  father: james-morrison
+  confidence: C
+  sources: [nai-1901-bishop-street-morrison]
+facts:
+  - type: Census
+    text: "1901 Irish Census (NAI Form A nai000621439): Bishop Street, Londonderry — Margaret Morrison, age 24, daughter, House Keeper, Not Married, Presbyterian, in father James Morrison's household with brother John."
+    confidence: C
+    sources: [nai-1901-bishop-street-morrison]
+notes: "Confirmed sister (C) of Elizabeth Mackey (Morrison) Warke via the 1901 Bishop Street household of their father James Morrison, Van Man."
+sources: [nai-1901-bishop-street-morrison]

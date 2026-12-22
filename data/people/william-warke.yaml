@@ -56,11 +56,17 @@ facts:
       - bp-matoaca
       - bp-stark
   - type: Census
-    text: "Matches Willie (age 2) in the 1901 Robert and Lizzie Warke household at St Johnston, the only Warke family there."
+    text: "1901 Irish Census (NAI): Willie (age 2) in the Robert and Lizzie Warke household at St. Johnstown, County Donegal — the only Warke family there."
     confidence: C
     sources:
+      - nai-1901-st-johnstown-warke
       - donegal-1901-stjohnston
       - sbn-warke-willie
+  - type: Census
+    text: "1911 Irish Census (NAI): Willie (age 12) in father Robert Warke's St. Johnstown Town household with siblings including Kathlian (Catherine)."
+    confidence: C
+    sources:
+      - nai-1911-st-johnstown-warke
   - type: Social Security
     text: SSDI William Warke, SSN issued Illinois, b. 23 Jun 1898, d. Sep 1974, last residence MI 48823.
     confidence: C
@@ -71,8 +77,7 @@ conflicts:
   - Other Donegal Williams of similar age (Dromore; Pettigoe) are less likely because they were not in St Johnston.
 open_questions:
   - Immigration record and full naturalization file images.
-  - Confirm the 1911 St Johnstown form to settle the Kathlian indexing issue (see Lizzie).
-notes: "William grew up Presbyterian in Saint Johnston, County Donegal—the tailor's son Willie of the 1901 census. His civil birth (C) names parents Robert Warke, Tailor, and Elizabeth formerly Morrison. He later told a nine-minute Gospel Hall testimony of conversion at nearby Sion Mills in 1916 and of preaching across North America. He married Eleanor Forrest in Cook County in 1930, named a son William Robert, and is buried at Lansing."
+notes: "William grew up Presbyterian in Saint Johnston, County Donegal—the tailor's son Willie of the 1901/1911 NAI census forms. His civil birth (C) names parents Robert Warke, Tailor, and Elizabeth formerly Morrison. He later told a nine-minute Gospel Hall testimony of conversion at nearby Sion Mills in 1916 and of preaching across North America. He married Eleanor Forrest in Cook County in 1930, named a son William Robert, and is buried at Lansing."
 audio:
   - title: William Warke testimony of salvation (about 9 minutes)
     url: https://gospelhallaudio.s3.amazonaws.com/wp-content/uploads/2019/08/18211011/William-Warke-Testimony-9.25.mp3
@@ -80,6 +85,8 @@ audio:
 sources:
   - ie-birth-william-warke-1898
   - ie-img-birth-william-warke-1898
+  - nai-1901-st-johnstown-warke
+  - nai-1911-st-johnstown-warke
   - wikitree-warke
   - cotyrone-stj
   - gospelhall
