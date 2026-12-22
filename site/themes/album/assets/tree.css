@@ -1,0 +1,13 @@
+/* The zoomable tree in the album's colours. Loaded after /assets/tree.css. */
+body.treepage{background:var(--cloth);font-size:16px}
+body.treepage header.top{width:100%;box-sizing:border-box;max-width:none;padding-block:8px}
+body.treepage .treehead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;margin:0}
+#viewport{background:radial-gradient(circle at 50% 30%,#faf4e5,#eddfbe)}
+.card{background:#fffaf0;border-color:#b79f6b;border-radius:3px}.card.k-sibling{background:#f8efd9}.card .nm{font-weight:600;font-size:16px;line-height:1.1}.card .ls{font-size:14px}
+.card.k-root{box-shadow:0 0 0 3px var(--accent)}.card.hl{box-shadow:0 0 0 4px var(--gold),0 6px 20px rgba(0,0,0,.25)}
+svg .couple{stroke:#7d6436}svg .pc,svg .pc.fan{stroke:#a08a5a}svg .rowline{stroke:#d8c698}
+.genlabel{color:#6d5c3e;border-color:#cdb98a}.genlabel b{color:#4c3d25}
+.controls button{background:#fffaf0;border-color:var(--gold);color:var(--ink);font-family:inherit}
+.legend{background:#fffaf0;border-color:var(--gold);border-radius:3px;font-size:16px;line-height:1.35}.bl small{font-size:14px}
+.treelink,#toast{background:var(--accent);color:#fff8e8}.treelink{border-radius:3px}.treelink:hover{background:#6f2219;color:#fff8e8}#toast a{color:#ffe2a0}#toast{font-size:16px}
+@media (max-width:640px){body.treepage header.top .brand{width:auto;flex:1;font-size:21px}body.treepage .searchbox{flex:1 0 100%}}

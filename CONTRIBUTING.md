@@ -11,6 +11,7 @@ website.
 | One file per person | `data/people/<id>.yaml` (for example `data/people/roger-imeson.yaml`) |
 | Every source (record, obituary, census, book, website) | `data/sources.yaml` |
 | Regional place hubs for the Migrations map | `data/places.yaml` |
+| Front page: greeting, featured stories, journey map | `data/front-page.yaml` |
 | Small images of key records | `static/records/` |
 | Site title, start person, family-line colours | `site.config.json` |
 
@@ -24,7 +25,7 @@ Every fact can carry `confidence:`
 
 * **C (confirmed)**: two or more independent sources agree, or an official record plus an obituary.
 * **P (probable)**: one compiled tree, or a strong circumstantial match.
-* **U (unverified)**: family-provided only, or a weak or conflicting source.
+* **U (unproven)**: family-provided only, or a weak or conflicting source.
 
 If sources disagree, do not pick a side silently. Add an entry under `conflicts:`. If
 something still needs looking up, add it under `open_questions:`.
@@ -134,6 +135,21 @@ military:
 
 `possible: true` puts the person in the Possible / historical list. Do not add a
 `military` block for living people: the Insights page omits them.
+
+## Tell someone's story (optional)
+
+Add `story:` to a person to open their page with a few paragraphs in plain words. Only say what the
+facts on the page support, and say "the family says" for memories. `[[person-id]]` makes a link.
+
+```yaml
+story:
+  - John was the son of a German estate administrator in the Crimea.
+  - In the winter of 1893 he and [[maria-hildenbrand]] packed up five children and left.
+```
+
+Without a `story:`, the page uses any entries in `data/interesting-history.yaml` that name the
+person. A portrait can carry `focus: 62% 60%` to say which part of the picture to keep when it is
+cropped to a frame.
 
 ## Living people (privacy rule)
 

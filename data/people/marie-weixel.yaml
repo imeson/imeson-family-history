@@ -48,6 +48,7 @@ images:
     caption: "Victor and Mary (Weixel) Bellon, portrait from The Bellon Family binder."
     source: bellon-binder-photos
     portrait: true
+    focus: 4% 60%
   - file: photos/marie-bellon-funeral-card.jpg
     caption: "Marie Bellon funeral/memorial card (binder p. 358; born May 9, 1903)."
     source: bellon-binder-photos

@@ -4,8 +4,10 @@
 //        node scripts/build.mjs --check  (validate data only)
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import YAML from 'yaml';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { loadFamily } from './load.mjs';
+import { createViews, validateFrontPage } from './views.mjs';
+import { esc, linkify, CONFTXT, badge } from './html.mjs';
 import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
 import { computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
 import { validatePlaces, computeMigrations } from './migrations.mjs';
@@ -13,46 +15,12 @@ import { validatePlaces, computeMigrations } from './migrations.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
 const CHECK_ONLY = process.argv.includes('--check');
-const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
 
 // ---------- load ----------
-const errors = [], warnings = [];
-const peopleDir = path.join(ROOT, 'data', 'people');
-const people = new Map();
-for (const f of fs.readdirSync(peopleDir).filter(f => f.endsWith('.yaml') || f.endsWith('.yml')).sort()) {
-  let p;
-  try { p = YAML.parse(fs.readFileSync(path.join(peopleDir, f), 'utf8')); }
-  catch (e) { errors.push(f + ': YAML error: ' + e.message); continue; }
-  if (!p || !p.id) { errors.push(f + ': missing id'); continue; }
-  if (p.id + '.yaml' !== f && p.id + '.yml' !== f) warnings.push(f + ': file name does not match id "' + p.id + '"');
-  if (people.has(p.id)) errors.push(f + ': duplicate id ' + p.id);
-  people.set(p.id, p);
-}
-const srcDoc = YAML.parse(fs.readFileSync(path.join(ROOT, 'data', 'sources.yaml'), 'utf8')) || {};
-const sources = new Map();
-for (const s of srcDoc.sources || []) { if (sources.has(s.id)) errors.push('sources.yaml: duplicate id ' + s.id); sources.set(s.id, s); }
-
-const interestingPath = path.join(ROOT, 'data', 'interesting-history.yaml');
-let interestingStories = [];
-if (!fs.existsSync(interestingPath)) {
-  errors.push('interesting-history.yaml: file not found');
-} else {
-  let interestingDoc;
-  try { interestingDoc = YAML.parse(fs.readFileSync(interestingPath, 'utf8')) || {}; }
-  catch (e) { errors.push('interesting-history.yaml: YAML error: ' + e.message); interestingDoc = {}; }
-  interestingStories = Array.isArray(interestingDoc.stories) ? interestingDoc.stories : [];
-  if (!Array.isArray(interestingDoc.stories)) errors.push('interesting-history.yaml: missing stories list');
-}
-
-const placesPath = path.join(ROOT, 'data', 'places.yaml');
-let placesDoc = null;
+// All reading of family data goes through load.mjs; nothing below this line opens a data file.
+const family = loadFamily(ROOT);
+const { config, people, sources, stories: interestingStories, placesDoc, frontPage, aboutHtml, errors, warnings } = family;
 let placesValidation = null;
-if (!fs.existsSync(placesPath)) {
-  errors.push('places.yaml: file not found');
-} else {
-  try { placesDoc = YAML.parse(fs.readFileSync(placesPath, 'utf8')); }
-  catch (e) { errors.push('places.yaml: YAML error: ' + e.message); }
-}
 
 // ---------- validate ----------
 const CONF = new Set(['C', 'P', 'U']);
@@ -66,9 +34,11 @@ for (const p of people.values()) {
   for (const k of ['birth', 'death', 'burial']) if (p[k]) { checkConf(w + '.' + k, p[k].confidence); checkSrc(w + '.' + k, p[k].sources); }
   if (p.parents) { for (const r of ['father', 'mother']) if (p.parents[r] && !people.has(p.parents[r])) errors.push(w + ': parent "' + p.parents[r] + '" not found'); checkConf(w + '.parents', p.parents.confidence); checkSrc(w + '.parents', p.parents.sources); }
   for (const s of p.spouses || []) { if (s.person && !people.has(s.person)) errors.push(w + ': spouse "' + s.person + '" not found'); if (s.marriage) { checkConf(w + '.marriage', s.marriage.confidence); checkSrc(w + '.marriage', s.marriage.sources); } }
+  if (p.story !== undefined && ![].concat(p.story).every(x => typeof x === 'string')) errors.push(w + ': story must be text, or a list of paragraphs');
+  for (const m of [].concat(p.story || []).join(' ').matchAll(/\[\[([a-z0-9-]+)\]\]/gi)) if (!people.has(m[1])) errors.push(w + ': story names "' + m[1] + '", which is not found');
   for (const f of p.facts || []) { checkConf(w + '.facts', f.confidence); checkSrc(w + '.facts', f.sources); }
   checkSrc(w, p.sources);
-  for (const im of p.images || []) { if (!fs.existsSync(path.join(ROOT, 'static', im.file))) errors.push(w + ': image not found static/' + im.file); if (im.source) checkSrc(w + '.images', [im.source]); }
+  for (const im of p.images || []) { if (!family.hasFile(im.file)) errors.push(w + ': image not found static/' + im.file); if (im.source) checkSrc(w + '.images', [im.source]); }
   for (const a of p.audio || []) { if (a.source) checkSrc(w + '.audio', [a.source]); if (!a.url) errors.push(w + ': audio entry missing url'); }
   if (p.origin && p.origin !== 'none' && typeof p.origin === 'object') {
     if (p.origin.flag && p.origin.flag !== 'none' && !FLAG_META[p.origin.flag]) errors.push(w + ': origin.flag "' + p.origin.flag + '" is not a known flag');
@@ -118,6 +88,7 @@ for (const t of config.trees || []) {
     }
   }
 }
+validateFrontPage(frontPage, { people, stories: interestingStories, hasFile: family.hasFile, errors });
 if (placesDoc) {
   placesValidation = validatePlaces(placesDoc, people, errors, warnings);
 }
@@ -305,27 +276,41 @@ const { ROOTID, gen, branch, branches, relName, rootFirst, layouts, onTree, tree
 const EXTRA = (config.trees || []).map(t => { if (!people.has(t.root)) { console.error('error: site.config.json trees: root "' + t.root + '" not found'); process.exit(1); } return { ...t, T: buildTree(t.root, t.branches || []) }; });
 for (const t of EXTRA) {
   if (treeData.people[t.root]) { treeData.people[t.root].tr = t.path; treeData.people[t.root].tl = 'Open ' + (t.navLabel || t.label); }
-  const back = t.T.treeData.people[ROOTID]; if (back) { back.tr = '/'; back.tl = 'Open ' + (config.treeLabel || rootFirst + "'s tree"); }
+  const back = t.T.treeData.people[ROOTID]; if (back) { back.tr = '/tree/'; back.tl = 'Open ' + (config.treeLabel || rootFirst + "'s tree"); }
 }
 
-// ---------- html helpers ----------
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const CONFTXT = { C: 'Confirmed', P: 'Probable', U: 'Unverified' };
-const badge = c => c ? '<span class="conf conf-' + esc(c) + '" title="' + esc(CONFTXT[c]) + '">' + esc(c) + '</span>' : '';
-const plink = id => { const p = people.get(id); return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>' + (lifespan(p) ? ' <span class="muted">(' + esc(lifespan(p)) + ')</span>' : ''); };
-const linkify = t => esc(t).replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" rel="noopener">$1</a>');
-function page({ title, body, desc = '', extraHead = '' }) {
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-    + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css">' + (config.allowIndexing ? '' : '<meta name="robots" content="noindex">') + extraHead + '</head><body>'
-    + '<header class="top"><a class="brand" href="/">' + esc(config.title) + '</a><nav><a href="/">Tree</a>' + EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join('') + '<a href="/people/">People</a><a href="/insights/">Insights</a><a href="/migrations/">Migrations</a><a href="/sources/">Sources</a><a href="/about/">About</a></nav></header>'
-    + body + '<footer class="foot">Built from the research data in this site\'s repository. Confidence: <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unverified. <a href="/family.ged">Download GEDCOM</a></footer></body></html>';
+// ---------- theme ----------
+const themeName = config.theme || 'album';
+const THEME_DIR = path.join(ROOT, 'site', 'themes', themeName);
+if (!/^[a-z0-9-]+$/.test(themeName) || !fs.existsSync(path.join(THEME_DIR, 'theme.mjs'))) {
+  console.error('error: site.config.json: theme "' + themeName + '" not found in site/themes/');
+  process.exit(1);
 }
+const { createTheme } = await import(pathToFileURL(path.join(THEME_DIR, 'theme.mjs')).href);
+const theme = createTheme({
+  title: config.title,
+  subtitle: config.subtitle || '',
+  noindex: !config.allowIndexing,
+  nav: [
+    { href: '/tree/', label: EXTRA.length ? config.treeLabel || 'Tree' : 'Tree' },
+    ...EXTRA.map(t => ({ href: t.path, label: t.navLabel || t.label })),
+    { href: '/trees/', label: 'Couples' },
+    { href: '/people/', label: 'People' },
+    { href: '/insights/', label: 'Insights' },
+    { href: '/migrations/', label: 'Migrations' },
+    { href: '/sources/', label: 'Sources' },
+    { href: '/about/', label: 'About' },
+  ],
+});
+const page = theme.page;
+const views = createViews({ config, people, sources, stories: interestingStories, frontPage, origins, children, spouses, siblingsOf, lifespan, main: MAIN, extra: EXTRA });
+const plink = id => { const p = people.get(id); return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>' + (lifespan(p) ? ' <span class="muted">(' + esc(lifespan(p)) + ')</span>' : ''); };
 
 function migrationsPage(migData) {
   const y0 = migData.yearRange.min, y1 = migData.yearRange.max;
   let h = '<main class="migrations">';
   h += '<div class="mig-head"><h1>Migrations</h1>';
-  h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unverified (U) stays hidden unless you opt in.</p></div>';
+  h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unproven (U) stays hidden unless you opt in.</p></div>';
   h += '<div class="mig-layout"><div class="mig-stage">';
   h += '<div class="mig-toolbar" role="toolbar" aria-label="Migration map controls">';
   h += '<div class="group" role="tablist" aria-label="Family side">';
@@ -339,7 +324,7 @@ function migrationsPage(migData) {
   h += '<button type="button" class="mig-btn" id="mig-play" disabled>Play</button>';
   h += '</div>';
   h += '<div class="group">';
-  h += '<label><input id="mig-include-u" type="checkbox"> Include unverified</label>';
+  h += '<label><input id="mig-include-u" type="checkbox"> Include unproven</label>';
   h += '<button type="button" class="mig-btn no-print" id="mig-print">Print / Save PDF</button>';
   h += '<button type="button" class="mig-btn no-print" id="mig-download">Download SVG</button>';
   h += '</div>';
@@ -407,7 +392,7 @@ function insightsPage() {
     const confRows = [
       { key: 'C', label: 'Confirmed', count: conf.C || 0 },
       { key: 'P', label: 'Probable', count: conf.P || 0 },
-      { key: 'U', label: 'Unverified', count: conf.U || 0 },
+      { key: 'U', label: 'Unproven', count: conf.U || 0 },
     ];
     const tip = (key, label, body) => infoTip('overall-' + sideKey + '-' + key, label, body);
     const gensWho = sideKey === 'combined'
@@ -475,7 +460,7 @@ function insightsPage() {
     html += '</div>';
 
     html += '<div class="conf-heading"><h3>Confidence breakdown</h3>'
-      + tip('confidence', 'Confidence breakdown', '<p><b>C</b> confirmed, <b>P</b> probable, and <b>U</b> unverified &mdash; the same badges used on person pages. Living relatives are included in these counts.</p>')
+      + tip('confidence', 'Confidence breakdown', '<p><b>C</b> confirmed, <b>P</b> probable, and <b>U</b> unproven &mdash; the same badges used on person pages. Living relatives are included in these counts.</p>')
       + '</div>';
     html += '<div class="conf-breakdown" role="img" aria-label="Confidence breakdown">';
     html += '<div class="conf-bar" aria-hidden="true">';
@@ -794,81 +779,6 @@ function insightsPage() {
   return h;
 }
 
-const srcList = new Map(); // per page numbering
-function cite(list) { if (!list?.length) return ''; return '<span class="cites">' + list.map(s => { const src = sources.get(s); if (!srcList.has(s)) srcList.set(s, srcList.size + 1); return '<a href="' + esc(src.url) + '" rel="noopener" title="' + esc(src.title) + '">[' + srcList.get(s) + ']</a>'; }).join('') + '</span>'; }
-function evRow(label, e) {
-  if (!e) return '';
-  return '<tr><th>' + label + '</th><td>' + esc(e.date || '') + (e.date && e.place ? ', ' : '') + esc(e.place || '') + ' ' + badge(e.confidence) + cite(e.sources) + '</td></tr>';
-}
-
-// ---------- person pages ----------
-function personPage(id) {
-  srcList.clear();
-  const p = people.get(id); const g = gen.get(id);
-  let rel = '';
-  if (id === ROOTID) rel = 'Root of this tree';
-  else if (g) rel = rootFirst + "'s " + relName(g, p.sex);
-  else { const sibOf = layouts.full.nodes.find(n => n.id === id && n.kind === 'sibling'); if (sibOf) { const og = gen.get(sibOf.of); rel = (sibOf.half ? 'Half-' : '') + (p.sex === 'M' ? 'brother' : p.sex === 'F' ? 'sister' : 'sibling') + ' of ' + (og === 0 ? rootFirst : rootFirst + "'s " + relName(og, people.get(sibOf.of).sex)); } }
-  let treePath = '/', inTree = onTree.has(id), brs = branches, brm = branch;
-  if (!gen.has(id) || id === ROOTID && false) for (const t of EXTRA) if (t.T.gen.has(id) || t.T.onTree.has(id)) {
-    treePath = t.path; inTree = t.T.onTree.has(id); brs = t.T.branches; brm = t.T.branch; const tg = t.T.gen.get(id);
-    if (tg === 0) rel = (rel ? rel + ', ' : '') + 'start of ' + t.label; else if (tg) rel = t.T.rootFirst + "'s " + t.T.relName(tg, p.sex);
-    else { const sb = t.T.layouts.full.nodes.find(n => n.id === id && n.kind === 'sibling'); if (sb) { const og = t.T.gen.get(sb.of); rel = (sb.half ? 'Half-' : '') + (p.sex === 'M' ? 'brother' : p.sex === 'F' ? 'sister' : 'sibling') + ' of ' + (og === 0 ? t.T.rootFirst : t.T.rootFirst + "'s " + t.T.relName(og, people.get(sb.of).sex)); } }
-    break;
-  }
-  const br = brs.find(b => b.key === brm.get(id));
-  const origin = origins.get(id);
-  let h = '<main class="person"><p class="crumbs"><a href="' + treePath + '?focus=' + esc(id) + '">Show on tree</a>' + EXTRA.filter(t => t.root === id).map(t => ' &middot; <a href="' + esc(t.path) + '">Open ' + esc(t.label) + ' &rarr;</a>').join('') + (inTree ? '' : ' <span class="muted">(this person is not drawn on the tree; use the links below)</span>') + '</p>';
-  h += '<h1 class="person-title">' + esc(p.name) + (origin?.show ? ' ' + flagImgHtml(origin, { size: 'page' }) : '') + '</h1><p class="sub">' + esc(lifespan(p)) + (rel ? ' &middot; ' + esc(rel) : '') + (br ? ' &middot; <span class="branch" style="--bc:' + esc(br.color) + '">' + esc(br.label) + ' line</span>' : '') + '</p>';
-  h += '<p>Overall: ' + badge(p.confidence) + ' ' + esc(CONFTXT[p.confidence] || '') + (p.living ? ' &middot; <span class="living">Living: names, places and years only</span>' : '') + '</p>';
-  if (origin?.show) {
-    h += '<p class="origin-line"><span class="origin-label">Origin:</span> ' + flagImgHtml(origin, { size: 'page' }) + ' ' + esc(origin.label) + ' ' + badge(origin.confidence) + ' <span class="muted">' + esc(origin.reason) + '</span></p>';
-  }
-  if (p.also_known_as?.length) h += '<p class="muted">Also recorded as: ' + p.also_known_as.map(esc).join('; ') + '</p>';
-  h += '<section><h2>Life events</h2><table class="facts">' + evRow('Born', p.birth) + evRow('Died', p.death) + evRow('Buried', p.burial);
-  if (!p.birth && !p.death && !p.burial) h += '<tr><td class="muted">No dates or places recorded' + (p.living ? ' (living person)' : '') + '.</td></tr>';
-  h += '</table></section>';
-  // family
-  h += '<section><h2>Family</h2><dl class="fam">';
-  const f = p.parents?.father, m = p.parents?.mother;
-  h += '<dt>Parents ' + (p.parents ? badge(p.parents.confidence) + cite(p.parents.sources) : '') + '</dt><dd>' + ([f, m].filter(Boolean).map(plink).join('<br>') || '<span class="muted">Not identified</span>') + '</dd>';
-  const sp = spouses.get(id); const named = (p.spouses || []).filter(s => s.name);
-  if ((sp && sp.size) || named.length) {
-    h += '<dt>Spouse(s)</dt><dd>';
-    for (const [sid, rec] of sp || []) { const mm = rec.marriage; h += '<div>' + plink(sid) + (mm ? ' &middot; married ' + esc([mm.date, mm.place].filter(Boolean).join(', ')) + ' ' + badge(mm.confidence) + cite(mm.sources) : '') + '</div>'; }
-    for (const s of named) { const mm = s.marriage; h += '<div>' + esc(s.name) + ' <span class="muted">(no page)</span>' + (mm ? ' &middot; married ' + esc([mm.date, mm.place].filter(Boolean).join(', ')) + ' ' + badge(mm.confidence) + cite(mm.sources) : (s.confidence ? ' ' + badge(s.confidence) : '')) + (s.note ? ' <span class="muted">' + esc(s.note) + '</span>' : '') + '</div>'; }
-    h += '</dd>';
-  }
-  const ch = children.get(id) || [];
-  if (ch.length) h += '<dt>Children</dt><dd>' + ch.map(c => { const cp = people.get(c); const other = [cp.parents?.father, cp.parents?.mother].find(x => x && x !== id); return plink(c) + ' ' + badge(cp.parents?.confidence) + (other && (spouses.get(id)?.size || 0) > 1 ? ' <span class="muted">with ' + esc(people.get(other).name) + '</span>' : ''); }).join('<br>') + '</dd>';
-  const sibs = siblingsOf(id);
-  if (sibs.length) h += '<dt>Siblings</dt><dd>' + sibs.map(([s, k]) => plink(s) + (k === 'half' ? ' <span class="muted">(half)</span>' : '')).join('<br>') + '</dd>';
-  h += '</dl></section>';
-  if (p.facts?.length) h += '<section><h2>Other facts</h2><ul class="factlist">' + p.facts.map(x => '<li><b>' + esc(x.type) + ':</b> ' + esc(x.text) + ' ' + badge(x.confidence) + cite(x.sources) + '</li>').join('') + '</ul></section>';
-  const asText = x => typeof x === 'string' ? x : Object.entries(x || {}).map(([k, v]) => k + (v != null && v !== '' ? ': ' + v : '')).join(' ');
-  if (p.conflicts?.length) h += '<section class="warn"><h2>Conflicts</h2><ul>' + p.conflicts.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
-  if (p.open_questions?.length) h += '<section class="open"><h2>Open questions</h2><ul>' + p.open_questions.map(x => '<li>' + linkify(asText(x)) + '</li>').join('') + '</ul></section>';
-  if (p.notes) h += '<section><h2>Notes</h2><p class="story">' + linkify(p.notes) + '</p></section>';
-  if (p.audio?.length) {
-    h += '<section><h2>Audio</h2>' + p.audio.map(a => {
-      const title = a.title || 'Audio';
-      return '<div class="audio"><p><b>' + esc(title) + '</b>' + (a.source ? ' ' + cite([a.source]) : '') + '</p>'
-        + (a.url ? '<audio controls preload="none" src="' + esc(a.url) + '"></audio><p class="muted small"><a href="' + esc(a.url) + '" rel="noopener">Open audio file</a></p>' : '')
-        + '</div>';
-    }).join('') + '</section>';
-  }
-  if (p.images?.length) {
-    const hasPhoto = p.images.some(im => String(im.file || '').startsWith('photos/'));
-    h += '<section><h2>' + (hasPhoto ? 'Photos &amp; records' : 'Records') + '</h2>' + p.images.map(im => '<figure class="' + (String(im.file || '').startsWith('photos/') ? 'photo' : 'record') + '"><a href="/' + esc(im.file) + '"><img loading="lazy" src="/' + esc(im.file) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' ' + cite([im.source]) + ' <a href="' + esc(sources.get(im.source).url) + '" rel="noopener">Source</a>' : '') + '</figcaption></figure>').join('') + '</section>';
-  }
-  // general sources (and number them)
-  cite(p.sources);
-  h += '<section><h2>Sources</h2><ol class="srclist">' + [...srcList.entries()].sort((a, b) => a[1] - b[1]).map(([s]) => { const src = sources.get(s); return '<li><a href="' + esc(src.url) + '" rel="noopener">' + esc(src.title) + '</a> <span class="muted">[' + esc(s) + ']</span></li>'; }).join('') + '</ol>' + (srcList.size ? '' : '<p class="muted">No sources yet.</p>') + '</section>';
-  const editUrl = config.repoUrl ? config.repoUrl.replace(/\/$/, '') + '/edit/' + (config.branch || 'main') + '/data/people/' + id + '.yaml' : null;
-  h += '<p class="edit">' + (editUrl ? '<a href="' + esc(editUrl) + '">Suggest a correction to this person</a>' : 'Data file: <code>data/people/' + esc(id) + '.yaml</code>') + '</p></main>';
-  return page({ title: p.name + ' | ' + config.title, desc: p.name + ' ' + lifespan(p), body: h });
-}
-
 // ---------- GEDCOM ----------
 const MON = { jan: 'JAN', feb: 'FEB', mar: 'MAR', apr: 'APR', may: 'MAY', jun: 'JUN', jul: 'JUL', aug: 'AUG', sep: 'SEP', oct: 'OCT', nov: 'NOV', dec: 'DEC' };
 function gedDate(d) {
@@ -927,14 +837,26 @@ const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(pa
 const copyDir = (from, to) => { if (!fs.existsSync(from)) return; for (const e of fs.readdirSync(from, { withFileTypes: true })) { const a = path.join(from, e.name), b = path.join(to, e.name); if (e.isDirectory()) { fs.mkdirSync(b, { recursive: true }); copyDir(a, b); } else { fs.mkdirSync(path.dirname(b), { recursive: true }); fs.copyFileSync(a, b); } } };
 copyDir(path.join(ROOT, 'static'), OUT);
 copyDir(path.join(ROOT, 'site', 'assets'), path.join(OUT, 'assets'));
+copyDir(path.join(THEME_DIR, 'assets'), path.join(OUT, 'assets', 'theme'));
 const treeTpl = fs.readFileSync(path.join(ROOT, 'site', 'tree.html'), 'utf8');
-const renderTree = (td, subtitle, nav, heading) => treeTpl
-  .replaceAll('%%ROBOTS%%', config.allowIndexing ? '' : '<meta name="robots" content="noindex">').replaceAll('%%TITLE%%', esc(config.title)).replaceAll('%%SUBTITLE%%', esc(subtitle || ''))
-  .replaceAll('%%TREENAV%%', nav).replaceAll('%%HEADING%%', heading ? '<div class="treehead">' + esc(heading) + '</div>' : '')
-  .replace('%%DATA%%', JSON.stringify(td).replace(/</g, '\\u003c'));
-write('index.html', renderTree(treeData, config.subtitle, EXTRA.map(t => '<a href="' + esc(t.path) + '">' + esc(t.navLabel || t.label) + '</a>').join(''), ''));
-for (const t of EXTRA) write(t.path.replace(/^\/|\/$/g, '') + '/index.html', renderTree(t.T.treeData, t.subtitle, '<a href="/">' + esc(config.treeLabel || rootFirst + "'s tree") + '</a>', t.label));
-for (const id of people.keys()) write('people/' + id + '/index.html', personPage(id));
+const renderTree = (td, heading, subtitle, current) => {
+  const parts = {
+    HEAD: theme.head({ title: heading + ' | ' + config.title, desc: subtitle || '', lockZoom: true }),
+    HEADER: theme.header({ current, treeSearch: true }),
+    HEADING: esc(heading),
+    DATA: JSON.stringify(td).replace(/</g, '\\u003c'),
+  };
+  return treeTpl.replace(/%%([A-Z]+)%%/g, (_, k) => parts[k]);
+};
+// The zoomable tree used to be the home page; keep old /?focus=... links working.
+write('index.html', theme.frontPage(views.front(), { extraHead: '<script>if(/[?&]focus=/.test(location.search))location.replace("/tree/"+location.search)<\/script>' }));
+write('tree/index.html', renderTree(treeData, config.treeLabel || rootFirst + "'s tree", config.subtitle, '/tree/'));
+for (const t of EXTRA) write(t.path.replace(/^\/|\/$/g, '') + '/index.html', renderTree(t.T.treeData, t.label, t.subtitle, t.path));
+const couples = views.couples();
+write('trees/index.html', theme.couplesPage(couples));
+for (const c of couples) write('trees/' + c.slug + '/index.html', theme.couplePage(c));
+for (const id of people.keys()) write('people/' + id + '/index.html', theme.personPage(views.person(id)));
+write('data/search.json', JSON.stringify(views.search()));
 // people index (honours ?first= from Insights)
 const sorted = [...people.values()].sort((a, b) => a.name.localeCompare(b.name));
 const peopleLis = sorted.map(p => {
@@ -946,6 +868,7 @@ const peopleLis = sorted.map(p => {
     + '</li>';
 }).join('');
 write('people/index.html', page({
+  current: '/people/',
   title: 'People | ' + config.title,
   body: '<main class="list"><h1>People (' + people.size + ')</h1>'
     + '<p id="first-note" class="filter-note" hidden></p>'
@@ -973,8 +896,8 @@ const types = [...new Set([...sources.values()].map(s => s.type || 'web'))].sort
 let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every source cited anywhere on the site. Finnish church-book images are free page scans from the Genealogical Society of Finland (SSHY). FamilySearch records need a free login to open.</p><input id="filter" type="search" placeholder="Filter sources" aria-label="Filter sources">';
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
-write('sources/index.html', page({ title: 'Sources | ' + config.title, body: sb }));
-write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
+write('sources/index.html', page({ current: '/sources/', title: 'Sources | ' + config.title, body: sb }));
+write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
 {
   if (!placesValidation?.places) {
     console.error('error: places.yaml validation failed; cannot build migrations page');
@@ -982,6 +905,7 @@ write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: '
   }
   const migData = computeMigrations(people, placesValidation.places, config);
   write('migrations/index.html', page({
+    current: '/migrations/',
     title: 'Migrations | ' + config.title,
     desc: 'Interactive map of family migrations across Europe, the Black Sea, and North America.',
     body: migrationsPage(migData),
@@ -989,9 +913,8 @@ write('insights/index.html', page({ title: 'Insights | ' + config.title, desc: '
   }));
   console.log('Migrations: ' + migData.hubs.length + ' hubs, ' + migData.hops.length + ' routes, years ' + migData.yearRange.min + '–' + migData.yearRange.max + '.');
 }
-const about = fs.readFileSync(path.join(ROOT, 'site', 'about.html'), 'utf8');
-write('about/index.html', page({ title: 'About | ' + config.title, body: '<main class="list">' + about + '</main>' }));
-write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the tree</a></p></main>' }));
+write('about/index.html', page({ current: '/about/', title: 'About | ' + config.title, body: '<main class="list prose">' + aboutHtml + '</main>' }));
+write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the front page</a></p></main>' }));
 write('family.ged', gedcom());
 write('data/people.json', JSON.stringify([...people.values()], null, 1));
 write('robots.txt', config.allowIndexing ? 'User-agent: *\nAllow: /\n' : 'User-agent: *\nDisallow: /\n');

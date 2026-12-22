@@ -49,6 +49,19 @@ spouses:
       confidence: P
       sources:
         - bellon-family-book
+story:
+  - >-
+    John was the son of a German estate administrator in the Crimea. The family says he spoke five
+    languages, translated letters for the neighbors, and played accordion in a South Russian
+    marching band.
+  - >-
+    In the winter of 1893 he and [[maria-hildenbrand]] packed up five children and left, by Warsaw,
+    Berlin and Hamburg. By spring they had reached Kulm, North Dakota, and then a sod house in
+    McIntosh County.
+  - >-
+    Later he ran the creamery at Lehr, where the floors were scoured white. He walked along the side
+    of the road, pulling his express wagon. Maria watched from the window until he came into view,
+    and then she put the water on to boil.
 facts:
   - type: Baptism
     text: '"Bellon, Johann Fredrich, 25 Jun 1862, Neusatz, father Johann Georg" (late entry, film 1884123-4, p. 421, reg. 57).'

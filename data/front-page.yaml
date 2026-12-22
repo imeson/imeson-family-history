@@ -1,0 +1,48 @@
+# The words and pictures on the front page. Everything here is optional.
+# {people} and {generations} are filled in from the data. Only feature people who have died.
+greeting: Come in, sit down!
+heading: The Imesons & the Bellons
+intro: >-
+  This is our family album: {people} people over {generations} generations. There are bakers,
+  sheep breeders and a barn that had Lawrence Welk in it.
+start:
+  person: johann-bellon
+  label: Start with John Bellon
+
+stories_heading: Three good ones to begin with
+stories:                            # ids from interesting-history.yaml
+  - story: johann-five-languages
+    person: johann-bellon
+    text: >-
+      The family says John spoke Turkish, Russian, German, Polish and English, and pulled his
+      express wagon home from work.
+    photo: photos/john-bellon-sr-portrait.jpg
+    photo_alt: Studio portrait of John Bellon Sr.
+    focus: 50% 22%
+  - story: blaise-bakery-guild
+    person: blaise-bellon-serre
+    title: The baker versus the guild
+    text: >-
+      Blaise baked white bread at Dürrmenz until the German bakers' guild took his utensils.
+      The letters of complaint survive.
+    art: bread
+  - story: victor-lawrence-welk
+    person: victor-bellon
+    title: Saturday night in Victor's barn
+    text: >-
+      He gave his 1932 barn a hardwood floor and held weekend dances. The family remembers
+      Lawrence Welk playing.
+    photo: photos/victor-mary-bellon-cropped.jpg
+    photo_alt: Victor and Mary Bellon
+    focus: 40% 50%
+
+journey:
+  heading: The long way to Lansing
+  intro: From a valley in the French Alps, by way of Württemberg, the Black Sea and a sod house in North Dakota.
+  stops:                            # label: which side of the dot the name sits on the map
+    - { place: Abriès, year: about 1667, person: blaise-bellon-serre, name: Blaise Bellon-Serre, lat: 44.8, long: 6.93, label: below, text: "Blaise Bellon-Serre is born in the Queyras valley, high in the French Alps." }
+    - { place: Dürrmenz, year: "1699", person: blaise-bellon-serre, name: Blaise Bellon-Serre, lat: 48.95, long: 8.85, label: above, text: "After a winter among the refugees in Switzerland, Blaise settles in Württemberg and bakes white bread." }
+    - { place: The Crimea, year: "1832", person: andreas-bellon, lat: 45.1, long: 34.2, label: below, text: "Andreas Bellon leaves Württemberg for the Black Sea and becomes a sheep breeder." }
+    - { place: Lehr, year: "1894", person: johann-bellon, lat: 46.28, long: -99.35, label: above, text: "John and Maria reach North Dakota with five children and start out in a sod house." }
+    - { place: Hardin, year: "1940", person: victor-bellon, lat: 45.73, long: -107.6, label: below, text: "Victor loses the Lehr farm in the Depression and moves the family to Montana." }
+    - { place: Lansing, year: by 1954, person: wesley-bellon, lat: 42.73, long: -84.55, label: below, text: "Wesley Bellon marries Gaynal Raiche in Michigan, and the line settles here." }

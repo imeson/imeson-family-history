@@ -60,6 +60,7 @@ images:
     caption: "Victor and Mary (Weixel) Bellon, portrait from The Bellon Family binder."
     source: bellon-binder-photos
     portrait: true
+    focus: 62% 60%
   - file: photos/victor-bellon-funeral-card.jpg
     caption: "Victor Bellon funeral/memorial card (binder p. 358)."
     source: bellon-binder-photos

@@ -1,6 +1,7 @@
 {
   "title": "Imeson & Bellon Family History",
   "subtitle": "Blake Imeson's ancestors on every line, with sources",
+  "theme": "album",
   "rootPerson": "blake-imeson",
   "repoUrl": "https://github.com/imeson/imeson-family-history",
   "branch": "main",
