@@ -6,14 +6,19 @@ import { FLAG_META } from './origin.mjs';
 const TITLES = /^(?:Dr|Rev(?:\.?\s*Dr)?|Pastor|Mrs|Mr|Miss|Ms|Prof)\.?\s+/i;
 const SUFFIX = /\s+(?:Jr\.?|Sr\.?|II|III|IV)\.?$/i;
 const PATRONYMIC = /(?:sson|dotter)$/i;
-const FARM_NAMES = new Set([
-  'witik', 'havela', 'havila', 'räiha', 'raiha', 'nissilä', 'nissila',
-]);
-// Parentheticals that are given-name expansions / nicknames, not maiden or farm names.
-const GIVEN_PARENS = new Set([
-  'alphina', 'anders', 'andrew sr.', 'andrew sr', 'bertrum', 'blaise', 'carl', 'christian',
-  'elizabeth', 'heinrich', 'joachim', 'margueritte', 'philip', 'susanna',
-]);
+// Name rules that only fit one family come from data/names.yaml:
+//   farm_names               names in brackets that are farm names, so they count as the surname
+//   given_names_in_brackets  names in brackets that are other forms of the given name
+//   surname_spellings        spellings counted as one surname: { name, variants }
+const nameKey = s => String(s || '').toLowerCase().replace(/[\s-]+/g, ' ').trim();
+
+export function compileNameRules(doc) {
+  const spellings = new Map();
+  for (const r of doc?.surname_spellings || []) for (const v of [r.name, ...(r.variants || [])]) spellings.set(nameKey(v), r.name);
+  const lower = list => new Set((list || []).map(x => String(x).toLowerCase()));
+  return { spellings, farmNames: lower(doc?.farm_names), givenNames: lower(doc?.given_names_in_brackets) };
+}
+const NO_RULES = compileNameRules(null);
 
 export function firstGivenName(name) {
   let s = String(name || '').trim();
@@ -44,7 +49,7 @@ function isPatronymic(s) {
   return PATRONYMIC.test(String(s || ''));
 }
 
-function isGivenParens(inner) {
+function isGivenParens(inner, rules) {
   const raw = String(inner || '').trim();
   if (!raw) return false;
   if (/\?/.test(raw)) return true;
@@ -56,20 +61,17 @@ function isGivenParens(inner) {
   }
   if (/^the younger$/i.test(raw)) return true;
   const t = raw.toLowerCase().replace(/\?/g, '');
-  return GIVEN_PARENS.has(t);
+  return rules.givenNames.has(t);
 }
 
-function isFarmName(inner) {
+function isFarmName(inner, rules) {
   const t = String(inner || '').trim().toLowerCase();
-  return FARM_NAMES.has(t);
+  return rules.farmNames.has(t);
 }
 
-export function normalizeSurname(s) {
+export function normalizeSurname(s, rules = NO_RULES) {
   const t = String(s || '').replace(/\s+/g, ' ').trim();
-  if (/^bellon[\s-]+sere$/i.test(t) || /^bellon[\s-]+serre$/i.test(t) || /^bellon-ser+e$/i.test(t)) {
-    return 'Bellon-Serre';
-  }
-  return t;
+  return rules.spellings.get(nameKey(t)) || t;
 }
 
 function lastToken(s) {
@@ -77,39 +79,38 @@ function lastToken(s) {
   return parts[parts.length - 1] || '';
 }
 
-function surnameFromPlain(name) {
+function surnameFromPlain(name, rules) {
   let s = String(name || '').replace(/\s+/g, ' ').trim().replace(SUFFIX, '').trim();
   const parts = s.split(/\s+/).filter(Boolean);
   if (!parts.length) return null;
   if (parts.length === 1) return null;
   if (/^child$/i.test(parts[parts.length - 1]) && parts.length >= 2) {
-    return normalizeSurname(parts[parts.length - 2]);
+    return normalizeSurname(parts[parts.length - 2], rules);
   }
   const lastTwo = parts.slice(-2).join(' ');
-  if (/^bellon[\s-]+sere$/i.test(lastTwo) || /^bellon[\s-]+serre$/i.test(lastTwo)) {
-    return 'Bellon-Serre';
-  }
+  // A two-word surname listed in the spelling rules.
+  if (rules.spellings.has(nameKey(lastTwo))) return rules.spellings.get(nameKey(lastTwo));
   const sur = parts[parts.length - 1];
   if (isPatronymic(sur)) return null;
-  if (parts.length >= 3 && isPatronymic(parts[parts.length - 2])) return normalizeSurname(sur);
-  return normalizeSurname(sur);
+  if (parts.length >= 3 && isPatronymic(parts[parts.length - 2])) return normalizeSurname(sur, rules);
+  return normalizeSurname(sur, rules);
 }
 
 /**
  * Birth surname for Insights. Returns a string, or null to omit (patronymic-only
  * with no farm name, unknown maiden, given-name-only).
  */
-export function birthSurname(p) {
+export function birthSurname(p, rules = NO_RULES) {
   let name = String(p?.name || '').replace(/"[^"]*"/g, ' ').replace(/\s+/g, ' ').trim();
   if (!name) return null;
 
   const born = name.match(/\(born\s+([^)]+)\)/i);
-  if (born) return normalizeSurname(born[1].trim());
+  if (born) return normalizeSurname(born[1].trim(), rules);
 
   if (/\(maiden name unknown\)/i.test(name)) return null;
   if (/\(maiden name uncertain/i.test(name)) {
     name = name.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
-    return surnameFromPlain(name);
+    return surnameFromPlain(name, rules);
   }
 
   name = name.replace(/\s*\((?:of |indexed )[^)]*\)\s*/gi, ' ').replace(/\s+/g, ' ').trim();
@@ -120,24 +121,24 @@ export function birthSurname(p) {
     const before = m[1].trim();
     const inner = m[2].trim();
     const after = m[3].trim();
-    if (isGivenParens(inner)) {
-      return surnameFromPlain((before + ' ' + after).trim());
+    if (isGivenParens(inner, rules)) {
+      return surnameFromPlain((before + ' ' + after).trim(), rules);
     }
     if (after) {
       // First (Maiden) Married — maiden is the birth surname.
-      return normalizeSurname(inner);
+      return normalizeSurname(inner, rules);
     }
-    if (isFarmName(inner) || isPatronymic(lastToken(before))) {
+    if (isFarmName(inner, rules) || isPatronymic(lastToken(before))) {
       const beforeParts = before.split(/\s+/).filter(Boolean);
       // "Matts Wilhelm Mattsson Nissilä (Havila)" — keep Nissilä, not the extra farm note.
-      if (isFarmName(inner) && beforeParts.length >= 3 && !isPatronymic(lastToken(before))) {
-        return surnameFromPlain(before);
+      if (isFarmName(inner, rules) && beforeParts.length >= 3 && !isPatronymic(lastToken(before))) {
+        return surnameFromPlain(before, rules);
       }
-      return normalizeSurname(inner);
+      return normalizeSurname(inner, rules);
     }
-    return surnameFromPlain(before);
+    return surnameFromPlain(before, rules);
   }
-  return surnameFromPlain(name);
+  return surnameFromPlain(name, rules);
 }
 
 export function computeFirstNames(people) {
@@ -155,11 +156,11 @@ export function computeFirstNames(people) {
   return { list, unnamed };
 }
 
-export function computeSurnames(people) {
+export function computeSurnames(people, rules) {
   const map = new Map();
   let skippedPatronymic = 0;
   for (const p of people.values()) {
-    const sur = birthSurname(p);
+    const sur = birthSurname(p, rules);
     if (!sur) {
       const n = String(p.name || '');
       if (isPatronymic(lastToken(n.replace(/\s*\([^)]*\)\s*/g, ' ')))) skippedPatronymic++;
@@ -592,10 +593,10 @@ export function computeOverall(people, idSet, ancestry, generations) {
   };
 }
 
-export function computeInsights(people, origins, rootId, idSet = null) {
+export function computeInsights(people, origins, rootId, idSet = null, rules = NO_RULES) {
   const subset = idSet ? filterPeople(people, idSet) : people;
   const firstNames = computeFirstNames(subset);
-  const surnames = computeSurnames(subset);
+  const surnames = computeSurnames(subset, rules);
   const ancestry = computeAncestry(people, origins, rootId);
   const military = computeMilitary(subset);
   const generations = deepestGeneration(people, rootId);
@@ -604,28 +605,26 @@ export function computeInsights(people, origins, rootId, idSet = null) {
 }
 
 /**
- * Blake / Katie / Combined insight bundles for the Insights page.
- * `sides` is [{ key, label, rootId }, ...] for the two spouses; Combined is derived.
+ * Insight bundles for the Insights page: one per side, plus Combined when there are two.
+ * `sides` comes from site.config.json: [{ key, name, root }, ...].
  */
-export function computeSideInsights(people, origins, sides) {
-  const [a, b] = sides;
-  const setA = collectSide(people, a.rootId);
-  const setB = collectSide(people, b.rootId);
-  const insightA = computeInsights(people, origins, a.rootId, setA);
-  const insightB = computeInsights(people, origins, b.rootId, setB);
-  const combinedPeople = people; // everyone — current site-wide behavior
-  const gensCombined = Math.max(insightA.overall.generations, insightB.overall.generations);
-  const ancestryCombined = averageAncestry(insightA.ancestry, insightB.ancestry);
-  const combined = {
-    firstNames: computeFirstNames(combinedPeople),
-    surnames: computeSurnames(combinedPeople),
-    ancestry: ancestryCombined,
-    military: computeMilitary(combinedPeople),
-    overall: computeOverall(people, null, ancestryCombined, gensCombined),
-  };
-  return {
-    [a.key]: { ...insightA, label: a.label, rootId: a.rootId, personCount: setA.size },
-    [b.key]: { ...insightB, label: b.label, rootId: b.rootId, personCount: setB.size },
-    combined: { ...combined, label: 'Combined', rootId: null, personCount: people.size },
-  };
+export function computeSideInsights(people, origins, sides, rules = NO_RULES) {
+  const out = {};
+  for (const s of sides) {
+    const set = collectSide(people, s.root);
+    out[s.key] = { ...computeInsights(people, origins, s.root, set, rules), label: s.name, rootId: s.root, personCount: set.size };
+  }
+  if (sides.length === 2) {
+    const [a, b] = sides.map(s => out[s.key]);
+    const ancestry = averageAncestry(a.ancestry, b.ancestry);
+    out.combined = {
+      firstNames: computeFirstNames(people),
+      surnames: computeSurnames(people, rules),
+      ancestry,
+      military: computeMilitary(people),
+      overall: computeOverall(people, null, ancestry, Math.max(a.overall.generations, b.overall.generations)),
+      label: 'Combined', rootId: null, personCount: people.size,
+    };
+  }
+  return out;
 }

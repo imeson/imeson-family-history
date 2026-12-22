@@ -738,3 +738,110 @@ hubs:
       - Monroe, Ouachita
       - Louisiana
       - Missouri
+
+# How this family's birthplaces map to origin flags, on top of the general rules in scripts/origin.mjs.
+# These places mean "German" here because the lines are Black Sea German colonists.
+# Patterns: any capitals; ^ and $ mark the start and end of the place.
+origins:
+  places:
+    de:
+      - 'Bessarabia'
+      - 'Friedenstal'
+      - 'Crimea'
+      - 'Neusatz'
+      - 'Tarutino'
+      - 'Borodino'
+      - 'Kulm, Akkerman'
+      - 'Wittenberg'
+      - 'Vittenberg'
+      - 'Alexanderhilf'
+      - 'Großliebental'
+      - 'Grossliebental'
+      - 'Güldendorf'
+      - 'Guldendorf'
+      - 'Johannestal'
+      - 'South Russia'
+      - 'Black Sea'
+      - 'Novorossiysk'
+      - 'Novorossijsk'
+      - 'Waterloo or Crimea'
+      - 'Waterloo, near Odessa'
+      - '^Waterloo$'
+      - 'Crimea or Waterloo'
+      - 'Russian Empire'
+      - 'Akkerman'
+      - 'Hoffnungsfeld'
+      - 'Dagestan'
+      - 'Agai-Bellon'
+      - 'North Caucasus'
+      - 'Caucasus'
+      - 'Khasavyurt'
+      - 'Schiss-Khutor'
+      - 'Schiß'
+      - '^Poland$'
+      - 'Mogoweitz'
+      - 'Wubudna'
+      - '^Russia'
+      - 'Russia \[sic\]'
+  # Mentions that mark a German line as Germans from Russia.
+  germans_from_russia:
+    - 'Bessarabia'
+    - 'Crimea'
+    - 'South Russia'
+    - 'Russian Empire'
+    - 'colonist'
+    - 'Friedenstal'
+    - 'Tarutino'
+    - 'Borodino'
+    - 'Kulm'
+    - 'Neusatz'
+    - 'Alexanderhilf'
+    - 'Waterloo'
+  labels:
+    fr: { label: French origin (Waldensian/Huguenot), region: French (Waldensian/Huguenot) }
+
+# Migrations map: page description and zoom buttons.
+map:
+  description: Interactive map of family migrations across Europe, the Black Sea, and North America.
+  views:
+    - { label: North America, lon0: -125, lon1: -65, lat0: 25, lat1: 55 }
+    - { label: Europe & Black Sea, lon0: -15, lon1: 52, lat0: 35, lat1: 67 }
+
+# Featured routes above the map: hubs in order, and which sides they belong to.
+routes:
+  - id: waldensian-black-sea
+    label: Waldensian → Black Sea → Dakotas → WA
+    caption: Waldensian families left the Queyras for Württemberg colonies, then Black Sea / Bessarabian
+      settlements, before Dakota homesteads and Eastern Washington.
+    hubs: [queyras, wurttemberg, bessarabia, crimea, dakotas, eastern-washington]
+    sides: [a, b]
+  - id: nordic-up
+    label: Finland & Småland → Upper Peninsula
+    caption: Finnish Ostrobothnia and Swedish Småland lines crossed to Michigan’s Upper Peninsula mining
+      and mill towns in the late nineteenth century.
+    hubs: [ostrobothnia, smaland, upper-peninsula, illinois, iowa, mid-michigan]
+    sides: [a, b]
+  - id: british-isles-canada-mi
+    label: British Isles → Ontario/Quebec → Michigan
+    caption: Scottish, English, Irish, and French-Canadian ancestors settled Lanark County and the Lower
+      St. Lawrence before moving into Michigan.
+    hubs: [berwickshire, scotland-central, yorkshire, northumberland, ulster, lanark-on, lower-st-lawrence, central-quebec, wakefield-qc, upper-peninsula, alpena, mid-michigan]
+    sides: [a]
+  - id: south-texas-mi
+    label: Georgia/Alabama → East Texas → Michigan
+    caption: Southern U.S. lines moved through Georgia and Alabama into East Texas (and German Texan
+      Washington County), with later ties into Michigan.
+    hubs: [georgia, alabama, tennessee, virginia, washington-co-tx, east-texas, north-texas, mid-michigan]
+    sides: [b, a]
+  - id: gfr-dakotas
+    label: Bessarabia & Crimea → Dakotas
+    caption: Germans from Russia left Bessarabian and Crimean colonies for the Dakota prairies around
+      the turn of the twentieth century.
+    hubs: [bessarabia, crimea, caucasus, dakotas, eastern-washington]
+    sides: [a, b]
+  - id: german-texans
+    label: Germany → Washington County, TX
+    caption: Westphalian and other German immigrants settled Washington County, Texas, forming the Mohr
+      / Krueger German-Texan base.
+    hubs: [wehdem, germany-other, washington-co-tx, east-texas]
+    sides: [b]

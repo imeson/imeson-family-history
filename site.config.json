@@ -6,6 +6,12 @@
   "repoUrl": "https://github.com/imeson/imeson-family-history",
   "branch": "main",
   "allowIndexing": false,
+  "fileSlug": "imeson-family",
+  "sourcesNote": "Finnish church-book images are free page scans from the Genealogical Society of Finland (SSHY). FamilySearch records need a free login to open.",
+  "sides": [
+    { "key": "a", "slug": "blake", "name": "Blake", "root": "blake-imeson", "color": "#2f6db5" },
+    { "key": "b", "slug": "katie", "name": "Katie", "root": "katie-imeson", "color": "#c45c26" }
+  ],
   "branches": [
     {
       "key": "imeson",

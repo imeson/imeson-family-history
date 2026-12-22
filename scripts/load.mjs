@@ -8,7 +8,8 @@
 //   people       Map of id -> person
 //   sources      Map of id -> source
 //   stories      list of short stories, with [[person-id]] links in the text
-//   placesDoc    regional place hubs for the Migrations map, or null
+//   placesDoc    places.yaml: map hubs, featured routes, map views and origin rules, or null
+//   namesDoc     name rules for this family ({} if it needs none)
 //   frontPage    front-page words, featured stories and journey ({} if the family has none yet)
 //   aboutHtml    the About page
 //   hasFile(f)   whether a photo or record image exists
@@ -52,8 +53,9 @@ export function loadFamily(root) {
   return {
     config, people, sources, stories, errors, warnings,
     placesDoc: readYaml('places.yaml', true),
+    namesDoc: readYaml('names.yaml', false) || {},
     frontPage: readYaml('front-page.yaml', false) || {},
-    aboutHtml: fs.readFileSync(path.join(root, 'site', 'about.html'), 'utf8'),
+    aboutHtml: fs.readFileSync(data('about.html'), 'utf8'),
     hasFile: f => fs.existsSync(path.join(root, 'static', f)),
   };
 }
