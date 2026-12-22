@@ -2994,7 +2994,7 @@ sources:
     url: https://www.huguenotmanakin.org/manakintown-huguenot-ship-list
     type: index
   - id: casey-revere
-    title: "Casey / Bryan Family History: Revere family of Lancaster Co., Virginia, citing a manuscript at the Mary Ball Washington library (seen as search-engine extracts only)"
+    title: "Casey / Bryan Family History: Revere family of Lancaster Co., Virginia (live page verified; quotes Mary Ball Memorial Library manuscript without primary record citations; secondary/U)"
     url: http://www.rcasey.net/bryan/bryrevva.htm
     type: tree
   - id: wolfe-riveer
@@ -3005,3 +3005,27 @@ sources:
     title: "Georgia Archives RG 257-2-2: Wilkes County unbound estate records, folder list (Reviere, folders 1513-1517)"
     url: https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG257/257-02-002.htm
     type: index
+  - id: fs-img-lancaster-deed-1725-gift
+    title: "FamilySearch image: Lancaster Co., Virginia, Deed Book 11, pp. 277–278 (film 007820284, image 152): Peter Reviere Senr deed of gift to Peter Reviere Junr, 24 Dec 1725; acknowledged in open court 12 Jan 1725/6"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSSH-5NF6
+    type: familysearch
+  - id: fs-img-lancaster-deed-1725-alderson
+    title: "FamilySearch image: Lancaster Co., Virginia, Deed Book 11, p. 279 (film 007820284, image 153): John Alderson to Peter Riviere, 120 acres in St. Mary's White Chapel Parish, 9 Nov 1725"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSSH-5N6X
+    type: familysearch
+  - id: fs-img-lancaster-ob8-1737-riviere
+    title: "FamilySearch image: Lancaster Co., Virginia, Order Book 8, image 300: appraisement of estate of Peter Riviere Junr decd returned by George Brent admr, ordered recorded 14 Oct 1737"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TK-97P4
+    type: familysearch
+  - id: fs-img-lancaster-wi13-1737-riviere
+    title: "FamilySearch image: Lancaster Co., Virginia, Wills & Inventories 13, image 42: inventory/settlement of Peter Revere Junr (total £37-14-2; widow for coffin & funeral; Kirk estate settlement), Oct–Nov 1737"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TK-9WLK
+    type: familysearch
+  - id: early-records-ga-wilkes-harris-1792
+    title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Richard Reviere appraiser of Archelaus Harris estate, Nov 1792 (Vol. 2)"
+    url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+  - id: early-records-ga-wilkes-wyatt
+    title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Wyatt Revier (carpenter) 200 acres on Little River 6 Nov 1789; 1810–1811 estate partition names widow Leannah, daughter m. John Charlton, and minor son William only"
+    url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
