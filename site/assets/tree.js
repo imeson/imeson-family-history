@@ -67,7 +67,7 @@
       html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + (p.f ? ' has-flag' : '') + (showPhotos && p.ph ? ' has-photo' : '') + '" data-id="' + esc(n.id) + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
         + photo
         + flag
-        + '<span class="conf conf-' + esc(p.c) + '" title="' + ({ C: 'Confirmed', P: 'Probable', U: 'Unverified' }[p.c]) + '">' + esc(p.c) + '</span>'
+        + '<span class="conf conf-' + esc(p.c) + '" title="' + ({ C: 'Confirmed', P: 'Probable', U: 'Unproven' }[p.c]) + '">' + esc(p.c) + '</span>'
         + '<span class="nm">' + esc(p.n) + '</span><span class="ls">' + esc(p.l || (p.v ? 'Living' : '')) + (n.kind === 'sibling' ? ' <i>' + (n.half ? 'half-' : '') + 'sibling</i>' : '') + '</span></a>';
       if (p.tr) html += '<a class="treelink" href="' + esc(p.tr) + '" style="left:' + (n.x - W / 2) + 'px;top:' + (n.y + H + 8) + 'px">' + esc(p.tl || 'Open tree') + ' &rarr;</a>';
     });
