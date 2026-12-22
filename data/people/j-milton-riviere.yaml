@@ -69,6 +69,20 @@ facts:
     confidence: P
     sources:
       - fs-XHGB-VDC
+  - type: Land lottery
+    text: "1832 Georgia land lottery: Milton Reviere, 494th District, Upson Co., drew lot 118, 17th District, 1st Section, Cherokee; marked as granted before 1 Jan 1838 (Smith, The Cherokee Land Lottery). The 494th is the district where his father-in-law Andrew Elliott was listed in 1840 and 1860. The entry names no parents."
+    confidence: C
+    sources:
+      - cherokee-lottery-17-1
+  - type: Origin (circumstantial)
+    text: "The families around Richard Reviere in Wilkes overlap with those around Milton's in-laws. Richard's neighbor on Rocky Creek in 1789 was George Gresham, and Herbert B. Reviere married Mary Gresham in 1822. A Thomas Gresham was surety for the 1807 estate of William Paschal Sr., from which Andrew Elliott, Milton's father-in-law, hired slaves. Milton, about 10 in 1816, would also fit the children 'some under age' in Richard's will. This makes the tree's claim more plausible, but no record names Milton as Richard's son."
+    confidence: U
+    sources:
+      - combs-wilkes-deed-1789
+      - early-records-ga-wilkes-marriages
+      - wilkes-paschal-admin-1807
+      - early-records-ga-wilkes-paschal-est
+      - early-records-ga-wilkes-wills
   - type: Census
     text: "1850 Pike Co., Georgia, household 718: Wilton Reviere, 44, born Georgia, with Elisabeth 40 and children including Richard A., age 1."
     confidence: C
@@ -99,11 +113,15 @@ open_questions:
   - "No marriage record found for Milton and Elizabeth in Georgia (FamilySearch, Dec 2026). The Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U), not matched to this couple."
   - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's death is now known: 6 Nov 1891, Muscogee Co., Georgia, testate (C)."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
+  - "Best places to look for proof of his parents: the loose Wilkes estate papers of Richard Reviere (Georgia Archives RG 257-2-2, folder 1515) and of Richard G. and H. B. Reviere (folders 1516 and 1513). A receipt or division naming Milton would settle it."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
   - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household; relationships not stated on the census)."
 sources:
+  - cherokee-lottery-17-1
+  - combs-wilkes-deed-1789
+  - ga-archives-wilkes-estates
   - fs-MZYC-65N
   - fs-LZ5L-7CB
   - fs-LHSZ-5NX

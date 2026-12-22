@@ -3037,3 +3037,33 @@ sources:
     title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Wyatt Revier (carpenter) 200 acres on Little River 6 Nov 1789; 1810–1811 estate partition names widow Leannah, daughter m. John Charlton, and minor son William only"
     url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
     type: book
+
+  # Riviere line, Wilkes and Upson Co., Georgia (Dec 2026)
+  - id: combs-wilkes-deed-1789
+    title: "Combs &c. Families of Wilkes Co., Georgia: abstract of Deed Book BB, p. 36, Francis Smith to Hickerson Cosby, 2 Apr 1789, land adjoining George Greshem, John Combs and Richard Revear"
+    url: https://combs-families.org/combs/records/ga/wilkes/
+    type: index
+  - id: wilkes-inferior-court-1798-1811
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1798-1811 (abstracts): Lawson and Richard Reviere, p. 399, Aug 1809"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1798-1811.htm
+    type: index
+  - id: wilkes-inferior-court-1811-1817
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1811-1817 (abstracts): Richard Reviere, security, p. 88, 1814"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1811-1817.htm
+    type: index
+  - id: wilkes-tax-digest-1785
+    title: "Wilkes Co. GAGenWeb: Remnant Tax Digest 1785, Capt. McCain's District: Richard Reviere"
+    url: https://thegagenweb.com/gawilkes/Records/Tax_Digest_1785.htm
+    type: index
+  - id: wilkes-original-papers-fm
+    title: "Wilkes Co. GAGenWeb: Original Papers F-M (estate abstracts): George Gresham Sr., sale 22 Feb 1817"
+    url: https://thegagenweb.com/gawilkes/Records/Original_Papers_FM.htm
+    type: index
+  - id: wolfe-henry-l-river
+    title: "Janet and Robert Wolfe Genealogy: Henry L River (1774-1845), son of John Riveer and Mary Lawson"
+    url: https://websites.umich.edu/~bobwolfe/gen/person/g45758.htm
+    type: tree
+  - id: cherokee-lottery-17-1
+    title: "James F. Smith, The Cherokee Land Lottery (1832), 17th District, 1st Section: Milton Reviere, 494th, Upson, lot 118"
+    url: https://accessgenealogy.com/georgia/17th-district-1st-section-cherokee.htm
+    type: book

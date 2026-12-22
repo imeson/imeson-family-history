@@ -56,14 +56,24 @@ facts:
     sources:
       - early-records-ga-wilkes-marriages
       - early-records-ga-wilkes-estates
+  - type: Neighbors (circumstantial)
+    text: "Richard Reviere and George Gresham held adjoining land on Rocky Creek of Little River, Wilkes Co., in April 1789, and both appraised Archelaus Harris's estate in Nov 1792. This gives the Gresham surname a plausible local source and makes George's family the first place to look for Dicey's parents. No record found names her as his daughter."
+    confidence: U
+    sources:
+      - combs-wilkes-deed-1789
+      - early-records-ga-wilkes-harris-1792
 conflicts:
   - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dyey Gresham who married Dennis Paschal in 1820 need re-checking."
   - "Dyey Gresham married Dennis Paschal on 7 Sept 1820 under the surname Gresham; identity unknown (U)."
 open_questions:
+  - "Read the Wilkes estate papers of George Gresham Sr. (administrators William Oneal, John Gresham and Samuel Paschall; sale 22 Feb 1817) for a share paid to Dicey or to the Reviere heirs (Georgia Archives RG 257-2-2, folder 723)."
   - Identify the Dicy Reviere who married James Thompson in 1819 and the Dyey Gresham who married Dennis Paschal in 1820, from the original Wilkes marriage records.
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
 notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage)."
 sources:
+  - combs-wilkes-deed-1789
+  - wilkes-original-papers-fm
+  - ga-archives-wilkes-estates
   - early-records-ga-wilkes-wills
   - fs-LCTP-88Z
   - early-records-ga-wilkes-estates
