@@ -36,9 +36,13 @@ facts:
     confidence: C
     sources: [ra-rogberga-c2-1757-petter]
   - type: Siblings
-    text: "Older brother Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C)."
+    text: "Older brother Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C). Sister Catarina Ljunggren, born 1758 at Bankeryd (C, Ölmstad A I/7 Norregård)."
     confidence: C
-    sources: [ra-rogberga-c2-1754-sven]
+    sources: [ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]
+  - type: Household
+    text: "Ölmstad A I/7, Ölmstad Norregård (C0023773_00179): family arrived 1781 from Skärstad; in 1796 Petter and Ingrid Carlsdotter moved to Skärstad with mother Kierstin Nilsdotter and sister Catarina (C)."
+    confidence: C
+    sources: [ra-olmstad-ai7-norregard-ljunggren]
   - type: Marriage
     text: "Ölmstad E I/1, 1794 entry 8 (C0023792_00013): married 27 Dec 1794 — Drängen Petter Liungren and pigan Ingrid Carlsdotter i Ölmsta Norregård (C)."
     confidence: C
@@ -59,6 +63,7 @@ notes: "Confirmed father (C) of Britta Pettersdotter: named as blacksmith Petter
 sources:
   - ra-rogberga-c2-1757-petter
   - ra-rogberga-c2-1754-sven
+  - ra-olmstad-ai7-norregard-ljunggren
   - ra-olmstad-ei1-1794-petter-ingrid
   - ra-olmstad-ai8-haknarp-p54
   - ra-olmstad-f1-1802-petter

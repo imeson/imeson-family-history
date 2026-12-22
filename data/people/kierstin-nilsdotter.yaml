@@ -6,6 +6,11 @@ living: false
 confidence: C
 also_known_as:
   - Kerstin Nilsdotter
+birth:
+  date: 1716/1718
+  place: Ljungarum, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai7-norregard-ljunggren]
 spouses:
   - person: lars-ljunggren
 facts:
@@ -14,8 +19,12 @@ facts:
     confidence: C
     sources: [ra-rogberga-c2-1757-petter]
   - type: Children
-    text: "Older son Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C)."
+    text: "Older son Sven, born 3 Mar 1754 at Rogberga (C0022971_00119), same parents (C). Daughter Catarina Ljunggren, born 1758 at Bankeryd (C)."
     confidence: C
-    sources: [ra-rogberga-c2-1754-sven]
-notes: "Confirmed mother (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad."
-sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven]
+    sources: [ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]
+  - type: Household
+    text: "Ölmstad A I/7, Ölmstad Norregård (C0023773_00179): Kierstin Nilsdotter born 1716/1718 in Ljungarum, arrived 1781 from Skärstad; in 1796 moved back to Skärstad with newlyweds Petter Ljunggren & Ingrid Carlsdotter and daughter Catarina Ljunggren (b. 1758, Bankeryd) (C)."
+    confidence: C
+    sources: [ra-olmstad-ai7-norregard-ljunggren]
+notes: "Confirmed mother (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad; also of Sven (1754) and Catarina (1758)."
+sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]

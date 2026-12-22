@@ -4,10 +4,25 @@ name: Jean "Jennie" (Imeson) Reicks
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Jean B. Reicks
+birth:
+  date: about 1899–1900
+  place: Canada
+  confidence: C
+  sources: [census1950-alpena-imeson-reicks]
 parents:
   father: george-john-imeson
   mother: isabella-ireland
   confidence: C
+spouses:
+  - person: humphrey-h-reicks
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Alpena, Alpena Co., Michigan, ED 4-14, Sheet 3 (3 Apr 1950): Jean B. Reicks, age 50, born Canada; living with husband Humphrey H. Reicks (54, Electrician, Power Co.) and father George John Imeson (87, father-in-law, widowed)."
+    confidence: C
+    sources: [census1950-alpena-imeson-reicks]
 sources:
   - fag-125651186
   - rw145
+  - census1950-alpena-imeson-reicks

@@ -9,6 +9,11 @@ birth:
   place: Ölmstad, Jönköping, Sweden
   confidence: C
   sources: [ra-olmstad-ai8-haknarp-p54, ra-olmstad-ai12-ebbesbo-p116]
+parents:
+  father: carl-jonsson-soldat
+  mother: brita-jonsdotter-hofvaskog
+  confidence: P
+  sources: [ra-olmstad-c2-1771-ingrid, ra-olmstad-ai6-hofvaskog, ra-olmstad-ai7-mellangard-ingrid]
 spouses:
   - person: petter-ljunggren
     marriage:
@@ -28,6 +33,10 @@ facts:
     confidence: C
     sources: [ra-olmstad-ei1-1794-petter-ingrid]
   - type: Household
+    text: "Ölmstad A I/7, Ölmstad Mellangård (C0023773_00182): Ingrid Carlsdotter traced back to Mellangård; arrived 1781 from Föräldrarne (\"her parents\") (C). Confirmed across four A I/7 entries."
+    confidence: C
+    sources: [ra-olmstad-ai7-mellangard-ingrid]
+  - type: Household
     text: "Ölmstad A I/8 p. 54, Håkn. Torp Trägården: '17 13/1 71, Ölmst.' with husband Peter Larsson / Petter Ljunggren and children Magnus, Christina, Fredrich, Brita."
     confidence: C
     sources: [ra-olmstad-ai8-haknarp-p54]
@@ -39,17 +48,22 @@ facts:
     text: "Ölmstad A I/12 p. 116 and A I/13 p. 127, Torp Ebbesbo: H. Ingrid Carlsdotter (b. 13/1 1771) with second husband Sven Nilsson; stepdaughter Britta Pettersdotter and daughter Anna Svensdotter (b. 28/5 1807)."
     confidence: C
     sources: [ra-olmstad-ai12-ebbesbo-p116, ra-olmstad-ai13-ebbesbo-p127]
-  - type: Research note (birth negative)
-    text: "Negative check in Ölmstad C:2 for January 1770–January 1772: no matching birth entry yet found for Ingrid Carlsdotter born 13 Jan 1771 (C negative for that span). Next lead is Ölmstad A I/7 at Ölmstad Norregård."
-    confidence: C
-    sources: [ra-olmstad-ei1-1794-petter-ingrid]
+  - type: Research note (probable parents)
+    text: "Probable parents (P): Soldaten Carl Jönsson (b. 11 Feb 1729) and Brita Jonsdotter (b. 27 Dec 1724) of Höfvaskogs Soldatetorp — the only Ingrid Carlsdotter born in Ölmstad in 1771 is Ingrid, b. 3 Apr 1771 (bapt. 7 Apr 1771) at Höfvaskogs Soldatetorp (Ölmstad C:2). Displayed birth 13 Jan 1771 from husförhör is kept unchanged; 3 Apr vs 13 Jan is a date conflict pending Höfvaskog backstuga check in A I/7."
+    confidence: P
+    sources: [ra-olmstad-c2-1771-ingrid, ra-olmstad-ai6-hofvaskog]
+conflicts:
+  - "Birth date 13 Jan 1771 (Ölmstad husförhör A I/8, A I/12 — kept as displayed) vs probable baptism 3 Apr 1771 at Höfvaskogs Soldatetorp (Ölmstad C:2). Parents stay P until the A I/7 Höfvaskog backstuga check closes the gap."
 open_questions:
-  - Locate Ingrid's birth in Ölmstad C:2 or earlier; check Ölmstad A I/7 household at Ölmstad Norregård.
-notes: "Confirmed mother (C) of Britta Pettersdotter. Married Petter Ljunggren 27 Dec 1794 (C). After his death (9 Jun 1802) she remarried Sven Nilsson on 12 Oct 1804; he is the stepfather who gave written consent to Britta's 1831 marriage."
+  - Confirm Höfvaskog backstuga in Ölmstad A I/7 to firm Carl Jönsson & Brita Jonsdotter as parents (C) and resolve 13 Jan vs 3 Apr 1771.
+notes: "Confirmed mother (C) of Britta Pettersdotter. Married Petter Ljunggren 27 Dec 1794 (C). After his death (9 Jun 1802) she remarried Sven Nilsson on 12 Oct 1804; he is the stepfather who gave written consent to Britta's 1831 marriage. Traced (C) to Ölmstad Mellangård arriving 1781 from her parents."
 sources:
   - ra-olmstad-ei1-1794-petter-ingrid
+  - ra-olmstad-ai7-mellangard-ingrid
   - ra-olmstad-ai8-haknarp-p54
   - ra-olmstad-ai12-ebbesbo-p116
   - ra-olmstad-ai13-ebbesbo-p127
   - ra-olmstad-ei1-1804-sven-ingrid
   - ra-olmstad-c3-1802-britta
+  - ra-olmstad-c2-1771-ingrid
+  - ra-olmstad-ai6-hofvaskog

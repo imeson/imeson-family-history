@@ -2744,7 +2744,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023090_00090
     type: record
   - id: ra-skarstad-c2-1749-kerstin
-    title: "Riksarkivet: Skärstad födelse- och dopbok C:2 (1742–1814), p. 108, image 102: Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and Karin"
+    title: "Riksarkivet: Skärstad födelse- och dopbok C:2 (1742–1814), p. 108, image 102: Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, daughter of Håkan Persson and H. Karin Biörnsd: (Karin Björnsdotter)"
     url: https://sok.riksarkivet.se/bildvisning/C0023090_00102
     type: record
   - id: ra-olmstad-ei1-1794-petter-ingrid
@@ -2839,3 +2839,81 @@ sources:
     title: "IrishGenealogy GRO civil birth (unverified lead): Robert Wark, Group Reg ID 11876073, born 29 Jun 1871 at Cloonaghmore, Tamlaghtfinlagan, Newtownlimavady RD; father William Wark, Farmer (not Grocer)"
     url: https://www.irishgenealogy.ie/view/?record_id=cibi-11876073
     type: record
+
+  # Batch 11 — Pass 11: NI/Donegal NAI censuses + 1950 U.S. census + Swedish parish extensions
+  - id: nai-1901-bishop-street-morrison
+    title: "1901 Ireland census (NAI Form A nai000621439): Bishop Street, South Ward No. 2 Urban, Londonderry — James Morrison (60, Van Man, widower) with Margaret (24) and John (33)"
+    url: https://api-census.nationalarchives.ie/census/query?census_year=1901&county=Londonderry&townland=Bishop+Street&house_number=7&limit=50&ded=South+Ward+No.+2+Urban
+    type: census
+  - id: nai-1911-creggan-road-morrison-warke
+    title: "1911 Ireland census (NAI Form A nai002845359): Creggan Road, Londonderry Urban (4) — James Morrison (69, boarder, Grocer's Vanman) with daughter Elizabeth Warke (39, visitor, married 17 years)"
+    url: https://api-census.nationalarchives.ie/census/query?census_year=1911&county=Londonderry&townland=Creggan+Road&house_number=8&limit=50&ded=Londonderry+Urban+%284%29
+    type: census
+  - id: nai-1901-st-johnstown-warke
+    title: "1901 Ireland census (NAI Form A nai000689913): St. Johnstown, County Donegal — Robert Warke household (tailor & clothier) with Lizzie, Lilly, Robert, Willie, James, visitor Madgie McGovern"
+    url: https://api-census.nationalarchives.ie/census/query?census_year=1901&county=Donegal&townland=St.+Johnstown&house_number=34&limit=50&ded=St.+Johnston
+    type: census
+  - id: nai-1911-st-johnstown-warke
+    title: "1911 Ireland census (NAI Form A nai002128585): St. Johnstown Town, County Donegal — Robert Warke (39, tailor) with eight children including Kathlian (1, daughter = Catherine)"
+    url: https://api-census.nationalarchives.ie/census/query?census_year=1911&county=Donegal&townland=St.+Johnstown+Town&house_number=38&limit=50&ded=St.+Johnstown
+    type: census
+  - id: nai-1926-donegal-warke-neg
+    title: "1926 Census of Ireland (NAI) negative check: zero Warke/Wark households remaining in County Donegal (St. Johnstown empty of Warke)"
+    url: https://c26-api.nationalarchives.ie/api/census/query_c26a?surname=Warke&county=Donegal&limit=200
+    type: census
+  - id: nai-1901-william-warke-grocer-neg
+    title: "1901 Ireland census (NAI) negative check: zero William Warke/Wark grocers enumerated in County Londonderry"
+    url: https://api-census.nationalarchives.ie/census/query?surname=Warke&county=Londonderry&census_year=1901&limit=500
+    type: census
+  - id: nai-1911-william-warke-grocer-neg
+    title: "1911 Ireland census (NAI) negative check: zero William Warke/Wark grocers enumerated in County Londonderry"
+    url: https://api-census.nationalarchives.ie/census/query?surname=Warke&county=Londonderry&census_year=1911&limit=500
+    type: census
+  - id: census1950-alpena-imeson-reicks
+    title: "1950 U.S. Census: Alpena, Alpena Co., Michigan, ED 4-14, Sheet 3 (3 Apr 1950), Sample Line 18 — George John Imeson (87) with daughter Jean B. Reicks and son-in-law Humphrey H. Reicks"
+    url: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Michigan%2F43290879-Michigan-188519%2F43290879-Michigan-188519-0004.jpg/full/max/0/default.jpg
+    type: census
+  - id: census1950-breen-mcmahon
+    title: "1950 U.S. Census: Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950) — John M. and Mary J. McMahon with Ruth E., William J., and brother James P. McMahon (73, b. Pennsylvania)"
+    url: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Michigan%2F43290879-Michigan-127991%2F43290879-Michigan-127991-0010.jpg/full/max/0/default.jpg
+    type: census
+  - id: ra-skarstad-c2-1751-karin-godparent
+    title: "Riksarkivet: Skärstad födelse- och dopbok C:2 (1742–1814), image 108: godparent H. Karin Biörnsdr. i Berg. Hallagd. (6 Jul 1751)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023090_00108
+    type: record
+  - id: ra-olmstad-ai7-norregard-ljunggren
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/7, Ölmstad Norregård, image 179: Mäster Lars Ljunggren (b. 1720 Ljungarum; arr. 1781 from Skärstad; d. 1793) and Kierstin Nilsdotter (b. 1716/1718 Ljungarum); daughter Catarina (b. 1758 Bankeryd); move to Skärstad 1796"
+    url: https://sok.riksarkivet.se/bildvisning/C0023773_00179
+    type: record
+  - id: ra-olmstad-ai7-mellangard-ingrid
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/7, Ölmstad Mellangård, image 182: Ingrid Carlsdotter arrived 1781 from Föräldrarne (her parents)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023773_00182
+    type: record
+  - id: ra-olmstad-c2-1771-ingrid
+    title: "Riksarkivet: Ölmstad födelse- och dopbok C:2, image 175: Ingrid, born 3 Apr baptised 7 Apr 1771 at Höfvaskogs Soldatetorp, daughter of Soldaten Carl Jönsson and Brita Jonsdotter (probable match for Ingrid Carlsdotter b. 13 Jan 1771)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00175
+    type: record
+  - id: ra-olmstad-ai6-hofvaskog
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/6, image 33: Soldaten Carl Jönsson (b. 11 Feb 1729) and Brita Jonsdotter (b. 27 Dec 1724) at Höfvaskog — probable parents of Ingrid Carlsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023772_00033
+    type: record
+  - id: census1950-tyler-mary-riviere
+    title: "1950 U.S. Census search: Tyler, Smith Co., Texas, ED 212-31 — Mary (Hill) Riviere bookkeeper/owner of bottling works; Ella H. Whitman; J. Carl Lochner next door"
+    url: https://1950census.archives.gov/search/?county=Smith&ed=212-31&page=1&state=TX
+    type: census
+  - id: census1950-tyler-sheet16-mary
+    title: "1950 U.S. Census image: Tyler, Smith Co., Texas, ED 212-31, Sheet 16 (7 Apr 1950), Line 2 — Mary Riviere (49, widowed, bookkeeper, own bottling works)"
+    url: https://1950census.archives.gov/data/iiif/1950/TX/43290879-Texas-030307/43290879-Texas-030307-0019.jpg/full/full/0/default.jpg
+    type: census
+  - id: census1950-tyler-sheet15-lochner
+    title: "1950 U.S. Census image: Tyler, Smith Co., Texas, ED 212-31, Sheet 15 (7 Apr 1950), Line 28 — J. Carl Lochner (33, mgr. of bottling works, private employee)"
+    url: https://1950census.archives.gov/data/iiif/1950/TX/43290879-Texas-030307/43290879-Texas-030307-0018.jpg/full/full/0/default.jpg
+    type: census
+  - id: census1950-waco-paul-riviere
+    title: "1950 U.S. Census search: Waco, McLennan Co., Texas, ED 266-11 — Rivere, Paul, lodger at Raleigh Hotel (probable Paul Riviere)"
+    url: https://1950census.archives.gov/search/?county=McLennan&ed=266-11&page=1&state=TX
+    type: census
+  - id: census1950-waco-sheet52-paul
+    title: "1950 U.S. Census image: Waco, McLennan Co., Texas, ED 266-11, Sheet 52 (7 Apr 1950), Line 10 — Rivere, Paul (53, never married, b. Texas, OT)"
+    url: https://1950census.archives.gov/data/iiif/1950/TX/43290879-Texas-032695/43290879-Texas-032695-0003.jpg/full/full/0/default.jpg
+    type: census

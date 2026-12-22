@@ -9,31 +9,36 @@ also_known_as:
   - Elizabeth Warke
   - Elizabeth Mackey Morrison
   - Elizabeth Morrison
+  - Elizabeth Warke (1911 visitor)
 birth:
   date: about 1872
   place: County Londonderry, Ireland
-  confidence: U
-  sources: [donegal-1901-stjohnston, sbn-warke-lizzie]
+  confidence: C
+  sources: [nai-1901-st-johnstown-warke, nai-1911-creggan-road-morrison-warke]
 parents:
   father: james-morrison
   confidence: C
-  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, nai-1911-creggan-road-morrison-warke]
 spouses:
   - person: robert-warke
     marriage:
       date: 16 Jan 1894
       place: Great James Street Presbyterian Church, Derry / Londonderry, Ireland
       confidence: C
-      sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+      sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, nai-1911-creggan-road-morrison-warke]
 facts:
   - type: Marriage register
     text: "GRO civil marriage, entry #136, p. 187, Registrar's District of Londonderry, Parish of Templemore: married 16 Jan 1894 at Great James Street Presbyterian Church, Derry, by Licence (Rev. J. Maxwell Rodgers). Bride Elizabeth Mackey Morrison, full age, spinster, Derry; father James Morrison, Van-Man. Witnesses Sarah Thompson and Thomas Arthur."
     confidence: C
     sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
   - type: Census
-    text: "1901 St Johnston: wife, Presbyterian, tailoress, age 28, born Londonderry."
-    confidence: P
-    sources: [donegal-1901-stjohnston]
+    text: "1901 Irish Census (NAI Form A nai000689913): St. Johnstown, County Donegal, house 34 — Lizzie Warke, age 28, wife, Presbyterian, Tailoress, born County Derry; with husband Robert and children Lilly (6), Robert (4), Willie (2), James (1), and visitor Madgie McGovern (13)."
+    confidence: C
+    sources: [nai-1901-st-johnstown-warke]
+  - type: Census
+    text: "1911 Irish Census (NAI Form A nai002845359): Creggan Road, Londonderry Urban (4), house 8 — Elizabeth Warke, age 39, Visitor, Married 17 years [= 1894], 10 children born / 8 living, Presbyterian, born County Derry; visiting her widowed father James Morrison (boarder, Grocer's Vanman) on census night (2 April 1911). Explains her absence from the St. Johnstown household where husband Robert was enumerated with their children including Kathlian (Catherine)."
+    confidence: C
+    sources: [nai-1911-creggan-road-morrison-warke, nai-1911-st-johnstown-warke]
   - type: Children (civil births)
     text: "William's eight Strabane-district civil-registered siblings (mother Morrison, or pre-1900 index without mother): Robert 1896; James 6 Feb 1900; John 18 Feb 1902; Maggie 3 Mar 1903; Emma 8 Feb 1907; Catherine 11 May 1909; Martha 27 Dec 1912; Thomas 5 Aug 1915 (index misspells mother MORRSION). Kept here in notes/facts rather than new people pages (except Robert Jr and James, who already have pages from the 1901 household). William's own 23 Jun 1898 St Johnston birth is on his page."
     confidence: C
@@ -46,10 +51,6 @@ facts:
       - ie-birth-catherine-warke-1909
       - ie-birth-martha-warke-1912
       - ie-birth-thomas-warke-1915
-
-conflicts:
-  - "1911 index lists children as son/daughter of Kathlian Warke, with a daughter Kathlian ~1910 and no adult Lizzie indexed. Unresolved on the face of the index (indexing error, alternate name, or second wife)."
-  - "Probable resolution (P): the 1911 'Kathlian' is daughter Catherine Warke (b. 11 May 1909, Strabane, mother Morrison). The 'son/daughter of Kathlian' wording is very probably an indexing slip that copied her name into the relationship column. A Morrison mother kept registering children through Martha (1912) and Thomas (1915), which argues against a second wife, so Lizzie / Elizabeth Morrison was very probably alive and present in 1911. The original 1911 household form is still needed to make this C."
   - type: Research note (ruled-out births)
     text: "Visually ruled out (C negative) — all three Londonderry RD Elizabeth/Lizzie Morrison births 1866–1876: (1) Elizabeth Morrison, 5 Feb 1873, Orchard Place (8717596), father William Morrison Plasterer, mother formerly Johnston; (2) Elizabeth Morrison, 3 Jan 1872, Campsie Faughanvale (10944038), father James Morrison Labourer, mother formerly Platt; (3) Lizzie Morrison, 25 Feb 1870, Little Diamond (7570030), father Charles Morrison Labourer, mother formerly McElwee. None has father James Morrison, Van-Man, or mother Mackey. Birth still unidentified (may be outside Londonderry RD, pre-1864, or under another forename)."
     confidence: C
@@ -57,11 +58,15 @@ conflicts:
       - ie-birth-elizabeth-morrison-1873-orchard
       - ie-birth-elizabeth-morrison-1872-campsie
       - ie-birth-lizzie-morrison-1870-diamond
+conflicts:
+  - "Resolved (C): 1911 index 'Kathlian Warke' (age 1, Daughter) at St. Johnstown is daughter Catherine Warke (b. 11 May 1909), not a second wife. Elizabeth was visiting her widowed father James Morrison on Creggan Road, Londonderry, on census night 2 April 1911 (NAI Form A nai002845359)."
 open_questions:
-  - Confirm the 1911 St Johnstown household form image (census.nationalarchives.ie) to settle Kathlian vs Lizzie at C.
   - Own civil birth still unidentified after ruling out the three Londonderry Elizabeth/Lizzie Morrison entries.
-notes: "Mother of evangelist William Warke. Maiden name Elizabeth Mackey Morrison confirmed (C) by the 16 Jan 1894 Derry marriage register and by William's 1898 St Johnston birth (mother formerly Morrison). Daughter of James Morrison, Van-Man (C)."
+notes: "Mother of evangelist William Warke. Maiden name Elizabeth Mackey Morrison confirmed (C) by the 16 Jan 1894 Derry marriage register and by William's 1898 St Johnston birth (mother formerly Morrison). Daughter of James Morrison, Van-Man (C). Primary NAI 1901/1911 forms upgrade earlier secondary transcriptions."
 sources:
+  - nai-1901-st-johnstown-warke
+  - nai-1911-st-johnstown-warke
+  - nai-1911-creggan-road-morrison-warke
   - donegal-1901-stjohnston
   - sbn-warke-lizzie
   - ie-marr-robert-warke-morrison-1894

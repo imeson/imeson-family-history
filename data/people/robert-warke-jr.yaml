@@ -3,20 +3,24 @@ id: robert-warke-jr
 name: Robert Warke
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
   date: 1896
   place: Strabane registration district (St Johnston), County Donegal, Ireland
   confidence: C
-  sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]
+  sources: [ie-birth-robert-warke-1896, nai-1901-st-johnstown-warke]
 parents:
   father: robert-warke
   mother: lizzie-warke
-  confidence: P
-  sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]
+  confidence: C
+  sources: [ie-birth-robert-warke-1896, nai-1901-st-johnstown-warke, nai-1911-st-johnstown-warke]
 facts:
   - type: Birth register (index)
-    text: "GRO civil birth index: Robert Warke, 1896, Strabane district (pre-1900 index gives no mother's surname). Probable identity with son Robert in the 1901 St Johnston household (P)."
+    text: "GRO civil birth index: Robert Warke, 1896, Strabane district (pre-1900 index gives no mother's surname). Confirmed as son Robert in the primary 1901/1911 St. Johnstown NAI households (C)."
     confidence: C
-    sources: [ie-birth-robert-warke-1896]
-sources: [ie-birth-robert-warke-1896, donegal-1901-stjohnston]
+    sources: [ie-birth-robert-warke-1896, nai-1901-st-johnstown-warke]
+  - type: Census
+    text: "1901 NAI: Robert (4); 1911 NAI: Robert (14, Tailor) in father Robert Warke's St. Johnstown households."
+    confidence: C
+    sources: [nai-1901-st-johnstown-warke, nai-1911-st-johnstown-warke]
+sources: [ie-birth-robert-warke-1896, nai-1901-st-johnstown-warke, nai-1911-st-johnstown-warke, donegal-1901-stjohnston]

@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ella-hill-whitman
+name: Ella H. (Hill) Whitman
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Ella H. Whitman
+birth:
+  date: about 1904–1905
+  place: Tyler, Smith Co., Texas
+  confidence: P
+  sources: [census1950-tyler-sheet16-mary]
+parents:
+  father: robert-hill
+  mother: elizabeth-sailes
+  confidence: C
+  sources: [census1950-tyler-sheet16-mary]
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Tyler, Smith Co., Texas, N. Bois d'Arc (no street number), ED 212-31, Sheet 16 (7 Apr 1950): Ella H. Whitman, age 45, widowed sister in Mary (Hill) Riviere's household; clerk at draft board. Sample Line 3 reports father born in Poland and mother born in the U.S."
+    confidence: C
+    sources: [census1950-tyler-sheet16-mary, census1950-tyler-mary-riviere]
+notes: "Confirmed sister (C) of Mary (Hill) Riviere via the 1950 Tyler household. Sample-line parent birthplaces (father Poland / mother U.S.) are recorded as stated on the schedule; family evidence places father Dr. Robert Hill as born Belfast."
+conflicts:
+  - "Sample Line 3 (1950) says father born Poland; Dr. Robert Hill's other records say Belfast, Ireland — keep both noted."
+sources:
+  - census1950-tyler-sheet16-mary
+  - census1950-tyler-mary-riviere

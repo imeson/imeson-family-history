@@ -22,7 +22,14 @@ burial:
     - dcl-fc
 spouses:
   - person: patrick-mcmahon
+facts:
+  - type: Residence
+    text: "Pennsylvania stopover before Michigan: son James P. McMahon reported born Pennsylvania (age 73) in the 1950 Breen Township census — Nora & Patrick lived in Pennsylvania ca. 1876–1877 before settling in Norway/Hardwood, Michigan (C)."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 conflicts:
   - Maiden name Mulvahill (1908 marriage index) / "Muvahill" (grave record); not verified elsewhere.
 sources:
   - fs-MZSG-ZRS
+  - census1950-breen-mcmahon

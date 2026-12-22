@@ -1,19 +1,23 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: karin-berghem
-name: Karin
+name: Karin Björnsdotter
 sex: F
 living: false
 confidence: C
 also_known_as:
-  - Karin (patronymic unclear)
+  - Karin Biörnsd.
+  - Karin Biörnsdr.
+  - H. Karin Biörnsdr. i Berg. Hallagd.
 spouses:
   - person: hakan-persson
 facts:
   - type: Birth register (daughter)
-    text: "Skärstad C:2, p. 108 (C0023090_00102): named as mother (Karin) of Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, with husband Håkan Persson. Given name and motherhood confirmed (C); patronymic not readable on this entry (U)."
+    text: "Skärstad C:2, p. 108 (C0023090_00102): named as mother H. Karin Biörnsd: of Kerstin, born 2 Nov baptised 5 Nov 1749 at Berghem Hallagård, with husband Håkan Persson. Patronymic Björnsdotter confirmed (C)."
     confidence: C
     sources: [ra-skarstad-c2-1749-kerstin]
-notes: "Confirmed mother (C) of Kerstin Håkansdotter. Patronymic left unknown (U) pending a clearer household or marriage entry."
-open_questions:
-  - Recover Karin's patronymic from a Skärstad household or marriage book.
-sources: [ra-skarstad-c2-1749-kerstin]
+  - type: Godparent
+    text: "Skärstad C:2, image 108 (C0023090_00108), 6 Jul 1751: godparent entry H. Karin Biörnsdr. i Berg. Hallagd. — independent confirmation of the same Karin Björnsdotter at Berghem Hallagård (C)."
+    confidence: C
+    sources: [ra-skarstad-c2-1751-karin-godparent]
+notes: "Confirmed mother (C) of Kerstin Håkansdotter. Patronymic Björnsdotter confirmed (C) by two independent Skärstad C:2 entries (1749 baptism and 1751 godparent)."
+sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent]

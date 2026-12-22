@@ -26,10 +26,17 @@ parents:
   confidence: P
 spouses:
   - person: john-mcmahon
+facts:
+  - type: Census
+    text: "1950 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950): Mary J. McMahon, age 60, born Michigan; with husband John M. (66), daughter Ruth E. (24), son William J. (27), and brother-in-law James P. McMahon (73)."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 conflicts:
   - "Birth date: 4 Apr 1889 (grave record) vs Feb 1888 (1900 census)."
-  - "Birthplace: Wisconsin (1908 marriage) vs Michigan (1900 census, an Ancestry tree)."
+  - "Birthplace: Wisconsin (1908 marriage) vs Michigan (1900 census, an Ancestry tree); 1950 census also says Michigan."
   - Surname spelled DuFrisne / DuFresne / Dufrense.
 notes: "Parents probable-strong: she is the \"Mamie\" (12) in John and Josephine Dufrisne's 1900 household; her 1908 marriage names her father Jack Dufrense."
 sources:
   - fs-MSM9-GM3
+  - census1950-breen-mcmahon

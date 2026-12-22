@@ -52,6 +52,11 @@ hubs:
       - Lappatorpet
       - Håknarps
       - Rogberga
+      - Ljungarum
+      - Bankeryd
+      - Berghem
+      - Höfvaskog
+      - Hofvaskog
       - Jönköping
       - Jonkoping
       - Småland
@@ -159,6 +164,10 @@ hubs:
       - Antrim
       - Ballycarry
       - St Johnston
+      - St. Johnstown
+      - St Johnstown
+      - Bishop Street
+      - Creggan Road
       - Strabane
       - Newtownlimavady
       - Cloonaghmore
@@ -614,6 +623,9 @@ hubs:
       - Nolanville
       - Houston, Harris
       - Rest Haven Cemetery
+      - Waco
+      - McLennan
+      - Raleigh Hotel
 
   - id: georgia
     label: Georgia

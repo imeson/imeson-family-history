@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-jonsson-soldat
+name: Soldaten Carl Jönsson
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Carl Jönsson
+birth:
+  date: 11 Feb 1729
+  place: Ölmstad, Jönköping County, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai6-hofvaskog]
+spouses:
+  - person: brita-jonsdotter-hofvaskog
+facts:
+  - type: Household
+    text: "Ölmstad A I/6, image 33 (C0023772_00033): Soldaten Carl Jönsson (b. 11 Feb 1729) with wife Brita Jonsdotter (b. 27 Dec 1724) at Höfvaskog (C for this household)."
+    confidence: C
+    sources: [ra-olmstad-ai6-hofvaskog]
+  - type: Birth register (daughter)
+    text: "Ölmstad C:2, image 175 (C0023790_00175): father of Ingrid, born 3 Apr baptised 7 Apr 1771 at Höfvaskogs Soldatetorp (C for that baptism; P as father of Ingrid Carlsdotter b. 13 Jan 1771)."
+    confidence: C
+    sources: [ra-olmstad-c2-1771-ingrid]
+notes: "Probable father (P) of Ingrid Carlsdotter (b. 13 Jan 1771 per husförhör). The only Ingrid Carlsdotter born in Ölmstad in 1771 is this Ingrid at Höfvaskogs Soldatetorp; pending Höfvaskog backstuga check in A I/7."
+sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid]

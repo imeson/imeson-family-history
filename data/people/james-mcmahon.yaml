@@ -24,6 +24,24 @@ parents:
   father: patrick-mcmahon
   mother: nora-mulvahill
   confidence: C
+facts:
+  - type: Census
+    text: "1880 Spalding, Menominee: James age 1 in Patric and Hannora McMahon household."
+    confidence: C
+    sources:
+      - fs-MWS1-798
+  - type: Census
+    text: "1950 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 22-1, Sheet 9 (7 Apr 1950): James P. McMahon, age 73, born Pennsylvania, unmarried older brother living in brother John M. McMahon's household — proves Patrick & Nora (Mulvahill) McMahon lived in Pennsylvania ca. 1876–1877 before settling in Norway/Hardwood, Michigan."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
+  - type: Residence
+    text: "Pennsylvania stopover: born Pennsylvania ca. 1876–1877 per 1950 census age/place (C for that enumeration); family later in Norway/Hardwood, Michigan."
+    confidence: C
+    sources:
+      - census1950-breen-mcmahon
 conflicts:
-  - Birthplace Pennsylvania (1880) vs California (1900).
-sources: []
+  - Birthplace Pennsylvania (1880; 1950) vs California (1900).
+  - "Birth year: existing about 1878–79 (1880 census age 1) kept; 1950 age 73 implies ca. 1876–1877 — note only, do not override displayed birth."
+sources:
+  - census1950-breen-mcmahon

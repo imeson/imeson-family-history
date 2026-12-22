@@ -5,13 +5,30 @@ sex: M
 living: false
 confidence: C
 birth:
-  place: Derry / Londonderry, Ireland
-  confidence: P
-  sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+  date: about 1840–1841
+  place: Derry City / County Londonderry, Ireland
+  confidence: C
+  sources: [nai-1901-bishop-street-morrison, nai-1911-creggan-road-morrison-warke]
 facts:
   - type: Occupation
-    text: "Van-Man, named as father of Elizabeth Mackey Morrison on her 16 Jan 1894 marriage to Robert Warke at Great James Street Presbyterian Church, Derry (entry #136)."
+    text: "Van-Man / Grocer's Vanman, named as father of Elizabeth Mackey Morrison on her 16 Jan 1894 marriage to Robert Warke at Great James Street Presbyterian Church, Derry (entry #136)."
     confidence: C
-    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
-notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register)."
-sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894]
+    sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, nai-1911-creggan-road-morrison-warke]
+  - type: Census
+    text: "1901 Irish Census (NAI Form A nai000621439): Bishop Street, South Ward No. 2 Urban, Londonderry, house 7 — James Morrison, age 60 (b. ca. 1840–1841, Derry City / County Londonderry), Head of Family, Van Man, Widower, Presbyterian; with unmarried daughter Margaret Morrison (24, House Keeper) and married son John Morrison (33, Plumber)."
+    confidence: C
+    sources: [nai-1901-bishop-street-morrison]
+  - type: Census
+    text: "1911 Irish Census (NAI Form A nai002845359): Creggan Road, Londonderry Urban (4), house 8 — James Morrison, age 69, Boarder, Grocer's Vanman, Widower, Presbyterian, born County Derry; enumerated in the same household as his daughter Elizabeth Warke (age 39, Visitor, Married 17 years [= 1894], 10 children born / 8 living, Presbyterian, born County Derry)."
+    confidence: C
+    sources: [nai-1911-creggan-road-morrison-warke]
+  - type: Children
+    text: "Confirmed children (C): Elizabeth Mackey (Morrison) Warke; John Morrison (b. ca. 1867–1868, Plumber); Margaret Morrison (b. ca. 1876–1877, House Keeper)."
+    confidence: C
+    sources: [nai-1901-bishop-street-morrison, nai-1911-creggan-road-morrison-warke, ie-marr-robert-warke-morrison-1894]
+notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register and the 1911 Creggan Road household)."
+sources:
+  - ie-marr-robert-warke-morrison-1894
+  - ie-img-marr-robert-warke-morrison-1894
+  - nai-1901-bishop-street-morrison
+  - nai-1911-creggan-road-morrison-warke

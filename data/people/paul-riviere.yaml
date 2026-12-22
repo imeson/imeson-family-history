@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: paul-riviere
+name: Paul Riviere
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Rivere, Paul
+birth:
+  date: about 1896–1897
+  place: Texas
+  confidence: P
+  sources: [census1950-waco-sheet52-paul, smith-v-riviere-1951]
+parents:
+  father: richard-andrews-riviere
+  mother: mollie-beaird
+  confidence: P
+  sources: [smith-v-riviere-1951]
+facts:
+  - type: Probate
+    text: "Named as surviving child Paul in the 17 Jan 1906 Smith Co. community estate of R. A. Riviere (with Belle Waldon, Frank Beard, Roy Reaves, and Azile)."
+    confidence: C
+    sources: [fs-img-riviere-probate-1906]
+  - type: Family business
+    text: "Smith v. Riviere, 248 S.W.2d 526 (Tex. Civ. App.—Texarkana 1951): quotes Paul Riviere on selling his interest in Riviere Bottling & Mfg. Co. — consistent with monthly bottling-company buyout payments."
+    confidence: C
+    sources: [smith-v-riviere-1951]
+  - type: Census
+    text: "1950 U.S. Census, Waco, McLennan Co., Texas, Raleigh Hotel (no room number), ED 266-11, Sheet 52, Line 10 (7 Apr 1950): Rivere, Paul, Lodger, age 53, never married, born Texas, OT (not working, not looking for work). Probable match (P) for Roy Sr.'s brother Paul Riviere."
+    confidence: P
+    sources: [census1950-waco-paul-riviere, census1950-waco-sheet52-paul]
+notes: "Brother of Roy Reaves Riviere Sr. (P identity for the 1950 Waco lodger; C as the Paul named in R. A. Riviere's 1906 estate and the 1951 bottling buyout case)."
+sources:
+  - smith-v-riviere-1951
+  - census1950-waco-paul-riviere
+  - census1950-waco-sheet52-paul
