@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-thibodeau-1797
+name: Jean-Baptiste Thibodeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: 7 Feb 1797
+  confidence: P
+  sources: [nosorigines-ped-thibodeau, nosorigines-paquin-antoine]
+death:
+  date: 6 Dec 1879
+  confidence: P
+  sources: [nosorigines-ped-thibodeau, nosorigines-paquin-antoine]
+parents:
+  father: joseph-thibodeau-1752
+  mother: marguerite-robert-1767
+  confidence: P
+spouses:
+  - person: agathe-ayotte-1797
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau, nosorigines-paquin-antoine]

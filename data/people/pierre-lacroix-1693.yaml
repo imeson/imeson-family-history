@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-lacroix-1693
+name: Pierre Lacroix
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1693"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1783"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: jeanne-barrette-1703
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

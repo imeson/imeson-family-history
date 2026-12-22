@@ -3,8 +3,16 @@ id: joseph-lefrancois
 name: Joseph Lefrançois
 sex: M
 living: false
-confidence: U
+confidence: P
+birth:
+  date: 6 Jun 1830
+  confidence: P
+  sources: [nosorigines-paquin-edouard]
+parents:
+  father: joseph-lefrancois-1805
+  mother: marie-lemire-1808
+  confidence: P
 spouses:
   - person: rose-boucher
-notes: "Named as Herméline's father in Maskinongé compiled databases (U until the 1874 act is read)."
-sources: [joachim-leblanc-n383]
+notes: "Named as Herméline's father in Maskinongé compiled databases (P: two compiled databases agree; the 1874 act has not been read)."
+sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois]

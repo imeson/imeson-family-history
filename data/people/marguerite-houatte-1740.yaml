@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marguerite-houatte-1740
+name: Marguerite (Houatte) Lecoq
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1740"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+parents:
+  father: pierre-houatte-1718
+  mother: angelique-geoffroy-1719
+  confidence: U
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

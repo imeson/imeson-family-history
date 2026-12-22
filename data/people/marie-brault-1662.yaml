@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-brault-1662
+name: Marie (Brault) Savoie
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1662"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1749"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

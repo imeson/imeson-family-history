@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claude-thibodeau-1685
+name: Claude Thibodeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1685"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1756"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+spouses:
+  - person: elisabeth-comeau-1692
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

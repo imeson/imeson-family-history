@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-felicite-bonhomme-1693
+name: Anne-Félicité (Bonhomme) Moisan
+sex: F
+living: false
+confidence: P
+birth:
+  date: 13 Nov 1693
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 15 Jan 1741
+  place: L'Ancienne-Lorette, Quebec
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+parents:
+  father: nicolas-bonhomme-1653
+  mother: marie-therese-levasseur-1659
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+notes: "Not the same woman as Anne-Félicité Bonhomme (1673-1757), wife of Étienne Ayotte, who is also an ancestor. NosOrigines gives them separate entries (49885 and 16800)."
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

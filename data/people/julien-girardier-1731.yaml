@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: julien-girardier-1731
+name: Julien Girardier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1731"
+  confidence: P
+  sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]
+death:
+  date: 29 Sep 1801
+  confidence: P
+  sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]
+spouses:
+  - person: marie-louise-elie-1740
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+notes: "Said to be from Arras, Artois (see daughter Marie-Louise)."
+sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]

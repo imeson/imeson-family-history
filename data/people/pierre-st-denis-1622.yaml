@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-st-denis-1622
+name: Pierre St-Denis
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1622"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+death:
+  date: "1686"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+spouses:
+  - person: vivienne-bunel-1626
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

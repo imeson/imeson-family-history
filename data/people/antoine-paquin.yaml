@@ -14,6 +14,10 @@ death:
   place: Ste-Ursule, Quebec
   confidence: P
   sources: [nosorigines-paquin-antoine]
+parents:
+  father: paul-paquin-1781
+  mother: marie-louise-hangard-1782
+  confidence: P
 spouses:
   - person: euphemie-thibodeau
     marriage:
@@ -22,4 +26,4 @@ spouses:
       confidence: P
       sources: [nosorigines-paquin-antoine]
 notes: "Preferred father of Edward Paquin despite the 1922 death record naming Joe."
-sources: [nosorigines-paquin-antoine]
+sources: [nosorigines-paquin-antoine, nosorigines-ped-paquin]

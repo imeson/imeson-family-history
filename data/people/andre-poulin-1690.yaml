@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andre-poulin-1690
+name: André Poulin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1690"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1759"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+spouses:
+  - person: marie-therese-caron-1695
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

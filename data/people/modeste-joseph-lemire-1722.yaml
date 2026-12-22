@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: modeste-joseph-lemire-1722
+name: Modeste-Joseph Lemire
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1722"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1789"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: marie-josephte-labreche-1725
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

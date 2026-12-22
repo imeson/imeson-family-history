@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-angelique-lherault-1733
+name: Marie-Angélique (L'Hérault) Bédard
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1733"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1812"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: pierre-lherault-1689
+  mother: marie-dumont-1693
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

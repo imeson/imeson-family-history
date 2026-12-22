@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-boucher-1639
+name: Pierre Boucher
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1639"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+death:
+  date: "1707"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+parents:
+  father: marin-boucher-1587
+  mother: perrine-mallet-1604
+  confidence: P
+spouses:
+  - person: marie-st-denis-1647
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

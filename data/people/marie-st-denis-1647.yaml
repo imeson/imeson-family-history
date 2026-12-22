@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-st-denis-1647
+name: Marie (St-Denis) Boucher
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+death:
+  date: "1705"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+parents:
+  father: pierre-st-denis-1622
+  mother: vivienne-bunel-1626
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

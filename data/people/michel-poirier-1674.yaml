@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michel-poirier-1674
+name: Michel Poirier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1674"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+spouses:
+  - person: madeleine-bourgeois-1683
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

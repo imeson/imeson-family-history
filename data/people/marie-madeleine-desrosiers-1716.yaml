@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-desrosiers-1716
+name: Marie-Madeleine (Desrosiers) Ruest
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1716"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+parents:
+  father: michel-desrosiers-1685
+  mother: marie-anne-jeanne-moreau-1699
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: alexis-ayotte-1757
+name: Alexis Ayotte
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1757"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1824"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+parents:
+  father: ignace-ayotte-1713
+  mother: anne-francoise-lecuyer-1714
+  confidence: P
+spouses:
+  - person: marie-ladouceur-1769
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

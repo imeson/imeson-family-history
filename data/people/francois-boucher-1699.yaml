@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francois-boucher-1699
+name: François Boucher
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Aug 1699
+  confidence: P
+  sources: [nosorigines-ped-boucher, nosorigines-garon-jb]
+death:
+  date: 13 Sep 1759
+  confidence: P
+  sources: [nosorigines-ped-boucher, nosorigines-garon-jb]
+parents:
+  father: pierre-boucher-1673
+  mother: madeleine-dancosse-1680
+  confidence: P
+spouses:
+  - person: marie-anne-martel-1689
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher, nosorigines-garon-jb]

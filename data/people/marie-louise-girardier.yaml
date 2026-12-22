@@ -16,7 +16,11 @@ death:
   place: Rivière-Ouelle, Quebec
   confidence: P
   sources: [nosorigines-garon-jb]
+parents:
+  father: julien-girardier-1731
+  mother: marie-louise-elie-1740
+  confidence: P
 spouses:
   - person: jean-marie-garon
 notes: "Buried as Marie-Louise Blais; daughter of Julien Girardier of Arras, Artois."
-sources: [nosorigines-garon-jb]
+sources: [nosorigines-garon-jb, nosorigines-ped-garon, nosorigines-garon-jean-marie]

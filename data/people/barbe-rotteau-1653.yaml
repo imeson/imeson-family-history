@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: barbe-rotteau-1653
+name: Barbe (Rotteau) Moisan
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1653"
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 25 Aug 1728
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

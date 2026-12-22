@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: therese-elisabeth-roy-1704
+name: Thérèse-Élisabeth (Roy) Auclair
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1704"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1744"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

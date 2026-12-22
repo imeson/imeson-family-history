@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: etienne-bedard-1704
+name: Étienne Bédard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1704"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1780"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: marie-madeleine-garneau-1706
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

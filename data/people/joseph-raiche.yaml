@@ -46,6 +46,9 @@ facts:
     sources:
       - fs-XHQT-8X2B
 conflicts:
+  - "Birth: NosOrigines cites the Drouin parish registers for 21 Aug 1847 at Saint-Germain de Rimouski, a third date alongside the census and the death certificate. A baptism entry would outrank both; read the register image before changing the date above."
   - "Birth: Aug 1846 (1900 census) vs 3 Aug 1848 (death certificate)."
   - 'Father: "Joseph Raiche" (1945 death certificate) vs François Raiche (1868 marriage, where François is a witness). The marriage is preferred.'
-sources: []
+open_questions:
+  - Read the Aug 1847 baptism at Saint-Germain de Rimouski.
+sources: [nosorigines-raiche-joseph]

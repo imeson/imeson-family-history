@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marguerite-bedard-1754
+name: Marguerite (Bédard) Barbeau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1754"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1829"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: jean-etienne-bedard-1730
+  mother: marie-angelique-lherault-1733
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

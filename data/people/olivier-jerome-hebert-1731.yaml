@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: olivier-jerome-hebert-1731
+name: Olivier-Jérôme Hébert
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1731"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1798"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: madeleine-savoie-1735
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

@@ -14,6 +14,10 @@ death:
   place: Rimouski, Quebec
   confidence: P
   sources: [wikitree-lacroix-413]
+parents:
+  father: pierre-lacroix-1754
+  mother: marie-josephte-nolin-1754
+  confidence: P
 spouses:
   - person: ursule-barbeau
     marriage:
@@ -21,4 +25,4 @@ spouses:
       place: Ste-Marie-de-Beauce, Quebec
       confidence: P
       sources: [wikitree-lacroix-413]
-sources: [wikitree-lacroix-413]
+sources: [wikitree-lacroix-413, nosorigines-ped-lacroix]

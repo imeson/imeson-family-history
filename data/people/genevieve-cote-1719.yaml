@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: genevieve-cote-1719
+name: Geneviève (Côté) Chaîné
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1719"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1751"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

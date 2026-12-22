@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-veronique-pepin-1770
+name: Marie-Véronique (Pépin) Lefrançois
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1770"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1806"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+parents:
+  father: jean-francois-pepin-1742
+  mother: marie-veronique-trudel-1747
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

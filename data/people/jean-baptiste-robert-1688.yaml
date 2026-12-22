@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-robert-1688
+name: Jean-Baptiste Robert
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1688"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1748"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+spouses:
+  - person: genevieve-brabant-1697
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

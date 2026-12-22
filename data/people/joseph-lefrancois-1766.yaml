@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-lefrancois-1766
+name: Joseph Lefrançois
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1766"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1810"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+parents:
+  father: charles-lefrancois-1719
+  mother: charlotte-belanger-1727
+  confidence: P
+spouses:
+  - person: marie-veronique-pepin-1770
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

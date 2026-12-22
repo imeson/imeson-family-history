@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: madeleine-leclerc-1729
+name: Madeleine (Leclerc) Nolin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1729"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1800"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: adrien-leclerc-1699
+  mother: ursule-noel-1693
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

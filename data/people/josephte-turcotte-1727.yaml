@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: josephte-turcotte-1727
+name: Josephte (Turcotte) Fortin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1727"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1769"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+parents:
+  father: louis-turcot-1678
+  mother: marie-angelique-plante-1698
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

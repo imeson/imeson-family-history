@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: germain-savoie-1654
+name: Germain Savoie
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1654"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+spouses:
+  - person: marie-brault-1662
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

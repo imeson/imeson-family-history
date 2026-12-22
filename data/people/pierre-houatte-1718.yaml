@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-houatte-1718
+name: Pierre Houatte
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1718"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1790"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+spouses:
+  - person: angelique-geoffroy-1719
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+notes: "Placed as a parent of Marguerite Houatte from the position on the ancestor chart; the link itself is Unverified."
+sources: [nosorigines-ped-thibodeau]

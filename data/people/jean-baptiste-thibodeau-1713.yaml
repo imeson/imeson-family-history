@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-thibodeau-1713
+name: Jean-Baptiste Thibodeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1788"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+parents:
+  father: claude-thibodeau-1685
+  mother: elisabeth-comeau-1692
+  confidence: P
+spouses:
+  - person: josephte-doucet-1722
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

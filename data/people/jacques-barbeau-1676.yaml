@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-barbeau-1676
+name: Jacques Barbeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1676"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1747"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: marie-anne-bisson-1688
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

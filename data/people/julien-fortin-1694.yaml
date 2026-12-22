@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: julien-fortin-1694
+name: Julien Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1694"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1731"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+spouses:
+  - person: marie-tremblay-1697
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

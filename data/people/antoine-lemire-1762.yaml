@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-lemire-1762
+name: Antoine Lemire
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1762"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1834"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+parents:
+  father: modeste-joseph-lemire-1722
+  mother: marie-josephte-labreche-1725
+  confidence: P
+spouses:
+  - person: marie-anne-caron-1772
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: paul-paquin-1781
+name: Paul Paquin
+sex: M
+living: false
+confidence: P
+birth:
+  date: 20 Apr 1781
+  confidence: P
+  sources: [nosorigines-ped-paquin, nosorigines-paquin-antoine]
+death:
+  date: 22 May 1859
+  confidence: P
+  sources: [nosorigines-ped-paquin, nosorigines-paquin-antoine]
+parents:
+  father: paul-paquin-1754
+  mother: genevieve-auclair-1751
+  confidence: P
+spouses:
+  - person: marie-louise-hangard-1782
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin, nosorigines-paquin-antoine]

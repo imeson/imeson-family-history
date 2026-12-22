@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: genevieve-maheu-1770
+name: Geneviève (Maheu) Fortin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1770"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1811"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+parents:
+  father: jean-maheu-1719
+  mother: marie-ursule-poulin-1726
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

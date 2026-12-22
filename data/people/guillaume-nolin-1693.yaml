@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-nolin-1693
+name: Guillaume Nolin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1693"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1759"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: therese-trudel-1694
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

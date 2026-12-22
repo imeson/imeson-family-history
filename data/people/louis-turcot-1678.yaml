@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-turcot-1678
+name: Louis Turcot
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1678"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1748"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+spouses:
+  - person: marie-angelique-plante-1698
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

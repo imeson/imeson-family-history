@@ -9,6 +9,10 @@ birth:
   place: St-François-de-Beauce, Quebec
   confidence: P
   sources: [nosorigines-raiche-francois]
+parents:
+  father: augustin-fortin-1765
+  mother: genevieve-maheu-1770
+  confidence: P
 spouses:
   - person: francois-regis-garon-sr
-sources: [nosorigines-raiche-francois]
+sources: [nosorigines-raiche-francois, nosorigines-ped-garon]

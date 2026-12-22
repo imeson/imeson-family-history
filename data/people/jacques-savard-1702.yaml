@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-savard-1702
+name: Jacques Savard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1702"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1743"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: marie-francoise-falardeau-1707
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

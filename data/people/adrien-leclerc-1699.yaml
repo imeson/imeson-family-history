@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adrien-leclerc-1699
+name: Adrien Leclerc
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1699"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1761"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: ursule-noel-1693
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

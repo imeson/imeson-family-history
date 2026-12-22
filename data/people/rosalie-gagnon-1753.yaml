@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rosalie-gagnon-1753
+name: Rosalie (Gagnon) Ruest
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1753"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1815"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+parents:
+  father: jacques-gagnon-1710
+  mother: madeleine-pinel-1726
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

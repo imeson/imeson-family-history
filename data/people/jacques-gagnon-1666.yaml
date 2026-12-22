@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-gagnon-1666
+name: Jacques Gagnon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1666"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1753"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+spouses:
+  - person: madeleine-rochon-1676
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

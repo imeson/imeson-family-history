@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-josephte-nolin-1754
+name: Marie-Josephte (Nolin) Lacroix
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1754"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1831"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: guillaume-nolin-1718
+  mother: madeleine-leclerc-1729
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]
