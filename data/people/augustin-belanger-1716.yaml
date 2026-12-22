@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: augustin-belanger-1716
+name: Augustin Bélanger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1716"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1758"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: marie-rosalie-cloutier-1723
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

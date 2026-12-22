@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-therese-levasseur-1659
+name: Marie-Thérèse (Levasseur) Bonhomme
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1659"
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 25 Mar 1731
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

@@ -14,6 +14,10 @@ death:
   place: Ste-Ursule, Quebec
   confidence: P
   sources: [nosorigines-paquin-antoine]
+parents:
+  father: jean-baptiste-thibodeau-1797
+  mother: agathe-ayotte-1797
+  confidence: P
 spouses:
   - person: antoine-paquin
-sources: [nosorigines-paquin-antoine]
+sources: [nosorigines-paquin-antoine, nosorigines-ped-thibodeau]

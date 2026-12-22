@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-marie-fortin-1726
+name: Joseph-Marie Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1726"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1795"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+parents:
+  father: julien-fortin-1694
+  mother: marie-tremblay-1697
+  confidence: P
+spouses:
+  - person: josephte-turcotte-1727
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

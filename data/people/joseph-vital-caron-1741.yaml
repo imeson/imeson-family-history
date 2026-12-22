@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-vital-caron-1741
+name: Joseph-Vital Caron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1741"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1823"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: marie-anne-lafreniere-1752
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

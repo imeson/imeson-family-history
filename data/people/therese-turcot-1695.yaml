@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: therese-turcot-1695
+name: Thérèse (Turcot) Valin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1695"
+  confidence: P
+  sources: [nosorigines-ped-raiche]
+death:
+  date: "1715"
+  confidence: P
+  sources: [nosorigines-ped-raiche]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche]

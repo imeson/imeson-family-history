@@ -30,4 +30,6 @@ facts:
     text: Teacher in Beauce.
     confidence: P
     sources: [nosorigines-garon-jb]
-sources: [nosorigines-garon-jb]
+conflicts:
+  - "His 13 Sep 1847 burial entry calls him husband of the late \"Madeleine Blais\", not Marie-Louise Girardier (herself buried as Marie-Louise Blais). Probably the same woman, but not proved."
+sources: [nosorigines-garon-jb, nosorigines-garon-jean-marie]

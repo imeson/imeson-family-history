@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-boucher-1713
+name: Pierre Boucher
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1784"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: marie-toussaint-1732
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

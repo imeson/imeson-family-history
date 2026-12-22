@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-lefrancois-1719
+name: Charles Lefrançois
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1719"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1769"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: charlotte-belanger-1727
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

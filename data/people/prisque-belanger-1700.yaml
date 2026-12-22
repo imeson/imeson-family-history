@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: prisque-belanger-1700
+name: Prisque Bélanger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1700"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1770"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: genevieve-gosselin-1706
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

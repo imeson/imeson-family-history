@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-rose-belanger-1755
+name: Marie-Rose (Bélanger) Chaîné
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1755"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+parents:
+  father: augustin-belanger-1716
+  mother: marie-rosalie-cloutier-1723
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

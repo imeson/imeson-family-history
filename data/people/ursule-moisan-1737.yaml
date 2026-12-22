@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ursule-moisan-1737
+name: Ursule (Moisan) Voyer
+sex: F
+living: false
+confidence: P
+birth:
+  date: 24 Apr 1737
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 1 Oct 1818
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+parents:
+  father: etienne-moisan-1693
+  mother: anne-felicite-bonhomme-1693
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

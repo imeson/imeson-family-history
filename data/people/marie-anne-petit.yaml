@@ -9,6 +9,14 @@ birth:
   place: Louisbourg area, Île Royale
   confidence: P
   sources: [nosorigines-raiche-francois]
+death:
+  date: "1840"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+parents:
+  father: jean-petit-1730
+  mother: marie-careste-1730
+  confidence: P
 spouses:
   - person: sebastien-poirier
-sources: [nosorigines-raiche-francois]
+sources: [nosorigines-raiche-francois, nosorigines-ped-poirier]

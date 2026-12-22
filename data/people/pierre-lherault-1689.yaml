@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-lherault-1689
+name: Pierre L'Hérault
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1689"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1771"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+spouses:
+  - person: marie-dumont-1693
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gilles-louis-hangard-1727
+name: Gilles-Louis Hangard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1727"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1781"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+spouses:
+  - person: marguerite-grenier-1729
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

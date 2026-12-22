@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: etienne-barbeau-1749
+name: Étienne Barbeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1749"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1834"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: jacques-barbeau-1715
+  mother: marie-charlotte-savard-1725
+  confidence: P
+spouses:
+  - person: marguerite-bedard-1754
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

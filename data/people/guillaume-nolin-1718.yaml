@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-nolin-1718
+name: Guillaume Nolin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1718"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1769"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: guillaume-nolin-1693
+  mother: therese-trudel-1694
+  confidence: P
+spouses:
+  - person: madeleine-leclerc-1729
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

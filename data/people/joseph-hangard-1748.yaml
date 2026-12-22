@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-hangard-1748
+name: Joseph Hangard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1748"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1828"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+parents:
+  father: gilles-louis-hangard-1727
+  mother: marguerite-grenier-1729
+  confidence: P
+spouses:
+  - person: marie-louise-blais-1757
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

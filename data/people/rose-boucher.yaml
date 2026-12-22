@@ -3,7 +3,15 @@ id: rose-boucher
 name: Rose (Boucher) Lefrançois
 sex: F
 living: false
-confidence: U
+confidence: P
+birth:
+  date: 16 Jul 1835
+  confidence: P
+  sources: [nosorigines-paquin-edouard]
+parents:
+  father: pierre-boucher-1787
+  mother: marie-josephte-chaine-1795
+  confidence: P
 spouses:
   - person: joseph-lefrancois
-sources: [joachim-leblanc-n383]
+sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois]

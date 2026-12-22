@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-thibodeau-1752
+name: Joseph Thibodeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1752"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1821"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+parents:
+  father: jean-baptiste-thibodeau-1713
+  mother: josephte-doucet-1722
+  confidence: P
+spouses:
+  - person: marguerite-robert-1767
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

@@ -13,6 +13,12 @@ death:
   place: Le Bic, Quebec
   confidence: P
   sources: [wikitree-lacroix-413]
+parents:
+  father: etienne-barbeau-1749
+  mother: marguerite-bedard-1754
+  confidence: P
 spouses:
   - person: antoine-lacroix
-sources: [wikitree-lacroix-413]
+conflicts:
+  - "Birth: 8 Feb 1793 (WikiTree) vs 1790 (NosOrigines)."
+sources: [wikitree-lacroix-413, nosorigines-ped-lacroix]

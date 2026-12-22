@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: augustin-fortin-1765
+name: Augustin Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1765"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+parents:
+  father: joseph-marie-fortin-1726
+  mother: josephte-turcotte-1727
+  confidence: P
+spouses:
+  - person: genevieve-maheu-1770
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

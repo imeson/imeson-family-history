@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-anne-martel-1689
+name: Marie-Anne (Martel) Boucher
+sex: F
+living: false
+confidence: P
+birth:
+  date: 28 Aug 1689
+  confidence: P
+  sources: [nosorigines-ped-boucher, nosorigines-garon-jb]
+death:
+  date: 8 Dec 1782
+  confidence: P
+  sources: [nosorigines-ped-boucher, nosorigines-garon-jb]
+parents:
+  father: honore-martel-1632
+  mother: marguerite-lamirault-1645
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher, nosorigines-garon-jb]

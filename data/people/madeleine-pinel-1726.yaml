@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: madeleine-pinel-1726
+name: Madeleine (Pinel) Gagnon
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1726"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1800"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+parents:
+  father: charles-francois-pinel-1695
+  mother: marie-anne-ouellet-1694
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

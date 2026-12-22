@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-therese-caron-1695
+name: Marie-Thérèse (Caron) Poulin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1695"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1755"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-francois-alarie-1689
+name: Jean-François Alarie
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1689"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+spouses:
+  - person: marie-louise-lemay-1693
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

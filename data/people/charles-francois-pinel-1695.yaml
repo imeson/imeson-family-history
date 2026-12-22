@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-francois-pinel-1695
+name: Charles-François Pinel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1695"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1760"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+spouses:
+  - person: marie-anne-ouellet-1694
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

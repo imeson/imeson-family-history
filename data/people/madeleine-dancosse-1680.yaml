@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: madeleine-dancosse-1680
+name: Madeleine (Dancosse) Boucher
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1680"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+death:
+  date: "1765"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+parents:
+  father: pierre-dancosse-1645
+  mother: marie-madeleine-bouchard-1665
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-francois-pepin-1742
+name: Jean-François Pépin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1742"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1787"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+spouses:
+  - person: marie-veronique-trudel-1747
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

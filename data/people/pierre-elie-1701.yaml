@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-elie-1701
+name: Pierre Élie
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1701"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1741"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+spouses:
+  - person: louise-lefebvre-1706
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

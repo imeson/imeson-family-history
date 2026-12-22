@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: honore-martel-1632
+name: Honoré Martel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1632"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+spouses:
+  - person: marguerite-lamirault-1645
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

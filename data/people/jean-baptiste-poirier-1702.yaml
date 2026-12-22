@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-poirier-1702
+name: Jean-Baptiste Poirier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1702"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+death:
+  date: "1757"
+  confidence: P
+  sources: [nosorigines-ped-poirier]
+parents:
+  father: michel-poirier-1674
+  mother: madeleine-bourgeois-1683
+  confidence: P
+spouses:
+  - person: marie-josephte-savoie-1706
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-poirier]

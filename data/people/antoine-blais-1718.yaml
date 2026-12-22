@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-blais-1718
+name: Antoine Blais
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1718"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1790"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+parents:
+  father: jacques-blais-1682
+  mother: louise-angelique-cartier-1690
+  confidence: P
+spouses:
+  - person: agathe-alarie-1724
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

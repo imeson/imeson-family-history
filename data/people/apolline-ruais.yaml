@@ -15,6 +15,10 @@ death:
   place: Rimouski, Quebec
   confidence: P
   sources: [nosorigines-raiche-francois]
+parents:
+  father: jean-ruest-1737
+  mother: rosalie-gagnon-1753
+  confidence: P
 spouses:
   - person: joseph-sebastien-poirier
-sources: [nosorigines-raiche-francois]
+sources: [nosorigines-raiche-francois, nosorigines-ped-poirier]

@@ -14,6 +14,10 @@ death:
   place: St-Roch, Québec
   confidence: P
   sources: [wikitree-resche-5]
+parents:
+  father: pierre-voyer-1741
+  mother: ursule-moisan-1737
+  confidence: P
 spouses:
   - person: jean-baptiste-resche
-sources: [wikitree-resche-5]
+sources: [wikitree-resche-5, nosorigines-ped-raiche]

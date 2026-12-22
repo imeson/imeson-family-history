@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-charles-chaine-1749
+name: Joseph-Charles Chaîné
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1749"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+death:
+  date: "1825"
+  confidence: P
+  sources: [nosorigines-ped-lefrancois]
+parents:
+  father: pierre-chaine-1713
+  mother: genevieve-cote-1719
+  confidence: P
+spouses:
+  - person: marie-rose-belanger-1755
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lefrancois]

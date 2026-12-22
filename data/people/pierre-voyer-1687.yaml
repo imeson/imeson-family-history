@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-voyer-1687
+name: Pierre Voyer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1687"
+  confidence: P
+  sources: [nosorigines-ped-raiche]
+death:
+  date: "1753"
+  confidence: P
+  sources: [nosorigines-ped-raiche]
+spouses:
+  - person: marie-therese-renaud-1689
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche]

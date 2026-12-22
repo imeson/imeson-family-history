@@ -4,6 +4,10 @@ name: François-Régis Garon Sr.
 sex: M
 living: false
 confidence: P
+birth:
+  date: "1789"
+  confidence: U
+  sources: [nosorigines-garon-jean-marie]
 death:
   date: 6 May 1861
   place: Baie-des-Sables, Quebec
@@ -20,4 +24,11 @@ spouses:
       place: St-François-d'Assise, Beauceville, Quebec
       confidence: P
       sources: [nosorigines-raiche-francois]
-sources: [nosorigines-raiche-francois]
+facts:
+  - type: Second marriage
+    text: Married Salomée Beaulieu on 28 Oct 1829 at Trois-Pistoles, Quebec.
+    confidence: P
+    sources: [nosorigines-garon-jean-marie]
+conflicts:
+  - "NosOrigines gives his birth as 1789 and his sister Marie-Louise's as 4 Jun 1789, seven months after their parents' 4 Nov 1788 marriage. Unless they were twins, his year is an estimate and is too early."
+sources: [nosorigines-raiche-francois, nosorigines-garon-jean-marie]

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: genevieve-auclair-1751
+name: Geneviève (Auclair) Paquin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1751"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1807"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+parents:
+  father: louis-auclair-1727
+  mother: genevieve-morel-1728
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

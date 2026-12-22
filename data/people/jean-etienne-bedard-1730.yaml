@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-etienne-bedard-1730
+name: Jean-Étienne Bédard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1730"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1779"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: etienne-bedard-1704
+  mother: marie-madeleine-garneau-1706
+  confidence: P
+spouses:
+  - person: marie-angelique-lherault-1733
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

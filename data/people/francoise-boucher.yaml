@@ -9,6 +9,19 @@ birth:
   place: Québec
   confidence: P
   sources: [wikitree-garon-30]
+death:
+  date: 17 Jul 1812
+  confidence: P
+  sources: [nosorigines-garon-jb]
+burial:
+  date: 18 Jul 1812
+  place: Rivière-Ouelle, Quebec
+  confidence: P
+  sources: [nosorigines-garon-jb]
+parents:
+  father: francois-boucher-1699
+  mother: marie-anne-martel-1689
+  confidence: P
 spouses:
   - person: jean-baptiste-garon
-sources: [wikitree-garon-30]
+sources: [wikitree-garon-30, nosorigines-ped-boucher, nosorigines-garon-jb]

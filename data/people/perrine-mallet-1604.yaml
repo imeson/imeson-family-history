@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: perrine-mallet-1604
+name: Perrine (Mallet) Boucher
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1604"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+death:
+  date: "1687"
+  confidence: P
+  sources: [nosorigines-ped-boucher]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-boucher]

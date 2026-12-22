@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: genevieve-belanger-1728
+name: Geneviève (Bélanger) Lacroix
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1728"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+death:
+  date: "1797"
+  confidence: P
+  sources: [nosorigines-ped-lacroix]
+parents:
+  father: prisque-belanger-1700
+  mother: genevieve-gosselin-1706
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-lacroix]

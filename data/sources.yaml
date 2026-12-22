@@ -2917,3 +2917,51 @@ sources:
     title: "1950 U.S. Census image: Waco, McLennan Co., Texas, ED 266-11, Sheet 52 (7 Apr 1950), Line 10 — Rivere, Paul (53, never married, b. Texas, OT)"
     url: https://1950census.archives.gov/data/iiif/1950/TX/43290879-Texas-032695/43290879-Texas-032695-0003.jpg/full/full/0/default.jpg
     type: census
+  - id: nosorigines-ped-garon
+    title: "NosOrigines: ancestor chart of François-Régis Garon (1817-1876)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Garon_Francois-Regis&pid=256667
+    type: tree
+  - id: nosorigines-ped-boucher
+    title: "NosOrigines: ancestor chart of Françoise Boucher (1728-1812)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Boucher_Francoise&pid=98554
+    type: tree
+  - id: nosorigines-ped-raiche
+    title: "NosOrigines: ancestor chart of François Raiche (1801-1883)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Raiche_Francois&pid=1351928
+    type: tree
+  - id: nosorigines-ped-lacroix
+    title: "NosOrigines: ancestor chart of Adélaïde Lacroix (1812-1910)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Lacroix_Adelaide&pid=1351929
+    type: tree
+  - id: nosorigines-ped-paquin
+    title: "NosOrigines: ancestor chart of Antoine Paquin (1808-1888)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Paquin_Antoine&pid=826121
+    type: tree
+  - id: nosorigines-ped-thibodeau
+    title: "NosOrigines: ancestor chart of Euphémie Thibodeau (1819-1880)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Thibodeau_Euphemie&pid=826122
+    type: tree
+  - id: nosorigines-ped-poirier
+    title: "NosOrigines: ancestor chart of Ursule Poirier (1815-1900)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Poirier_Ursule&pid=256668
+    type: tree
+  - id: nosorigines-ped-lefrancois
+    title: "NosOrigines: ancestor chart of Herméline Lefrançois (b. 1856)"
+    url: https://www.nosorigines.qc.ca/genealogy_canada_pedigree.aspx?genealogie=Lefrancois_Hermiline&pid=924044
+    type: tree
+  - id: nosorigines-moisan-etienne
+    title: "NosOrigines: Étienne Moisan and Anne-Félicité Bonhomme"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Moisan_Etienne&pid=49886
+    type: tree
+  - id: nosorigines-raiche-joseph
+    title: "NosOrigines: Joseph Raiche and Émilie Garon"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Raiche_Joseph&pid=1424610
+    type: tree
+  - id: nosorigines-paquin-edouard
+    title: "NosOrigines: Édouard Paquin and Herméline Lefrançois"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Paquin_Edouard&pid=924043
+    type: tree
+  - id: nosorigines-garon-jean-marie
+    title: "NosOrigines: Jean-Marie Garon and Marie-Louise Girardier"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Garon_Jean-Marie&pid=363614
+    type: tree

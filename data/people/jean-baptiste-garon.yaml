@@ -30,4 +30,6 @@ military:
   possible: true
   conflict: surgeon and militia major in Quebec
 notes: "The Garon line's colourful ancestor: a surgeon said to have been baptised in Martinique in 1721 (PRDH / Luce Jean Haffner; the act itself is introuvable, so birthplace stays U) who married at Notre-Dame de Québec in 1747 and died at Kamouraska. His Quebec life is Probable; the Caribbean birth remains Unverified."
+open_questions:
+  - "NosOrigines names his parents as Jean Garon and Geneviève Pintier (Peintier), married at St-Laurent-du-Lamentin, Martinique. No act has been found, so they are not given pages yet."
 sources: [nosorigines-garon-jb, wikitree-garon-30]

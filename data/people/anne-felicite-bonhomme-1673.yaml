@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-felicite-bonhomme-1673
+name: Anne-Félicité (Bonhomme) Ayotte
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1757"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+notes: "Not the same woman as Anne-Félicité Bonhomme (1693-1741), wife of Étienne Moisan, who is also an ancestor. NosOrigines gives them separate entries (16800 and 49885)."
+sources: [nosorigines-ped-thibodeau]

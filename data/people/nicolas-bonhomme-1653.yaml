@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nicolas-bonhomme-1653
+name: Nicolas Bonhomme
+sex: M
+living: false
+confidence: P
+birth:
+  date: 5 Feb 1653
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 17 Mar 1711
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+spouses:
+  - person: marie-therese-levasseur-1659
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

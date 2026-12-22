@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: paul-paquin-1754
+name: Paul Paquin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1754"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1828"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+parents:
+  father: pierre-paquin-1723
+  mother: cecile-st-onge-1729
+  confidence: P
+spouses:
+  - person: genevieve-auclair-1751
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]

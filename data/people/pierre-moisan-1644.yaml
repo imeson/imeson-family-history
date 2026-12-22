@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-moisan-1644
+name: Pierre Moisan
+sex: M
+living: false
+confidence: P
+birth:
+  date: 6 Nov 1644
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+death:
+  date: 7 Dec 1693
+  confidence: P
+  sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+spouses:
+  - person: barbe-rotteau-1653
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]

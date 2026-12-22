@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-beauparlant-1711
+name: Jean Beauparlant
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1711"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+death:
+  date: "1776"
+  confidence: P
+  sources: [nosorigines-ped-thibodeau]
+spouses:
+  - person: josephte-moreau-1715
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-thibodeau]

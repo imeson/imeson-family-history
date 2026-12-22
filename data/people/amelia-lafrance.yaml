@@ -15,7 +15,7 @@ birth:
 parents:
   father: joseph-lefrancois
   mother: rose-boucher
-  confidence: U
+  confidence: P
 spouses:
   - person: edward-paquin
     marriage:
@@ -24,6 +24,7 @@ spouses:
       confidence: P
       sources: [joachim-leblanc-n383, nosorigines-paquin-antoine]
 conflicts:
+  - "Birth: Mar 1856 (1900 census) vs 1 Oct 1856, Sainte-Ursule (NosOrigines)."
   - "Maiden name indexed as Lafrancman / La Francewan / la Francin in US records; Quebec sources identify Herméline Lefrançois (P)."
 notes: "Alfreda Paquin's mother. The 1900 census says she and Ed had been married 26 years (i.e. 1874), matching the Sainte-Ursule marriage."
-sources: []
+sources: [nosorigines-paquin-edouard]

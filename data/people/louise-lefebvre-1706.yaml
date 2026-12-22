@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louise-lefebvre-1706
+name: Louise (Lefebvre) Élie
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1706"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+death:
+  date: "1747"
+  confidence: P
+  sources: [nosorigines-ped-garon]
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-garon]

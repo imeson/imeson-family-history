@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cecile-st-onge-1729
+name: Cécile (St-Onge) Paquin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1729"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+death:
+  date: "1803"
+  confidence: P
+  sources: [nosorigines-ped-paquin]
+parents:
+  father: simon-martineau-1699
+  mother: genevieve-arcand-1708
+  confidence: P
+open_questions:
+  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+sources: [nosorigines-ped-paquin]
