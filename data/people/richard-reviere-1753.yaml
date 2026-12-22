@@ -52,11 +52,19 @@ facts:
     confidence: P
     sources:
       - early-records-ga-wilkes-estates
+conflicts:
+  - "Probably two different men. A Revere family manuscript at the Mary Ball Washington library, as quoted by the Casey family site, says John Riveer's son Richard married Margaret Brent in 1787, had children Charles, Molly and Sukey, and died before 1792 in Virginia. This Richard died in Wilkes Co., Georgia, in 1816. If the manuscript is right, he cannot be John's son Richard."
+  - "Birth: about 1753 (FamilySearch tree) vs about 1767 or 1771 (other online trees). The later dates suit a 1796 marriage and children under age in 1816."
 open_questions:
+  - "Two of John Riveer's other sons have Wilkes Co. ties and are candidates for this Richard's father: John Jr. (married Mary Lawson 1771; compiled trees put a son's birth in Wilkes in 1792) and Wyatt (said to have died in Wilkes before 1804). Neither is proved, and the lists of their children seen so far do not name a Richard."
+  - "Read the Wilkes Co. estate files at the Georgia Archives (RG 257-2-2): folders 1515 Reviere, Richard; 1516 Reviere, Richard G.; 1517 Reviere, Wyatt."
   - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U).
 notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven."
 sources:
+  - casey-revere
+  - wolfe-riveer
+  - ga-archives-wilkes-estates
   - early-records-ga-wilkes-wills
   - fs-LHSZ-5NX
   - fs-LCTP-88Z

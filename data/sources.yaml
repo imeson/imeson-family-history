@@ -1978,7 +1978,7 @@ sources:
     url: https://www.wikitree.com/wiki/Rivoire-1
     type: tree
   - id: lee-huguenot-rappahannock
-    title: "Robert Lee, Refugee Land Acquisitions in the Rappahannock Region (June 2023): Pierre Riviere, Lancaster"
+    title: "Lonnie H. Lee, Refugee Land Acquisitions in the Rappahannock Region (June 2023): Pierre Riviere, Lancaster"
     url: https://www.lonniehlee.com/blog/refugee-land-acquisition-in-the-rappahannock-region-unpublished-supplement-to-the-huguenot-anglican-refuge-in-virginia
     type: article
   - id: hudson-beaird-2002
@@ -2965,3 +2965,31 @@ sources:
     title: "NosOrigines: Jean-Marie Garon and Marie-Louise Girardier"
     url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Garon_Jean-Marie&pid=363614
     type: tree
+  - id: huguenot-emigration-va
+    title: "R. A. Brock, Documents, Chiefly Unpublished, Relating to the Huguenot Emigration to Virginia: petition signatures, p. 59"
+    url: https://wvancestry.com/Files/Documents_chiefly_unpublished_relating_to_the_Huguenot_Emigration_to_Virginia.pdf
+    type: book
+  - id: nnvhs-magazine-index
+    title: "Northern Neck of Virginia Historical Society: magazine contents list (2009, p. 7138, Bryant on Pierre Riviere)"
+    url: https://nnvhs.wordpress.com/magazine-journal/
+    type: web
+  - id: fswiki-lancaster-genealogies
+    title: "FamilySearch Wiki: Lancaster County, Virginia Compiled Genealogies (Riviere entries; seen as a search summary)"
+    url: https://www.familysearch.org/en/wiki/Lancaster_County,_Virginia_Compiled_Genealogies
+    type: web
+  - id: huguenotmanakin-ship-lists
+    title: "Huguenot Society of Manakin: ship lists of the Mary and Ann, Peter and Anthony, and Nassau (1700-1701)"
+    url: https://www.huguenotmanakin.org/manakintown-huguenot-ship-list
+    type: index
+  - id: casey-revere
+    title: "Casey / Bryan Family History: Revere family of Lancaster Co., Virginia, citing a manuscript at the Mary Ball Washington library (seen as search-engine extracts only)"
+    url: http://www.rcasey.net/bryan/bryrevva.htm
+    type: tree
+  - id: wolfe-riveer
+    title: "Janet and Robert Wolfe Genealogy: John Riveer (1745-1820) and Mary Lawson"
+    url: https://websites.umich.edu/~bobwolfe/gen/person/g45756.htm
+    type: tree
+  - id: ga-archives-wilkes-estates
+    title: "Georgia Archives RG 257-2-2: Wilkes County unbound estate records, folder list (Reviere, folders 1513-1517)"
+    url: https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG257/257-02-002.htm
+    type: index

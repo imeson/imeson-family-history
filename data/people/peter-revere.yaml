@@ -37,15 +37,32 @@ facts:
     sources:
       - wikitree-rivoire-1
   - type: Origin and identity
-    text: "Huguenot historian Robert Lee lists \"Pierre Riviere\" as a refugee landowner who acquired 413 acres in Lancaster through purchases between 1705 and 1726. No record yet found states that he was born in France."
+    text: "Huguenot historian Lonnie H. Lee lists \"Pierre Riviere\" as a refugee landowner who acquired 413 acres in Lancaster through purchases between 1705 and 1726, citing Lancaster County Deed Book 11, pp. 125-126, 174-175, 227-228 and 279-280. No record yet found states that he was born in France."
     confidence: U
     sources:
       - lee-huguenot-rappahannock
       - wikitree-rivoire-1
+  - type: Possible first record
+    text: "A \"Pierre Rivers\" signed the French refugees' petition from Manakin Town to Governor Nicholson (undated, about 1700-1701; Huguenot Emigration to Virginia, p. 59). Same name, period and refugee community, but nothing yet ties the signer to Lancaster County."
+    confidence: U
+    sources:
+      - huguenot-emigration-va
+  - type: Published study
+    text: "William C. Bryant Jr., \"Pierre (Peter) Riviere: Huguenot Planter of Lancaster County and Progenitor of the Revere Family of Virginia\", Northern Neck of Virginia Historical Magazine 59:1 (Dec. 2009), pp. 7138-7152. Bryant also published a book on the family the same year. Neither has been read for this site."
+    confidence: C
+    sources:
+      - nnvhs-magazine-index
+      - fswiki-lancaster-genealogies
+conflicts:
+  - "Arrival: a WikiTree profile (seen as a search summary only) says he left Southampton in July 1700 and arrived 20 Oct 1700. No Riviere or Rivers was found on the three surviving 1700-1701 ship lists, and the ship of 20 Oct 1700 has no known list, so the claim cannot be checked."
+  - "Birth: about 1678 (FamilySearch tree) vs 1664 (WikiTree). No record found for either."
 open_questions:
+  - Get Bryant's 2009 article and book; they should cite the records for his origin, wife and children.
+  - Read the four Deed Book 11 entries. The purchases noted above (50 and 210 acres) account for only 260 of the 413 acres.
   - Birth in France is not stated in any opened record (U only).
 notes: "Earliest known man of the Lancaster Co., Virginia, Revere/Riveer/Rivers family. Online trees that give him parents in Blois and Sainte-Foy-la-Grande come from confusion with Paul Revere's unrelated Rivoire family of Boston (Sainte-Foy-la-Grande was Apollos Rivoire's hometown). Treat that parentage as U, probably wrong. FamilySearch tree PWGQ-MCC."
 sources:
+  - huguenotmanakin-ship-lists
   - wikitree-rivoire-1
   - lee-huguenot-rappahannock
   - fs-PWGQ-MCC
@@ -54,4 +71,4 @@ origin:
   flag: fr
   confidence: U
   label: French origin (Huguenot, via colonial Virginia c.1700)
-  reason: Listed as Huguenot refugee landowner "Pierre Riviere" by historian Robert Lee; no opened record states a French birth. Blois/Sainte-Foy parentage confuses this man with Paul Revere's unrelated Rivoire family.
+  reason: Listed as Huguenot refugee landowner "Pierre Riviere" by historian Lonnie H. Lee; no opened record states a French birth. Blois/Sainte-Foy parentage confuses this man with Paul Revere's unrelated Rivoire family.
