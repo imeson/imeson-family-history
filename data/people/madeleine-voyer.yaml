@@ -20,4 +20,10 @@ parents:
   confidence: P
 spouses:
   - person: jean-baptiste-resche
-sources: [wikitree-resche-5, nosorigines-ped-raiche]
+facts:
+  - type: Named on child's marriage
+    text: "Saint-Germain de Rimouski Act M.22 (20 Nov 1837): named as deceased Magdelaine Voyer of Quebec City, mother of groom François Rèche (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-rimouski-m22-1837]
+notes: "Already deceased by son François's 20 Nov 1837 marriage at Rimouski (C)."
+sources: [wikitree-resche-5, nosorigines-ped-raiche, fs-img-rimouski-m22-1837]

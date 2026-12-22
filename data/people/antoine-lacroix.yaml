@@ -25,4 +25,10 @@ spouses:
       place: Ste-Marie-de-Beauce, Quebec
       confidence: P
       sources: [wikitree-lacroix-413]
-sources: [wikitree-lacroix-413, nosorigines-ped-lacroix]
+facts:
+  - type: Named on child's marriage
+    text: "Saint-Germain de Rimouski Act M.22 (20 Nov 1837): named as Antoine Lacroix, cultivateur, father of bride Adélaïde Lacroix, and present as a witness (Antoine Lacroix père) (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-rimouski-m22-1837]
+notes: "Living and present at daughter Adélaïde's 20 Nov 1837 marriage at Rimouski (C)."
+sources: [wikitree-lacroix-413, nosorigines-ped-lacroix, fs-img-rimouski-m22-1837]

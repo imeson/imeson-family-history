@@ -3,10 +3,10 @@ id: adelaide-lavoie
 name: Adélaïde (Lacroix) Raiche
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Adelaide Lacroix
-  - Adélaïde Lavoie (uncertain 1868 reading)
+  - Adélaïde Lavoie (uncertain 1868 reading; superseded)
 birth:
   date: 27 Sep 1812
   place: Ste-Marie-de-Beauce, Quebec
@@ -20,15 +20,21 @@ death:
 parents:
   father: antoine-lacroix
   mother: ursule-barbeau
-  confidence: P
+  confidence: C
+  sources: [fs-img-rimouski-m22-1837]
 spouses:
   - person: francois-raiche
     marriage:
       date: 20 Nov 1837
       place: Rimouski (St-Germain), Quebec
-      confidence: P
-      sources: [nosorigines-raiche-francois, wikitree-lacroix-413]
+      confidence: C
+      sources: [fs-img-rimouski-m22-1837]
+facts:
+  - type: Marriage
+    text: "Saint-Germain de Rimouski Act M.22 (20 Nov 1837): Adélaïde Lacroix, fille majeure of Antoine Lacroix (cultivateur) and Ursule Barbeau of Rimouski, married François Rèche after three banns. Visually verified on FamilySearch. Confirms maiden surname Lacroix (not Lavoie)."
+    confidence: C
+    sources: [fs-img-rimouski-m22-1837]
 conflicts:
-  - "Surname once read as Lavoie on the 1868 register (uncertain); NosOrigines, WikiTree, and a son's Massachusetts marriage name her Lacroix (P)."
+  - "Surname once read as Lavoie on the 1868 Bic register (uncertain); 1837 marriage Act M.22 and son Joseph's 1847 baptism both name her Lacroix (C). File id adelaide-lavoie is kept for link stability."
 notes: "Lived nearly a century at Le Bic. Three of her Raiche sons married three Garon sisters."
-sources: [fs-img-bic-1868, gcom-rache, nosorigines-raiche-francois]
+sources: [fs-img-bic-1868, gcom-rache, nosorigines-raiche-francois, fs-img-rimouski-m22-1837, fs-img-rimouski-b151-1847]

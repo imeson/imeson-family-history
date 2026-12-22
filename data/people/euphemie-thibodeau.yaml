@@ -20,4 +20,9 @@ parents:
   confidence: P
 spouses:
   - person: antoine-paquin
-sources: [nosorigines-paquin-antoine, nosorigines-ped-thibodeau]
+facts:
+  - type: Named on child's marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874): named as Euphémie Thibodeau, mother of groom Édouard Paquin (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
+sources: [nosorigines-paquin-antoine, nosorigines-ped-thibodeau, fs-img-ste-ursule-m21-1874]

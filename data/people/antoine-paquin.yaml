@@ -25,5 +25,10 @@ spouses:
       place: St-Joseph de Maskinongé, Quebec
       confidence: P
       sources: [nosorigines-paquin-antoine]
-notes: "Preferred father of Edward Paquin despite the 1922 death record naming Joe."
-sources: [nosorigines-paquin-antoine, nosorigines-ped-paquin]
+facts:
+  - type: Named on child's marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874): named as Antoine Paquin, cultivateur, father of groom Édouard Paquin, and present as a witness (C). Visually verified on FamilySearch. Resolves the \"Joe Paquin\" father error on Édouard's 1922 Michigan death certificate."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
+notes: "Confirmed father of Édouard Paquin by the 1874 Sainte-Ursule marriage act (C); the 1922 Michigan death record naming Joe is a conflict."
+sources: [nosorigines-paquin-antoine, nosorigines-ped-paquin, fs-img-ste-ursule-m21-1874]

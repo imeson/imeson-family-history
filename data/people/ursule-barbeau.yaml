@@ -19,6 +19,11 @@ parents:
   confidence: P
 spouses:
   - person: antoine-lacroix
+facts:
+  - type: Named on child's marriage
+    text: "Saint-Germain de Rimouski Act M.22 (20 Nov 1837): named as Ursule Barbeau of Rimouski, mother of bride Adélaïde Lacroix (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-rimouski-m22-1837]
 conflicts:
   - "Birth: 8 Feb 1793 (WikiTree) vs 1790 (NosOrigines)."
-sources: [wikitree-lacroix-413, nosorigines-ped-lacroix]
+sources: [wikitree-lacroix-413, nosorigines-ped-lacroix, fs-img-rimouski-m22-1837]
