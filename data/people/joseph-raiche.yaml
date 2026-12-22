@@ -4,6 +4,9 @@ name: Joseph Raiche
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - Joseph Zénobe Rèche
+  - Jos. Zénobe Rèche
 birth:
   date: 3 Aug 1848
   place: Quebec, Canada
@@ -20,6 +23,8 @@ parents:
   father: francois-raiche
   mother: adelaide-lavoie
   confidence: C
+  sources:
+    - fs-img-rimouski-b151-1847
 spouses:
   - person: emilie-garon
     marriage:
@@ -30,6 +35,11 @@ spouses:
         - fs-X43R-9KW2
         - fs-img-bic-1868
 facts:
+  - type: Baptism
+    text: "Saint-Germain de Rimouski Act B.151 (23 Aug 1847): baptised Jos. Zénobe Rèche, born l'avant-veille (21 Aug 1847), legitimate son of François Rèche (cultivateur) and Adélaïde Lacroix; godparents Joseph Collin and Geneviève Lacroix (could not sign; father absent); officiant Ths Destroismaisons, ptre. Visually verified on FamilySearch."
+    confidence: C
+    sources:
+      - fs-img-rimouski-b151-1847
   - type: Census
     text: "1900 Meyer Twp: Joe 54 (b. Aug 1846), Emeline 50, married 32 years, 13 children (7 living)."
     confidence: C
@@ -46,9 +56,7 @@ facts:
     sources:
       - fs-XHQT-8X2B
 conflicts:
-  - "Birth: NosOrigines cites the Drouin parish registers for 21 Aug 1847 at Saint-Germain de Rimouski, a third date alongside the census and the death certificate. A baptism entry would outrank both; read the register image before changing the date above."
-  - "Birth: Aug 1846 (1900 census) vs 3 Aug 1848 (death certificate)."
-  - 'Father: "Joseph Raiche" (1945 death certificate) vs François Raiche (1868 marriage, where François is a witness). The marriage is preferred.'
-open_questions:
-  - Read the Aug 1847 baptism at Saint-Germain de Rimouski.
-sources: [nosorigines-raiche-joseph]
+  - "Birth: baptism Act B.151 gives born 21 Aug 1847 / baptised 23 Aug 1847 at Saint-Germain de Rimouski (C, image read) vs 3 Aug 1848 (death certificate, kept as displayed) vs Aug 1846 (1900 census)."
+  - 'Father: "Joseph Raiche" (1945 death certificate) vs François Raiche (1847 baptism and 1868 marriage, where François is a witness). The parish registers are preferred.'
+  - "Mother's surname Lacroix on the 1847 baptism (C) resolves the uncertain Lavoie reading on the 1868 marriage; file id adelaide-lavoie is kept for link stability."
+sources: [nosorigines-raiche-joseph, fs-img-rimouski-b151-1847]

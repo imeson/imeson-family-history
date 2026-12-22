@@ -3,9 +3,10 @@ id: francois-raiche
 name: François(-Xavier) Raiche
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - François-Xavier Raiche
+  - François Rèche
 birth:
   date: 3 Sep 1801
   place: L'Ancienne-Lorette, Quebec
@@ -19,18 +20,23 @@ death:
 parents:
   father: jean-baptiste-resche
   mother: madeleine-voyer
-  confidence: P
+  confidence: C
+  sources: [fs-img-rimouski-m22-1837]
 spouses:
   - person: adelaide-lavoie
     marriage:
       date: 20 Nov 1837
       place: Rimouski (St-Germain), Quebec
-      confidence: P
-      sources: [nosorigines-raiche-francois]
+      confidence: C
+      sources: [fs-img-rimouski-m22-1837]
 facts:
-  - type: Occupation
-    text: Cultivateur (farmer) of Le Bic; witness at his son Joseph's 1868 marriage.
+  - type: Marriage
+    text: "Saint-Germain de Rimouski Act M.22 (20 Nov 1837): François Rèche, journalier, domiciled in the parish, garçon majeur of deceased Jean-Baptiste Rèche and deceased Magdelaine Voyer of Quebec City, married Adélaïde Lacroix after three banns; witnesses Joseph Bélanger, Pierre Côté, Antoine Lacroix père, and Joseph Arceneau; officiant Ths Destroismaisons, ptre. Visually verified on FamilySearch."
     confidence: C
-    sources: [fs-img-bic-1868]
+    sources: [fs-img-rimouski-m22-1837]
+  - type: Occupation
+    text: Cultivateur (farmer) of Le Bic; witness at his son Joseph's 1868 marriage. Named cultivateur on son Joseph Zénobe's 1847 baptism.
+    confidence: C
+    sources: [fs-img-bic-1868, fs-img-rimouski-b151-1847]
 notes: "Farmer of Le Bic whose son Joseph married Émilie Garon in 1868. His own parents reach back to a German schoolmaster who stayed in Quebec after the American Revolutionary War."
-sources: [gcom-rache, nosorigines-raiche-francois]
+sources: [gcom-rache, nosorigines-raiche-francois, fs-img-rimouski-m22-1837, fs-img-rimouski-b151-1847]

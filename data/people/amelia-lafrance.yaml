@@ -3,11 +3,12 @@ id: amelia-lafrance
 name: Herméline (Lefrançois) Paquin
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Armelia Paquin
   - Amelia LaFrance
   - Hermeline Lefrancois
+  - Hermiline Lefrançois (her own signature, 1874)
 birth:
   date: Mar 1856
   confidence: C
@@ -15,16 +16,22 @@ birth:
 parents:
   father: joseph-lefrancois
   mother: rose-boucher
-  confidence: P
+  confidence: C
+  sources: [fs-img-ste-ursule-m21-1874]
 spouses:
   - person: edward-paquin
     marriage:
       date: 18 Aug 1874
       place: Sainte-Ursule, Maskinongé Co., Quebec
-      confidence: P
-      sources: [joachim-leblanc-n383, nosorigines-paquin-antoine]
+      confidence: C
+      sources: [fs-img-ste-ursule-m21-1874]
+facts:
+  - type: Marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874, feuillet 250): Herméline Lefrançois, of this parish, fille mineure of Joseph Lefrançois (cultivateur) and Rose Boucher, married Édouard Paquin; she signed in her own hand \"Hermiline Lefrançois\". Visually verified on FamilySearch. Do not treat her 1856 baptism as image-verified."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
 conflicts:
-  - "Birth: Mar 1856 (1900 census) vs 1 Oct 1856, Sainte-Ursule (NosOrigines)."
-  - "Maiden name indexed as Lafrancman / La Francewan / la Francin in US records; Quebec sources identify Herméline Lefrançois (P)."
+  - "Birth: Mar 1856 (1900 census, kept as displayed) vs 1 Oct 1856, Sainte-Ursule (NosOrigines). The 1856 baptism image was not visually confirmed."
+  - "Maiden name indexed as Lafrancman / La Francewan / la Francin in US records; Sainte-Ursule Act M.21 identifies Herméline Lefrançois and she signed Hermiline Lefrançois (C)."
 notes: "Alfreda Paquin's mother. The 1900 census says she and Ed had been married 26 years (i.e. 1874), matching the Sainte-Ursule marriage."
-sources: [nosorigines-paquin-edouard]
+sources: [nosorigines-paquin-edouard, fs-img-ste-ursule-m21-1874]

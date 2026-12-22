@@ -296,6 +296,18 @@ sources:
     title: "FamilySearch image: Sainte-Cécile-du-Bic register 1868, marriage M.15 (film 005469843, image 396)"
     url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-ZKQX?i=395
     type: familysearch
+  - id: fs-img-rimouski-b151-1847
+    title: "FamilySearch image: Rimouski (Saint-Germain), Baptêmes, mariages, sépultures 1847–1864, image 16 of 727, Act B.151: baptism of Jos. Zénobe Rèche, 23 Aug 1847 (born l'avant-veille / 21 Aug 1847), son of François Rèche and Adélaïde Lacroix"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-LNDD
+    type: familysearch
+  - id: fs-img-rimouski-m22-1837
+    title: "FamilySearch image: Rimouski (Saint-Germain), Baptêmes, mariages, sépultures 1833–1847, image 224 of 627, Act M.22: marriage of François Rèche and Adélaïde Lacroix, 20 Nov 1837"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-L6XV
+    type: familysearch
+  - id: fs-img-ste-ursule-m21-1874
+    title: "FamilySearch image: Sainte-Ursule, Baptêmes, mariages, sépultures 1864–1876, image 257 of 328, Act M.21 (feuillet 250): marriage of E. Paquin and H. Lefrançois, 18 Aug 1874"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L99W-D9KJ
+    type: familysearch
   - id: fs-img-marr-1898
     title: "FamilySearch image: Marquette Co. marriage register 1898, image 568, row 201 (Williamson-Kangas)"
     url: https://www.familysearch.org/ark:/61903/3:1:939V-JX99-K4

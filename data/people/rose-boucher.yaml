@@ -14,4 +14,9 @@ parents:
   confidence: P
 spouses:
   - person: joseph-lefrancois
-sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois]
+facts:
+  - type: Named on child's marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874): named as Rose Boucher, mother of bride Herméline Lefrançois (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
+sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois, fs-img-ste-ursule-m21-1874]

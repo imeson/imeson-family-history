@@ -23,21 +23,26 @@ burial:
 parents:
   father: antoine-paquin
   mother: euphemie-thibodeau
-  confidence: P
+  confidence: C
+  sources: [fs-img-ste-ursule-m21-1874]
 spouses:
   - person: amelia-lafrance
     marriage:
       date: 18 Aug 1874
       place: Sainte-Ursule, Maskinongé Co., Quebec
-      confidence: P
-      sources: [joachim-leblanc-n383]
+      confidence: C
+      sources: [fs-img-ste-ursule-m21-1874]
 facts:
+  - type: Marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874, feuillet 250): Édouard Paquin, cultivateur of this parish, fils majeur of Antoine Paquin (cultivateur) and Euphémie Thibodeau, married Herméline Lefrançois after one bann and dispensation of two banns from the Bishop of Trois-Rivières (letter 14 Aug 1874); witnesses Joseph Lefrançois, Antoine Paquin, and Maxime Chrétien (groom and Maxime declared they could not sign); officiant J. A. Mayrand, ptre. Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
   - type: Census
     text: "1900 Meyer: Ed and Armelia married 26 years; family still in Quebec (Saint-Alexis-des-Monts) in 1891 indexes."
     confidence: C
     sources: [fs-MS9D-Z21]
 conflicts:
   - "Birth: Apr 1840 (1900 census) vs 11/12 Apr 1850 (NosOrigines / death record). Prefer 1850."
-  - "1922 Michigan death certificate names father Joe Paquin; Quebec sources say Antoine. Prefer Antoine (P) pending the 1874 marriage act; Joe Paquin kept as the conflicting death-record claim."
+  - "1922 Michigan death certificate names father Joe Paquin; Sainte-Ursule Act M.21 (18 Aug 1874) names Antoine Paquin as father and as a witness (C). Prefer Antoine; Joe Paquin kept as the conflicting death-record claim."
 notes: "Identified with Édouard Paquin who married Herméline Lefrançois at Sainte-Ursule in 1874—the date that matches the 1900 census. The family appears to have left Quebec after 1891."
-sources: []
+sources: [fs-img-ste-ursule-m21-1874]

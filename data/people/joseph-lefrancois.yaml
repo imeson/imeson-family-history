@@ -14,5 +14,10 @@ parents:
   confidence: P
 spouses:
   - person: rose-boucher
-notes: "Named as Herméline's father in Maskinongé compiled databases (P: two compiled databases agree; the 1874 act has not been read)."
-sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois]
+facts:
+  - type: Named on child's marriage
+    text: "Sainte-Ursule Act M.21 (18 Aug 1874): named as Joseph Lefrançois, cultivateur, father of bride Herméline Lefrançois, and present as a witness (C). Visually verified on FamilySearch."
+    confidence: C
+    sources: [fs-img-ste-ursule-m21-1874]
+notes: "Confirmed as Herméline's father by the 1874 Sainte-Ursule marriage act (C)."
+sources: [joachim-leblanc-n383, nosorigines-ped-lefrancois, fs-img-ste-ursule-m21-1874]
