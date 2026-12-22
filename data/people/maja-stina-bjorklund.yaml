@@ -12,7 +12,7 @@ birth:
   date: 18 Mar 1828
   place: Skärstad, Jönköping, Sweden
   confidence: C
-  sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF]
+  sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, ra-skarstad-c4-1828-maja-stina, fs-img-skarstad-births-1828-bjorklund]
 death:
   date: 3 Jan 1902
   place: Paxton, Ford Co., Illinois
@@ -31,11 +31,11 @@ spouses:
       sources: [fs-QLGJ-1XRF, fs-QLGK-515S, fs-Q292-HMTJ]
 facts:
   - type: Birth register
-    text: "Skärstad parish, Jönköping län, Sweden, birth book, image 85 (ark 3:1:33SQ-GPZ6-9KWX), February, No 9: born the 18th, baptised the 22nd, child 'Maja Stina', father 'Drng. Johannes Petersson', mother 'Maja Jonasd. Björklund', aged 18, place 'Borghem Skatteg.' Those parents are named in the register only; they are not added as people here. Site birth date left at 18 Mar 1828."
+    text: "Skärstad C:4 (1817–1852), image 86, p. 159, Feb 1828 entry No. 9 (C0023092_00086): born 18 Feb baptised 22 Feb 1828, child 'Maja Stina', parents 'Drng. Johannes Petersson H. Maja Jonasd. Björklund 18 år' at Borghem Skattegård; godparents include 'Dr. Carl Björklund i Hultås torp'. Those parents are named in the register only; they are not added as people here. Site birth date left at 18 Mar 1828."
     confidence: C
-    sources: [fs-img-skarstad-births-1828-bjorklund]
+    sources: [ra-skarstad-c4-1828-maja-stina, fs-img-skarstad-births-1828-bjorklund]
 conflicts:
-  - "Birth day 18 Mar 1828 (Sweden Household Examination Books) vs 18 Feb 1828 (Find a Grave index QVL5-N4HX). Swedish household books used here."
-  - "Skärstad birth book, image 85 (No 9, February): born 18 baptised 22, 'Maja Stina', daughter of Drng. Johannes Petersson and Maja Jonasd. Björklund of Borghem Skatteg. (fs-img-skarstad-births-1828-bjorklund). Register month is February, aligning with Find a Grave's 18 Feb rather than the site's 18 Mar; date not changed."
+  - "Birth day 18 Mar 1828 (Sweden Household Examination Books) vs 18 Feb 1828 (Find a Grave index QVL5-N4HX; Skärstad C:4 primary). Swedish household books used for the displayed date; date not changed."
+  - "Skärstad birth book, FamilySearch image 85 / Riksarkivet image 86 (No 9, February): born 18 baptised 22, 'Maja Stina', daughter of Drng. Johannes Petersson and Maja Jonasd. Björklund of Borghem Skattegård (fs-img-skarstad-births-1828-bjorklund; ra-skarstad-c4-1828-maja-stina). Register month is February, aligning with Find a Grave's 18 Feb rather than the site's 18 Mar; date not changed."
 notes: "Mother of Carl Johan Rudolf Petersson. Household examinations place her birth at Skärstad and name her as Peter's wife and Karl Johan Rudolf's mother (C). Buried Glen Cemetery, Paxton."
-sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, fs-QVL5-N4HX, fs-Q292-HMTJ, fs-LZVY-4CC, fs-img-skarstad-births-1828-bjorklund]
+sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, fs-QVL5-N4HX, fs-Q292-HMTJ, fs-LZVY-4CC, fs-img-skarstad-births-1828-bjorklund, ra-skarstad-c4-1828-maja-stina]
