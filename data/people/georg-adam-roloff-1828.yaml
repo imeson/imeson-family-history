@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-adam-roloff-1828
+name: Georg Adam Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "17 Jan 1828"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-2 p53 (P)."
+sources: [o3-bess-early-births]

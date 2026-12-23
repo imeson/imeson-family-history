@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: finkbeiner-stillborn-1855
+name: (unnamed son) Finkbeiner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "20 Sep 1855"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+death:
+  date: "20 Sep 1855"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xd]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: stillborn boy, birth film 1884075/1 p568 #42; death film 1884075/1 p613 #29 (P)."
+sources: [o3-bes185xb, o3-bes185xd]

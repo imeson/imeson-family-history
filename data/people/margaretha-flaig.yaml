@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-flaig
+name: Margaretha (Flaig) Widmer
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: johann-georg-widmer
+    marriage:
+      confidence: P
+      sources: [o3-bess-early-births]
+facts:
+  - type: "Parentage (index)"
+    text: "Odessa3 early Bessarabian births: mother of Jakob Widmer, b. 28 Feb 1826 Wittenberg, father listed as Georg; film 1766619-6 p57 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+notes: "Named as mother of Jakob Widmer (b. 28 Feb 1826 Wittenberg) in the Odessa3 Bessarabian early births index; father given as Georg, matching repo Johann Georg Widmer. Parish transcription only (P)."
+sources: [o3-bess-early-births]

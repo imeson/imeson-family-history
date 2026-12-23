@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-hildenbrand-1818
+name: Anna Maria Hildenbrand
+sex: F
+living: false
+confidence: P
+birth:
+  date: "18 Sep 1818"
+  place: "Borodino, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: johannes-hildenbrand-1789
+  mother: christina-ruff
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1198710 #8. Father listed only as Johann (P); included as a probable sibling of Johann Gottfried alongside confirmed-match siblings Jakob (1830) and Friederike (1835)."
+sources: [o3-bess-early-births]

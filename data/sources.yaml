@@ -3077,3 +3077,52 @@ sources:
     title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Wyatt Revier (carpenter) 200 acres on Little River 6 Nov 1789; 1810–1811 estate partition names widow Leannah, daughter m. John Charlton, and minor son William only"
     url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
     type: book
+
+  - id: o3-bess-early-births
+    title: "Odessa3: Bessarabian Village Birth Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/births.txt
+    type: church-index
+  - id: o3-bess-early-marriage
+    title: "Odessa3: Bessarabian Village Marriage Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/marriage.txt
+    type: church-index
+  - id: o3-bess-koblenz-kloest
+    title: "Odessa3: Koblenz EWZ ancestor cards (Kloest extraction)"
+    url: http://www.odessa3.org/collections/bess/koblenz/link/kloest.txt
+    type: index
+  - id: o3-bes184xb
+    title: "Odessa3: Bessarabia births 184x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes184xb.txt
+    type: church-index
+  - id: o3-bes185xb
+    title: "Odessa3: Bessarabia births 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xb.txt
+    type: church-index
+  - id: o3-bes185xd
+    title: "Odessa3: Bessarabia deaths 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xd.txt
+    type: church-index
+  - id: o3-bes186xb
+    title: "Odessa3: Bessarabia births 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xb.txt
+    type: church-index
+  - id: o3-bes186xd
+    title: "Odessa3: Bessarabia deaths 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xd.txt
+    type: church-index
+  - id: o3-bes187xb
+    title: "Odessa3: Bessarabia births 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xb.txt
+    type: church-index
+  - id: o3-bes187xd
+    title: "Odessa3: Bessarabia deaths 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xd.txt
+    type: church-index
+  - id: o3-bes188xb
+    title: "Odessa3: Bessarabia births 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xb.txt
+    type: church-index
+  - id: o3-bes188xd
+    title: "Odessa3: Bessarabia deaths 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xd.txt
+    type: church-index

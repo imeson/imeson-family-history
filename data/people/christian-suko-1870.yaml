@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-suko-1870
+name: Christian Suko
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Christian Sucko
+birth:
+  date: "24 Nov 1870"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xb]
+parents:
+  father: samuel-suko-1836
+  mother: wilhelmine-uttecht
+  confidence: P
+  sources: [o3-bes187xb]
+notes: "Odessa3: film 1884111/2 p357 #96 (P)."
+sources: [o3-bes187xb]

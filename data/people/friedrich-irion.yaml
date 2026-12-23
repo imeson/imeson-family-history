@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-irion
+name: Friedrich Irion
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: anna-maria-schlenker
+facts:
+  - type: "Parentage (index)"
+    text: "Odessa3 early Bessarabian births: father of Friederike Irion, b. 7 Jul 1831 Wittenberg, mother Anna Maria Schlenker; film 1766619-6 p84 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+notes: "Named as father of Friederike Irion (transcription 7 Jul 1831 Wittenberg; repo displays 7 Feb 1831) in the Odessa3 Bessarabian early births index. Parish transcription only (P)."
+sources: [o3-bess-early-births]

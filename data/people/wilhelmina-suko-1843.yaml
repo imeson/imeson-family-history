@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelmina-suko-1843
+name: Wilhelmina Suko
+sex: F
+living: false
+confidence: P
+birth:
+  date: "25 Feb 1843"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1882594/3 p3 #19 (P)."
+sources: [o3-bes184xb]

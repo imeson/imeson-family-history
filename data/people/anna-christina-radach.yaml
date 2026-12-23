@@ -16,6 +16,8 @@ death:
   confidence: P
   sources:
     - brp-i15449
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records. Odessa3 names Christine Radach with Samuel Strümske as parents of Louise (1832) and Justine (1835) (P).
 sources:
   - brp-i15449
+  - o3-bess-early-births
+  - o3-bes183xb

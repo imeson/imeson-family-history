@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-widmer-1852
+name: Georg Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "3 Aug 1852"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1883185/1 p248 #32 (P)."
+sources: [o3-bes185xb]

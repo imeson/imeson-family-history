@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-martin-widmer-1868
+name: Johann Martin Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "19 Dec 1868"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+death:
+  date: "29 Dec 1868"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xd]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3 birth film 1884110/3 p343 #65; death film 1884110/3 p383 #43, age 10d (P)."
+sources: [o3-bes186xb, o3-bes186xd]

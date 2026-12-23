@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-roloff-1826
+name: Johann Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "11 Jun 1826"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-2 p31. Distinct from Johann Roloff (father of Christian) (P)."
+sources: [o3-bess-early-births]

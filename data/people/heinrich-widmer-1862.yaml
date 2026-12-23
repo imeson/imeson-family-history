@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: heinrich-widmer-1862
+name: Heinrich Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "4 Jul 1862"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+death:
+  date: "10 Sep 1863"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xd]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3 birth film 1884095/3 p313 #36 pb 32; death film 1884099/3 p387 #23, age 1y2m6d (P)."
+sources: [o3-bes186xb, o3-bes186xd]

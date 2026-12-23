@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: august-roloff-1837
+name: August Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "26 Jul 1837"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1882647/3 p84 #225; baptised 1 Aug (P)."
+sources: [o3-bes183xb]

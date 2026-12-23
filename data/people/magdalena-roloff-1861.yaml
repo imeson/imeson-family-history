@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: magdalena-roloff-1861
+name: Magdalena Roloff
+sex: F
+living: false
+confidence: P
+birth:
+  date: "29 May 1861"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: samuel-roloff-1832
+  mother: justina-fredrich
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884094/2 p37 #38 pb 13; place Culm in the index (P)."
+sources: [o3-bes186xb]

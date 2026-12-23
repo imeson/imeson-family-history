@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: emilie-widmer-1884
+name: Emilie Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "8 Aug 1884"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xb]
+death:
+  date: "21 Aug 1884"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xd]
+parents:
+  father: jacob-widmer
+  mother: dorothea-finkbeiner
+  confidence: P
+  sources: [o3-bes188xb]
+notes: "Odessa3 twin daughter: birth film 1895617/1 p473 #47; death film 1895617/1 p508 #25, age 13d (P)."
+sources: [o3-bes188xb, o3-bes188xd]
