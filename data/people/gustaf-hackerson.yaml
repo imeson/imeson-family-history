@@ -35,7 +35,7 @@ spouses:
       date: 7 Jan 1893
       place: Laurens, Pocahontas Co., Iowa
       confidence: C
-      sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
+      sources: [fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QP6]
 facts:
   - type: Census
     text: '1880 census, Patton Township, Ford Co., Illinois: "Gust Hackerson", 29, born Sweden, farmer; wife Tilda, 22, Indiana; daughter Minnie, 1 month.'
@@ -60,4 +60,4 @@ facts:
 notes: "Olga's father. Sweden birth confirmed by the 1880, 1910 and 1920 censuses (C). Parents named only on the 1878 Paxton marriage to Matilda Peterson (\"Haken Johanson\" and \"Stina K. Hakansdotter\")—P, and no Swedish record yet names Gustaf as their son. Second marriage to Maria Christina Carlson produced Albert and Olga of the Albert City / Laurens community."
 open_questions:
   - A Swedish baptism or household book naming Gustaf (b. 6 Nov 1851) under Håkan and Stina (no 1851 entry found in opened Tofteryd sources).
-sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7, fs-Q292-4XB8, fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QP6]
+sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7, fs-Q292-4XB8, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QP6]

@@ -1764,6 +1764,38 @@ sources:
     title: "FamilySearch Family Tree: Maria Christina Carlson (LZVY-QRK)"
     url: https://ancestors.familysearch.org/en/LZVY-QRK/maria-christina-carlson-1853-1930
     type: tree
+  - id: fs-img-ia-death-mary-hackerson-1930
+    title: "FamilySearch image: 1930 Iowa death certificate, Mary Hackerson, Fort Dodge, Webster Co. (cert. no. 9498 / reg. 89); buried Fairfield Cemetery, Albert City"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ7-YSZJ-G
+    type: familysearch
+  - id: fs-68CR-NTFD
+    title: "FamilySearch: Iowa Death Records index, Mary Hackerson, 10 May 1930, Fort Dodge"
+    url: https://www.familysearch.org/ark:/61903/1:1:68CR-NTFD
+    type: familysearch
+  - id: aca-appeal-1930-mary-hackerson
+    title: "Albert City Appeal, 15 May 1930, p. 1: Mary Hackerson obituary (born 10 Nov 1853, Jönköping; emigrated 1888; married Gust Hackerson 1893)"
+    url: https://albertcity.advantage-preservation.com/viewer/?k=hackerson&i=f&by=1930&bdd=1930&d=05101930-05311930&m=between&ord=k1&fn=albert_city_appeal_usa_iowa_albert_city_19300515_english_1&df=1&dt=3
+    type: obituary
+  - id: fs-XJZS-PV8
+    title: "FamilySearch: Iowa County Marriages index, Pocahontas Co., Gust Hackerson and Maria Christina Carlson, 1893 (bride's parents Charles Swanson and Catherina Swanson; image unavailable)"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJZS-PV8
+    type: familysearch
+  - id: iagenweb-bv-1925-albert-city
+    title: "IAGenWeb: 1925 Iowa State Census transcription, Albert City, Buena Vista Co. (FHL film 1429236), Mary Hackerson — father Carlson, mother blank"
+    url: http://www.iagenweb.org/buenavista/Census/StateCensusRecords/1925StateCensus/1925AlbertCity.html
+    type: census
+  - id: ra-jonkoping-kristina-c-1853-nov10
+    title: "Riksarkivet: Jönköpings Kristina birth book, image C0022105_00264 — negative check for Maria Christina born 10 Nov 1853"
+    url: https://sok.riksarkivet.se/bildvisning/C0022105_00264
+    type: record
+  - id: ra-folk-1880-jonkoping-match-factory
+    title: "Riksarkivet: 1880 census, Jönköping town, match-factory worker born 1853 in Ryssby, Kronobergs län (Folk_806133-090) — closest hit, not a match"
+    url: https://sok.riksarkivet.se/bildvisning/Folk_806133-090
+    type: census
+  - id: ra-ryssby-c-1853-nov
+    title: "Riksarkivet: Ryssby (Kronobergs län) C I/7, image C0025591_00072 — negative check vs 10 Nov 1853 for the 1880 Jönköping match-factory candidate"
+    url: https://sok.riksarkivet.se/bildvisning/C0025591_00072
+    type: record
   - id: fs-LZVY-W87
     title: "FamilySearch Family Tree: Peter Svensson (LZVY-W87)"
     url: https://ancestors.familysearch.org/en/LZVY-W87/peter-svensson-1832-1912
@@ -2744,7 +2776,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00114
     type: record
   - id: ra-olmstad-ai10-udderyd-p16
-    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24: destination page for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24 (C0023776_00024): Per Åkesson (b. 23 Dec 1748; '1815 18/1 död.'), H. Ingrid Svensdotter (b. 22/2 1750); also destination for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00024
     type: record
   - id: ra-skarstad-c2-1775-erik-kerstin
@@ -2912,6 +2944,14 @@ sources:
   - id: ra-olmstad-c2-1785-sven
     title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), image 205, Jan 1785, entry No. 1: Sven, born 6 Jan baptised 9 Jan 1785, 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven'"
     url: https://sok.riksarkivet.se/bildvisning/C0023790_00205
+    type: record
+  - id: ra-olmstad-c2-1748-per
+    title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), p. 114, Dec 1748 No. 25, image 66 (C0023790_00066): 'd 23, föddes Åke Larssons och Hust: Marit Larsdotters Son i Udderyd, och Christnades d 28 Dito, N: Peder.'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00066
+    type: record
+  - id: ra-olmstad-ai7-udderyd
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/7 (1785–1786), Udderyds Rote, image 25 (C0023773_00025): Per Åkesson baptism listed 12/28 1748; Ingrid Svensdotter birth listed '17 2/22 50 Ölmstad'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023773_00025
     type: record
   - id: ra-skarstad-c4-1828-maja-stina
     title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Drng. Johannes Petersson H. Maja Jonasd. Björklund 18 år' at Borghem Skattegård; godparents include 'Dr. Carl Björklund i Hultås torp'"

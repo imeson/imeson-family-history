@@ -6,9 +6,22 @@ living: false
 confidence: C
 also_known_as:
   - Ingrid Svensdott
+birth:
+  date: 22 Feb 1750
+  place: Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai7-udderyd, ra-olmstad-ai10-udderyd-p16]
 spouses:
   - person: per-akesson
 facts:
+  - type: Household
+    text: "Ölmstad A I/7 (1785–1786), Udderyds Rote (C0023773_00025): birth listed as '17 2/22 50 Ölmstad' (22 Feb 1750)."
+    confidence: C
+    sources: [ra-olmstad-ai7-udderyd]
+  - type: Household
+    text: "Ölmstad A I/10 (1811–1815), Udderyd (C0023776_00024): birth listed as '22/2 1750'."
+    confidence: C
+    sources: [ra-olmstad-ai10-udderyd-p16]
   - type: Birth register (son)
     text: "Ölmstad C:2 (1742–1790), image 205, Jan 1785 entry No. 1 (C0023790_00205): named as mother — 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven', born 6 Jan baptised 9 Jan 1785."
     confidence: C
@@ -17,5 +30,10 @@ facts:
     text: Resided at Udderyd, Ölmstad, Jönköping, Sweden, when son Sven was born in January 1785.
     confidence: C
     sources: [ra-olmstad-c2-1785-sven]
-notes: "Confirmed mother (C) of Sven Persson (b. 6 Jan 1785) of Udderyd, Ölmstad. Named with husband Per Åkesson on Sven's Ölmstad C:2 baptism entry."
-sources: [ra-olmstad-c2-1785-sven]
+open_questions:
+  - "Parents remain unconfirmed. The 22 Feb 1750 Björnaryd baptism of 'Ingrij' in Ölmstad C/2 (C0023790_00071) names father Håkan Jönsson, not Sven — so that entry is not a match for Ingrid Svensdotter."
+notes: "Confirmed mother (C) of Sven Persson (b. 6 Jan 1785) of Udderyd, Ölmstad. Named with husband Per Åkesson on Sven's Ölmstad C:2 baptism entry. Birth 22 Feb 1750 in Ölmstad confirmed (C) from A I/7 and A I/10; parents not yet identified."
+sources:
+  - ra-olmstad-ai7-udderyd
+  - ra-olmstad-ai10-udderyd-p16
+  - ra-olmstad-c2-1785-sven

@@ -6,16 +6,48 @@ living: false
 confidence: C
 also_known_as:
   - Per åkesson
+  - Peder Åkesson
+birth:
+  date: 23 Dec 1748
+  place: Udderyd, Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-c2-1748-per, ra-olmstad-ai10-udderyd-p16]
+death:
+  date: 18 Jan 1815
+  place: Udderyd, Ölmstad, Jönköping, Sweden
+  confidence: C
+  sources: [ra-olmstad-ai10-udderyd-p16]
+parents:
+  father: ake-larsson
+  mother: marit-larsdotter
+  confidence: C
+  sources: [ra-olmstad-c2-1748-per]
 spouses:
   - person: ingrid-svensdotter
 facts:
+  - type: Birth register
+    text: "Ölmstad C/2 (1742–1790), p. 114, Dec 1748 No. 25 (C0023790_00066): 'd 23, föddes Åke Larssons och Hust: Marit Larsdotters Son i Udderyd, och Christnades d 28 Dito, N: Peder.' Born 23 Dec 1748, baptised 28 Dec 1748."
+    confidence: C
+    sources: [ra-olmstad-c2-1748-per]
+  - type: Baptism
+    text: "Baptised 28 Dec 1748 at Ölmstad (C, Ölmstad C/2). Ölmstad A I/7 (1785–1786), Udderyds Rote (C0023773_00025) records his baptism date as 12/28 1748."
+    confidence: C
+    sources: [ra-olmstad-c2-1748-per, ra-olmstad-ai7-udderyd]
+  - type: Household
+    text: "Ölmstad A I/10 (1811–1815), Udderyd (C0023776_00024): Per Åkesson with wife Ingrid; death noted '1815 18/1 död.'"
+    confidence: C
+    sources: [ra-olmstad-ai10-udderyd-p16]
   - type: Birth register (son)
     text: "Ölmstad C:2 (1742–1790), image 205, Jan 1785 entry No. 1 (C0023790_00205): named as father — 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven', born 6 Jan baptised 9 Jan 1785."
     confidence: C
     sources: [ra-olmstad-c2-1785-sven]
   - type: Residence
-    text: Resided at Udderyd, Ölmstad, Jönköping, Sweden, when son Sven was born in January 1785.
+    text: Resided at Udderyd, Ölmstad, Jönköping, Sweden (birth 1748; son's birth 1785; death 1815).
     confidence: C
-    sources: [ra-olmstad-c2-1785-sven]
-notes: "Confirmed father (C) of Sven Persson (b. 6 Jan 1785) of Udderyd, Ölmstad. Named with wife Ingrid Svensdotter on Sven's Ölmstad C:2 baptism entry."
-sources: [ra-olmstad-c2-1785-sven]
+    sources: [ra-olmstad-c2-1748-per, ra-olmstad-c2-1785-sven, ra-olmstad-ai10-udderyd-p16]
+notes: "Confirmed father (C) of Sven Persson (b. 6 Jan 1785) of Udderyd, Ölmstad. Parents Åke Larsson and Marit Larsdotter confirmed (C) from his own Ölmstad C/2 baptism. Death 18 Jan 1815 at Udderyd (C, A I/10)."
+sources:
+  - ra-olmstad-c2-1748-per
+  - ra-olmstad-ai7-udderyd
+  - ra-olmstad-ai10-udderyd-p16
+  - ra-olmstad-c2-1785-sven
