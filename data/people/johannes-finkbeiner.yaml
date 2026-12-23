@@ -3,12 +3,12 @@ id: johannes-finkbeiner
 name: Johannes Finkbeiner
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
   date: 29 Jan 1822
   place: Kulm, Bessarabia
-  confidence: U
-  sources: [bonnie-roloff-ancestor-chart]
+  confidence: C
+  sources: [fs-img-wittenberg-bapt-1766619, o3-bess-early-births, bonnie-roloff-ancestor-chart]
 death:
   date: about 1902
   confidence: U
@@ -16,16 +16,20 @@ death:
 parents:
   father: conradt-finkbeiner
   mother: anna-maria-bross
-  confidence: P
-  sources: [o3-bess-early-births]
+  confidence: C
+  sources: [fs-img-wittenberg-bapt-1766619, o3-bess-early-births]
 spouses:
   - person: katharina-hartmann
 facts:
+  - type: Birth / baptism (parish image)
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 386 / book p. 37: \"d. 29ten January 1822 / Johannes. No. 47 / Vatter Conradt Finkbeiner. Mutter Anna Maria geb. Brossin.\" Godparents: Conradt Haller & wife Christina, Andreas Hettzel & wife Regina, Michael Weiß. Visually verified on FamilySearch 2026-12-23 (C)."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
   - type: Birth record (index)
     text: "Odessa3 early Bessarabian births: 'Finkbeiner, Johannes 29 Jan 1822' to Conradt Finkbeiner and Anna Maria Bross; film 1766619-6 p37. Place given as Wittenberg in the transcription (P)."
     confidence: P
     sources: [o3-bess-early-births]
 conflicts:
-  - "Birth place: Kulm (family chart, displayed) vs Wittenberg (Odessa3 early births transcription, film 1766619-6 p37) (U)."
-notes: "Parents Conradt Finkbeiner and Anna Maria Bross from Odessa3 early births (P). Displayed birth place remains Kulm pending the film image."
-sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, o3-bess-early-births]
+  - "Birth place: Kulm (family chart, kept as displayed) vs Wittenberg parish register entry on film 1766619 Item 6, image 386 / p. 37 (C, image read 2026-12-23)."
+notes: "Parents Conradt Finkbeiner and Anna Maria geb. Bross confirmed from the Wittenberg parish baptism image (C). Displayed birth place remains Kulm."
+sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

@@ -3,16 +3,20 @@ id: margaretha-flaig
 name: Margaretha (Flaig) Widmer
 sex: F
 living: false
-confidence: P
+confidence: C
 spouses:
   - person: johann-georg-widmer
     marriage:
       confidence: P
       sources: [o3-bess-early-births]
 facts:
+  - type: Named on child's baptism
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 397 / book p. 58: named as \"Mutter Margaretha Gebohr. Flaig\" of Jacob, b. 28 Feb 1826, father Georg Widmer (C). Visually verified on FamilySearch 2026-12-23."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
   - type: "Parentage (index)"
     text: "Odessa3 early Bessarabian births: mother of Jakob Widmer, b. 28 Feb 1826 Wittenberg, father listed as Georg; film 1766619-6 p57 (P)."
     confidence: P
     sources: [o3-bess-early-births]
-notes: "Named as mother of Jakob Widmer (b. 28 Feb 1826 Wittenberg) in the Odessa3 Bessarabian early births index; father given as Georg, matching repo Johann Georg Widmer. Parish transcription only (P)."
-sources: [o3-bess-early-births]
+notes: "Named as mother of Jakob Widmer (b. 28 Feb 1826 Wittenberg) on the Wittenberg parish baptism image; father given as Georg, matching repo Johann Georg Widmer (C)."
+sources: [o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
