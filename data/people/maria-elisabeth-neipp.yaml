@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-elisabeth-neipp
+name: Maria Elisabeth (Neipp) Irion
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maria Elisabeth Neupold
+birth:
+  date: 31 Aug 1757
+  place: Tuningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-irion-1792, schwarzwald-emigrants]
+death:
+  date: 8 Jun 1813
+  place: Wilhelmshorst, Poland
+  confidence: P
+  sources: [zimbelmann-irion-1792]
+conflicts:
+  - "Surname: Neipp (Zimbelmann) vs Neupold (Wittenberg lists) vs Neopoldin (Eine große Familie)."
+open_questions:
+  - "Zimbelmann names her parents as Michael Neipp and Anna Hanssmann, without dates on the page read."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-irion-1792, schwarzwald-emigrants, wittenberg-immigrants]

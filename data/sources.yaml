@@ -3107,3 +3107,109 @@ sources:
     title: "James F. Smith, The Cherokee Land Lottery (1832), 17th District, 1st Section: Milton Reviere, 494th, Upson, lot 118"
     url: https://accessgenealogy.com/georgia/17th-district-1st-section-cherokee.htm
     type: book
+
+  # Katie's other lines (Dec 2026)
+  - id: zimbelmann-flaig
+    title: "Zimbelmann database: Christoph Flaig and Maria Flaig, family sheet F79801"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79801&tree=tree1
+    type: compiled
+  - id: zimbelmann-baesch
+    title: "Zimbelmann database: Andreas Baesch and Maria Agnes Wolf, family sheet F41374"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41374&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner
+    title: "Zimbelmann database: Jakob Widmer and Anna Wößner, family sheet F41367"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41367&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner-parents
+    title: "Zimbelmann database: Georg Wößner and Anna Jäckle, family sheet F88452"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F88452&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion
+    title: "Zimbelmann database: Johann Friedrich Irion and Anna Maria Schlenker, family sheet F39907"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F39907&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion-1792
+    title: "Zimbelmann database: Samuel Irion and Maria Elisabeth Neipp, family sheet F79343"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79343&tree=tree1
+    type: compiled
+  - id: zimbelmann-widmer-irion
+    title: "Zimbelmann database: Jakob Widmer (1826) and Friederika Irion, family sheet F41822"
+    url: http://www.uwe-zimbelmann.de/familygroup.php?familyID=F41822&tree=tree1
+    type: compiled
+  - id: egf-margaretha-flaig
+    title: "Eine große Familie (von Goetze): Margaretha Flaig and her ancestors"
+    url: https://www.einegrossefamilie.de/person.php?p=27243&sprache=de
+    type: compiled
+  - id: zimbelmann-martin-flaig
+    title: "Zimbelmann database: Martin Flaig (1731-1810)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232053&tree=tree1
+    type: compiled
+  - id: zimbelmann-hackenjoos
+    title: "Zimbelmann database: Anna Hackenjoos (1739-1798)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232054&tree=tree1
+    type: compiled
+  - id: zimbelmann-jakob-flaig
+    title: "Zimbelmann database: Jakob Flaig (1731-1765)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232050&tree=tree1
+    type: compiled
+  - id: egf-flaig-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Margaretha Flaig"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=27243&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-christina-baesch
+    title: "Eine große Familie (von Goetze): Christina Baesch, descendants"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=stammbaum_tabelle&person_id=28617&anzahl_generationen=3&sprache=de
+    type: compiled
+  - id: egf-widmer-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Johann Georg Widmer (1790)"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=31543&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-friederike-irion
+    title: "Eine große Familie (von Goetze): Friederike Irion (1831-1906)"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=person_zeigen&person_id=27284&sprache=de
+    type: compiled
+  - id: geneanet-bohnet-widmer
+    title: "Geneanet, Michael Bohnet: Johann Georg Widmer (1790-1841); cites the Jakobstal and Wittenberg family books"
+    url: https://gw.geneanet.org/corinne22?lang=de&n=widmer&p=johann+georg
+    type: compiled
+  - id: wittenberg-immigrants
+    title: "Wittenberg-Bessarabien.de: list of immigrants to Wittenberg (Widmer, Irion, Flaig)"
+    url: https://www.wittenberg-bessarabien.de/einwanderer-in-wittenberg/
+    type: web
+  - id: schwarzwald-emigrants
+    title: "Wittenberg-Bessarabien.de: Black Forest emigrants to Prussian Poland, 1799-1806"
+    url: https://www.wittenberg-bessarabien.de/schwarzw%C3%A4lder-auswanderer/
+    type: web
+  - id: wittenberg-vorfahren
+    title: "Wittenberg-Bessarabien.de: Meine Vorfahren (Irion, Flaig, Schlenker)"
+    url: https://www.wittenberg-bessarabien.de/meine-vorfahren/
+    type: web
+  - id: niermann-stemwede-names
+    title: "Wilhelm F. Niermann, list of emigrants from Stemwede, Westphalia: Emshoff, Bosse, Homburg"
+    url: https://hf-gen.de/wp-content/uploads/informationen/amerikanetz/Namensliste-Stemwede-Auswanderer.pdf
+    type: index
+  - id: fag-82041554
+    title: "Find a Grave: Charlotte Homburg Weiss (1831-1920) (seen as a search title only)"
+    url: https://www.findagrave.com/memorial/82041554/charlotte-weiss
+    type: grave
+  - id: confessional-robert-hill-2019
+    title: "Confessional Presbyterian, 2019: Robert Hill and the Sea"
+    url: https://confessional.org/blog/2019-robert-hill-and-the-sea
+    type: article
+  - id: rosdavies-sailes
+    title: "Ros Davies, Co. Down family history index: Sailes and Sales entries"
+    url: https://sites.rootsweb.com/~rosdavies/SURNAMES/S/SaSc.htm
+    type: index
+  - id: drefs-kulm-births-misc
+    title: "R. Drefs, Kulm (Bessarabia) births, miscellaneous years (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/drefs/kulm-births-misc.pdf
+    type: index
+  - id: stpete-kulm-births-184x
+    title: "St. Petersburg Lutheran registers: Kulm births 1840s (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/st-petes/kulm-births-184x.pdf
+    type: index
+  - id: kulm-homeland-book
+    title: "Kulm Community Homeland Book (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/konrad/Kulm%20Community%20Homeland%20Book.pdf
+    type: compiled

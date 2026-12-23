@@ -15,5 +15,11 @@ parents:
   mother: eva-christina-banko
   confidence: P
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+facts:
+  - type: Birth register index
+    text: "Kulm births: Justina Fredrich, 21 Aug 1840, father Gottlieb, mother Eva Banko. This index was made from the church registers, separately from the compiled tree, and supports both parents."
+    confidence: P
+    sources: [stpete-kulm-births-184x]
 sources:
   - brp-i15694
+  - stpete-kulm-births-184x

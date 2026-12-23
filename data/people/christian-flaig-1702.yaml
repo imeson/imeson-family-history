@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-flaig-1702
+name: Christian Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 1702
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+death:
+  date: 14 Dec 1755
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+spouses:
+  - person: anna-katharina-cammerer
+    marriage:
+      date: 30 Sep 1729
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-martin-flaig]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]

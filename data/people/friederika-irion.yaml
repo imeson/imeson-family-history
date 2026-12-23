@@ -16,6 +16,11 @@ death:
   place: Wittenburg, Bessarabia
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: johann-friedrich-irion-1792
+  mother: anna-maria-schlenker-1798
+  confidence: U
+  sources: [egf-friederike-irion, zimbelmann-irion]
 spouses:
   - person: jacob-widmer-1826
     marriage:
@@ -23,5 +28,8 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: C
       sources: [drefs-bess-184m]
+conflicts:
+  - "Birth: 7 Feb 1831 (family chart, Zimbelmann) vs 7 Jul 1831 (Eine große Familie)."
+  - "Father: one compiled tree names her mother as Anna Maria Schlenker and her father as Johann Peter Friedrich Irion (born 1803). Two other sources marry Anna Maria to his older brother Johann Friedrich (born 1792), and one marries Johann Peter to Rosine Wirth in 1834. The brothers had the same father, Samuel Irion, so the line above them is the same either way."
 notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)."
-sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart]
+sources: [egf-friederike-irion, zimbelmann-widmer-irion, zimbelmann-irion, drefs-bess-184m, bonnie-roloff-ancestor-chart]

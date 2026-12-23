@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-wilhelm-emshoff
+name: Friedrich Wilhelm Emshoff
+sex: M
+living: false
+confidence: P
+birth:
+  date: 6 Jun 1811
+  place: Wehdem no. 132, Westphalia, Germany
+  confidence: P
+  sources: [niermann-stemwede-names]
+spouses:
+  - person: maria-charlotte-loesche
+facts:
+  - type: Immigration
+    text: "Emigrated in 1858 with his wife and children from farm 132 in Wehdem. The German-Texan Heritage Society extract says they sailed to Texas on the Weser."
+    confidence: P
+    sources: [niermann-stemwede-names, gths-emshoff-1996]
+notes: "Father of Henrietta Bosse. The Niermann list gives birth and emigration but no family links; the link comes from the heritage society extract."
+sources: [niermann-stemwede-names, gths-emshoff-1996]

@@ -6,7 +6,7 @@ living: false
 confidence: P
 birth:
   date: 15 Jan 1755
-  place: Bad Boll, Württemberg
+  place: Boll, Württemberg
   confidence: P
   sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]
 death:
@@ -16,9 +16,11 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 parents:
   father: jakob-widmer-1703
-  confidence: U
+  mother: anna-woessner-1714
+  confidence: P
+  sources: [zimbelmann-woessner, egf-widmer-ancestors, bonnie-roloff-ancestor-chart]
 spouses:
-  - name: Christine Baesch
+  - person: christina-baesch
     marriage:
       date: 18 Nov 1777
       confidence: P
@@ -28,7 +30,12 @@ facts:
     text: Married Christine Baesch (b. 11 Oct 1752 Marschalkenzimmern) 18 Nov 1777 per Zimbelmann database (P; cites H. Peters / S. Mogck). Chart date matches.
     confidence: P
     sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]
+  - type: Emigration
+    text: "Left Marschalkenzimmern in 1805 with a household of ten for Neu-Sulzfeld in Prussian Poland, and moved on to Bessarabia in 1815, where the immigrant list calls him a co-founder of Wittenberg."
+    confidence: P
+    sources: [schwarzwald-emigrants, wittenberg-immigrants]
 conflicts:
-  - "Death 10 Mar 1826 (chart) vs 9 Feb 1827 in one compiled tree."
+  - "Birthplace: some trees read Boll as Bad Boll near Göppingen. His parents married in Boll, Rottweil district, and his mother came from Sulgen nearby, so the Boll close to Marschalkenzimmern is more likely."
+  - "Death 10 Mar 1826 (chart) vs 30 Mar 1826 (Wittenberg immigrant list) vs 9 Feb 1827 (two compiled trees, which give his wife the same date)."
 notes: "Württemberg Widmer line; chart dates match Zimbelmann compiled tree (P)."
-sources: [zimbelmann-widmer, bonnie-roloff-ancestor-chart]
+sources: [zimbelmann-widmer, zimbelmann-woessner, wittenberg-immigrants, schwarzwald-emigrants, egf-widmer-ancestors, bonnie-roloff-ancestor-chart]

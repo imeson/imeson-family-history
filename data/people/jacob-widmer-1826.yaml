@@ -18,7 +18,9 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 parents:
   father: johann-georg-widmer
-  confidence: U
+  mother: margaretha-flaig
+  confidence: P
+  sources: [zimbelmann-widmer-irion, geneanet-bohnet-widmer, bonnie-roloff-ancestor-chart]
 spouses:
   - person: friederika-irion
     marriage:
@@ -27,6 +29,6 @@ spouses:
       confidence: C
       sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart]
 conflicts:
-  - "Compiled trees give birth 18 Feb 1826 vs chart 28 Feb; father listed variously as Johann Georg (b.1790) or Johann Jakob Georg (b.1778)."
+  - "Compiled trees give birth 18 Feb 1826 vs chart 28 Feb; father listed variously as Johann Georg (b.1790) or Johann Jakob Georg (b.1778). Both men were sons of Andreas Widmer and Christina Baesch, and both versions name Margaretha Flaig as the mother. Johann Jakob had other wives through these years, so Johann Georg is the better fit."
 notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)—matches the family chart exactly."
-sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]
+sources: [zimbelmann-widmer-irion, egf-margaretha-flaig, drefs-bess-184m, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]

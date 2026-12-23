@@ -18,9 +18,20 @@ death:
     - brp-i26852
 parents:
   father: johann-roloff
-  confidence: P
+  confidence: U
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. The oldest Roloff found.
 spouses:
   - person: wilhelmine-selcho
+facts:
+  - type: Marriage
+    text: "Married Wilhelmine Selcho 24 Nov 1813 in Poland (compiled tree)."
+    confidence: P
+    sources: [brp-i26852]
+  - type: Origin
+    text: "The Kulm community book lists the Roloffs among the families from Poland, from Parlin."
+    confidence: P
+    sources: [kulm-homeland-book]
+open_questions:
+  - "The compiled tree says Christian may have been Johann Roloff's son but gives no proof, so that link is marked U."
 sources:
   - brp-i26852

@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-woessner-1665
+name: Georg Wößner
+sex: M
+living: false
+confidence: P
+birth:
+  date: 20 Jul 1665
+  place: Sulgen, Württemberg
+  confidence: P
+  sources: [zimbelmann-woessner-parents]
+death:
+  date: 13 Jul 1737
+  place: Sulgen, Württemberg
+  confidence: P
+  sources: [zimbelmann-woessner-parents]
+spouses:
+  - person: anna-jaeckle-1676
+    marriage:
+      date: 6 Feb 1700
+      place: Sulgen, Württemberg
+      confidence: P
+      sources: [zimbelmann-woessner-parents]
+open_questions:
+  - "The same tree names his parents as Simon Wößner and Anna Naef."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
+sources: [zimbelmann-woessner-parents]

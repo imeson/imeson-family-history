@@ -36,9 +36,22 @@ facts:
     confidence: C
     sources:
       - ministerial-directory-1898
+  - type: Birthplace (more exact)
+    text: "A 2019 biographical article says he was born 9 Apr 1868 in Conlig, near Belfast, was of Huguenot descent, and came to America at 16 (about 1884). Conlig is in Co. Down, between Bangor and Newtownards."
+    confidence: P
+    sources: [confessional-robert-hill-2019]
+  - type: Birth record (possible)
+    text: "A County Down civil-registration index lists Sarah Sales of Bangor as mother of a Robert born 9 Apr 1866. The day and month, the mother's name and the district all fit Robert Hill, but the year is two years early and the entry does not name the father."
+    confidence: U
+    sources: [rosdavies-sailes]
+conflicts:
+  - "Arrival: at age 16, about 1884 (2019 article) vs an 1870 US census record attached on Find a Grave. If the article is right, the 1870 record is another Robert Hill."
 open_questions:
+  - "Order the civil birth record of Robert, 9 Apr 1866, Bangor (free at irishgenealogy.ie) and look for the same day in 1868. It should name his father and mother."
   - A Belfast baptism record naming John Hill and Sarah Sailes; his arrival year (Find a Grave lists an 1870 US census record for him, which would mean he came as a small child).
 sources:
+  - confessional-robert-hill-2019
+  - rosdavies-sailes
   - fag-35949254
   - fpc-tyler
   - marie-gibson-obit

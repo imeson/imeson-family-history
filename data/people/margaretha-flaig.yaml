@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-flaig
+name: Margaretha (Flaig) Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: 27 Sep 1798
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+death:
+  date: 7 Feb 1840
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+parents:
+  father: christoph-flaig-1759
+  mother: maria-flaig-1762
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+conflicts:
+  - "Husband: Johann Georg Widmer, born 1790 (Zimbelmann; Bohnet, citing the Wittenberg family book) vs his brother Johann Jakob Georg, born 1778 (Eine große Familie). Johann Jakob had two other wives covering 1805 to at least 1839 (Anna Maria Walter, died 1837, then Elisabetha Steinwandt), so Johann Georg fits and Johann Jakob does not."
+notes: "Mother of Jakob Widmer (1826-1892) in both trees that name his parents. Bohnet cites the Wittenberg family book, p. 520, for her marriage. From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-flaig, egf-margaretha-flaig, geneanet-bohnet-widmer]

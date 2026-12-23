@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-schlenker-1798
+name: Anna Maria (Schlenker) Irion
+sex: F
+living: false
+confidence: P
+birth:
+  date: 16 Feb 1798
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-irion, egf-friederike-irion]
+death:
+  date: 16 Dec 1876
+  place: Neu-Elft, Bessarabia
+  confidence: P
+  sources: [zimbelmann-irion, egf-friederike-irion]
+conflicts:
+  - "Death: 16 Dec 1876, Neu-Elft (both compiled trees) vs 1875, Wittenberg (Wittenberg immigrant list)."
+  - "Parents: Hans Martin Schlenker and Anna Maria Kohler (Zimbelmann) vs Paulus Schlenker and Maria Hülfinger (Eine große Familie). Neither couple is added."
+open_questions:
+  - "The Schwenningen baptism of 16 Feb 1798 would settle her parents."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-irion, egf-friederike-irion]

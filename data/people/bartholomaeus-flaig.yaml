@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bartholomaeus-flaig
+name: Bartholomäus Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 14 Aug 1701
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-jakob-flaig]
+spouses:
+  - person: elisabetha-jaeckle
+    marriage:
+      date: 24 Aug 1728
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-jakob-flaig]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]

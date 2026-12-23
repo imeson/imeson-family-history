@@ -3,7 +3,7 @@ id: johann-georg-widmer
 name: Johann Georg Widmer
 sex: M
 living: false
-confidence: U
+confidence: P
 birth:
   date: 21 Jan 1790
   place: Marschalkenzimmern, Württemberg
@@ -16,10 +16,25 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 parents:
   father: andreas-widmer
-  confidence: U
+  mother: christina-baesch
+  confidence: P
+  sources: [zimbelmann-widmer, wittenberg-immigrants, geneanet-bohnet-widmer]
+spouses:
+  - person: margaretha-flaig
+    marriage:
+      date: 5 Nov 1818
+      place: Wittenberg, Bessarabia
+      confidence: P
+      sources: [zimbelmann-widmer, geneanet-bohnet-widmer, bonnie-roloff-ancestor-chart]
+  - name: Friederika Schulz
+    note: First wife, died 1817 (Bohnet).
+  - name: Friederika Krause
+    note: Married 21 Jul 1841, a week before his death (Bohnet).
 facts:
   - type: Marriage
-    text: Married 5 Nov 1818 per Dick Suko ancestor chart (spouse name uncertain across taped seam).
+    text: Married 5 Nov 1818 per Dick Suko ancestor chart (spouse name uncertain across taped seam); two compiled trees name her as Margaretha Flaig.
     confidence: U
     sources: [bonnie-roloff-ancestor-chart]
-sources: [bonnie-roloff-ancestor-chart]
+conflicts:
+  - "Birth: 21 Jan 1790 (family chart, Zimbelmann) vs 21 Feb 1790 (Bohnet, Eine große Familie)."
+sources: [zimbelmann-widmer, geneanet-bohnet-widmer, wittenberg-immigrants, egf-widmer-ancestors, bonnie-roloff-ancestor-chart]
