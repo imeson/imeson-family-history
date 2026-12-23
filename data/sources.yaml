@@ -2744,7 +2744,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00114
     type: record
   - id: ra-olmstad-ai10-udderyd-p16
-    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24: destination page for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24 (C0023776_00024): Per Åkesson (b. 23 Dec 1748; '1815 18/1 död.'), H. Ingrid Svensdotter (b. 22/2 1750); also destination for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00024
     type: record
   - id: ra-skarstad-c2-1775-erik-kerstin
@@ -2912,6 +2912,14 @@ sources:
   - id: ra-olmstad-c2-1785-sven
     title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), image 205, Jan 1785, entry No. 1: Sven, born 6 Jan baptised 9 Jan 1785, 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven'"
     url: https://sok.riksarkivet.se/bildvisning/C0023790_00205
+    type: record
+  - id: ra-olmstad-c2-1748-per
+    title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), p. 114, Dec 1748 No. 25, image 66 (C0023790_00066): 'd 23, föddes Åke Larssons och Hust: Marit Larsdotters Son i Udderyd, och Christnades d 28 Dito, N: Peder.'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00066
+    type: record
+  - id: ra-olmstad-ai7-udderyd
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/7 (1785–1786), Udderyds Rote, image 25 (C0023773_00025): Per Åkesson baptism listed 12/28 1748; Ingrid Svensdotter birth listed '17 2/22 50 Ölmstad'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023773_00025
     type: record
   - id: ra-skarstad-c4-1828-maja-stina
     title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Drng. Johannes Petersson H. Maja Jonasd. Björklund 18 år' at Borghem Skattegård; godparents include 'Dr. Carl Björklund i Hultås torp'"
