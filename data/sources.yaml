@@ -1764,6 +1764,38 @@ sources:
     title: "FamilySearch Family Tree: Maria Christina Carlson (LZVY-QRK)"
     url: https://ancestors.familysearch.org/en/LZVY-QRK/maria-christina-carlson-1853-1930
     type: tree
+  - id: fs-img-ia-death-mary-hackerson-1930
+    title: "FamilySearch image: 1930 Iowa death certificate, Mary Hackerson, Fort Dodge, Webster Co. (cert. no. 9498 / reg. 89); buried Fairfield Cemetery, Albert City"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ7-YSZJ-G
+    type: familysearch
+  - id: fs-68CR-NTFD
+    title: "FamilySearch: Iowa Death Records index, Mary Hackerson, 10 May 1930, Fort Dodge"
+    url: https://www.familysearch.org/ark:/61903/1:1:68CR-NTFD
+    type: familysearch
+  - id: aca-appeal-1930-mary-hackerson
+    title: "Albert City Appeal, 15 May 1930, p. 1: Mary Hackerson obituary (born 10 Nov 1853, Jönköping; emigrated 1888; married Gust Hackerson 1893)"
+    url: https://albertcity.advantage-preservation.com/viewer/?k=hackerson&i=f&by=1930&bdd=1930&d=05101930-05311930&m=between&ord=k1&fn=albert_city_appeal_usa_iowa_albert_city_19300515_english_1&df=1&dt=3
+    type: obituary
+  - id: fs-XJZS-PV8
+    title: "FamilySearch: Iowa County Marriages index, Pocahontas Co., Gust Hackerson and Maria Christina Carlson, 1893 (bride's parents Charles Swanson and Catherina Swanson; image unavailable)"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJZS-PV8
+    type: familysearch
+  - id: iagenweb-bv-1925-albert-city
+    title: "IAGenWeb: 1925 Iowa State Census transcription, Albert City, Buena Vista Co. (FHL film 1429236), Mary Hackerson — father Carlson, mother blank"
+    url: http://www.iagenweb.org/buenavista/Census/StateCensusRecords/1925StateCensus/1925AlbertCity.html
+    type: census
+  - id: ra-jonkoping-kristina-c-1853-nov10
+    title: "Riksarkivet: Jönköpings Kristina birth book, image C0022105_00264 — negative check for Maria Christina born 10 Nov 1853"
+    url: https://sok.riksarkivet.se/bildvisning/C0022105_00264
+    type: record
+  - id: ra-folk-1880-jonkoping-match-factory
+    title: "Riksarkivet: 1880 census, Jönköping town, match-factory worker born 1853 in Ryssby, Kronobergs län (Folk_806133-090) — closest hit, not a match"
+    url: https://sok.riksarkivet.se/bildvisning/Folk_806133-090
+    type: census
+  - id: ra-ryssby-c-1853-nov
+    title: "Riksarkivet: Ryssby (Kronobergs län) C I/7, image C0025591_00072 — negative check vs 10 Nov 1853 for the 1880 Jönköping match-factory candidate"
+    url: https://sok.riksarkivet.se/bildvisning/C0025591_00072
+    type: record
   - id: fs-LZVY-W87
     title: "FamilySearch Family Tree: Peter Svensson (LZVY-W87)"
     url: https://ancestors.familysearch.org/en/LZVY-W87/peter-svensson-1832-1912
