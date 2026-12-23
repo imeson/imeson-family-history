@@ -2502,7 +2502,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-S4G1
     type: familysearch
   - id: fs-img-skarstad-births-1828-bjorklund
-    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Drng. Johannes Petersson and Maja Jonasd. Björklund of Borghem Skatteg., born 18 baptised 22"
+    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Torp. Johannes Petersson and Maja Lena Björklund of Berghem Skatteg., born 18 baptised 22"
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-9KWX
     type: familysearch
   - id: fs-img-olmstad-births-1829-johanna
@@ -2954,7 +2954,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023773_00025
     type: record
   - id: ra-skarstad-c4-1828-maja-stina
-    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Drng. Johannes Petersson H. Maja Jonasd. Björklund 18 år' at Borghem Skattegård; godparents include 'Dr. Carl Björklund i Hultås torp'"
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Torp. Johannes Petersson H. Maja Lena Björklund 18 år' at Berghem Skattegård"
     url: https://sok.riksarkivet.se/bildvisning/C0023092_00086
     type: record
   - id: census1950-tyler-mary-riviere
