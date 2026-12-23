@@ -3,7 +3,7 @@ id: friederika-irion
 name: Friederika (Irion) Widmer
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Fredericka Iroen
   - Friedrika Irion
@@ -21,8 +21,8 @@ death:
 parents:
   father: friedrich-irion
   mother: anna-maria-schlenker
-  confidence: P
-  sources: [o3-bess-early-births]
+  confidence: C
+  sources: [fs-img-wittenberg-bapt-1766619, o3-bess-early-births]
 spouses:
   - person: jacob-widmer-1826
     marriage:
@@ -31,11 +31,15 @@ spouses:
       confidence: C
       sources: [drefs-bess-184m]
 facts:
+  - type: Birth / baptism (parish image)
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 410 / book p. 84: \"1831 / Juli d. 7ten / Friederike / Friedrich Irion, dessen Ehefrau Anna Maria geb. Schlenker.\" Godparents: Christoph Haller, Martin Schlenker, Peter Irion, Friederike Dummer, Anna Haller, Katharina Flaig. Visually verified on FamilySearch 2026-12-23 (C)."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
   - type: Birth record (index)
     text: "Odessa3 early Bessarabian births: 'Irion, Friederike 7 Jul 1831 Wittenberg Friedrich Schlenker, Anna Maria'; film 1766619-6 p84 (P)."
     confidence: P
     sources: [o3-bess-early-births]
 conflicts:
-  - "Birth date: 7 Feb 1831 (family chart, displayed) vs 7 Jul 1831 (Odessa3 early births transcription, film 1766619-6 p84) (U)."
-notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C). Parents Friedrich Irion and Anna Maria Schlenker from Odessa3 (P). Displayed birth date remains 7 Feb pending the film image."
-sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart, o3-bess-early-births]
+  - "Birth date: 7 Feb 1831 (family chart, kept as displayed) vs 7 Jul 1831 (Wittenberg parish register, film 1766619 Item 6, image 410 / p. 84, visually confirmed 2026-12-23) (C)."
+notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C). Parents Friedrich Irion and Anna Maria geb. Schlenker confirmed from the Wittenberg parish baptism image (C). Displayed birth date remains 7 Feb 1831."
+sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

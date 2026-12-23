@@ -3126,3 +3126,16 @@ sources:
     title: "Odessa3: Bessarabia deaths 188x (St. Petersburg consistory)"
     url: http://www.odessa3.org/collections/stpete/bess/link/bes188xd.txt
     type: church-index
+
+  - id: fs-img-wittenberg-bapt-1766619
+    title: "FamilySearch: Wittenberg Lutheran Parish Register, Baptisms 1816–1855, film 1766619 Item 6 (DGS 008004094); catalog 489648. Visually verified 2026-12-23 for Johannes Finkbeiner (image 386 / p. 37), Jacob Widmer (image 397 / p. 58), and Friederike Irion (image 410 / p. 84)"
+    url: https://www.familysearch.org/en/search/catalog/489648
+    type: familysearch
+  - id: fs-img-bess-dup-1835-rauther
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1835 (St. Petersburg Consistory), film 1882645 Item 2 (DGS 004156086), image 306, p. 101 No. 56: Gottlieb Rauther, born 11 Feb baptized 13 Feb 1835, Kulm; parents Johann Rauther and Catharina geb. Bautz (index 1:1:XTD5-MTY). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-B9D
+    type: familysearch
+  - id: fs-img-bess-dup-1851-finkbeiner
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1851 (St. Petersburg Consistory), film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, Malojaroslawetz; parents Johann Finkbeiner and Katharina geb. Hartmann (index 1:1:VT91-1RD). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN
+    type: familysearch
