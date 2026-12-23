@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louise-struemske-1832
+name: Louise Strümske
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Louise Struemske
+birth:
+  date: "26 Oct 1832"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: samuel-struemske
+  mother: anna-christina-radach
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-2 p102; sibling of Justine (P)."
+sources: [o3-bess-early-births]

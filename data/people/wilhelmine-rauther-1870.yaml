@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelmine-rauther-1870
+name: Wilhelmine Rauther
+sex: F
+living: false
+confidence: P
+birth:
+  date: "24 Jul 1870"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xb]
+death:
+  date: "20 May 1883"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xd]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes187xb]
+notes: "Odessa3 birth film 1884111/2 p375 #43; death film 1895615/2 p516 #18, age 12y 10m 26d (P)."
+sources: [o3-bes187xb, o3-bes188xd]

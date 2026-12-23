@@ -16,11 +16,18 @@ death:
   confidence: P
   sources:
     - brp-i26852
+    - o3-bes187xd
 parents:
   father: johann-roloff
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. The oldest Roloff found.
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms the death date (P). The oldest Roloff found.
 spouses:
   - person: wilhelmine-selcho
+facts:
+  - type: Death record (index)
+    text: "Odessa3 Bessarabia deaths 187x: Christian Roloff died 23 Dec 1873; film 1884120/1 p300 #115 (P)."
+    confidence: P
+    sources: [o3-bes187xd]
 sources:
   - brp-i26852
+  - o3-bes187xd

@@ -3,7 +3,7 @@ id: johannes-finkbeiner
 name: Johannes Finkbeiner
 sex: M
 living: false
-confidence: U
+confidence: P
 birth:
   date: 29 Jan 1822
   place: Kulm, Bessarabia
@@ -13,6 +13,19 @@ death:
   date: about 1902
   confidence: U
   sources: [suko-roloff-1990-printouts]
+parents:
+  father: conradt-finkbeiner
+  mother: anna-maria-bross
+  confidence: P
+  sources: [o3-bess-early-births]
 spouses:
   - person: katharina-hartmann
-sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 early Bessarabian births: 'Finkbeiner, Johannes 29 Jan 1822' to Conradt Finkbeiner and Anna Maria Bross; film 1766619-6 p37. Place given as Wittenberg in the transcription (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+conflicts:
+  - "Birth place: Kulm (family chart, displayed) vs Wittenberg (Odessa3 early births transcription, film 1766619-6 p37) (U)."
+notes: "Parents Conradt Finkbeiner and Anna Maria Bross from Odessa3 early births (P). Displayed birth place remains Kulm pending the film image."
+sources: [bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, o3-bess-early-births]

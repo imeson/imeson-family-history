@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karl-gottlieb-roloff-1829
+name: Karl Gottlieb Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "5 Nov 1829"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-2 p65 (P)."
+sources: [o3-bess-early-births]

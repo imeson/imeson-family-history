@@ -9,9 +9,23 @@ birth:
   confidence: P
   sources:
     - fag-141418056
+spouses:
+  - person: samuel-suko-1836
+    marriage:
+      date: 27 Nov 1859
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [drefs-bess-185m, o3-bess185m]
+facts:
+  - type: Marriage (index)
+    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47 (P)."
+    confidence: P
+    sources: [o3-bess185m]
 conflicts:
   - "Ferdinand's 1940 WA death certificate names mother Justina Utecht; the 1859 Bessarabian marriage lists Wilhelmine Uttecht. Likely two given names (Wilhelmine Justina) or informant variation — keep both forms."
 notes: Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both.
 sources:
   - fag-141418056
   - wa-death-ferdinand-suko
+  - o3-bess185m
+  - drefs-bess-185m

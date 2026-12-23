@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: conradt-finkbeiner
+name: Conradt Finkbeiner
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Konrad Finkbeiner
+spouses:
+  - person: anna-maria-bross
+facts:
+  - type: "Parentage (index)"
+    text: "Odessa3 early Bessarabian births: father of Johannes Finkbeiner, b. 29 Jan 1822, mother Anna Maria Bross; film 1766619-6 p37 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+notes: "Named as father of Johannes Finkbeiner (b. 29 Jan 1822) in the Odessa3 Bessarabian early births index. Parish transcription only (P)."
+sources: [o3-bess-early-births]

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharine-widmer-1873
+name: Katharine Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about Mar 1873"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+death:
+  date: "14 Sep 1875"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xd]
+parents:
+  father: jacob-widmer
+  mother: dorothea-finkbeiner
+  confidence: P
+  sources: [o3-bes187xd]
+notes: "Odessa3 death only: film 1884121/3 p341 #48, age 2y 6m 16d (implies birth about Mar 1873). Place written Wittenburg (P)."
+sources: [o3-bes187xd]

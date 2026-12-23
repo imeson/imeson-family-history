@@ -9,6 +9,9 @@ birth:
   confidence: P
   sources:
     - brp-i16527
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+conflicts:
+  - "Surname Borth (compiled tree brp-i16527, displayed as mother of Gottlieb Rauther) vs Catharina Bautz (?) on Gottlieb's Odessa3 birth row (film 1882645/2 p101 #56). Needs the image (P)."
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. Displayed surname remains Borth.
 sources:
   - brp-i16527
+  - o3-bes183xb

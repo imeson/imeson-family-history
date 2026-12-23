@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-widmer-1872
+name: Johannes Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about Jul 1872"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+death:
+  date: "17 Sep 1875"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xd]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes187xd]
+notes: "Odessa3 death only: film 1884121/3 p341 #49, age 3y 1m 19d (implies birth about Jul 1872). No matching birth row found in Pass 14 (P)."
+sources: [o3-bes187xd]

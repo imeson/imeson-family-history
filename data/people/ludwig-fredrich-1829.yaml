@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ludwig-fredrich-1829
+name: Ludwig Fredrich
+sex: M
+living: false
+confidence: P
+birth:
+  date: "7 Feb 1829"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: gottlieb-fredrich
+  mother: eva-christina-banko
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-2 p64 (P)."
+sources: [o3-bess-early-births]

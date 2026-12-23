@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: david-rauther-1867
+name: David Rauther
+sex: M
+living: false
+confidence: P
+birth:
+  date: "14 Mar 1867"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884091/3 p380 #20 (P)."
+sources: [o3-bes186xb]

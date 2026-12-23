@@ -7,8 +7,10 @@ confidence: P
 also_known_as:
   - Fredericka Iroen
   - Friedrika Irion
+  - Friederike Irion
 birth:
   date: 7 Feb 1831
+  place: Wittenberg, Bessarabia
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
 death:
@@ -16,6 +18,11 @@ death:
   place: Wittenburg, Bessarabia
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: friedrich-irion
+  mother: anna-maria-schlenker
+  confidence: P
+  sources: [o3-bess-early-births]
 spouses:
   - person: jacob-widmer-1826
     marriage:
@@ -23,5 +30,12 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: C
       sources: [drefs-bess-184m]
-notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)."
-sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 early Bessarabian births: 'Irion, Friederike 7 Jul 1831 Wittenberg Friedrich Schlenker, Anna Maria'; film 1766619-6 p84 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+conflicts:
+  - "Birth date: 7 Feb 1831 (family chart, displayed) vs 7 Jul 1831 (Odessa3 early births transcription, film 1766619-6 p84) (U)."
+notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C). Parents Friedrich Irion and Anna Maria Schlenker from Odessa3 (P). Displayed birth date remains 7 Feb pending the film image."
+sources: [drefs-bess-184m, bonnie-roloff-ancestor-chart, o3-bess-early-births]

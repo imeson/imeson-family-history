@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-widmer-1853
+name: Daniel Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "30 Oct 1853"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+death:
+  date: "5 Jul 1855"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xd]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3 birth film 1883188/1 p257 #44; death film 1884075/1 p610 #13. Older Daniel; a later brother of the same name was born 1857 (P)."
+sources: [o3-bes185xb, o3-bes185xd]

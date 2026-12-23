@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-rauther-1859
+name: Daniel Rauther
+sex: M
+living: false
+confidence: P
+birth:
+  date: "11 Sep 1859"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884093/2 p83 #67 (P)."
+sources: [o3-bes185xb]

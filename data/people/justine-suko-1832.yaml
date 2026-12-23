@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: justine-suko-1832
+name: Justine Suko
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Justine Sucko
+birth:
+  date: "14 Mar 1832"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1766535-1 p92; surname typed Sucko (P)."
+sources: [o3-bess-early-births]

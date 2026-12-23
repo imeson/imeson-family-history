@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-widmer-1855
+name: Anna Maria Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "24 Mar 1855"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884075/1 p565 #13. Distinct from Anna Maria (Widmer) Suko (b. 1871), daughter of Jakob Widmer #2 (P)."
+sources: [o3-bes185xb]

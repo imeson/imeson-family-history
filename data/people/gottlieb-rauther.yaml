@@ -10,6 +10,7 @@ birth:
   confidence: P
   sources:
     - brp-i12105
+    - o3-bes183xb
 death:
   date: 10 Feb 1923
   place: Kulm, Akkerman, Bessarabia
@@ -20,8 +21,26 @@ parents:
   father: johann-rauther
   mother: katharina-borth
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
 spouses:
   - person: justine-struemske
+    marriage:
+      date: 22 Oct 1853
+      place: Kulm, Bessarabia
+      confidence: P
+      sources: [o3-bess185m, drefs-bess-185m]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 183x: 'Rauther, Gottlieb 11 Feb 1835 Kulm Johann Bautz (?), Catharina'; film 1882645/2 p101 #56 (P)."
+    confidence: P
+    sources: [o3-bes183xb]
+  - type: Marriage (index)
+    text: "Odessa3 Bessarabia marriages 185x: Gottlieb Rauther × Justine Strumske / Strümske, 22 Oct 1853; film 1883188/2 p272 #35 (P)."
+    confidence: P
+    sources: [o3-bess185m]
+conflicts:
+  - "Mother's surname: Katharina Borth (compiled tree brp-i12105, displayed) vs Catharina Bautz (?) (Odessa3 film 1882645/2 p101 #56). Needs the image (P)."
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms the birth date and marriage (P). Displayed mother remains Katharina Borth.
 sources:
   - brp-i12105
+  - o3-bes183xb
+  - o3-bess185m

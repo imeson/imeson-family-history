@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-fredrich-1838
+name: Daniel Fredrich
+sex: M
+living: false
+confidence: P
+birth:
+  date: "10 Jun 1838"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: gottlieb-fredrich
+  mother: eva-christina-banko
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1882648/2 p67 #29; baptised 27 Jun (P)."
+sources: [o3-bes183xb]

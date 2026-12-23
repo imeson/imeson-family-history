@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-finkbeiner-1857
+name: Katharina Finkbeiner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "3 Mar 1857"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884103/2 p385 #14 (P)."
+sources: [o3-bes185xb]

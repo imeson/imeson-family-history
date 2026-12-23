@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-widmer-1858
+name: Andreas Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "17 Jul 1858"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884105/2 p292 #31. Distinct from Andreas Widmer (b. 1755 Württemberg) (P)."
+sources: [o3-bes185xb]

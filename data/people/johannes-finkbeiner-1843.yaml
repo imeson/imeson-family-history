@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-finkbeiner-1843
+name: Johannes Finkbeiner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "18 Sep 1843"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1882594/3 p8 #30. Distinct from father Johannes Finkbeiner (b. 1822) (P)."
+sources: [o3-bes184xb]
