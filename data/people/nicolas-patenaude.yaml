@@ -1,0 +1,8 @@
+id: nicolas-patenaude
+name: Nicolas Patenaude
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: marguerite-breton
+sources: [gfan-2061]

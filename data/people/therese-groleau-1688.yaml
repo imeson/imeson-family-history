@@ -14,4 +14,11 @@ death:
   sources: [nosorigines-ped-paquin]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+parents:
+  father: pierre-groleau
+  mother: genevieve-laberge-1664
+  confidence: P
+  sources:
+  - gfan-14679
+  - gfan-1911
 sources: [nosorigines-ped-paquin]

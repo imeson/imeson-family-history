@@ -14,6 +14,25 @@ death:
   sources: [nosorigines-ped-paquin]
 spouses:
   - person: therese-groleau-1688
+    marriage:
+      date: 13 Jan 1721
+      place: Deschambault
+      confidence: P
+      sources: [gfan-14679]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+parents:
+  father: nicolas-paquin-1648
+  mother: marie-francoise-plante-1655
+  confidence: P
+  sources:
+  - gfan-14679
+  - gfan-2047
+conflicts:
+- GFAN 14679 estimates birth around 1677 from the 1705 marriage contract or 1679 from burial age. The younger Nicolas also used Jean.
+facts:
+  - type: Research evidence
+    text: "The 1721 marriage contract was deposited 15 Mar 1721 with Jean Étienne Dubreuil. Son Pierre was baptized 29 Jun 1723 at Deschambault."
+    confidence: P
+    sources: [gfan-14679]
 sources: [nosorigines-ped-paquin]

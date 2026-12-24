@@ -3317,3 +3317,63 @@ sources:
     title: "Georgia. Court of Ordinary (Wilkes County), Minutes, 1799–1827, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (\"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600 (catalog koha:159132)"
     url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YG-29PJ-X?view=fullText&lang=en&i=0&cat=koha%3A159132
     type: record
+  - id: gfan-14679
+    title: "Francogène, GFAN 14679 — Nicolas Paquin and Marie Thérèse Groleau"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=14679"
+    type: tree
+  - id: gfan-2047
+    title: "Francogène, GFAN 2047 — Nicolas Paquin and Marie Françoise Plante"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=2047"
+    type: tree
+  - id: gfan-1911
+    title: "Francogène, GFAN 1911 — Pierre Groleau and Geneviève Laberge"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=1911"
+    type: tree
+  - id: gfan-217
+    title: "Francogène, GFAN 217 — Jean Plante and Françoise Boucher"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=217"
+    type: tree
+  - id: gfan-23
+    title: "Francogène, GFAN 23 — Marin Boucher and Perrine Mallet"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=23"
+    type: tree
+  - id: gfan-2061
+    title: "Francogène, GFAN 2061 — Claude Plante and Marie Patenaude"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=2061"
+    type: tree
+  - id: gfan-111
+    title: "Francogène, GFAN 111 — Nicolas Plante and Élisabeth Chauvin"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=111"
+    type: tree
+  - id: gfan-201541
+    title: "Francogène, GFAN 201541 — Pierre Mallet and Jacqueline Liger"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=201541"
+    type: tree
+  - id: gfan-3208
+    title: "Francogène, GFAN 3208 — Jean Paquin and Renée Frémont"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=3208"
+    type: tree
+  - id: fichier-origine-242208
+    title: "Fichier Origine 242208 — Robert Laberge"
+    url: "https://www.fichierorigine.com/fr/repertoire/laberge"
+    type: index
+  - id: wise-wittenberg-1862-irion
+    title: "Elli Wise, Wittenberg deaths, Tarutino parish, 1862, entry 41, p. 359, image 57, 828-14/120"
+    url: "https://www.blackseagr.org/pdfs/st-petes/wittenberg-deaths-186x.pdf#page=4"
+    type: index
+  - id: wise-neu-elft-1876-irion
+    title: "Elli Wise, Neu Elft deaths, Alt Elft parish, 1876, entry 14, p. 261, image 54, 828-14/213"
+    url: "https://www.blackseagr.org/pdfs/st-petes/neu-elft-deaths-187x.pdf#page=2"
+    type: index
+  - id: egf-widmer-31336
+    title: "Eine große Familie, Bartholomäus Widmer, 31336"
+    url: "https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=person_zeigen&person_id=31336&sprache=en"
+    type: tree
+  - id: egf-finkbeiner-35974
+    title: "Eine große Familie, Conrad Finkbeiner, 35974"
+    url: "https://einegrossefamilie.de/person.php?p=35974&sprache=de"
+    type: tree
+  - id: hanak-schlenker-kohler
+    title: "Rolf Hanak, Hans Martin Schlenker and Anna Maria Kohler, fam00252"
+    url: "https://familytrees.genopro.com/rolf_hanak/family-HansMartinSchlenkerAndAnnaMariaKohler-fam00252.htm"
+    type: tree

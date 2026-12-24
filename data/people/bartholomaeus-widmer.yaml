@@ -19,4 +19,6 @@ parents:
   confidence: U
 spouses:
   - person: christina-heinzelmann
-sources: [bonnie-roloff-ancestor-chart]
+conflicts:
+- The family chart gives Anna Eck. Eine große Familie lists Anna Maria Kammerer for the same birth date, father and spouse. Check the 1679 baptism in Boll before changing the mother.
+sources: [egf-widmer-31336, bonnie-roloff-ancestor-chart]

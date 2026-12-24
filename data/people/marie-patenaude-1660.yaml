@@ -1,0 +1,15 @@
+id: marie-patenaude-1660
+name: Marie (Patenaude) Plante
+sex: F
+living: false
+confidence: P
+parents:
+  father: nicolas-patenaude
+  mother: marguerite-breton
+  confidence: P
+  sources: [gfan-2061]
+birth:
+  date: 16 May 1660
+  confidence: P
+  sources: [gfan-2061]
+sources: [gfan-2061, gfan-217]

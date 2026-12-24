@@ -1,0 +1,22 @@
+id: claude-plante-1653
+name: Claude Plante
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: marie-patenaude-1660
+        marriage:
+          date: 7 Nov 1678
+          place: Sainte-Famille, Île d’Orléans
+          confidence: P
+          sources: [gfan-2061]
+parents:
+  father: jean-plante
+  mother: francoise-boucher-1636
+  confidence: P
+  sources: [gfan-2061, gfan-217]
+birth:
+  date: 26 Jan 1653
+  confidence: P
+  sources: [gfan-2061]
+sources: [gfan-2061, gfan-217]

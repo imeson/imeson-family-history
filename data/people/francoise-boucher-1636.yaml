@@ -1,0 +1,16 @@
+id: francoise-boucher-1636
+name: Françoise (Boucher) Plante
+sex: F
+living: false
+confidence: P
+parents:
+  father: marin-boucher-1587
+  mother: perrine-mallet-1604
+  confidence: P
+  sources: [gfan-217, gfan-23]
+facts:
+      - type: Baptism
+        text: 22 Jun 1636, Québec.
+        confidence: P
+        sources: [gfan-23]
+sources: [gfan-2047, gfan-217]

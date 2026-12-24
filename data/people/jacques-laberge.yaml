@@ -1,0 +1,13 @@
+id: jacques-laberge
+name: Jacques Laberge
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: marie-poitevin
+        marriage:
+          date: 8 May 1636
+          place: Colomby-sur-Thaon, Calvados, France
+          confidence: P
+          sources: [fichier-origine-242208]
+sources: [fichier-origine-242208]

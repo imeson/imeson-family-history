@@ -1,0 +1,10 @@
+id: pierre-mallet
+name: Pierre Mallet
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: jacqueline-liger
+open_questions:
+- Check the 2 Feb 1660 Château-Richer confirmation of Perrine and the Courgeoût records before extending this family.
+sources: [gfan-23, gfan-201541]

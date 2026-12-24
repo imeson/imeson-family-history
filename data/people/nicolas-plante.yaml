@@ -1,0 +1,8 @@
+id: nicolas-plante
+name: Nicolas Plante
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: elisabeth-chauvin
+sources: [gfan-217, gfan-111]

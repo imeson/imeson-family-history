@@ -18,4 +18,6 @@ facts:
     confidence: P
     sources: [o3-bess-early-births]
 notes: "Named as father of Johannes Finkbeiner (b. 29 Jan 1822) on the Wittenberg parish baptism image (C)."
-sources: [o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+conflicts:
+- Wittenberg household 451 gives 2 Nov 1792 in Heselbach. Eine große Familie gives 9 Jan 1792 in Baiersbronn. Both list Anna Maria Bross and a death on 6 Aug 1831. Check both baptisms before adding parents.
+sources: [egf-finkbeiner-35974, wittenberg-immigrants, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

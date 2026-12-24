@@ -1,0 +1,8 @@
+id: jean-paquin
+name: Jean Paquin
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: renee-fremont
+sources: [gfan-2047, gfan-3208]

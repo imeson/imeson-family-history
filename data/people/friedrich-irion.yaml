@@ -15,7 +15,7 @@ death:
   date: 5 Jun 1862
   place: Wittenberg, Bessarabia
   confidence: P
-  sources: [zimbelmann-irion, wittenberg-immigrants]
+  sources: [zimbelmann-irion, wittenberg-immigrants, wise-wittenberg-1862-irion]
 parents:
   father: samuel-irion-1761
   mother: maria-elisabeth-neipp
@@ -29,6 +29,10 @@ spouses:
       confidence: P
       sources: [zimbelmann-irion, wittenberg-immigrants]
 facts:
+  - type: Research evidence
+    text: "The Wittenberg death index lists Friedrich Irion on 5 Jun 1862, aged 70 years, 5 months and 15 days, born in Trossingen and married to Anna Maria Schlenker. It leaves both parents blank. The age favors the older brother."
+    confidence: P
+    sources: [wise-wittenberg-1862-irion]
   - type: Named on child's baptism
     text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 410 / book p. 84: named as \"Friedrich Irion\" father of Friederike, 7 Jul 1831, with Ehefrau Anna Maria geb. Schlenker (C). Visually verified on FamilySearch 2026-12-23."
     confidence: C
@@ -39,5 +43,5 @@ facts:
     sources: [o3-bess-early-births]
 conflicts:
   - "Identity: the 1831 baptism calls him only Friedrich. Zimbelmann and the Wittenberg immigrant list marry Anna Maria Schlenker to Johann Friedrich, born 1792, on 6 Apr 1816. Eine große Familie marries her to his brother Johann Peter Friedrich, born 1803, who was 12 in 1816 and whom Zimbelmann has marrying Rosine Wirth in 1834. The baptism also lists a Peter Irion as godparent. Johann Friedrich is far more likely."
-notes: "Birth, death, marriage and parents come from compiled genealogies, not the registers. Named as father of Friederike Irion (parish image 7 Jul 1831 Wittenberg; repo displays 7 Feb 1831) on the Wittenberg parish baptism image (C)."
+notes: "The death is also indexed by Wise. Birth, marriage and parents remain based on compilations. Named as father of Friederike Irion (parish image 7 Jul 1831 Wittenberg; repo displays 7 Feb 1831) on the Wittenberg parish baptism image (C)."
 sources: [zimbelmann-irion, wittenberg-immigrants, egf-friederike-irion, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

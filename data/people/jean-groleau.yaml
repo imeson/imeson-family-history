@@ -1,0 +1,8 @@
+id: jean-groleau
+name: Jean Groleau
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: perrine-merlie
+sources: [gfan-1911]

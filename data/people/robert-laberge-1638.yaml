@@ -1,0 +1,23 @@
+id: robert-laberge-1638
+name: Robert Laberge
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: francoise-gausse
+        marriage:
+          date: 28 May 1663
+          place: Château-Richer
+          confidence: P
+          sources: [fichier-origine-242208]
+parents:
+  father: jacques-laberge
+  mother: marie-poitevin
+  confidence: P
+  sources: [fichier-origine-242208]
+facts:
+      - type: Baptism
+        text: 24 May 1638, Colomby-sur-Thaon, France.
+        confidence: P
+        sources: [fichier-origine-242208]
+sources: [gfan-1911, fichier-origine-242208]

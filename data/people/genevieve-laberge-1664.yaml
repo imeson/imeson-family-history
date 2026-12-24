@@ -1,0 +1,15 @@
+id: genevieve-laberge-1664
+name: Geneviève (Laberge) Groleau
+sex: F
+living: false
+confidence: P
+parents:
+  father: robert-laberge-1638
+  mother: francoise-gausse
+  confidence: P
+  sources: [gfan-1911, fichier-origine-242208]
+birth:
+  date: 22 Apr 1664
+  confidence: P
+  sources: [gfan-1911]
+sources: [gfan-14679, gfan-1911]
