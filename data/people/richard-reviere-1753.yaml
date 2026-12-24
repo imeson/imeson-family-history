@@ -52,6 +52,11 @@ facts:
     confidence: C
     sources:
       - early-records-ga-wilkes-estates
+  - type: Court
+    text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
+    confidence: C
+    sources:
+      - fs-img-wilkes-reviere-1822-minutes
   - type: Tax
     text: "Remnant Wilkes Co. tax digest (undated, before 1802): Richard Reviere, 1 poll, 300 acres Wilkes Co."
     confidence: P
@@ -65,12 +70,13 @@ facts:
 conflicts:
   - "Probably two different men. A Revere family manuscript at the Mary Ball Memorial Library, as quoted by the Casey/Bryan family site (live page verified; quotes the manuscript without primary record citations), says John Riveer's son Richard married Margaret Brent in 1787, had children Charles, Molly and Sukey, and died before 1792 in Virginia. This Richard died in Wilkes Co., Georgia, in 1816. If the manuscript is right, he cannot be John's son Richard."
   - "Birth: about 1753 (FamilySearch tree) vs about 1767 or 1771 (other online trees). The later dates suit a 1796 marriage and children under age in 1816."
+  - "Widow's death: Dicey's displayed death remains about 1826 (FamilySearch tree, U), but the 4 Nov 1822 Court of Ordinary minute proves Richard's widow (life tenant of 270 acres) was already dead by that date (C)."
 open_questions:
   - "Two of John Riveer's other sons have Wilkes Co. ties and are candidates for this Richard's father: John Jr. (married Mary Lawson 1771; compiled trees put a son's birth in Wilkes in 1792) and Wyatt (deed 1789; estate 1810–1811). Wyatt's published partition names only widow Leannah, a Charlton daughter, and minor son William—no Richard—so Wyatt as father is weakened. Neither link is proved."
   - "Read the Wilkes Co. estate files at the Georgia Archives (RG 257-2-2): folders 1515 Reviere, Richard; 1516 Reviere, Richard G.; 1517 Reviere, Wyatt."
   - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U); Richard's 1818–1827 estate returns name Dicy, Holland, Harbert B., Cordelia, and John H., with no Milton.
-notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven."
+notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C)."
 sources:
   - casey-revere
   - wolfe-riveer
@@ -79,6 +85,7 @@ sources:
   - early-records-ga-wilkes-estates
   - early-records-ga-wilkes-harris-1792
   - early-records-ga-wilkes-wyatt
+  - fs-img-wilkes-reviere-1822-minutes
   - fs-LHSZ-5NX
   - fs-LCTP-88Z
 origin:

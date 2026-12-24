@@ -37,6 +37,11 @@ facts:
     confidence: C
     sources:
       - early-records-ga-wilkes-estates
+  - type: Court
+    text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
+    confidence: C
+    sources:
+      - fs-img-wilkes-reviere-1822-minutes
   - type: Marriage (identity uncertain)
     text: "Wilkes Co. marriage list: James Thompson and Dicy Reviere, 21 Nov 1819 (p. 135). The FamilySearch Georgia County Marriages index gives the same marriage as James Thompson and Dicy Revere, 21 Nov 1819. Whether this Dicy is the widow Dysa remarrying or a daughter Dicy is unresolved (U)."
     confidence: U
@@ -57,17 +62,19 @@ facts:
       - early-records-ga-wilkes-marriages
       - early-records-ga-wilkes-estates
 conflicts:
+  - "Death date kept as about 1826 (displayed; FamilySearch tree LCTP-88Z, U). The primary Wilkes Court of Ordinary minute of 4 Nov 1822 proves Richard's widow was already dead by that date, contradicting the unsourced \"about 1826\" estimate. Standing date-conflict rule leaves the displayed date unchanged. The minute still does not resolve whether the \"Dicy Reviere\" who married James Thompson on 21 Nov 1819 was the widow or a daughter."
   - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dyey Gresham who married Dennis Paschal in 1820 need re-checking."
   - "Dyey Gresham married Dennis Paschal on 7 Sept 1820 under the surname Gresham; identity unknown (U)."
 open_questions:
   - Identify the Dicy Reviere who married James Thompson in 1819 and the Dyey Gresham who married Dennis Paschal in 1820, from the original Wilkes marriage records.
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
-notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage)."
+notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C)."
 sources:
   - early-records-ga-wilkes-wills
   - fs-LCTP-88Z
   - early-records-ga-wilkes-estates
   - early-records-ga-wilkes-marriages
+  - fs-img-wilkes-reviere-1822-minutes
   - paschal-genealogy-aqwg04
   - fs-Q289-CWH8
   - fs-Q289-CFJL

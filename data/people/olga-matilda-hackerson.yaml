@@ -12,7 +12,7 @@ birth:
   date: 24 Apr 1896
   place: Laurens / Pocahontas Co., Iowa
   confidence: C
-  sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-QPCQ-3Q4N, fs-LZPV-3GD]
+  sources: [laurens-vr-olga-birth-1896, fs-XJL8-11D, fs-XJDG-8LZ, fs-QPCQ-3Q4N, fs-LZPV-3GD]
 death:
   date: 18 Sep 1979
   place: Palo Alto, Santa Clara Co., California
@@ -22,6 +22,7 @@ parents:
   father: gustaf-hackerson
   mother: maria-christina-carlson
   confidence: C
+  sources: [laurens-vr-olga-birth-1896, fs-XJL8-11D]
 spouses:
   - person: albin-waldrun-peterson
     marriage:
@@ -30,6 +31,10 @@ spouses:
       confidence: C
       sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS]
 facts:
+  - type: Birth (transcription)
+    text: 'Laurens Vital Records 1872–2005, p. 49, image 525: "Olga 4-24-1896, Mary Carlson, Gust Hackerson".'
+    confidence: C
+    sources: [laurens-vr-olga-birth-1896]
   - type: Census
     text: '1930 census, Fort Dodge: "Olga Peterson", wife, 33, born Iowa; mother Mary Hackerson (Sweden) in the household.'
     confidence: C
@@ -39,6 +44,6 @@ facts:
     confidence: C
     sources: [fs-KMY2-GNM]
 conflicts:
-  - "Birthplace Laurens (1915 marriage; Doris's 1929 birth record) vs Pocahontas (FamilySearch tree). Both are Pocahontas County, Iowa; kept as Laurens / Pocahontas Co."
+  - "Birthplace Laurens (1915 marriage; Doris's 1929 birth record; Laurens Vital Records transcription) vs Pocahontas (FamilySearch tree). Both are Pocahontas County, Iowa; kept as Laurens / Pocahontas Co."
 notes: "Doris's mother. Daughter of Gust Hackerson and Mary C. Carlson of the Albert City / Laurens Swedish community; married Albin at Albert City in 1915 at age 18. Later years with Albin in Fort Dodge and Cedar Rapids; the tree places her death in Palo Alto in 1979 (P)."
-sources: [fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS, fs-XMK8-8GS, fs-KMY2-GNM, fs-QPCQ-3Q4N, fs-LZPV-3GD]
+sources: [laurens-vr-olga-birth-1896, fs-XJL8-11D, fs-XJDG-8LZ, fs-XJ6Q-BWS, fs-XMK8-8GS, fs-KMY2-GNM, fs-QPCQ-3Q4N, fs-LZPV-3GD]

@@ -3139,3 +3139,29 @@ sources:
     title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1851 (St. Petersburg Consistory), film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, Malojaroslawetz; parents Johann Finkbeiner and Katharina geb. Hartmann (index 1:1:VT91-1RD). Visually verified 2026-12-23"
     url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN
     type: familysearch
+
+  # Pass 17 — Gustaf Hackerson Swedish primary + Iowa vital/obituary; Wilkes Revier court minute
+  - id: ra-tofteryd-c4-gustaf-1851
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/4 (1835–1860), C0023369, image 83 (left page, ~p. 138 P): Gustaf, born and baptised 6 Nov 1851 at Boarp; legitimate son of hemmansägare Håkan Johansson and Stina Caja Håkansdotter, age 32"
+    url: https://sok.riksarkivet.se/bildvisning/C0023369_00083
+    type: record
+  - id: ra-tofteryd-ai18-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/18 (1851–1855), C0023354, p. 36 (Boarp), image 49: Håkan Johansson (b. 13 Oct 1809 Tofteryd), Stina Caja Håkansdotter (b. 28 Nov 1818 Fryeled/Fryele), and children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf (b. 6 Nov 1851), Wilhelmina (b. 1854, P)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023354_00049
+    type: record
+  - id: aca-appeal-1928-gust-hackerson
+    title: "Albert City Appeal (Albert City, Buena Vista Co., Iowa), 18 Oct 1928, p. 1: Gust Hackerson obituary (born 6 Nov 1851 Skillingaryd, Småland; emigrated 1869; married Mathilda Peterson 24 Apr 1878; moved Laurens 1892 / Albert City 1911; died 12 Oct 1928; buried Fairfield). Storm Lake Register, 18 Oct 1928, p. 3 is a verbatim reprint (one source)"
+    url: http://albertcity.advantage-preservation.com/viewer/?fn=albert_city_appeal_usa_iowa_albert_city_19281018_english_1
+    type: obituary
+  - id: laurens-vr-hackerson-marriage-1893
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 86, image 94: \"Gust Hackerson and Mary Carlson, January 7, 1893\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_94
+    type: record
+  - id: laurens-vr-olga-birth-1896
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 49, image 525: \"Olga 4-24-1896, Mary Carlson, Gust Hackerson\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_525
+    type: record
+  - id: fs-img-wilkes-reviere-1822-minutes
+    title: "Georgia. Court of Ordinary (Wilkes County), Minutes, 1799–1827, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (\"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600 (catalog koha:159132)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YG-29PJ-X?view=fullText&lang=en&i=0&cat=koha%3A159132
+    type: record
