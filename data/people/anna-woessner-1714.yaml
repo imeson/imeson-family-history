@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-woessner-1714
+name: Anna (Wößner) Widmer
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Anna Wesner
+birth:
+  date: 13 Feb 1714
+  place: Sulgen, Württemberg
+  confidence: P
+  sources: [zimbelmann-woessner]
+death:
+  date: 11 Feb 1784
+  place: Boll, Württemberg
+  confidence: P
+  sources: [zimbelmann-woessner]
+parents:
+  father: georg-woessner-1665
+  mother: anna-jaeckle-1676
+  confidence: P
+  sources: [zimbelmann-woessner]
+notes: "Second wife of Jakob Widmer. Written Wesner in one tree and Wößner in another, with the same birth and death years. From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-woessner, egf-widmer-ancestors]

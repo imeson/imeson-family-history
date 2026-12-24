@@ -226,6 +226,13 @@ hubs:
       - Goppingen
       - Füllmenbacherhof
       - Marschalkenzimmern
+      - Mönchweiler
+      - Tennenbronn
+      - Sulgen
+      - Erzingen
+      - Trossingen
+      - Schwenningen
+      - Tuningen
       - Sengach
       - Wurmberg
       - Neu-Isenburg
@@ -254,6 +261,7 @@ hubs:
     lon: 8.55
     match:
       - Wehdem
+      - Oppendorf
 
   - id: germany-other
     label: Germany (other)
@@ -281,6 +289,8 @@ hubs:
       - Dembau
       - Dębowo
       - Posen
+      - Grömbach, Poland
+      - Wilhelmshorst, Poland
       - Mogoweitz
 
   # --- Europe / Black Sea: colonists ---

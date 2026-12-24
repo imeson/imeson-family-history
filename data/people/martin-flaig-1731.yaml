@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martin-flaig-1731
+name: Martin Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 12 Jul 1731
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [schwarzwald-emigrants]
+death:
+  date: 1810
+  place: Grömbach, Poland
+  confidence: P
+  sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+parents:
+  father: christian-flaig-1702
+  mother: anna-katharina-cammerer
+  confidence: P
+  sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+spouses:
+  - person: anna-hackenjos
+    marriage:
+      date: 31 Jan 1758
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-martin-flaig]
+facts:
+  - type: Emigration
+    text: "A mason. Listed among the 1800 emigrants to Grömbach, Prussian Poland. The Wittenberg village history says Christoph Flaig took his elderly father with him."
+    confidence: P
+    sources: [schwarzwald-emigrants, wittenberg-vorfahren]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-martin-flaig, schwarzwald-emigrants, egf-flaig-ancestors]

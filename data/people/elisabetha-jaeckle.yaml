@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabetha-jaeckle
+name: Elisabetha (Jäckle) Flaig
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Elisabetha Jäcklin
+birth:
+  date: 27 Mar 1703
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-jakob-flaig]
+death:
+  date: 5 Feb 1758
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-jakob-flaig]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]

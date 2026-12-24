@@ -17,9 +17,20 @@ parents:
   father: bartholomaeus-widmer
   mother: christina-heinzelmann
   confidence: U
+spouses:
+  - person: anna-woessner-1714
+    marriage:
+      date: 28 Feb 1751
+      place: Boll, Württemberg
+      confidence: P
+      sources: [zimbelmann-woessner, bonnie-roloff-ancestor-chart]
+  - name: Anna Maria Haas
+    note: First wife, married 23 Apr 1731 (Zimbelmann).
 facts:
   - type: Marriage
-    text: Married 28 Feb 1751 per Dick Suko ancestor chart.
+    text: Married 28 Feb 1751 per Dick Suko ancestor chart; Zimbelmann gives the same date and names Anna Wößner.
     confidence: U
     sources: [bonnie-roloff-ancestor-chart]
-sources: [bonnie-roloff-ancestor-chart]
+conflicts:
+  - "Death: 18 Jan 1773 (family chart) vs 18 Jun 1773 (Zimbelmann)."
+sources: [zimbelmann-woessner, egf-widmer-ancestors, bonnie-roloff-ancestor-chart]

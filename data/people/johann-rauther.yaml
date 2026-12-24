@@ -13,5 +13,14 @@ birth:
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
 spouses:
   - person: katharina-borth
+facts:
+  - type: Marriages
+    text: "Married Katharina Borth 14 Oct 1820 at Kulm; later Susanna Wugner, and Friederika Kuebler on 20 Mar 1852 (compiled tree)."
+    confidence: P
+    sources: [brp-i16514]
+  - type: Birth register index
+    text: "A Kulm birth index has a son Christian, 1 Dec 1831, to Johann Rauther and Katharine Bort, which supports the first marriage."
+    confidence: P
+    sources: [drefs-kulm-births-misc]
 sources:
   - brp-i16514

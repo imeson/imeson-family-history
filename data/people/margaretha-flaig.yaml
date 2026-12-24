@@ -4,11 +4,21 @@ name: Margaretha (Flaig) Widmer
 sex: F
 living: false
 confidence: C
-spouses:
-  - person: johann-georg-widmer
-    marriage:
-      confidence: P
-      sources: [o3-bess-early-births]
+birth:
+  date: 27 Sep 1798
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+death:
+  date: 7 Feb 1840
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+parents:
+  father: christoph-flaig-1759
+  mother: maria-flaig-1762
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
 facts:
   - type: Named on child's baptism
     text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 397 / book p. 58: named as \"Mutter Margaretha Gebohr. Flaig\" of Jacob, b. 28 Feb 1826, father Georg Widmer (C). Visually verified on FamilySearch 2026-12-23."
@@ -18,5 +28,7 @@ facts:
     text: "Odessa3 early Bessarabian births: mother of Jakob Widmer, b. 28 Feb 1826 Wittenberg, father listed as Georg; film 1766619-6 p57 (P)."
     confidence: P
     sources: [o3-bess-early-births]
-notes: "Named as mother of Jakob Widmer (b. 28 Feb 1826 Wittenberg) on the Wittenberg parish baptism image; father given as Georg, matching repo Johann Georg Widmer (C)."
-sources: [o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+conflicts:
+  - "Husband: Johann Georg Widmer, born 1790 (Zimbelmann; Bohnet, citing the Wittenberg family book) vs his brother Johann Jakob Georg, born 1778 (Eine große Familie). The 1826 baptism names the father as Georg. Johann Jakob had two other wives covering 1805 to at least 1839 (Anna Maria Walter, died 1837, then Elisabetha Steinwandt), so Johann Georg fits and Johann Jakob does not."
+notes: "Named as mother of Jakob Widmer (b. 28 Feb 1826 Wittenberg) on the Wittenberg parish baptism image; father given as Georg, matching repo Johann Georg Widmer (C). Her dates and parents come from compiled genealogies, not the registers."
+sources: [zimbelmann-flaig, egf-margaretha-flaig, geneanet-bohnet-widmer, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

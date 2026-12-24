@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-baesch
+name: Christina (Baesch) Widmer
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Christine Baesch
+birth:
+  date: 11 Oct 1752
+  place: Marschalkenzimmern, Württemberg
+  confidence: P
+  sources: [zimbelmann-widmer, wittenberg-immigrants]
+death:
+  date: 9 Feb 1827
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-widmer, egf-christina-baesch]
+parents:
+  father: andreas-baesch
+  mother: maria-agnes-wolf
+  confidence: P
+  sources: [zimbelmann-baesch]
+facts:
+  - type: Emigration
+    text: "The Widmers, ten people, left Marschalkenzimmern in 1805 for Neu-Sulzfeld in Prussian Poland and moved on to Bessarabia in 1815."
+    confidence: P
+    sources: [schwarzwald-emigrants, wittenberg-immigrants]
+conflicts:
+  - "The compiled trees give her and her husband the same death date, 9 Feb 1827. The Wittenberg immigrant list has him dying in March 1826, so the date may be hers alone."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-widmer, zimbelmann-baesch, egf-christina-baesch, wittenberg-immigrants, schwarzwald-emigrants]

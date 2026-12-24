@@ -38,6 +38,6 @@ facts:
     confidence: P
     sources: [o3-bess-early-births]
 conflicts:
-  - "Compiled trees give birth 18 Feb 1826 vs chart/parish image 28 Feb; father listed variously as Johann Georg (b.1790) or Johann Jakob Georg (b.1778)."
+  - "Compiled trees give birth 18 Feb 1826 vs chart/parish image 28 Feb; father listed variously as Johann Georg (b.1790) or Johann Jakob Georg (b.1778). Both were sons of Andreas Widmer and Christina Baesch. The baptism names the father as Georg, and Johann Jakob had other wives through these years, so Johann Georg is the better fit."
 notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)—matches the family chart exactly. Wittenberg parish image names mother Margaretha geb. Flaig and father Georg Widmer (C)."
-sources: [drefs-bess-184m, o3-bess-early-births, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, fs-img-wittenberg-bapt-1766619]
+sources: [zimbelmann-widmer-irion, egf-margaretha-flaig, drefs-bess-184m, o3-bess-early-births, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, fs-img-wittenberg-bapt-1766619]

@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-hackenjos
+name: Anna (Hackenjos) Flaig
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Anna Maria Hackenjoos
+birth:
+  date: 16 May 1739
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [schwarzwald-emigrants]
+death:
+  date: 29 Jul 1798
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+parents:
+  father: christoph-hackenjoos
+  mother: margaretha-steiger
+  confidence: P
+  sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+notes: "Marked as already dead in the list of 1800 emigrants. From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [schwarzwald-emigrants, zimbelmann-hackenjoos, egf-flaig-ancestors]
