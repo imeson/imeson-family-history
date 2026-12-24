@@ -1,8 +1,8 @@
 # Imeson & Bellon Family History
 
 A family-history website built from plain YAML files: a front page (`/`), an interactive
-zoomable tree (`/tree/`), an illustrated tree for each great-grandparent couple (`/trees/`), a page per person, an Insights page (first names, surnames, ancestry by nation, military service),
-a Migrations map (`/migrations/`), a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
+zoomable tree (`/tree/`), an illustrated tree for each great-grandparent couple (`/trees/`), a page per person, narrative **Stories** (`/stories/`), interactive primary **Documents** (`/documents/`), an Insights page (first names, surnames, ancestry by nation, military service),
+a Migrations map (`/migrations/`, including single-person life journeys), a sources page and a GEDCOM export (`/family.ged`) for genealogy programs.
 
 * **Data:** `data/people/*.yaml` (one per person) and `data/sources.yaml`
 * **Build:** `npm ci && npm run build` writes static files to `dist/`

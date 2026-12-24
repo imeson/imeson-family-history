@@ -1,0 +1,55 @@
+/* Interactive primary-document viewer */
+.doc-cards{display:grid;gap:1.4rem;margin:1.2rem 0 2rem}
+@media(min-width:720px){.doc-cards{grid-template-columns:1fr 1fr}}
+.doc-card{display:flex;flex-direction:column;gap:.6rem;padding:0;background:transparent;border:0}
+.doc-card-img{display:block;overflow:hidden;border:1px solid var(--line,#cdb98a);background:#1a1a1a}
+.doc-card-img img{display:block;width:100%;height:auto;max-height:180px;object-fit:cover;object-position:left center}
+.doc-card-body h2{margin:.2em 0;font-size:1.25rem;border:0}
+.doc-person-chip{display:inline-block;margin:.15em .35em .15em 0;padding:.15em .55em;border:1px solid var(--line,#cdb98a);border-radius:3px;text-decoration:none;font-size:.92em}
+.doc-person-chip:hover{border-color:var(--accent)}
+
+.doc-toolbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:1rem 0}
+.doc-search-label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.95rem}
+.doc-search-label input{min-width:min(100%,220px);padding:8px 10px;border:1px solid var(--line,#cdb98a);border-radius:3px;font:inherit;background:var(--card,#fffaf0)}
+.doc-btn{appearance:none;font:inherit;font-size:.95rem;padding:8px 14px;border:1px solid var(--ink,#2b2118);background:transparent;color:var(--ink,#2b2118);border-radius:3px;cursor:pointer}
+.doc-btn:disabled{opacity:.45;cursor:not-allowed}
+.doc-btn:not(:disabled):hover{background:var(--ink,#2b2118);color:var(--paper,#f5eddb)}
+
+.doc-stage{display:grid;gap:1rem}
+@media(min-width:900px){.doc-stage{grid-template-columns:minmax(0,1fr);}}
+.doc-scan-wrap{position:relative;overflow:auto;max-height:min(85vh,900px);border:1px solid var(--line,#cdb98a);background:#111;touch-action:manipulation;-webkit-overflow-scrolling:touch}
+.doc-scan{display:block;width:100%;height:auto;vertical-align:top;min-width:640px}
+@media(max-width:640px){.doc-scan{min-width:520px}}
+.doc-panel{order:2}
+.doc-boxes{position:absolute;inset:0;pointer-events:none}
+.doc-box{position:absolute;pointer-events:auto;margin:0;padding:0;border:2px solid rgba(140,47,35,.55);background:rgba(176,128,47,.12);cursor:pointer;border-radius:2px;transition:background .15s,border-color .15s,box-shadow .15s}
+.doc-box:hover,.doc-box:focus-visible{background:rgba(176,128,47,.28);border-color:var(--accent,#8c2f23);outline:2px solid transparent;z-index:2}
+.doc-box.is-selected{background:rgba(140,47,35,.28);border-color:var(--accent,#8c2f23);box-shadow:0 0 0 2px rgba(140,47,35,.35);z-index:3}
+.doc-box.is-match{box-shadow:0 0 0 3px rgba(47,99,64,.65);border-color:#2f6340}
+
+.doc-panel{padding:12px 14px;border:1px solid var(--line,#cdb98a);background:var(--plate,#fff6dd);min-height:8rem}
+.doc-panel-original{font-family:var(--fell,"IM Fell English",Georgia,serif);font-size:1.25rem;margin:.5em 0 .35em;line-height:1.35}
+.doc-panel-translation{margin:0;line-height:1.5;color:var(--muted,#5f4f3a)}
+.doc-verify{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:.2em .55em;border-radius:2px}
+.doc-verify-verified{background:#2f6340;color:#fff8e8}
+.doc-verify-draft{background:#9a5d0c;color:#fff8e8}
+
+.doc-line-list{list-style:none;padding:0;margin:1.4rem 0 0}
+.doc-line-list li{border-bottom:1px solid var(--line,#cdb98a)}
+.doc-line-list li.is-selected{background:rgba(176,128,47,.12)}
+.doc-line-list li.is-match{background:rgba(47,99,64,.1)}
+.doc-line-jump{display:grid;gap:.25em;justify-items:start;width:100%;text-align:left;padding:10px 8px;border:0;background:transparent;font:inherit;cursor:pointer;color:inherit}
+.doc-line-original{font-family:var(--fell,"IM Fell English",Georgia,serif);font-size:1.05rem}
+.doc-line-trans{font-size:.95rem;color:var(--muted,#5f4f3a)}
+.doc-line-jump .doc-verify{width:auto;justify-self:start}
+
+.doc-also{margin-top:2.5rem}
+.doc-meta{margin:.35em 0}
+.doc-people{margin:.8em 0 1em}
+
+@media print{
+  .doc-toolbar,.doc-boxes,.doc-panel-hint{display:none!important}
+  .doc-scan-wrap{max-height:none;overflow:visible;background:#fff}
+  .doc-panel{border:0;background:transparent;padding:0}
+  .doc-panel-body{display:block!important}
+}

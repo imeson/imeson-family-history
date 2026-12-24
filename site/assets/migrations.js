@@ -108,6 +108,8 @@
     year: DATA.yearRange.max,
     includeU: false,
     story: null,
+    personId: null, // single-person life journey mode
+    lifeStop: null, // selected stop index (1-based) in person mode
     selected: null, // { type:'hop'|'hub', id }
     hover: null,
     view: { x: 0, y: 0, k: 1 },
@@ -299,7 +301,177 @@
     return labels;
   }
 
+  function confBadge(c) {
+    const label = c === 'C' ? 'Confirmed' : c === 'P' ? 'Probable' : 'Unproven';
+    return '<span class="mig-conf mig-conf-' + esc(c || 'U') + '">' + esc(label) + '</span>';
+  }
+
+  function renderLifeJourney() {
+    const arcsG = els.gArcs;
+    const hubsG = els.gHubs;
+    arcsG.innerHTML = '';
+    hubsG.innerHTML = '';
+    const journey = DATA.journeys?.[state.personId];
+    if (!journey) {
+      els.inspector.innerHTML = '<h2>Person not found</h2><p class="empty">No life journey data for this person.</p>';
+      renderLegend();
+      return;
+    }
+    const stops = journey.stops || [];
+    const color = (journey.side === 'katie') ? COLORS.katie : COLORS.blake;
+    const activeHubs = new Set(stops.map((s) => s.hub));
+
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i], b = stops[i + 1];
+      if (a.hub === b.hub) continue;
+      const from = hubById.get(a.hub), to = hubById.get(b.hub);
+      if (!from || !to) continue;
+      const arc = arcPath(from, to, 1);
+      const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      g.setAttribute('class', 'arc-group life-arc');
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', arc.d);
+      path.setAttribute('class', 'arc');
+      path.setAttribute('stroke', color);
+      path.setAttribute('stroke-width', '3.2');
+      g.appendChild(path);
+      g.insertAdjacentHTML('beforeend', arrowHead(arc.end[0], arc.end[1], arc.angle, color));
+      arcsG.appendChild(g);
+    }
+
+    // Offset markers that share a hub so stacked life stops stay tappable.
+    const hubCounts = new Map();
+    const hubIndex = new Map();
+    for (const stop of stops) hubCounts.set(stop.hub, (hubCounts.get(stop.hub) || 0) + 1);
+    for (const stop of stops) {
+      const h = hubById.get(stop.hub);
+      if (!h) continue;
+      const [bx, by] = project(h.lon, h.lat);
+      const count = hubCounts.get(stop.hub) || 1;
+      const idx = hubIndex.get(stop.hub) || 0;
+      hubIndex.set(stop.hub, idx + 1);
+      const spread = count > 1 ? 11 : 0;
+      const angle = count > 1 ? (-Math.PI / 2) + (idx / count) * Math.PI * 2 : 0;
+      const x = bx + Math.cos(angle) * spread;
+      const y = by + Math.sin(angle) * spread;
+      const hot = state.lifeStop === stop.n;
+      const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      g.setAttribute('class', 'life-stop' + (hot ? ' is-hot' : ''));
+      g.style.cursor = 'pointer';
+      const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      c.setAttribute('cx', x.toFixed(2));
+      c.setAttribute('cy', y.toFixed(2));
+      c.setAttribute('r', hot ? '9' : '7.5');
+      c.setAttribute('class', 'hub life-hub');
+      c.setAttribute('fill', color);
+      const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('x', x.toFixed(2));
+      t.setAttribute('y', (y + 3.5).toFixed(2));
+      t.setAttribute('text-anchor', 'middle');
+      t.setAttribute('class', 'life-stop-num');
+      t.setAttribute('fill', '#fff');
+      t.setAttribute('font-size', '9');
+      t.setAttribute('font-weight', '700');
+      t.textContent = String(stop.n);
+      g.appendChild(c);
+      g.appendChild(t);
+      g.addEventListener('click', (e) => {
+        e.stopPropagation();
+        state.lifeStop = stop.n;
+        showLifeStop(journey, stop);
+        renderLifeJourney();
+      });
+      hubsG.appendChild(g);
+    }
+
+    const labels = placeLabels(activeHubs);
+    for (const lab of labels) {
+      const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('x', lab.lx.toFixed(1));
+      t.setAttribute('y', lab.ly.toFixed(1));
+      t.setAttribute('text-anchor', lab.anchor);
+      t.setAttribute('class', 'hub-label');
+      t.textContent = lab.text;
+      hubsG.appendChild(t);
+    }
+
+    if (state.lifeStop) {
+      const stop = stops.find((s) => s.n === state.lifeStop);
+      if (stop) showLifeStop(journey, stop);
+      else showLifeOverview(journey);
+    } else {
+      showLifeOverview(journey);
+    }
+    renderLegend();
+  }
+
+  function showLifeOverview(journey) {
+    let html = '<h2>' + esc(journey.name) + '</h2>';
+    html += '<p class="empty">Numbered stops follow this person from place to place. Tap a stop for the story, date, confidence, and sources.</p>';
+    html += '<ol class="mig-life-list">';
+    for (const s of journey.stops) {
+      html += '<li><button type="button" class="mig-life-jump" data-stop="' + s.n + '">'
+        + '<b>' + s.n + '. ' + esc(s.label) + '</b>'
+        + '<span>' + esc([s.year, s.hubLabel].filter(Boolean).join(' · ')) + '</span>'
+        + '</button></li>';
+    }
+    html += '</ol>';
+    html += '<p><a href="/people/' + esc(journey.id) + '/">Open person page</a></p>';
+    els.inspector.innerHTML = html;
+    els.inspector.querySelectorAll('.mig-life-jump').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.lifeStop = +btn.dataset.stop;
+        redraw();
+      });
+    });
+  }
+
+  function showLifeStop(journey, stop) {
+    let html = '<h2>Stop ' + stop.n + ': ' + esc(stop.label) + '</h2>';
+    html += '<p>' + confBadge(stop.confidence) + '</p>';
+    html += '<p><b>' + esc(stop.hubLabel) + '</b></p>';
+    if (stop.text) html += '<p class="empty">' + esc(stop.text) + '</p>';
+    else if (stop.date || stop.year) html += '<p>' + esc(stop.date || String(stop.year)) + '</p>';
+    if (stop.sources?.length) {
+      html += '<p><b>Sources</b></p><ul>';
+      for (const sid of stop.sources) {
+        html += '<li><a href="/sources/#' + esc(sid) + '">' + esc(sid) + '</a></li>';
+      }
+      html += '</ul>';
+    }
+    html += '<p><button type="button" class="mig-btn" id="mig-life-back">All stops</button> '
+      + '<a href="/people/' + esc(journey.id) + '/">Person page</a></p>';
+    els.inspector.innerHTML = html;
+    const back = document.getElementById('mig-life-back');
+    if (back) back.addEventListener('click', () => { state.lifeStop = null; redraw(); });
+  }
+
+  function setPersonMode(personId, pushUrl) {
+    state.personId = personId || null;
+    state.lifeStop = null;
+    state.story = null;
+    state.selected = null;
+    document.querySelectorAll('.mig-story').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    if (els.caption) els.caption.hidden = true;
+    const sel = document.getElementById('mig-person');
+    const clear = document.getElementById('mig-person-clear');
+    if (sel) sel.value = state.personId || '';
+    if (clear) clear.hidden = !state.personId;
+    document.querySelector('.mig-stories')?.classList.toggle('is-disabled', !!state.personId);
+    if (pushUrl !== false) {
+      const url = new URL(location.href);
+      if (state.personId) url.searchParams.set('person', state.personId);
+      else url.searchParams.delete('person');
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    }
+    redraw();
+  }
+
   function renderArcsAndHubs() {
+    if (state.personId) {
+      renderLifeJourney();
+      return;
+    }
     const arcsG = els.gArcs;
     const hubsG = els.gHubs;
     arcsG.innerHTML = '';
@@ -653,6 +825,14 @@
         redraw();
       });
     });
+    const personSel = document.getElementById('mig-person');
+    const personClear = document.getElementById('mig-person-clear');
+    if (personSel) {
+      personSel.addEventListener('change', () => setPersonMode(personSel.value || null));
+    }
+    if (personClear) {
+      personClear.addEventListener('click', () => setPersonMode(null));
+    }
     els.showAll.addEventListener('change', () => {
       state.showAll = els.showAll.checked;
       if (!state.showAll) state.year = +els.yearRange.value;
@@ -802,7 +982,13 @@
     wireControls();
     wirePanZoom();
     clearSelection();
-    redraw();
+    const params = new URLSearchParams(location.search);
+    const personParam = params.get('person');
+    if (personParam && DATA.journeys?.[personParam]) {
+      setPersonMode(personParam, false);
+    } else {
+      redraw();
+    }
   }
 
   init().catch((err) => {
