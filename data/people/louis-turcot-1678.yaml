@@ -14,6 +14,11 @@ death:
   sources: [nosorigines-ped-garon]
 spouses:
   - person: marie-angelique-plante-1698
+    marriage:
+      date: 20 Jan 1721
+      place: Sainte-Famille, Île d’Orléans
+      confidence: P
+      sources: [gfan-2061]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-garon]

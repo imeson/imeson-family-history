@@ -17,6 +17,14 @@ death:
 spouses:
   - person: friedrich-irion
 facts:
+  - type: Research evidence
+    text: "The Wittenberg list links family 1087 to 2232. Hanak also gives Hans Martin Schlenker and Anna Maria Kohler for the daughter born 16 Feb 1798. The accounts disagree on Kohler’s own birth. Compare both proposed couples with the Schwenningen baptism."
+    confidence: U
+    sources: [wittenberg-immigrants, wittenberg-vorfahren, hanak-schlenker-kohler]
+  - type: Research evidence
+    text: "The 16 Dec 1876 Neu Elft entry lists a widowed Anna Maria Irion née Schlenker aged 79, born in Tübingen. The birthplace differs from Schwenningen and no husband is named."
+    confidence: U
+    sources: [wise-neu-elft-1876-irion]
   - type: Named on child's baptism
     text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 410 / book p. 84: named as \"Ehefrau Anna Maria geb. Schlenker\" mother of Friederike, 7 Jul 1831, father Friedrich Irion (C). Visually verified on FamilySearch 2026-12-23."
     confidence: C
@@ -26,6 +34,7 @@ facts:
     confidence: P
     sources: [o3-bess-early-births]
 conflicts:
+  - "The 1876 widow’s indexed birthplace is Tübingen. Confirm her identity before relying on that death entry for the woman born in Schwenningen."
   - "Death: 16 Dec 1876, Neu-Elft (both compiled trees) vs 1875, Wittenberg (Wittenberg immigrant list)."
   - "Parents: Hans Martin Schlenker and Anna Maria Kohler (Zimbelmann) vs Paulus Schlenker and Maria Hülfinger (Eine große Familie). Neither couple is added."
 open_questions:

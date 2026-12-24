@@ -14,4 +14,11 @@ death:
   sources: [nosorigines-ped-boucher]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
+parents:
+  father: pierre-mallet
+  mother: jacqueline-liger
+  confidence: P
+  sources:
+  - gfan-23
+  - gfan-201541
 sources: [nosorigines-ped-boucher]

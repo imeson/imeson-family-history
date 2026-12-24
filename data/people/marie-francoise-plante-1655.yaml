@@ -1,0 +1,15 @@
+id: marie-francoise-plante-1655
+name: Marie Françoise (Plante) Paquin
+sex: F
+living: false
+confidence: P
+parents:
+  father: jean-plante
+  mother: francoise-boucher-1636
+  confidence: P
+  sources: [gfan-2047, gfan-217]
+birth:
+  date: 27 Jan 1655
+  confidence: P
+  sources: [gfan-217]
+sources: [gfan-14679, gfan-2047]

@@ -1,0 +1,23 @@
+id: nicolas-paquin-1648
+name: Nicolas Paquin
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: marie-francoise-plante-1655
+        marriage:
+          date: 18 Nov 1676
+          place: Château-Richer
+          confidence: P
+          sources: [gfan-2047]
+parents:
+  father: jean-paquin
+  mother: renee-fremont
+  confidence: P
+  sources: [gfan-2047, gfan-3208]
+facts:
+      - type: Baptism
+        text: 5 Apr 1648, La Poterie-Cap-d’Antifer, France.
+        confidence: P
+        sources: [gfan-2047]
+sources: [gfan-14679, gfan-2047]

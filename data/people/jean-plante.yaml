@@ -1,0 +1,18 @@
+id: jean-plante
+name: Jean Plante
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: francoise-boucher-1636
+        marriage:
+          date: 1 Sep 1650
+          place: Québec
+          confidence: P
+          sources: [gfan-217]
+parents:
+  father: nicolas-plante
+  mother: elisabeth-chauvin
+  confidence: P
+  sources: [gfan-217, gfan-111]
+sources: [gfan-2047, gfan-217]

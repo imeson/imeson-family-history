@@ -1,0 +1,18 @@
+id: pierre-groleau
+name: Pierre Groleau
+sex: M
+living: false
+confidence: P
+spouses:
+      - person: genevieve-laberge-1664
+        marriage:
+          date: 10 Jan 1679
+          place: L’Ange-Gardien
+          confidence: P
+          sources: [gfan-1911]
+parents:
+  father: jean-groleau
+  mother: perrine-merlie
+  confidence: P
+  sources: [gfan-1911]
+sources: [gfan-14679, gfan-1911]
