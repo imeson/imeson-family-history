@@ -12,10 +12,9 @@
   const WORLD = { lon0: -128, lon1: 52, lat0: 23, lat1: 67 };
   const VB = { w: 1000, h: 620, pad: 18 };
 
-  const COLORS = {
-    blake: DATA.colors?.blake || '#2f6db5',
-    katie: DATA.colors?.katie || '#c45c26',
-  };
+  // One or two sides of the family: { key, name, color }.
+  const SIDES = DATA.sides;
+  const onSide = (people, side) => people.filter((p) => p.side === side.key || p.side === 'both');
 
   function mercatorY(latDeg) {
     const lat = Math.max(-85.05112878, Math.min(85.05112878, latDeg));
@@ -103,7 +102,7 @@
 
   // State
   const state = {
-    side: 'combined', // combined | blake | katie
+    side: 'combined', // 'combined' or a side's key
     showAll: true,
     year: DATA.yearRange.max,
     includeU: false,
@@ -318,7 +317,7 @@
       return;
     }
     const stops = journey.stops || [];
-    const color = (journey.side === 'katie') ? COLORS.katie : COLORS.blake;
+    const color = (SIDES.find((s) => s.key === journey.side) || SIDES[0]).color;
     const activeHubs = new Set(stops.map((s) => s.hub));
 
     for (let i = 0; i < stops.length - 1; i++) {
@@ -491,9 +490,6 @@
       if (!from || !to) continue;
 
       const dim = isDimmed(hop) || !hopInStory(hop);
-      const blakeP = people.filter((p) => p.side === 'blake' || p.side === 'both');
-      const katieP = people.filter((p) => p.side === 'katie' || p.side === 'both');
-
       const drawOne = (color, offsetSign, sidePeople) => {
         if (!sidePeople.length) return;
         const conf = bestConf(sidePeople);
@@ -522,14 +518,10 @@
         arcsG.appendChild(g);
       };
 
-      // One colour per ancestral side present after filters — never paint Blake people orange.
-      if (state.side === 'blake') drawOne(COLORS.blake, 1, blakeP);
-      else if (state.side === 'katie') drawOne(COLORS.katie, -1, katieP);
-      else if (blakeP.length && katieP.length) {
-        drawOne(COLORS.blake, 1, blakeP);
-        drawOne(COLORS.katie, -1, katieP);
-      } else if (katieP.length) drawOne(COLORS.katie, -1, katieP);
-      else drawOne(COLORS.blake, 1, blakeP);
+      // One colour per ancestral side present after filters; the second side curves the other way.
+      SIDES.forEach((side, i) => {
+        if (state.side === 'combined' || state.side === side.key) drawOne(side.color, i ? -1 : 1, onSide(people, side));
+      });
     }
 
     const labels = placeLabels(activeHubs);
@@ -581,10 +573,11 @@
     g.innerHTML =
       '<rect class="legend-box" x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="6"/>'
       + '<text class="map-title" x="' + (x + 10) + '" y="' + (y + 18) + '">Family migrations</text>'
-      + '<line x1="' + (x + 10) + '" y1="' + (y + 32) + '" x2="' + (x + 36) + '" y2="' + (y + 32) + '" stroke="' + COLORS.blake + '" stroke-width="3"/>'
-      + '<text class="legend-text" x="' + (x + 42) + '" y="' + (y + 35) + '">Blake\'s side</text>'
-      + '<line x1="' + (x + 110) + '" y1="' + (y + 32) + '" x2="' + (x + 136) + '" y2="' + (y + 32) + '" stroke="' + COLORS.katie + '" stroke-width="3"/>'
-      + '<text class="legend-text" x="' + (x + 142) + '" y="' + (y + 35) + '">Katie\'s side</text>'
+      + SIDES.map((side, i) => {
+        const sx = x + 10 + i * 100;
+        return '<line x1="' + sx + '" y1="' + (y + 32) + '" x2="' + (sx + 26) + '" y2="' + (y + 32) + '" stroke="' + esc(side.color) + '" stroke-width="3"/>'
+          + '<text class="legend-text" x="' + (sx + 32) + '" y="' + (y + 35) + '">' + esc(side.name) + '\'s side</text>';
+      }).join('')
       + '<line x1="' + (x + 10) + '" y1="' + (y + 50) + '" x2="' + (x + 36) + '" y2="' + (y + 50) + '" stroke="#445" stroke-width="2"/>'
       + '<text class="legend-text" x="' + (x + 42) + '" y="' + (y + 53) + '">Confirmed (C)</text>'
       + '<line x1="' + (x + 110) + '" y1="' + (y + 50) + '" x2="' + (x + 136) + '" y2="' + (y + 50) + '" stroke="#445" stroke-width="2" stroke-dasharray="5 4"/>'
@@ -669,15 +662,11 @@
     if (!people.length) {
       h += '<p class="empty">No people match the current filters.</p>';
     } else if (groupBySide && state.side === 'combined') {
-      const blake = people.filter((p) => p.side === 'blake' || p.side === 'both');
-      const katie = people.filter((p) => p.side === 'katie' || p.side === 'both');
-      if (blake.length) {
-        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-blake)">Blake\'s side (' + blake.length + ')</p>';
-        h += '<ul class="mig-people">' + blake.map(personLi).join('') + '</ul>';
-      }
-      if (katie.length) {
-        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:var(--mig-katie)">Katie\'s side (' + katie.length + ')</p>';
-        h += '<ul class="mig-people">' + katie.map(personLi).join('') + '</ul>';
+      for (const side of SIDES) {
+        const list = onSide(people, side);
+        if (!list.length) continue;
+        h += '<p class="meta" style="margin:.6em 0 .2em;font-weight:650;color:' + esc(side.color) + '">' + esc(side.name) + '\'s side (' + list.length + ')</p>';
+        h += '<ul class="mig-people">' + list.map(personLi).join('') + '</ul>';
       }
     } else {
       h += '<ul class="mig-people">' + people.map(personLi).join('') + '</ul>';
@@ -718,13 +707,7 @@
     state.view = { x: 0, y: 0, k: 1 };
     applyView();
   }
-  function presetView(name) {
-    const presets = {
-      all: { lon0: -128, lon1: 52, lat0: 23, lat1: 67 },
-      na: { lon0: -125, lon1: -65, lat0: 25, lat1: 55 },
-      eu: { lon0: -15, lon1: 52, lat0: 35, lat1: 67 },
-    };
-    const p = presets[name] || presets.all;
+  function presetView(p) {
     // Fit preset bbox into viewBox via scale/translate of the world group
     // Base project already maps WORLD -> VB. Scale so p fills VB.
     const [x0, y1p] = project(p.lon0, p.lat0);
@@ -767,9 +750,10 @@
     document.getElementById('mig-zin').addEventListener('click', () => zoomBy(1.25));
     document.getElementById('mig-zout').addEventListener('click', () => zoomBy(1 / 1.25));
     document.getElementById('mig-zreset').addEventListener('click', resetView);
-    document.getElementById('mig-preset-all').addEventListener('click', () => presetView('all'));
-    document.getElementById('mig-preset-na').addEventListener('click', () => presetView('na'));
-    document.getElementById('mig-preset-eu').addEventListener('click', () => presetView('eu'));
+    document.getElementById('mig-preset-all').addEventListener('click', () => presetView(WORLD));
+    document.querySelectorAll('[data-view]').forEach((btn) => {
+      btn.addEventListener('click', () => presetView(DATA.views[+btn.dataset.view]));
+    });
     els.svg.addEventListener('click', () => clearSelection());
   }
 
@@ -945,7 +929,7 @@
     const blob = new Blob([clone.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'imeson-family-migrations.svg';
+    a.download = DATA.fileName;
     a.click();
     URL.revokeObjectURL(a.href);
   }

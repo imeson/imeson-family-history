@@ -1,0 +1,32 @@
+# Name rules for this family, used by the name lists on the Insights page.
+
+# Shown under the list of last names.
+note: >-
+  Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a
+  farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon
+  Serre and Bellon Sere are counted as one name.
+
+# Spellings counted as one surname. Capitals, spaces and hyphens do not matter.
+surname_spellings:
+  - name: Bellon-Serre
+    variants: [Bellon Serre, Bellon Sere]
+
+# Names in brackets that are farm names, so they count as the surname.
+farm_names: [Witik, Havela, Havila, Räiha, Raiha, Nissilä, Nissila]
+
+# Names in brackets that are other forms of the given name, not a maiden name.
+given_names_in_brackets:
+  - Alphina
+  - Anders
+  - Andrew Sr.
+  - Andrew Sr
+  - Bertrum
+  - Blaise
+  - Carl
+  - Christian
+  - Elizabeth
+  - Heinrich
+  - Joachim
+  - Margueritte
+  - Philip
+  - Susanna

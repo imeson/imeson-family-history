@@ -79,8 +79,6 @@ main.migrations {
   border-color: var(--accent);
   color: #fff;
 }
-.mig-side-tab.blake[aria-selected="true"] { background: var(--mig-blake); border-color: var(--mig-blake); }
-.mig-side-tab.katie[aria-selected="true"] { background: var(--mig-katie); border-color: var(--mig-katie); }
 .mig-toolbar input[type="range"] {
   width: min(220px, 36vw);
   vertical-align: middle;
@@ -286,16 +284,16 @@ main.migrations {
   vertical-align: middle;
   margin-right: 5px;
 }
-.mig-legend-inline .swatch.blake { background: var(--mig-blake); }
-.mig-legend-inline .swatch.katie { background: var(--mig-katie); }
+.mig-legend-inline .swatch.side-a { background: var(--mig-a); }
+.mig-legend-inline .swatch.side-b { background: var(--mig-b); }
 .mig-legend-inline .swatch.dashed {
-  background: repeating-linear-gradient(90deg, var(--mig-blake) 0 5px, transparent 5px 9px);
+  background: repeating-linear-gradient(90deg, var(--mig-a) 0 5px, transparent 5px 9px);
 }
 .mig-legend-inline .swatch.thick { height: 5px; }
 
 :root {
-  --mig-blake: #2f6db5;
-  --mig-katie: #c45c26;
+  --mig-a: #2f6db5;
+  --mig-b: #c45c26;
   --mig-land: #f4f1ea;
   --mig-land-stroke: #c5bba8;
   --mig-water: #c5d8e8;

@@ -15,7 +15,7 @@ export const FLAG_META = {
   'gb-eng': { file: 'gb-eng.svg', short: 'English', label: 'English origin' },
   ie: { file: 'ie.svg', short: 'Irish', label: 'Irish origin' },
   'ca-qc': { file: 'ca-qc.svg', short: 'French-Canadian', label: 'French-Canadian (Quebec) origin' },
-  fr: { file: 'fr.svg', short: 'French', label: 'French origin (Waldensian/Huguenot)' },
+  fr: { file: 'fr.svg', short: 'French', label: 'French origin' },
 };
 
 const REGION_NAME = {
@@ -26,7 +26,7 @@ const REGION_NAME = {
   'gb-eng': 'English',
   ie: 'Irish',
   'ca-qc': 'Quebec / French-Canadian',
-  fr: 'French (Waldensian/Huguenot)',
+  fr: 'French',
 };
 
 const CONF_RANK = { C: 3, P: 2, U: 1 };
@@ -62,7 +62,7 @@ const NA_RE = re(
 );
 
 // Origin regions (checked before NA so "Wakefield, Quebec" etc. need care).
-function regionOfPlace(place) {
+function regionOfPlace(place, rules) {
   if (!place || typeof place !== 'string') return null;
   const p = place.trim();
   if (!p) return null;
@@ -107,39 +107,32 @@ function regionOfPlace(place) {
   if (re('England|Yorkshire|Howden|Northumberland|Yorkshire|East Riding|Lancashire|London|Yorkshire').test(p)
     && !re('New England|Ontario|Canada').test(p)) return 'gb-eng';
 
-  // Germans from Russia / Germany (incl. Black Sea / Caucasus colonist settlements)
+  // Germany
   if (re(
     [
-      'Bessarabia', 'Friedenstal', 'Crimea', 'Neusatz', 'Tarutino', 'Borodino', 'Kulm, Akkerman',
-      'Wittenberg', 'Vittenberg', 'Alexanderhilf', 'Großliebental', 'Grossliebental',
-      'Güldendorf', 'Guldendorf', 'Johannestal', 'South Russia', 'Black Sea',
       'Württemberg', 'Wuerttemberg', 'Sindelfingen', 'Dobel', 'Neuenbürg', 'Neuenburg',
       'Zaisersweiher', 'Pfalz', 'Neuburg am Rhein', 'Germersheim', 'Prussia', 'Königshetz', 'Konigshetz',
-      '\\bGermany\\b', '\\bWorms\\b', '\\bAnhalt\\b', 'Drohndorf', 'Novorossiysk', 'Novorossijsk',
-      'Waterloo or Crimea', 'Waterloo, near Odessa', '^Waterloo$', 'Crimea or Waterloo',
-      'Russian Empire', 'Akkerman', 'Hoffnungsfeld', 'Dagestan', 'Agai-Bellon',
-      'North Caucasus', 'Caucasus', 'Khasavyurt', 'Schiss-Khutor', 'Schiß',
-      // Polish / Prussian staging places used by colonist lines in this tree
-      '^Poland$', 'Mogoweitz', 'Wubudna',
-      // bare "Russia [sic]" appears on colonist children
-      '^Russia', 'Russia \\[sic\\]',
+      '\\bGermany\\b', '\\bWorms\\b', '\\bAnhalt\\b', 'Drohndorf',
     ].join('|')
   ).test(p)) return 'de';
+
+  // Places that point to an origin only for this family (data/places.yaml, origins.places)
+  for (const [flag, test] of rules.places) if (test.test(p)) return flag;
 
   if (NA_RE.test(p)) return 'na';
   return null;
 }
 
-function placeEvidence(p) {
+function placeEvidence(p, rules) {
   const birth = p.birth?.place;
-  const br = regionOfPlace(birth);
+  const br = regionOfPlace(birth, rules);
   if (br && br !== 'na') {
     return { region: br, conf: p.birth?.confidence || 'U', basis: 'birth', place: birth };
   }
   // No birthplace (or NA): death/burial in origin region, capped at P.
   for (const k of ['death', 'burial']) {
     const place = p[k]?.place;
-    const r = regionOfPlace(place);
+    const r = regionOfPlace(place, rules);
     if (r && r !== 'na' && r !== 'colony') {
       return { region: r, conf: weaker(p[k]?.confidence || 'U', 'P'), basis: k, place };
     }
@@ -149,16 +142,38 @@ function placeEvidence(p) {
   return null;
 }
 
-function isGfr(noteBits) {
-  return noteBits.some((t) => /Bessarabia|Crimea|South Russia|Russian Empire|colonist|Germans from Russia|Friedenstal|Tarutino|Borodino|Kulm|Neusatz|Alexanderhilf|Waterloo/i.test(t));
+/** Origin rules that only fit one family, from `origins` in data/places.yaml. */
+function compileOriginRules(doc) {
+  const places = Object.entries(doc?.places || {}).map(([flag, list]) => [flag, re(list.join('|'))]);
+  const gfr = re(['Germans from Russia', ...(doc?.germans_from_russia || [])].join('|'));
+  return { places, labels: doc?.labels || {}, isGfr: (bits) => bits.some((t) => gfr.test(t)) };
+}
+
+export function validateOriginRules(doc, errors) {
+  const at = 'places.yaml origins: ';
+  for (const flag of [...Object.keys(doc?.places || {}), ...Object.keys(doc?.labels || {})]) {
+    if (!FLAG_META[flag]) errors.push(at + 'unknown flag "' + flag + '"');
+  }
+  for (const list of [...Object.values(doc?.places || {}), doc?.germans_from_russia || []]) {
+    if (!Array.isArray(list)) { errors.push(at + 'places and germans_from_russia need lists of patterns'); continue; }
+    for (const x of list) {
+      try { if (typeof x !== 'string' || !x) throw new Error('must be text'); re(x); }
+      catch (e) { errors.push(at + 'bad pattern "' + x + '": ' + e.message); }
+    }
+  }
 }
 
 /**
  * Compute origin flags for every person.
  * @param {Map<string, object>} people  unscrubbed person records
+ * @param {object} [originsDoc]  `origins` from data/places.yaml
  * @returns {Map<string, object|null>} id -> { flag, confidence, reason, label, title, gfr } or null
  */
-export function computeOrigins(people) {
+export function computeOrigins(people, originsDoc) {
+  const rules = compileOriginRules(originsDoc);
+  const { isGfr } = rules;
+  const labelOf = (flag) => rules.labels[flag]?.label || FLAG_META[flag]?.label;
+  const regionName = (flag) => rules.labels[flag]?.region || REGION_NAME[flag] || flag;
   const memo = new Map();
 
   function raw(id, stack = new Set()) {
@@ -191,7 +206,7 @@ export function computeOrigins(people) {
           return o;
         }
         const gfr = !!p.origin.gfr || /germans from russia/i.test(p.origin.label || '');
-        const label = p.origin.label || (gfr ? meta?.gfrLabel : meta?.label) || flag;
+        const label = p.origin.label || (gfr ? meta?.gfrLabel : labelOf(flag)) || flag;
         const reason = p.origin.reason || 'manual override';
         const o = {
           status: 'show', flag, confidence: conf, reason, label, gfr,
@@ -209,7 +224,7 @@ export function computeOrigins(people) {
       return o;
     }
 
-    const ev = placeEvidence(p);
+    const ev = placeEvidence(p, rules);
     const f = p.parents?.father, m = p.parents?.mother;
     const fO = f ? raw(f, stack) : null;
     const mO = m ? raw(m, stack) : null;
@@ -261,22 +276,22 @@ export function computeOrigins(people) {
         let conf = weaker(weaker(one.confidence, parentLink), 'P');
         conf = weaker(conf, weaker(p.confidence || 'U', ev.conf));
         const gfr = one.gfr || isGfr([ev.place || '']);
-        result = makeShow(one.flag, conf, `born in ${REGION_NAME[one.flag] || one.flag} region; one parent documented from there, other parent not recorded`, gfr);
+        result = makeShow(one.flag, conf, `born in ${regionName(one.flag)} region; one parent documented from there, other parent not recorded`, gfr);
       } else if (!inOrigin) {
         // US/Canada or no place: one side only → no flag
-        result = { status: 'partial', reason: `one parent documented ${REGION_NAME[one.flag] || one.flag}, other parent origin unknown` };
+        result = { status: 'partial', reason: `one parent documented ${regionName(one.flag)}, other parent origin unknown` };
       } else {
-        result = { status: 'partial', reason: `one parent documented ${REGION_NAME[one.flag] || one.flag}; own place does not confirm` };
+        result = { status: 'partial', reason: `one parent documented ${regionName(one.flag)}; own place does not confirm` };
       }
     } else if (inOrigin) {
       // Own origin from birthplace; parents not recorded or unplaced
       let conf = weaker(p.confidence || 'U', ev.conf);
       if (conf === 'U') {
-        result = { status: 'hide-U', reason: `origin would be ${REGION_NAME[ownRegion] || ownRegion} but support is only U` };
+        result = { status: 'hide-U', reason: `origin would be ${regionName(ownRegion)} but support is only U` };
       } else {
         const gfr = isGfr([ev.place || '', ...(p.notes ? [p.notes] : []), ...((p.facts || []).map((x) => x.text || ''))]);
-        // Poland / Russia without more context: still DE in this tree's colonist lines (matches prior classification).
-        result = makeShow(ownRegion, conf, `born in ${REGION_NAME[ownRegion] || ownRegion} region (${ev.place}); parents not recorded or unplaced`, gfr);
+        // Poland / Russia without more context: follows the family's own origin rules.
+        result = makeShow(ownRegion, conf, `born in ${regionName(ownRegion)} region (${ev.place}); parents not recorded or unplaced`, gfr);
       }
     } else if (fO?.status === 'mixed' || mO?.status === 'mixed') {
       result = { status: 'mixed', reason: 'descends from a mixed line' };
@@ -297,7 +312,7 @@ export function computeOrigins(people) {
   function makeShow(flag, conf, reason, gfr, extraNote) {
     if (conf !== 'C' && conf !== 'P') return { status: 'hide-U', reason: 'support only U' };
     const meta = FLAG_META[flag];
-    const label = gfr && flag === 'de' ? meta.gfrLabel : meta.label;
+    const label = gfr && flag === 'de' ? meta.gfrLabel : labelOf(flag);
     let fullReason = reason;
     if (extraNote) fullReason = reason;
     return {
@@ -313,11 +328,6 @@ export function computeOrigins(people) {
   }
 
   function titleFor(label, conf) {
-    const base = label.replace(/^German origin/, 'German').replace(/^Finnish origin/, 'Finnish')
-      .replace(/^Swedish origin/, 'Swedish')
-      .replace(/^Scottish origin/, 'Scottish').replace(/^English origin/, 'English')
-      .replace(/^Irish origin/, 'Irish').replace(/^French-Canadian \(Quebec\) origin/, 'French-Canadian')
-      .replace(/^French origin \(Waldensian\/Huguenot\)/, 'French (Waldensian/Huguenot)');
     // Keep full label for accessibility; append probable.
     const pretty = label;
     if (conf === 'P') return pretty + ', probable';
@@ -327,7 +337,7 @@ export function computeOrigins(people) {
   const out = new Map();
   for (const id of people.keys()) {
     const r = raw(id);
-    // Living people: never show a flag (Blake's decision).
+    // Living people: never show a flag .
     if (r?.status === 'show' && people.get(id).living) {
       out.set(id, { ...r, status: 'living-hidden', show: false });
     } else if (r?.status === 'show') {

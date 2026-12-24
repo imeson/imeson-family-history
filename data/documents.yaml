@@ -2,6 +2,15 @@
 # Boxes are fractions of the crop image (x, y, w, h in 0–1). verification: verified | draft.
 # Edit freely; npm run check validates people, sources, and image files.
 
+# Words on the Documents page, and on the scan shown in a story.
+page:
+  intro: >-
+    Tap or hover the handwriting on these parish-register crops to read a typed transcription and plain-English translation. Each line is marked Visually Verified or AI Draft.
+  promo: Tap the parish scan to see the typed German and a plain-English translation.
+  note_heading: Other record crops on person pages
+  note: >-
+    Finnish Kaarlela and Lohtaja church-book crops, and the 1898 Ishpeming marriage register strips, live on the person pages they belong to — open [[erik-eriksson-witik-1753|Erik Eriksson Witik]], [[christian-williamson|Christian Williamson]], or [[matts-wilhelm-nissila|Matts Wilhelm Nissilä]] to see them.
+
 documents:
   - id: wittenberg-bapt-johannes-finkbeiner-1822
     title: Baptism of Johannes Finkbeiner

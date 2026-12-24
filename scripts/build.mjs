@@ -8,10 +8,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadFamily } from './load.mjs';
 import { createViews, validateFrontPage } from './views.mjs';
 import { esc, linkify, CONFTXT, badge } from './html.mjs';
-import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
-import { computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
+import { computeOrigins, validateOriginRules, FLAG_META, flagImgHtml } from './origin.mjs';
+import { compileNameRules, computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
 import { validatePlaces, computeMigrations, lifeMapEligibleIds } from './migrations.mjs';
-import { validateDocuments, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
+import { validateDocuments, validateDocumentsText, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
 import { validateChapters, chapterPageHtml, chaptersIndexHtml } from './chapters.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -21,12 +21,28 @@ const CHECK_ONLY = process.argv.includes('--check');
 // ---------- load ----------
 // All reading of family data goes through load.mjs; nothing below this line opens a data file.
 const family = loadFamily(ROOT);
-const { config, people, sources, stories: interestingStories, documents, chapters, placesDoc, frontPage, aboutHtml, errors, warnings } = family;
+const { config, people, sources, stories: interestingStories, documents, documentsText, chapters, placesDoc, namesDoc, frontPage, aboutHtml, errors, warnings } = family;
+const nameRules = compileNameRules(namesDoc);
 let placesValidation = null;
 
 // ---------- validate ----------
 const CONF = new Set(['C', 'P', 'U']);
-const INTERESTING_SIDES = new Set(['blake', 'katie', 'combined']);
+// One or two sides of the family, from site.config.json. Two sides also get a Combined view.
+const SIDES = Array.isArray(config.sides) ? config.sides : [];
+const TWO_SIDES = SIDES.length === 2;
+const SIDE_VIEWS = [...SIDES.map(s => s.key), ...(TWO_SIDES ? ['combined'] : [])];
+const DEFAULT_VIEW = SIDE_VIEWS.at(-1);
+const sideNames = (join, suffix = '') => SIDES.map(s => esc(s.name) + suffix).join(join);
+if (SIDES.length < 1 || SIDES.length > 2) errors.push('site.config.json: sides must list one or two sides of the family');
+for (const [i, s] of SIDES.entries()) {
+  const where = 'site.config.json: sides[' + i + ']';
+  if (s.key !== 'ab'[i]) errors.push(where + ': key must be "' + 'ab'[i] + '"');
+  if (!s.name) errors.push(where + ': missing name');
+  if (!people.has(s.root)) errors.push(where + ': root "' + s.root + '" not found');
+  if (!/^#[0-9a-f]{6}$/i.test(s.color || '')) errors.push(where + ': color must look like "#2f6db5"');
+  if (s.slug !== undefined && !/^[a-z0-9-]+$/.test(s.slug)) errors.push(where + ': slug may use lower case letters, numbers and dashes');
+}
+if (SIDES[0] && SIDES[0].root !== config.rootPerson) errors.push('site.config.json: the first side must start at rootPerson');
 const checkConf = (where, c) => { if (c !== undefined && !CONF.has(c)) errors.push(where + ': confidence must be C, P or U (got ' + c + ')'); };
 const checkSrc = (where, list) => { for (const s of list || []) if (!sources.has(s)) errors.push(where + ': unknown source id "' + s + '" (add it to data/sources.yaml)'); };
 for (const p of people.values()) {
@@ -55,7 +71,7 @@ for (const t of config.trees || []) {
 }
 {
   const seenStoryIds = new Set();
-  const sideCounts = { blake: 0, katie: 0, combined: 0 };
+  const sideCounts = Object.fromEntries(SIDE_VIEWS.map(k => [k, 0]));
   for (let i = 0; i < interestingStories.length; i++) {
     const st = interestingStories[i] || {};
     const where = 'interesting-history.yaml stories[' + i + ']' + (st.id ? ' (' + st.id + ')' : '');
@@ -67,7 +83,7 @@ for (const t of config.trees || []) {
     if (!Array.isArray(st.sides) || !st.sides.length) errors.push(where + ': sides must be a non-empty list');
     else {
       for (const side of st.sides) {
-        if (!INTERESTING_SIDES.has(side)) errors.push(where + ': unknown side "' + side + '" (use blake, katie, or combined)');
+        if (!SIDE_VIEWS.includes(side)) errors.push(where + ': unknown side "' + side + '" (use ' + SIDE_VIEWS.join(', ') + ')');
         else sideCounts[side]++;
       }
     }
@@ -83,7 +99,7 @@ for (const t of config.trees || []) {
     }
     if (!refs.size) errors.push(where + ': name at least one person in people: or [[person-id]] in text');
   }
-  for (const side of ['blake', 'katie', 'combined']) {
+  for (const side of SIDE_VIEWS) {
     const n = sideCounts[side];
     if (n < 7 || n > 10) {
       warnings.push('interesting-history.yaml: ' + side + ' has ' + n + ' stories (expected 7–10)');
@@ -92,15 +108,19 @@ for (const t of config.trees || []) {
 }
 validateFrontPage(frontPage, { people, stories: interestingStories, hasFile: family.hasFile, errors });
 validateDocuments(documents, { people, sources, hasFile: family.hasFile, errors });
-validateChapters(chapters, { people, documents, errors });
+validateDocumentsText(documentsText, { people, errors });
+validateChapters(chapters, { people, documents, sideViews: SIDE_VIEWS, errors });
 if (placesDoc) {
-  placesValidation = validatePlaces(placesDoc, people, errors, warnings);
+  placesValidation = validatePlaces(placesDoc, people, errors, warnings, SIDES.map(s => s.key));
+  validateOriginRules(placesDoc.origins, errors);
 }
-const origins = computeOrigins(people);
+// Everything below assumes the settings and data are sound.
+stopOnErrors();
+const origins = computeOrigins(people, placesDoc?.origins);
 {
   const anc = computeInsights(people, origins, config.rootPerson).ancestry;
   if (Math.abs(anc.sum - 1) > 1e-9) {
-    errors.push('insights: Blake\'s ancestry shares sum to ' + (anc.sum * 100).toFixed(4) + '% (should be 100)');
+    errors.push('insights: ancestry for "' + config.rootPerson + '" sums to ' + (anc.sum * 100).toFixed(4) + '% (should be 100)');
   }
   for (const t of config.trees || []) {
     const other = computeInsights(people, origins, t.root).ancestry;
@@ -109,8 +129,15 @@ const origins = computeOrigins(people);
     }
   }
 }
+stopOnErrors();
 for (const w of warnings) console.warn('warning: ' + w);
-if (errors.length) { for (const e of errors) console.error('error: ' + e); console.error(errors.length + ' error(s).'); process.exit(1); }
+function stopOnErrors() {
+  if (!errors.length) return;
+  for (const w of warnings) console.warn('warning: ' + w);
+  for (const e of errors) console.error('error: ' + e);
+  console.error(errors.length + ' error(s).');
+  process.exit(1);
+}
 console.log('Data OK: ' + people.size + ' people, ' + sources.size + ' sources.');
 if (CHECK_ONLY) process.exit(0);
 
@@ -322,16 +349,17 @@ const plink = id => { const p = people.get(id); return '<a href="/people/' + esc
 
 function migrationsPage(migData) {
   const y0 = migData.yearRange.min, y1 = migData.yearRange.max;
-  let h = '<main class="migrations">';
+  let h = '<main class="migrations" style="' + SIDES.map(s => '--mig-' + s.key + ':' + s.color).join(';') + '">';
   h += '<div class="mig-head"><h1>Migrations</h1>';
   h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Or focus on <b>one person\'s life journey</b> with the selector below. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unproven (U) stays hidden unless you opt in.</p></div>';
   h += '<div class="mig-layout"><div class="mig-stage">';
   h += '<div class="mig-toolbar" role="toolbar" aria-label="Migration map controls">';
-  h += '<div class="group" role="tablist" aria-label="Family side">';
-  h += '<button type="button" class="mig-side-tab" data-side="blake" aria-selected="false">Blake</button>';
-  h += '<button type="button" class="mig-side-tab" data-side="katie" aria-selected="false">Katie</button>';
-  h += '<button type="button" class="mig-side-tab" data-side="combined" aria-selected="true">Combined</button>';
-  h += '</div>';
+  if (TWO_SIDES) {
+    h += '<div class="group" role="tablist" aria-label="Family side">';
+    for (const s of SIDES) h += '<button type="button" class="mig-side-tab" data-side="' + s.key + '" aria-selected="false">' + esc(s.name) + '</button>';
+    h += '<button type="button" class="mig-side-tab" data-side="combined" aria-selected="true">Combined</button>';
+    h += '</div>';
+  }
   h += '<div class="group mig-person-group">';
   h += '<label for="mig-person">Life journey <select id="mig-person"><option value="">All migrations</option>';
   for (const pe of migData.lifePeople || []) {
@@ -356,8 +384,7 @@ function migrationsPage(migData) {
   h += '<button type="button" class="mig-btn" id="mig-zreset" title="Reset view" aria-label="Reset view">Reset</button>';
   h += '<span class="mig-view-sep" aria-hidden="true"></span>';
   h += '<button type="button" class="mig-btn" id="mig-preset-all">All</button>';
-  h += '<button type="button" class="mig-btn" id="mig-preset-na">North America</button>';
-  h += '<button type="button" class="mig-btn" id="mig-preset-eu">Europe &amp; Black Sea</button>';
+  migData.views.forEach((v, i) => { h += '<button type="button" class="mig-btn" data-view="' + i + '">' + esc(v.label) + '</button>'; });
   h += '</div></div>';
   h += '<div class="mig-stories" role="group" aria-label="Featured story routes">';
   for (const s of migData.stories) {
@@ -371,28 +398,21 @@ function migrationsPage(migData) {
   h += '</div></div>';
   h += '<aside class="mig-inspector" id="mig-inspector" aria-live="polite"></aside>';
   h += '</div>';
-  h += '<p class="mig-legend-inline no-print"><span><i class="swatch blake"></i>Blake\'s side</span><span><i class="swatch katie"></i>Katie\'s side</span><span><i class="swatch dashed"></i>Dashed = probable</span><span><i class="swatch thick blake"></i>Thicker = more people</span></p>';
+  h += '<p class="mig-legend-inline no-print">' + SIDES.map(s => '<span><i class="swatch side-' + s.key + '"></i>' + esc(s.name) + '\'s side</span>').join('') + '<span><i class="swatch dashed"></i>Dashed = probable</span><span><i class="swatch thick side-a"></i>Thicker = more people</span></p>';
   h += '</main>';
   h += '<script id="mig-data" type="application/json">' + JSON.stringify(migData).replace(/</g, '\\u003c') + '</script>';
   h += '<script src="/assets/migrations.js"><\/script>';
   return h;
 }
 function insightsPage() {
-  const katieRoot = (config.trees || []).find(t => t.root)?.root || 'katie-imeson';
-  const sideDefs = [
-    { key: 'blake', label: 'Blake', rootId: ROOTID },
-    { key: 'katie', label: 'Katie', rootId: katieRoot },
-  ];
-  const bySide = computeSideInsights(people, origins, sideDefs);
-  const sideOrder = ['blake', 'katie', 'combined'];
+  const bySide = computeSideInsights(people, origins, SIDES, nameRules);
   const nameLink = (id) => {
     const p = people.get(id);
     if (!p) return esc(id);
     return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>';
   };
-  const combined = bySide.combined;
-  const tocSurname = combined.surnames.list.length;
-  const tocFirst = combined.firstNames.list.length;
+  const tocSurname = bySide[DEFAULT_VIEW].surnames.list.length;
+  const tocFirst = bySide[DEFAULT_VIEW].firstNames.list.length;
 
   function infoTip(id, label, bodyHtml) {
     return '<button type="button" class="info-btn info-btn-sm" id="' + id + '-btn"'
@@ -418,11 +438,11 @@ function insightsPage() {
     ];
     const tip = (key, label, body) => infoTip('overall-' + sideKey + '-' + key, label, body);
     const gensWho = sideKey === 'combined'
-      ? 'Blake or Katie (whichever line goes deeper)'
+      ? sideNames(' or ') + ' (whichever line goes deeper)'
       : esc(data.label);
     let html = '';
     if (sideKey === 'combined') {
-      html += '<p>Everyone in the dataset, with pedigree stats averaged 50/50 from Blake\'s and Katie\'s direct lines. Living relatives count in headcount and confidence only.</p>';
+      html += '<p>Everyone in the dataset, with pedigree stats averaged 50/50 from ' + sideNames(' and ', '\'s') + ' direct lines. Living relatives count in headcount and confidence only.</p>';
     } else {
       html += '<p>People on ' + esc(data.label) + '\'s side of the tree (ancestors, descendants of those ancestors, and spouses one hop out). Living relatives count in headcount and confidence only.</p>';
     }
@@ -526,7 +546,7 @@ function insightsPage() {
   function renderAncestry(sideKey, data) {
     let html = '';
     if (sideKey === 'combined') {
-      html += '<p>A 50/50 average of Blake\'s and Katie\'s direct-ancestor pedigrees &mdash; the ancestry their children inherit from both sides.</p>';
+      html += '<p>A 50/50 average of ' + sideNames(' and ', '\'s') + ' direct-ancestor pedigrees &mdash; the ancestry their children inherit from both sides.</p>';
     } else {
       html += '<p>' + esc(data.label) + '\'s direct-ancestor pedigree: each parent is half, down to the deepest ancestor on that line with a documented origin.</p>';
     }
@@ -554,7 +574,7 @@ function insightsPage() {
     }
     html += '</div>';
     if (sideKey === 'combined') {
-      html += '<p class="muted small">Based on documented origins in Blake\'s and Katie\'s direct ancestry (averaged 50/50), not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
+      html += '<p class="muted small">Based on documented origins in ' + sideNames(' and ', '\'s') + ' direct ancestry (averaged 50/50), not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
     } else {
       html += '<p class="muted small">Based on documented origins in ' + esc(data.label) + '\'s direct ancestry, not DNA. A nation is assigned only at confirmed or probable confidence, using the same origin rules as the flags on person pages. Shares are rounded to two decimals and sum to 100%.</p>';
     }
@@ -597,7 +617,7 @@ function insightsPage() {
       html += '<li>' + esc(n.name) + ' (' + n.count + ')</li>';
     }
     html += '</ul>';
-    html += '<p class="muted small">Finnish people known only by a patronymic (Johansson, Mattsdotter and the like) are listed under a farm name when one is recorded; otherwise they are omitted from this count. Bellon-Serre, Bellon Serre and Bellon Sere are counted as one name.</p>';
+    if (namesDoc?.note) html += '<p class="muted small">' + esc(namesDoc.note) + '</p>';
     html += '</details>';
     return html;
   }
@@ -630,9 +650,9 @@ function insightsPage() {
 
   function sidePanels(render) {
     let html = '';
-    for (const key of sideOrder) {
+    for (const key of SIDE_VIEWS) {
       const data = bySide[key];
-      const hidden = key === 'combined' ? '' : ' hidden';
+      const hidden = key === DEFAULT_VIEW ? '' : ' hidden';
       html += '<div class="insight-side-panel" data-side="' + key + '"'
         + ' data-surname-count="' + data.surnames.list.length + '"'
         + ' data-first-count="' + data.firstNames.list.length + '"'
@@ -642,19 +662,19 @@ function insightsPage() {
   }
 
   let h = '<main class="list insights"><h1>Insights</h1>';
-  h += '<p>Names, origins, overall stats and service drawn from the people in this tree. Switch between Blake\'s side, Katie\'s side, or both. Living relatives appear in name counts and confidence totals only.</p>';
+  h += '<p>Names, origins, overall stats and service drawn from the people in this tree. ' + (TWO_SIDES ? 'Switch between ' + sideNames(', ', '\'s side') + ', or both. ' : '') + 'Living relatives appear in name counts and confidence totals only.</p>';
 
   h += '<div class="insight-controls">';
-  h += '<div class="insight-sides" role="tablist" aria-label="Family side">';
-  for (const key of sideOrder) {
+  if (TWO_SIDES) h += '<div class="insight-sides" role="tablist" aria-label="Family side">';
+  if (TWO_SIDES) for (const key of SIDE_VIEWS) {
     const label = bySide[key].label;
-    const selected = key === 'combined';
+    const selected = key === DEFAULT_VIEW;
     h += '<button type="button" class="insight-side-tab" role="tab" id="side-tab-' + key + '" data-side="' + key + '"'
       + ' aria-selected="' + (selected ? 'true' : 'false') + '"'
       + (selected ? '' : ' tabindex="-1"')
       + '>' + esc(label) + '</button>';
   }
-  h += '</div>';
+  if (TWO_SIDES) h += '</div>';
   h += '<nav class="insight-toc" aria-label="On this page"><ul>';
   h += '<li><a href="#overall">Overall</a></li>';
   h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
@@ -664,7 +684,7 @@ function insightsPage() {
   h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
   h += '</ul></nav></div>';
 
-  // Stable section ids; each section pre-renders Blake / Katie / Combined panels (Combined visible without JS).
+  // Stable section ids; each section pre-renders a panel per side, plus Combined (the last one is visible without JS).
   h += '<section id="overall"><h2>Overall</h2>';
   h += sidePanels((key, data) => renderOverall(key, data));
   h += '</section>';
@@ -686,7 +706,7 @@ function insightsPage() {
   h += '<li>A line\u2019s share goes to the homeland of the earliest ancestor on that path who has a confirmed (C) or probable (P) origin flag\u2014the same rule as the flags on person pages.</li>';
   h += '<li><b>Not yet traced</b> means research has not yet reached an immigrant with a known homeland on that line.</li>';
   h += '<li>Going deeper (finding parents of the earliest known ancestors) can shrink \u201cNot yet traced\u201d and can split a line between countries as the tree grows back.</li>';
-  h += '<li>Going wider (adding siblings, cousins, or children) adds people and stories but does not change these percentages\u2014only direct ancestors count. On Combined, the chart is a 50/50 average of Blake\u2019s and Katie\u2019s pedigrees.</li>';
+  h += '<li>Going wider (adding siblings, cousins, or children) adds people and stories but does not change these percentages\u2014only direct ancestors count.' + (TWO_SIDES ? ' On Combined, the chart is a 50/50 average of ' + sideNames(' and ', '\u2019s') + ' pedigrees.' : '') + '</li>';
   h += '<li>DNA tests can differ: genes are inherited randomly, and DNA regions do not match modern borders.</li>';
   h += '</ul></div>';
   h += '</div>';
@@ -710,17 +730,20 @@ function insightsPage() {
   h += '</section>';
 
   h += '<script>(function(){'
-    + 'const VALID={blake:1,katie:1,combined:1};'
+    // Links use each side's slug (?side=blake); the page itself uses its key (a, b).
+    + 'const SLUGS=' + JSON.stringify(Object.fromEntries(SIDE_VIEWS.map(k => [k, SIDES.find(s => s.key === k)?.slug || k]))) + ';'
+    + 'const DEFAULT=' + JSON.stringify(DEFAULT_VIEW) + ';'
+    + 'const keyOf=s=>Object.keys(SLUGS).find(k=>SLUGS[k]===String(s||"").toLowerCase());'
     + 'const tabs=[...document.querySelectorAll(".insight-side-tab")];'
     + 'const panels=[...document.querySelectorAll(".insight-side-panel")];'
     + 'function sideFromUrl(){const q=new URLSearchParams(location.search).get("side");'
-    + 'if(q&&VALID[String(q).toLowerCase()])return String(q).toLowerCase();'
+    + 'if(keyOf(q))return keyOf(q);'
     + 'const raw=(location.hash||"").replace(/^#/,"");'
-    + 'const m=raw.match(/^side=(blake|katie|combined)$/i);return m?m[1].toLowerCase():"combined"}'
+    + 'return keyOf((raw.match(/^side=(.+)$/i)||[])[1])||DEFAULT}'
     + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
     + 'return /^(overall|ancestry|interesting-history|military|surnames|first-names)$/.test(raw)?raw:""}'
     + 'function setUrl(side,section){const url=new URL(location.href);'
-    + 'if(side==="combined")url.searchParams.delete("side");else url.searchParams.set("side",side);'
+    + 'if(side===DEFAULT)url.searchParams.delete("side");else url.searchParams.set("side",SLUGS[side]);'
     + 'const path=url.pathname+url.search+(section?"#"+section:"");'
     + 'history.replaceState(null,"",path)}'
     + 'function updateToc(side){const sample=panels.find(p=>p.dataset.side===side);if(!sample)return;'
@@ -728,7 +751,7 @@ function insightsPage() {
     + 'const fEl=document.querySelector("[data-toc-count=first-names]");'
     + 'if(sEl)sEl.textContent=sample.dataset.surnameCount;'
     + 'if(fEl)fEl.textContent=sample.dataset.firstCount}'
-    + 'function showSide(side){if(!VALID[side])side="combined";'
+    + 'function showSide(side){if(!SLUGS[side])side=DEFAULT;'
     + 'tabs.forEach(t=>{const on=t.dataset.side===side;t.setAttribute("aria-selected",on?"true":"false");t.tabIndex=on?0:-1});'
     + 'panels.forEach(p=>{p.hidden=p.dataset.side!==side});'
     + 'updateToc(side);'
@@ -915,7 +938,7 @@ const citedBy = new Map();
 const note = (s, id) => { if (!citedBy.has(s)) citedBy.set(s, new Set()); citedBy.get(s).add(id); };
 for (const p of people.values()) { const all = [...(p.sources || []), ...['birth', 'death', 'burial'].flatMap(k => p[k]?.sources || []), ...(p.parents?.sources || []), ...(p.facts || []).flatMap(f => f.sources || []), ...(p.spouses || []).flatMap(s => s.marriage?.sources || []), ...(p.images || []).map(i => i.source).filter(Boolean)]; for (const s of all) note(s, p.id); }
 const types = [...new Set([...sources.values()].map(s => s.type || 'web'))].sort();
-let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every source cited anywhere on the site. Finnish church-book images are free page scans from the Genealogical Society of Finland (SSHY). FamilySearch records need a free login to open.</p><input id="filter" type="search" placeholder="Filter sources" aria-label="Filter sources">';
+let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every source cited anywhere on the site.' + (config.sourcesNote ? ' ' + esc(config.sourcesNote) : '') + '</p><input id="filter" type="search" placeholder="Filter sources" aria-label="Filter sources">';
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ current: '/sources/', title: 'Sources | ' + config.title, body: sb }));
@@ -924,7 +947,7 @@ write('documents/index.html', page({
   current: '/documents/',
   title: 'Documents | ' + config.title,
   desc: 'Interactive primary-document scans with tap-to-read transcriptions.',
-  body: documentsIndexHtml(documents, { people }),
+  body: documentsIndexHtml(documents, { people, text: documentsText }),
   extraHead: '<link rel="stylesheet" href="/assets/documents.css">',
 }));
 for (const doc of documents) {
@@ -950,7 +973,7 @@ for (const doc of documents) {
       current: '/stories/',
       title: ch.title + ' | ' + config.title,
       desc: ch.dek || ch.title,
-      body: chapterPageHtml(ch, { people, documents, relationOf, sources }),
+      body: chapterPageHtml(ch, { people, documents, documentsText, relationOf, sources }),
       extraHead: '<link rel="stylesheet" href="/assets/stories.css">',
     }));
   }
@@ -965,7 +988,7 @@ for (const doc of documents) {
   write('migrations/index.html', page({
     current: '/migrations/',
     title: 'Migrations | ' + config.title,
-    desc: 'Interactive map of family migrations across Europe, the Black Sea, and North America.',
+    desc: placesDoc.map?.description || 'Interactive map of family migrations.',
     body: migrationsPage(migData),
     extraHead: '<link rel="stylesheet" href="/assets/migrations.css">',
   }));
@@ -977,16 +1000,11 @@ write('family.ged', gedcom());
 write('data/people.json', JSON.stringify([...people.values()], null, 1));
 write('robots.txt', config.allowIndexing ? 'User-agent: *\nAllow: /\n' : 'User-agent: *\nDisallow: /\n');
 const maxG = Math.max(...gen.values());
-const katieRootId = (config.trees || []).find(t => t.root)?.root || 'katie-imeson';
-const insightStats = computeSideInsights(people, origins, [
-  { key: 'blake', label: 'Blake', rootId: ROOTID },
-  { key: 'katie', label: 'Katie', rootId: katieRootId },
-]);
+const insightStats = computeSideInsights(people, origins, SIDES, nameRules);
 const fmtAnc = (side) => insightStats[side].ancestry.nations.map(n => n.label + ' ' + n.pct.toFixed(2) + '%').join(', ');
-console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values())).join('; ') + '. Insights: Blake ' + insightStats.blake.firstNames.list.length + ' first / ' + insightStats.blake.surnames.list.length + ' surnames; Katie ' + insightStats.katie.firstNames.list.length + ' first / ' + insightStats.katie.surnames.list.length + ' surnames; Combined ' + insightStats.combined.firstNames.list.length + ' first / ' + insightStats.combined.surnames.list.length + ' surnames. Output: dist/');
-console.log('Ancestry Blake: ' + fmtAnc('blake'));
-console.log('Ancestry Katie: ' + fmtAnc('katie'));
-console.log('Ancestry Combined: ' + fmtAnc('combined'));
+const fmtNames = (side) => insightStats[side].label + ' ' + insightStats[side].firstNames.list.length + ' first / ' + insightStats[side].surnames.list.length + ' surnames';
+console.log('Built ' + people.size + ' person pages, ' + sources.size + ' sources, tree: ' + layouts.full.nodes.length + ' cards (' + layouts.compact.nodes.length + ' without siblings), deepest generation ' + maxG + ' above ' + rootFirst + '. ' + EXTRA.map(t => t.label + ': ' + t.T.layouts.full.nodes.length + ' cards, deepest generation ' + Math.max(...t.T.gen.values()) + '. ').join('') + 'Insights: ' + SIDE_VIEWS.map(fmtNames).join('; ') + '. Output: dist/');
+for (const side of SIDE_VIEWS) console.log('Ancestry ' + insightStats[side].label + ': ' + fmtAnc(side));
 
 // "Mary (Weixel) Bellon" (female) -> birth name "Mary /Weixel/" plus married name "Mary /Bellon/".
 function gedNames(p) {

@@ -10,12 +10,17 @@ website.
 |---|---|
 | One file per person | `data/people/<id>.yaml` (for example `data/people/roger-imeson.yaml`) |
 | Every source (record, obituary, census, book, website) | `data/sources.yaml` |
-| Regional place hubs for the Migrations map | `data/places.yaml` |
+| Place hubs, featured routes and zoom buttons for the Migrations map; places that count as an origin for this family | `data/places.yaml` |
+| Surname spellings, farm names and other name rules | `data/names.yaml` |
+| The About page | `data/about.html` |
 | Front page: greeting, featured stories, journey map | `data/front-page.yaml` |
 | Interactive primary-document scans (tap-to-read) | `data/documents.yaml` + crops in `static/records/` |
 | Narrative story chapters for family readers | `data/chapters.yaml` |
 | Small images of key records | `static/records/` |
-| Site title, start person, family-line colours | `site.config.json` |
+| Site title, start person, the two sides of the family (`a` and `b`), family-line colours | `site.config.json` |
+
+Nothing about one particular family belongs in `scripts/` or `site/`. If a page needs a family's
+name, place or wording, put it in `data/` or `site.config.json` and read it from there.
 
 The **id** is the file name without `.yaml`. It never changes once it exists, because other
 people's files point to it (for example `father: roger-imeson`). Use lower case and dashes,

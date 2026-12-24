@@ -46,7 +46,7 @@ function compilePattern(raw) {
 }
 
 /**
- * Load places.yaml into a lookup. Returns { hubs, exclude, resolvePlace }.
+ * Load places.yaml into a lookup. Returns { hubs, exclude, routes, views, resolvePlace }.
  */
 export function loadPlaces(doc) {
   const hubs = Array.isArray(doc?.hubs) ? doc.hubs : [];
@@ -84,6 +84,8 @@ export function loadPlaces(doc) {
       match: h.match || [],
     })),
     exclude: excludeRaw,
+    routes: doc?.routes || [], // featured story routes (hub id chains + captions)
+    views: doc?.map?.views || [], // zoom buttons above the map
     resolvePlace,
   };
 }
@@ -92,7 +94,7 @@ export function loadPlaces(doc) {
  * Validate places.yaml structure. Pushes to errors / warnings.
  * Also warns about unmapped non-living place strings (does not fail the build).
  */
-export function validatePlaces(doc, people, errors, warnings) {
+export function validatePlaces(doc, people, errors, warnings, sideKeys = []) {
   if (!doc || typeof doc !== 'object') {
     errors.push('places.yaml: missing or invalid document');
     return null;
@@ -131,6 +133,16 @@ export function validatePlaces(doc, people, errors, warnings) {
         }
       }
     }
+  }
+  for (const r of doc.routes || []) {
+    const where = 'places.yaml routes' + (r?.id ? ' (' + r.id + ')' : '');
+    for (const k of ['id', 'label', 'caption']) if (typeof r?.[k] !== 'string' || !r[k]) errors.push(where + ': missing ' + k);
+    if (!Array.isArray(r?.hubs) || r.hubs.length < 2) errors.push(where + ': hubs needs at least two hub ids');
+    else for (const id of r.hubs) if (!ids.has(id)) errors.push(where + ': unknown hub "' + id + '"');
+    for (const k of r?.sides || []) if (!sideKeys.includes(k)) errors.push(where + ': unknown side "' + k + '"');
+  }
+  for (const v of doc.map?.views || []) {
+    if (!v?.label || !['lon0', 'lon1', 'lat0', 'lat1'].every((k) => Number.isFinite(v[k]))) errors.push('places.yaml map.views: each view needs label, lon0, lon1, lat0 and lat1');
   }
   if (Array.isArray(doc.exclude)) {
     for (let i = 0; i < doc.exclude.length; i++) {
@@ -218,19 +230,12 @@ export function computeMigrations(people, placesApi, config) {
   const { resolvePlace, hubs } = placesApi;
   const hubById = new Map(hubs.map((h) => [h.id, h]));
 
-  const blakeRoot = config.rootPerson;
-  const katieRoot = (config.trees || []).find((t) => t.root)?.root || 'katie-imeson';
-  // Ancestor-only: Blake's vs Katie's ancestral lines (no collaterals / in-law spill).
-  const blakeSide = collectAncestors(people, blakeRoot);
-  const katieSide = collectAncestors(people, katieRoot);
+  // Ancestor-only: each side's ancestral lines (no collaterals / in-law spill).
+  const sides = config.sides.map((s) => ({ ...s, ids: collectAncestors(people, s.root) }));
 
   function sideOf(id) {
-    const b = blakeSide.has(id);
-    const k = katieSide.has(id);
-    if (b && k) return 'both';
-    if (b) return 'blake';
-    if (k) return 'katie';
-    return 'neither';
+    const on = sides.filter((s) => s.ids.has(id));
+    return on.length > 1 ? 'both' : on.length ? on[0].key : 'neither';
   }
 
   const peopleMeta = {};
@@ -355,13 +360,8 @@ export function computeMigrations(people, placesApi, config) {
   const hops = [];
   for (const hop of hopMap.values()) {
     hop.people.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.name.localeCompare(b.name, 'en'));
-    const sides = new Set(hop.people.map((x) => x.side).filter((s) => s === 'blake' || s === 'katie' || s === 'both'));
-    const hasBlake = [...sides].some((s) => s === 'blake' || s === 'both');
-    const hasKatie = [...sides].some((s) => s === 'katie' || s === 'both');
-    let side = 'neither';
-    if (hasBlake && hasKatie) side = 'both';
-    else if (hasBlake) side = 'blake';
-    else if (hasKatie) side = 'katie';
+    const on = sides.filter((s) => hop.people.some((x) => x.side === s.key || x.side === 'both'));
+    const side = on.length > 1 ? 'both' : on.length ? on[0].key : 'neither';
 
     // Best (strongest) and weakest confidence among people
     let best = 'U', worst = 'C';
@@ -398,52 +398,6 @@ export function computeMigrations(people, placesApi, config) {
     ? { min: Math.min(...allYears), max: Math.max(...allYears) }
     : { min: 1650, max: 1960 };
 
-  // Featured story routes (hub id chains + captions)
-  const stories = [
-    {
-      id: 'waldensian-black-sea',
-      label: 'Waldensian → Black Sea → Dakotas → WA',
-      caption: 'Waldensian families left the Queyras for Württemberg colonies, then Black Sea / Bessarabian settlements, before Dakota homesteads and Eastern Washington.',
-      hubs: ['queyras', 'wurttemberg', 'bessarabia', 'crimea', 'dakotas', 'eastern-washington'],
-      sides: ['blake', 'katie'],
-    },
-    {
-      id: 'nordic-up',
-      label: 'Finland & Småland → Upper Peninsula',
-      caption: 'Finnish Ostrobothnia and Swedish Småland lines crossed to Michigan’s Upper Peninsula mining and mill towns in the late nineteenth century.',
-      hubs: ['ostrobothnia', 'smaland', 'upper-peninsula', 'illinois', 'iowa', 'mid-michigan'],
-      sides: ['blake', 'katie'],
-    },
-    {
-      id: 'british-isles-canada-mi',
-      label: 'British Isles → Ontario/Quebec → Michigan',
-      caption: 'Scottish, English, Irish, and French-Canadian ancestors settled Lanark County and the Lower St. Lawrence before moving into Michigan.',
-      hubs: ['berwickshire', 'scotland-central', 'yorkshire', 'northumberland', 'ulster', 'lanark-on', 'lower-st-lawrence', 'central-quebec', 'wakefield-qc', 'upper-peninsula', 'alpena', 'mid-michigan'],
-      sides: ['blake'],
-    },
-    {
-      id: 'south-texas-mi',
-      label: 'Georgia/Alabama → East Texas → Michigan',
-      caption: 'Southern U.S. lines moved through Georgia and Alabama into East Texas (and German Texan Washington County), with later ties into Michigan.',
-      hubs: ['georgia', 'alabama', 'tennessee', 'virginia', 'washington-co-tx', 'east-texas', 'north-texas', 'mid-michigan'],
-      sides: ['katie', 'blake'],
-    },
-    {
-      id: 'gfr-dakotas',
-      label: 'Bessarabia & Crimea → Dakotas',
-      caption: 'Germans from Russia left Bessarabian and Crimean colonies for the Dakota prairies around the turn of the twentieth century.',
-      hubs: ['bessarabia', 'crimea', 'caucasus', 'dakotas', 'eastern-washington'],
-      sides: ['blake', 'katie'],
-    },
-    {
-      id: 'german-texans',
-      label: 'Germany → Washington County, TX',
-      caption: 'Westphalian and other German immigrants settled Washington County, Texas, forming the Mohr / Krueger German-Texan base.',
-      hubs: ['wehdem', 'germany-other', 'washington-co-tx', 'east-texas'],
-      sides: ['katie'],
-    },
-  ];
-
   const journeys = computeAllLifeJourneys(people, placesApi, peopleMeta);
 
   return {
@@ -466,16 +420,14 @@ export function computeMigrations(people, placesApi, config) {
       }))
       .filter((p) => p.stopCount >= 2 && p.side !== 'neither')
       .sort((a, b) => a.name.localeCompare(b.name, 'en')),
-    sides: {
-      blake: { rootId: blakeRoot, count: [...blakeSide].filter((id) => people.get(id) && !people.get(id).living).length },
-      katie: { rootId: katieRoot, count: [...katieSide].filter((id) => people.get(id) && !people.get(id).living).length },
-    },
+    sides: sides.map((s) => ({
+      key: s.key, name: s.name, color: s.color, rootId: s.root,
+      count: [...s.ids].filter((id) => people.get(id) && !people.get(id).living).length,
+    })),
     yearRange,
-    stories,
-    colors: {
-      blake: '#2f6db5',
-      katie: '#c45c26',
-    },
+    stories: placesApi.routes,
+    views: placesApi.views,
+    fileName: (config.fileSlug || 'family') + '-migrations.svg',
   };
 }
 

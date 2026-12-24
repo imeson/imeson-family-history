@@ -1,9 +1,7 @@
 // Narrative story chapters for /stories/.
 import { esc, linkify } from './html.mjs';
 
-const SIDES = new Set(['blake', 'katie', 'combined']);
-
-export function validateChapters(chapters, { people, documents, errors }) {
+export function validateChapters(chapters, { people, documents, sideViews, errors }) {
   const docIds = new Set((documents || []).map(d => d.id));
   const seen = new Set();
   for (let i = 0; i < chapters.length; i++) {
@@ -13,7 +11,7 @@ export function validateChapters(chapters, { people, documents, errors }) {
     if (seen.has(ch.id)) errors.push(where + ': duplicate id "' + ch.id + '"');
     else seen.add(ch.id);
     if (!ch.title) errors.push(where + ': missing title');
-    if (!ch.side || !SIDES.has(ch.side)) errors.push(where + ': side must be blake, katie, or combined');
+    if (!ch.side || !sideViews.includes(ch.side)) errors.push(where + ': side must be one of ' + sideViews.join(', '));
     if (!Array.isArray(ch.body) || !ch.body.length || !ch.body.every(p => typeof p === 'string')) {
       errors.push(where + ': body must be a non-empty list of paragraphs');
     }
@@ -41,7 +39,7 @@ function linkParagraph(text, people) {
   });
 }
 
-export function chapterPageHtml(ch, { people, documents, relationOf, sources }) {
+export function chapterPageHtml(ch, { people, documents, relationOf, sources, documentsText = {} }) {
   const docsById = new Map((documents || []).map(d => [d.id, d]));
   const featured = (ch.people || []).map(id => {
     const p = people.get(id);
@@ -81,7 +79,7 @@ export function chapterPageHtml(ch, { people, documents, relationOf, sources }) 
     h += '<aside class="story-doc-promo">';
     h += '<a href="/documents/' + esc(d.id) + '/"><img loading="lazy" src="/' + esc(d.image) + '" alt=""></a>';
     h += '<div><p class="hand">Read the handwriting</p><h2><a href="/documents/' + esc(d.id) + '/">' + esc(d.title) + '</a></h2>';
-    h += '<p>Tap the parish scan to see the typed German and a plain-English translation.</p>';
+    h += '<p>' + esc(documentsText.promo || 'Tap the scan to see a typed transcription and a plain-English translation.') + '</p>';
     h += '<p><a class="btn" href="/documents/' + esc(d.id) + '/">Open interactive scan</a></p></div></aside>';
   }
 

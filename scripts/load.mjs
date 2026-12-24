@@ -8,7 +8,10 @@
 //   people       Map of id -> person
 //   sources      Map of id -> source
 //   stories      list of short stories, with [[person-id]] links in the text
-//   placesDoc    regional place hubs for the Migrations map, or null
+//   documents    interactive scans; documentsText is the wording around them
+//   chapters     long stories for /stories/
+//   placesDoc    places.yaml: map hubs, featured routes, map views and origin rules, or null
+//   namesDoc     name rules for this family ({} if it needs none)
 //   frontPage    front-page words, featured stories and journey ({} if the family has none yet)
 //   aboutHtml    the About page
 //   hasFile(f)   whether a photo or record image exists
@@ -52,16 +55,18 @@ export function loadFamily(root) {
   const documentsDoc = readYaml('documents.yaml', false);
   if (documentsDoc && !Array.isArray(documentsDoc.documents)) errors.push('documents.yaml: missing documents list');
   const documents = Array.isArray(documentsDoc?.documents) ? documentsDoc.documents : [];
+  const documentsText = documentsDoc?.page || {};
 
   const chaptersDoc = readYaml('chapters.yaml', false);
   if (chaptersDoc && !Array.isArray(chaptersDoc.chapters)) errors.push('chapters.yaml: missing chapters list');
   const chapters = Array.isArray(chaptersDoc?.chapters) ? chaptersDoc.chapters : [];
 
   return {
-    config, people, sources, stories, documents, chapters, errors, warnings,
+    config, people, sources, stories, documents, documentsText, chapters, errors, warnings,
     placesDoc: readYaml('places.yaml', true),
+    namesDoc: readYaml('names.yaml', false) || {},
     frontPage: readYaml('front-page.yaml', false) || {},
-    aboutHtml: fs.readFileSync(path.join(root, 'site', 'about.html'), 'utf8'),
+    aboutHtml: fs.readFileSync(data('about.html'), 'utf8'),
     hasFile: f => fs.existsSync(path.join(root, 'static', f)),
   };
 }

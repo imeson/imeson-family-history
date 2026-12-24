@@ -127,10 +127,19 @@ export function documentViewerHtml(doc, { people, sources, linkPerson }) {
   return h;
 }
 
-export function documentsIndexHtml(docs, { people }) {
+// A person link in the page text: [[person-id]] or [[person-id|words to show]]
+const NOTE_LINK = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/gi;
+
+export function validateDocumentsText(text, { people, errors }) {
+  for (const m of String(text.note || '').matchAll(NOTE_LINK)) {
+    if (!people.has(m[1])) errors.push('documents.yaml page: person id "' + m[1] + '" not found');
+  }
+}
+
+export function documentsIndexHtml(docs, { people, text = {} }) {
   let h = '<main class="documents-index">';
   h += '<h1>Primary documents</h1>';
-  h += '<p class="lede">Tap or hover the handwriting on these parish-register crops to read a typed transcription and plain-English translation. Each line is marked Visually Verified or AI Draft.</p>';
+  h += '<p class="lede">' + esc(text.intro || 'Tap or hover the handwriting on these scans to read a typed transcription and plain-English translation. Each line is marked Visually Verified or AI Draft.') + '</p>';
   h += '<div class="doc-cards">';
   for (const d of docs) {
     h += '<article class="doc-card">';
@@ -145,9 +154,12 @@ export function documentsIndexHtml(docs, { people }) {
     h += '</div></article>';
   }
   h += '</div>';
-  h += '<section class="doc-also">';
-  h += '<h2>Other record crops on person pages</h2>';
-  h += '<p class="lede">Finnish Kaarlela and Lohtaja church-book crops, and the 1898 Ishpeming marriage register strips, live on the person pages they belong to — open <a href="/people/erik-eriksson-witik-1753/">Erik Eriksson Witik</a>, <a href="/people/christian-williamson/">Christian Williamson</a>, or <a href="/people/matts-wilhelm-nissila/">Matts Wilhelm Nissilä</a> to see them.</p>';
-  h += '</section></main>';
+  if (text.note) {
+    h += '<section class="doc-also">';
+    h += '<h2>' + esc(text.note_heading || 'Other records') + '</h2>';
+    h += '<p class="lede">' + esc(text.note).replace(NOTE_LINK, (_, id, label) => '<a href="/people/' + id + '/">' + (label || esc(people.get(id).name)) + '</a>') + '</p>';
+    h += '</section>';
+  }
+  h += '</main>';
   return h;
 }

@@ -1,12 +1,13 @@
 # Narrative chapters for family readers (/stories/).
 # Keep every date, place, and name grounded in data/people, data/sources, or data/interesting-history.
 # Use [[person-id]] for links. featured people appear in the "Who's in this story?" strip.
+# side: a or b (the sides in site.config.json), or combined.
 # research_notes: longer citations and conflicts — shown collapsed below the narrative.
 
 chapters:
   - id: wurttemberg-to-bessarabia-dakotas
     title: From Württemberg to the Bessarabian Steppe and the Dakotas
-    side: katie
+    side: b
     dek: >-
       Katie’s Widmer, Finkbeiner, Irion, and Rauther lines — German colonists who
       settled the Black Sea steppe, then crossed to the Dakotas and Washington.
@@ -87,7 +88,7 @@ chapters:
 
   - id: virginia-georgia-to-tyler
     title: From Virginia & Georgia to the Tyler Riviere House and Dr. Pepper Bottling Co.
-    side: katie
+    side: b
     dek: >-
       Katie’s Revere / Riviere line — from early southern roots to a Queen Anne
       house on North Bois d’Arc Avenue and a family bottling works in Tyler, Texas.
@@ -209,7 +210,7 @@ chapters:
 
   - id: bellon-hildenbrand-vaatz
     title: The Bellon, Hildenbrand, and Vaatz Journey
-    side: blake
+    side: a
     dek: >-
       Blake’s maternal Black Sea German line — from a Huguenot baker in the
       Queyras to Crimea, Kulm, and Lehr, North Dakota.
