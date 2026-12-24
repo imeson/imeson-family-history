@@ -35,8 +35,22 @@ facts:
     sources:
       - genuki-howden-bap
       - yprs-howden-48
+  - type: Children buried
+    text: "Howden burials of children of Matthew: William, 31 May 1764; Caroline, 16 Jun 1767 (as Imeson); William, 24 Apr 1773."
+    confidence: C
+    sources: [yprs-howden-48]
+  - type: Others of the name in Howden
+    text: "Before Matthew's 1759 marriage the Howden register has Thomas (daughter Elizabeth buried 17 May 1736, son Joseph baptised 25 Apr 1737), Samuel of Saltmarshe (married 1743), David (married Mary Fearn 1 Jan 1744/5), Mary (as Ineson, married David Belt 1750) and Christopher (son William baptised 1756). Thomas is the only one shown with children before 1740, so he is the first candidate for Matthew's father or elder brother. No record states a relationship."
+    confidence: U
+    sources: [yprs-howden-48]
+  - type: Ruled out
+    text: "Matthew Imeson baptised 1734, son of Matthew Imeson and Jane Turnbull of Swinton near Masham, is about the right age, but compiled genealogies have him dying at Swinton in December 1816. Nothing places him in Howden."
+    confidence: P
+    sources: [grewelthorpe-imeson, wikitree-imeson-surname]
 open_questions:
-  - His own baptism is not in the Howden register 1725–1740; he probably came from another parish.
+  - "The family looks new to Howden after 1725: a text search of the 1659–1725 volume (burials from 1659, marriages and baptisms from about 1703) finds only one Iveson, Anne, wife of Thomas of Barmby, buried in May 1659, and no Imeson. Matthew was probably born elsewhere before the family arrived."
+  - "His baptism is not in the Howden register 1725–1740, but that register has gaps: none survive from late Nov 1723 to early Apr 1725, and pages are missing around Nov 1728 to Oct 1729."
+  - "Best next record: the marriage licence bond and allegation for 9 Jan 1759 in the Archbishop of York's records (Borthwick Institute, York). It may give his age and parish."
   - Death or burial not found in Howden burials 1724–1775 (may have died after 1775 or elsewhere).
 notes: The Howden clerk switches spellings (Iveson, Imeson, Ivison) among children of one Matthew. Probable father of Joseph Imeson of Drummond, Ontario; no single record yet links the Howden baptism of Joseph (1772) to the Drummond man.
 sources:
@@ -44,3 +58,7 @@ sources:
   - genuki-howden-marr
   - genuki-howden-bap
   - howden
+  - yprs-howden-32
+  - jowitt-howden-coverage
+  - grewelthorpe-imeson
+  - wikitree-imeson-surname
