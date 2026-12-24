@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-roloff-1840
+name: Friedrich Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "10 Aug 1840"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1883190/4 p63 #28 (P)."
+sources: [o3-bes184xb]

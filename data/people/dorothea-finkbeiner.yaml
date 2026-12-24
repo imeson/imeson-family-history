@@ -3,12 +3,12 @@ id: dorothea-finkbeiner
 name: Dorothea (Finkbeiner) Widmer
 sex: F
 living: false
-confidence: U
+confidence: C
 birth:
   date: 12 Jan 1851
   place: Kulm, Bessarabia
-  confidence: U
-  sources: [bonnie-roloff-ancestor-chart]
+  confidence: C
+  sources: [fs-img-bess-dup-1851-finkbeiner, bonnie-roloff-ancestor-chart, o3-bes185xb]
 death:
   date: 24 Jan 1931
   place: near Ralston, Washington
@@ -17,7 +17,8 @@ death:
 parents:
   father: johannes-finkbeiner
   mother: katharina-hartmann
-  confidence: U
+  confidence: C
+  sources: [fs-img-bess-dup-1851-finkbeiner, o3-bes185xb]
 spouses:
   - person: jacob-widmer
     marriage:
@@ -25,7 +26,18 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: C
       sources: [drefs-bess-187m]
+facts:
+  - type: Birth / baptism (parish image)
+    text: "Bessarabia Lutheran Church Book Duplicate 1851, film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, recorded at Malojaroslawetz (Wittenberg parish / Tarutino district); parents \"Johann Finkbeiner, Colonist und dessen Ehefrau Katharina eine geb. Hartmann\". Visually verified on FamilySearch 2026-12-23 (C). Image https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN"
+    confidence: C
+    sources: [fs-img-bess-dup-1851-finkbeiner]
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 185x: 'Finkbeiner, Dorothea 12 Jan 1851 Wittenberg Johannes Finkbeiner Hartmann, Katharina'; film 1883181/1 p236 #3 (P)."
+    confidence: P
+    sources: [o3-bes185xb]
 conflicts:
-  - "Birth 12 Jan 1856 (1990 printouts) vs 12 Jan 1851 (2002 chart). Prefer chart pending a record. Johannes Finkbeiner × Katharina Hartmann marriage not found in Drefs 1830s–1880s files."
-notes: "Drefs confirms Jacob Widmer × Dorothea Finkbeiner, 20 Nov 1870, Tarutino (C)."
-sources: [drefs-bess-187m, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts]
+  - "Birth 12 Jan 1856 (1990 printouts) vs 12 Jan 1851 (2002 chart / Odessa3 / 1851 parish duplicate image). Prefer 1851."
+  - "Birth place: Kulm (family chart, kept as displayed) vs Malojaroslawetz on the original 1851 parish duplicate image, film 1883181 Item 1, image 229, p. 236 No. 3 (C, image read 2026-12-23); Odessa3 transcribed the row as Wittenberg."
+  - "Johannes Finkbeiner × Katharina Hartmann marriage not found in Drefs 1830s–1880s files."
+notes: "Drefs confirms Jacob Widmer × Dorothea Finkbeiner, 20 Nov 1870, Tarutino (C). Displayed birth place remains Kulm; the primary image places the baptism at Malojaroslawetz."
+sources: [drefs-bess-187m, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, o3-bes185xb, fs-img-bess-dup-1851-finkbeiner]

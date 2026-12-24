@@ -1,0 +1,43 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-irion
+name: Friedrich Irion
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Johann Friedrich Irion
+birth:
+  date: 2 Jan 1792
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-irion, wittenberg-immigrants]
+death:
+  date: 5 Jun 1862
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-irion, wittenberg-immigrants]
+parents:
+  father: samuel-irion-1761
+  mother: maria-elisabeth-neipp
+  confidence: P
+  sources: [zimbelmann-irion, wittenberg-immigrants]
+spouses:
+  - person: anna-maria-schlenker
+    marriage:
+      date: 6 Apr 1816
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [zimbelmann-irion, wittenberg-immigrants]
+facts:
+  - type: Named on child's baptism
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 410 / book p. 84: named as \"Friedrich Irion\" father of Friederike, 7 Jul 1831, with Ehefrau Anna Maria geb. Schlenker (C). Visually verified on FamilySearch 2026-12-23."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
+  - type: "Parentage (index)"
+    text: "Odessa3 early Bessarabian births: father of Friederike Irion, b. 7 Jul 1831 Wittenberg, mother Anna Maria Schlenker; film 1766619-6 p84 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+conflicts:
+  - "Identity: the 1831 baptism calls him only Friedrich. Zimbelmann and the Wittenberg immigrant list marry Anna Maria Schlenker to Johann Friedrich, born 1792, on 6 Apr 1816. Eine große Familie marries her to his brother Johann Peter Friedrich, born 1803, who was 12 in 1816 and whom Zimbelmann has marrying Rosine Wirth in 1834. The baptism also lists a Peter Irion as godparent. Johann Friedrich is far more likely."
+notes: "Birth, death, marriage and parents come from compiled genealogies, not the registers. Named as father of Friederike Irion (parish image 7 Jul 1831 Wittenberg; repo displays 7 Feb 1831) on the Wittenberg parish baptism image (C)."
+sources: [zimbelmann-irion, wittenberg-immigrants, egf-friederike-irion, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

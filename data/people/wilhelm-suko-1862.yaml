@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: wilhelm-suko-1862
+name: Wilhelm Suko
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Wilhelm Sucko
+birth:
+  date: "20 Oct 1862"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: samuel-suko-1836
+  mother: wilhelmine-uttecht
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884095/3 p307 #90 pb 97 (P)."
+sources: [o3-bes186xb]

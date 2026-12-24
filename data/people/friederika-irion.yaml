@@ -3,12 +3,14 @@ id: friederika-irion
 name: Friederika (Irion) Widmer
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Fredericka Iroen
   - Friedrika Irion
+  - Friederike Irion
 birth:
   date: 7 Feb 1831
+  place: Wittenberg, Bessarabia
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
 death:
@@ -17,10 +19,10 @@ death:
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
 parents:
-  father: johann-friedrich-irion-1792
-  mother: anna-maria-schlenker-1798
-  confidence: U
-  sources: [egf-friederike-irion, zimbelmann-irion]
+  father: friedrich-irion
+  mother: anna-maria-schlenker
+  confidence: C
+  sources: [fs-img-wittenberg-bapt-1766619, o3-bess-early-births]
 spouses:
   - person: jacob-widmer-1826
     marriage:
@@ -28,8 +30,17 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: C
       sources: [drefs-bess-184m]
+facts:
+  - type: Birth / baptism (parish image)
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 410 / book p. 84: \"1831 / Juli d. 7ten / Friederike / Friedrich Irion, dessen Ehefrau Anna Maria geb. Schlenker.\" Godparents: Christoph Haller, Martin Schlenker, Peter Irion, Friederike Dummer, Anna Haller, Katharina Flaig. Visually verified on FamilySearch 2026-12-23 (C)."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
+  - type: Birth record (index)
+    text: "Odessa3 early Bessarabian births: 'Irion, Friederike 7 Jul 1831 Wittenberg Friedrich Schlenker, Anna Maria'; film 1766619-6 p84 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
 conflicts:
-  - "Birth: 7 Feb 1831 (family chart, Zimbelmann) vs 7 Jul 1831 (Eine große Familie)."
-  - "Father: one compiled tree names her mother as Anna Maria Schlenker and her father as Johann Peter Friedrich Irion (born 1803). Two other sources marry Anna Maria to his older brother Johann Friedrich (born 1792), and one marries Johann Peter to Rosine Wirth in 1834. The brothers had the same father, Samuel Irion, so the line above them is the same either way."
-notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)."
-sources: [egf-friederike-irion, zimbelmann-widmer-irion, zimbelmann-irion, drefs-bess-184m, bonnie-roloff-ancestor-chart]
+  - "Father: the baptism names Friedrich Irion. Two compiled sources make him Johann Friedrich (born 1792), who married Anna Maria Schlenker in 1816; one tree makes him his brother Johann Peter Friedrich (born 1803). The baptism lists a Peter Irion separately as godparent, which favors Johann Friedrich. Both were sons of Samuel Irion."
+  - "Birth date: 7 Feb 1831 (family chart, kept as displayed) vs 7 Jul 1831 (Wittenberg parish register, film 1766619 Item 6, image 410 / p. 84, visually confirmed 2026-12-23) (C)."
+notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C). Parents Friedrich Irion and Anna Maria geb. Schlenker confirmed from the Wittenberg parish baptism image (C). Displayed birth date remains 7 Feb 1831."
+sources: [egf-friederike-irion, zimbelmann-widmer-irion, zimbelmann-irion, drefs-bess-184m, bonnie-roloff-ancestor-chart, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

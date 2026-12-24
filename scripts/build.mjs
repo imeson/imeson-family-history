@@ -10,7 +10,9 @@ import { createViews, validateFrontPage } from './views.mjs';
 import { esc, linkify, CONFTXT, badge } from './html.mjs';
 import { computeOrigins, FLAG_META, flagImgHtml } from './origin.mjs';
 import { computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
-import { validatePlaces, computeMigrations } from './migrations.mjs';
+import { validatePlaces, computeMigrations, lifeMapEligibleIds } from './migrations.mjs';
+import { validateDocuments, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
+import { validateChapters, chapterPageHtml, chaptersIndexHtml } from './chapters.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -19,7 +21,7 @@ const CHECK_ONLY = process.argv.includes('--check');
 // ---------- load ----------
 // All reading of family data goes through load.mjs; nothing below this line opens a data file.
 const family = loadFamily(ROOT);
-const { config, people, sources, stories: interestingStories, placesDoc, frontPage, aboutHtml, errors, warnings } = family;
+const { config, people, sources, stories: interestingStories, documents, chapters, placesDoc, frontPage, aboutHtml, errors, warnings } = family;
 let placesValidation = null;
 
 // ---------- validate ----------
@@ -89,6 +91,8 @@ for (const t of config.trees || []) {
   }
 }
 validateFrontPage(frontPage, { people, stories: interestingStories, hasFile: family.hasFile, errors });
+validateDocuments(documents, { people, sources, hasFile: family.hasFile, errors });
+validateChapters(chapters, { people, documents, errors });
 if (placesDoc) {
   placesValidation = validatePlaces(placesDoc, people, errors, warnings);
 }
@@ -295,7 +299,9 @@ const theme = createTheme({
     { href: '/tree/', label: EXTRA.length ? config.treeLabel || 'Tree' : 'Tree' },
     ...EXTRA.map(t => ({ href: t.path, label: t.navLabel || t.label })),
     { href: '/trees/', label: 'Couples' },
+    { href: '/stories/', label: 'Stories' },
     { href: '/people/', label: 'People' },
+    { href: '/documents/', label: 'Documents' },
     { href: '/insights/', label: 'Insights' },
     { href: '/migrations/', label: 'Migrations' },
     { href: '/sources/', label: 'Sources' },
@@ -303,20 +309,36 @@ const theme = createTheme({
   ],
 });
 const page = theme.page;
-const views = createViews({ config, people, sources, stories: interestingStories, frontPage, origins, children, spouses, siblingsOf, lifespan, main: MAIN, extra: EXTRA });
+const docsByPerson = indexByPerson(documents);
+const lifeMapIds = placesValidation?.places
+  ? lifeMapEligibleIds(people, placesValidation.places)
+  : new Set();
+const views = createViews({
+  config, people, sources, stories: interestingStories, frontPage, origins,
+  children, spouses, siblingsOf, lifespan, main: MAIN, extra: EXTRA,
+  documentsByPerson: docsByPerson, lifeMapIds,
+});
 const plink = id => { const p = people.get(id); return '<a href="/people/' + esc(id) + '/">' + esc(p.name) + '</a>' + (lifespan(p) ? ' <span class="muted">(' + esc(lifespan(p)) + ')</span>' : ''); };
 
 function migrationsPage(migData) {
   const y0 = migData.yearRange.min, y1 = migData.yearRange.max;
   let h = '<main class="migrations">';
   h += '<div class="mig-head"><h1>Migrations</h1>';
-  h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unproven (U) stays hidden unless you opt in.</p></div>';
+  h += '<p class="lede">Directional moves across this family\'s footprint — birthplaces to later homes, and parent birth hubs to children\'s. Or focus on <b>one person\'s life journey</b> with the selector below. Living people are omitted. Solid arrows are confirmed (C); dashed are probable (P). Unproven (U) stays hidden unless you opt in.</p></div>';
   h += '<div class="mig-layout"><div class="mig-stage">';
   h += '<div class="mig-toolbar" role="toolbar" aria-label="Migration map controls">';
   h += '<div class="group" role="tablist" aria-label="Family side">';
   h += '<button type="button" class="mig-side-tab" data-side="blake" aria-selected="false">Blake</button>';
   h += '<button type="button" class="mig-side-tab" data-side="katie" aria-selected="false">Katie</button>';
   h += '<button type="button" class="mig-side-tab" data-side="combined" aria-selected="true">Combined</button>';
+  h += '</div>';
+  h += '<div class="group mig-person-group">';
+  h += '<label for="mig-person">Life journey <select id="mig-person"><option value="">All migrations</option>';
+  for (const pe of migData.lifePeople || []) {
+    h += '<option value="' + esc(pe.id) + '">' + esc(pe.name) + ' (' + pe.stopCount + ' stops)</option>';
+  }
+  h += '</select></label>';
+  h += '<button type="button" class="mig-btn" id="mig-person-clear" hidden>Clear person</button>';
   h += '</div>';
   h += '<div class="group">';
   h += '<label>Year <input id="mig-year" type="range" min="' + y0 + '" max="' + y1 + '" value="' + y1 + '" aria-valuemin="' + y0 + '" aria-valuemax="' + y1 + '"> <span class="mig-year-readout" id="mig-year-out">all years</span></label>';
@@ -898,6 +920,42 @@ for (const t of types) { const list = [...sources.values()].filter(s => (s.type 
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ current: '/sources/', title: 'Sources | ' + config.title, body: sb }));
 write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
+write('documents/index.html', page({
+  current: '/documents/',
+  title: 'Documents | ' + config.title,
+  desc: 'Interactive primary-document scans with tap-to-read transcriptions.',
+  body: documentsIndexHtml(documents, { people }),
+  extraHead: '<link rel="stylesheet" href="/assets/documents.css">',
+}));
+for (const doc of documents) {
+  write('documents/' + doc.id + '/index.html', page({
+    current: '/documents/',
+    title: doc.title + ' | ' + config.title,
+    desc: doc.summary || doc.subtitle || doc.title,
+    body: documentViewerHtml(doc, { people, sources }),
+    extraHead: '<link rel="stylesheet" href="/assets/documents.css">',
+  }));
+}
+{
+  const relationOf = (id) => views.person(id).relation;
+  write('stories/index.html', page({
+    current: '/stories/',
+    title: 'Stories | ' + config.title,
+    desc: 'Narrative chapters for family readers — who moved where, and who went with them.',
+    body: chaptersIndexHtml(chapters),
+    extraHead: '<link rel="stylesheet" href="/assets/stories.css">',
+  }));
+  for (const ch of chapters) {
+    write('stories/' + ch.id + '/index.html', page({
+      current: '/stories/',
+      title: ch.title + ' | ' + config.title,
+      desc: ch.dek || ch.title,
+      body: chapterPageHtml(ch, { people, documents, relationOf, sources }),
+      extraHead: '<link rel="stylesheet" href="/assets/stories.css">',
+    }));
+  }
+  console.log('Stories: ' + chapters.length + ' chapters. Documents: ' + documents.length + ' interactive scans.');
+}
 {
   if (!placesValidation?.places) {
     console.error('error: places.yaml validation failed; cannot build migrations page');
@@ -911,7 +969,7 @@ write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' 
     body: migrationsPage(migData),
     extraHead: '<link rel="stylesheet" href="/assets/migrations.css">',
   }));
-  console.log('Migrations: ' + migData.hubs.length + ' hubs, ' + migData.hops.length + ' routes, years ' + migData.yearRange.min + '–' + migData.yearRange.max + '.');
+  console.log('Migrations: ' + migData.hubs.length + ' hubs, ' + migData.hops.length + ' routes, ' + (migData.lifePeople?.length || 0) + ' life journeys, years ' + migData.yearRange.min + '–' + migData.yearRange.max + '.');
 }
 write('about/index.html', page({ current: '/about/', title: 'About | ' + config.title, body: '<main class="list prose">' + aboutHtml + '</main>' }));
 write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the front page</a></p></main>' }));

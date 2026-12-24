@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: konrad-finkbeiner-1850
+name: Konrad Finkbeiner
+sex: M
+living: false
+confidence: P
+death:
+  date: "19 Oct 1850"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xd]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes185xd]
+notes: "Odessa3 death only: film 1882651/3 p248 #28. Birth row not found in Pass 14 (P)."
+sources: [o3-bes185xd]

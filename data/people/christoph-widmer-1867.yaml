@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christoph-widmer-1867
+name: Christoph Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "29 Dec 1867"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884092/1 p319 #85. A later Christoph was born 1 Jan 1870 and died the same year (P)."
+sources: [o3-bes186xb]

@@ -1,0 +1,114 @@
+# Interactive primary-document scans with tap-to-read transcription overlays.
+# Boxes are fractions of the crop image (x, y, w, h in 0–1). verification: verified | draft.
+# Edit freely; npm run check validates people, sources, and image files.
+
+documents:
+  - id: wittenberg-bapt-johannes-finkbeiner-1822
+    title: Baptism of Johannes Finkbeiner
+    subtitle: Wittenberg Lutheran register · 29 January 1822
+    place: Wittenberg, Bessarabia
+    date: 29 Jan 1822
+    register: Wittenberg Lutheran baptisms, 1816–1855
+    film: "1766619 Item 6"
+    page: "37"
+    image_ref: "FamilySearch image 386"
+    catalog_url: https://www.familysearch.org/en/search/catalog/489648
+    source: fs-img-wittenberg-bapt-1766619
+    image: records/wittenberg-p37-johannes-finkbeiner.jpg
+    people: [johannes-finkbeiner, conradt-finkbeiner, anna-maria-bross]
+    summary: >-
+      Parish entry No. 47 for Johannes, son of Conradt Finkbeiner and Anna Maria
+      geb. Brossin, written in the Wittenberg Lutheran baptismal register.
+    lines:
+      - id: date
+        box: { x: 0.01, y: 0.34, w: 0.26, h: 0.14 }
+        original: "d. 29ten January 1822"
+        translation: "the 29th of January 1822"
+        verification: verified
+      - id: child
+        box: { x: 0.01, y: 0.40, w: 0.22, h: 0.28 }
+        original: "Johannes. No. 47"
+        translation: "Johannes. Entry number 47"
+        verification: verified
+      - id: father
+        box: { x: 0.24, y: 0.32, w: 0.28, h: 0.16 }
+        original: "Vatter Conradt Finkbeiner."
+        translation: "Father: Conradt Finkbeiner."
+        verification: verified
+      - id: mother
+        box: { x: 0.24, y: 0.48, w: 0.28, h: 0.22 }
+        original: "Mutter Anna Maria geb. Brossin."
+        translation: "Mother: Anna Maria, née Bross."
+        verification: verified
+
+  - id: wittenberg-bapt-jakob-widmer-1826
+    title: Baptism of Jakob Widmer
+    subtitle: Wittenberg Lutheran register · 28 February 1826
+    place: Wittenberg, Bessarabia
+    date: 28 Feb 1826
+    register: Wittenberg Lutheran baptisms, 1816–1855
+    film: "1766619 Item 6"
+    page: "58"
+    image_ref: "FamilySearch image 397"
+    catalog_url: https://www.familysearch.org/en/search/catalog/489648
+    source: fs-img-wittenberg-bapt-1766619
+    image: records/wittenberg-p58-jakob-widmer.jpg
+    people: [jacob-widmer-1826, johann-georg-widmer, margaretha-flaig]
+    summary: >-
+      Parish entry No. 53 for Jacob, son of Georg Widmer and Margaretha geb.
+      Flaig, on Wittenberg page 58.
+    lines:
+      - id: date
+        box: { x: 0.18, y: 0.22, w: 0.16, h: 0.32 }
+        original: "d. 28ten Febr 1826"
+        translation: "the 28th of February 1826"
+        verification: verified
+      - id: child
+        box: { x: 0.34, y: 0.22, w: 0.16, h: 0.40 }
+        original: "Jacob No. 53"
+        translation: "Jacob. Entry number 53"
+        verification: verified
+      - id: father
+        box: { x: 0.50, y: 0.28, w: 0.28, h: 0.22 }
+        original: "Vater Georg Widmer"
+        translation: "Father: Georg Widmer"
+        verification: verified
+      - id: mother
+        box: { x: 0.50, y: 0.50, w: 0.30, h: 0.32 }
+        original: "Mutter Margaretha Gebohr. Flaig."
+        translation: "Mother: Margaretha, née Flaig."
+        verification: verified
+
+  - id: wittenberg-bapt-friederike-irion-1831
+    title: Baptism of Friederike Irion
+    subtitle: Wittenberg Lutheran register · 7 July 1831
+    place: Wittenberg, Bessarabia
+    date: 7 Jul 1831
+    register: Wittenberg Lutheran baptisms, 1816–1855
+    film: "1766619 Item 6"
+    page: "84"
+    image_ref: "FamilySearch image 410"
+    catalog_url: https://www.familysearch.org/en/search/catalog/489648
+    source: fs-img-wittenberg-bapt-1766619
+    image: records/wittenberg-p84-friederike-irion.jpg
+    people: [friederika-irion, friedrich-irion, anna-maria-schlenker]
+    summary: >-
+      Parish entry for Friederike, daughter of Friedrich Irion and Anna Maria
+      geb. Schlenker. The family chart keeps a February display date; the
+      register itself reads July (see her person page).
+    lines:
+      - id: date
+        box: { x: 0.16, y: 0.52, w: 0.18, h: 0.36 }
+        original: "1831 / Juli d. 7ten"
+        translation: "1831 / the 7th of July"
+        verification: verified
+      - id: child
+        box: { x: 0.35, y: 0.52, w: 0.16, h: 0.32 }
+        original: "Friederike"
+        translation: "Friederike"
+        verification: verified
+      - id: parents
+        box: { x: 0.52, y: 0.48, w: 0.26, h: 0.42 }
+        original: "Friedrich Irion, dessen Ehefrau Anna Maria geb. Schlenker."
+        translation: "Friedrich Irion, his wife Anna Maria, née Schlenker."
+        verification: verified

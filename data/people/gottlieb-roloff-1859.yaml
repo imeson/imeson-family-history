@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gottlieb-roloff-1859
+name: Gottlieb Roloff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1 May 1859"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: samuel-roloff-1832
+  mother: justina-fredrich
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884093/2 p81 #45 (P)."
+sources: [o3-bes185xb]

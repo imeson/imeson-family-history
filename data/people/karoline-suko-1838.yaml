@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karoline-suko-1838
+name: Karoline Suko
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Karoline Sucho
+birth:
+  date: "18 Jul 1838"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1882648/2 p59 #40; baptised 18 Jul (P)."
+sources: [o3-bes183xb]

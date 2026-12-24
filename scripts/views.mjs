@@ -30,7 +30,7 @@ const spell = n => NUMBER[n] || String(n);
 const asText = x => typeof x === 'string' ? x : Object.entries(x || {}).map(([k, v]) => k + (v != null && v !== '' ? ': ' + v : '')).join(' ');
 const eventText = e => [e?.date, e?.place].filter(Boolean).join(', ');
 
-export function createViews({ config, people, sources, stories, frontPage, origins, children, spouses, siblingsOf, lifespan, main, extra }) {
+export function createViews({ config, people, sources, stories, frontPage, origins, children, spouses, siblingsOf, lifespan, main, extra, documentsByPerson = new Map(), lifeMapIds = new Set() }) {
   const href = id => '/people/' + id + '/';
   const srcs = list => [...new Set(list || [])].map(s => sources.get(s)).filter(Boolean).map(s => ({ id: s.id, title: s.title, url: s.url }));
   const portraitOf = p => {
@@ -122,6 +122,14 @@ export function createViews({ config, people, sources, stories, frontPage, origi
       notesHtml: p.notes ? linkify(p.notes) : '',
       audio: (p.audio || []).map(a => ({ title: a.title || 'Audio', url: a.url, source: srcs([a.source])[0] || null })),
       images: (p.images || []).map(im => ({ src: '/' + im.file, caption: im.caption || '', photo: String(im.file).startsWith('photos/'), portrait: !!im.portrait, source: srcs([im.source])[0] || null })),
+      documents: (documentsByPerson.get(id) || []).map(d => ({
+        id: d.id,
+        title: d.title,
+        subtitle: d.subtitle || '',
+        href: '/documents/' + d.id + '/',
+        image: '/' + d.image,
+      })),
+      lifeMapHref: lifeMapIds.has(id) ? '/migrations/?person=' + encodeURIComponent(id) : null,
       sources: srcs(used),
       editUrl: config.repoUrl ? config.repoUrl.replace(/\/$/, '') + '/edit/' + (config.branch || 'main') + '/data/people/' + id + '.yaml' : null,
     };

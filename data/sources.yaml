@@ -2502,7 +2502,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-S4G1
     type: familysearch
   - id: fs-img-skarstad-births-1828-bjorklund
-    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Drng. Johannes Petersson and Maja Jonasd. Björklund of Borghem Skatteg., born 18 baptised 22"
+    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Torp. Johannes Petersson and Maja Lena Björklund of Berghem Skatteg., born 18 baptised 22"
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-9KWX
     type: familysearch
   - id: fs-img-olmstad-births-1829-johanna
@@ -2954,7 +2954,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023773_00025
     type: record
   - id: ra-skarstad-c4-1828-maja-stina
-    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Drng. Johannes Petersson H. Maja Jonasd. Björklund 18 år' at Borghem Skattegård; godparents include 'Dr. Carl Björklund i Hultås torp'"
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Torp. Johannes Petersson H. Maja Lena Björklund 18 år' at Berghem Skattegård"
     url: https://sok.riksarkivet.se/bildvisning/C0023092_00086
     type: record
   - id: census1950-tyler-mary-riviere
@@ -3213,3 +3213,91 @@ sources:
     title: "Kulm Community Homeland Book (Black Sea German Research)"
     url: https://www.blackseagr.org/pdfs/konrad/Kulm%20Community%20Homeland%20Book.pdf
     type: compiled
+
+  - id: o3-bess-early-births
+    title: "Odessa3: Bessarabian Village Birth Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/births.txt
+    type: church-index
+  - id: o3-bess-early-marriage
+    title: "Odessa3: Bessarabian Village Marriage Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/marriage.txt
+    type: church-index
+  - id: o3-bess-koblenz-kloest
+    title: "Odessa3: Koblenz EWZ ancestor cards (Kloest extraction)"
+    url: http://www.odessa3.org/collections/bess/koblenz/link/kloest.txt
+    type: index
+  - id: o3-bes184xb
+    title: "Odessa3: Bessarabia births 184x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes184xb.txt
+    type: church-index
+  - id: o3-bes185xb
+    title: "Odessa3: Bessarabia births 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xb.txt
+    type: church-index
+  - id: o3-bes185xd
+    title: "Odessa3: Bessarabia deaths 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xd.txt
+    type: church-index
+  - id: o3-bes186xb
+    title: "Odessa3: Bessarabia births 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xb.txt
+    type: church-index
+  - id: o3-bes186xd
+    title: "Odessa3: Bessarabia deaths 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xd.txt
+    type: church-index
+  - id: o3-bes187xb
+    title: "Odessa3: Bessarabia births 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xb.txt
+    type: church-index
+  - id: o3-bes187xd
+    title: "Odessa3: Bessarabia deaths 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xd.txt
+    type: church-index
+  - id: o3-bes188xb
+    title: "Odessa3: Bessarabia births 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xb.txt
+    type: church-index
+  - id: o3-bes188xd
+    title: "Odessa3: Bessarabia deaths 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xd.txt
+    type: church-index
+
+  - id: fs-img-wittenberg-bapt-1766619
+    title: "FamilySearch: Wittenberg Lutheran Parish Register, Baptisms 1816–1855, film 1766619 Item 6 (DGS 008004094); catalog 489648. Visually verified 2026-12-23 for Johannes Finkbeiner (image 386 / p. 37), Jacob Widmer (image 397 / p. 58), and Friederike Irion (image 410 / p. 84)"
+    url: https://www.familysearch.org/en/search/catalog/489648
+    type: familysearch
+  - id: fs-img-bess-dup-1835-rauther
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1835 (St. Petersburg Consistory), film 1882645 Item 2 (DGS 004156086), image 306, p. 101 No. 56: Gottlieb Rauther, born 11 Feb baptized 13 Feb 1835, Kulm; parents Johann Rauther and Catharina geb. Bautz (index 1:1:XTD5-MTY). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-B9D
+    type: familysearch
+  - id: fs-img-bess-dup-1851-finkbeiner
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1851 (St. Petersburg Consistory), film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, Malojaroslawetz; parents Johann Finkbeiner and Katharina geb. Hartmann (index 1:1:VT91-1RD). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN
+    type: familysearch
+
+  # Pass 17 — Gustaf Hackerson Swedish primary + Iowa vital/obituary; Wilkes Revier court minute
+  - id: ra-tofteryd-c4-gustaf-1851
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/4 (1835–1860), C0023369, image 83 (left page, ~p. 138 P): Gustaf, born and baptised 6 Nov 1851 at Boarp; legitimate son of hemmansägare Håkan Johansson and Stina Caja Håkansdotter, age 32"
+    url: https://sok.riksarkivet.se/bildvisning/C0023369_00083
+    type: record
+  - id: ra-tofteryd-ai18-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/18 (1851–1855), C0023354, p. 36 (Boarp), image 49: Håkan Johansson (b. 13 Oct 1809 Tofteryd), Stina Caja Håkansdotter (b. 28 Nov 1818 Fryeled/Fryele), and children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf (b. 6 Nov 1851), Wilhelmina (b. 1854, P)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023354_00049
+    type: record
+  - id: aca-appeal-1928-gust-hackerson
+    title: "Albert City Appeal (Albert City, Buena Vista Co., Iowa), 18 Oct 1928, p. 1: Gust Hackerson obituary (born 6 Nov 1851 Skillingaryd, Småland; emigrated 1869; married Mathilda Peterson 24 Apr 1878; moved Laurens 1892 / Albert City 1911; died 12 Oct 1928; buried Fairfield). Storm Lake Register, 18 Oct 1928, p. 3 is a verbatim reprint (one source)"
+    url: http://albertcity.advantage-preservation.com/viewer/?fn=albert_city_appeal_usa_iowa_albert_city_19281018_english_1
+    type: obituary
+  - id: laurens-vr-hackerson-marriage-1893
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 86, image 94: \"Gust Hackerson and Mary Carlson, January 7, 1893\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_94
+    type: record
+  - id: laurens-vr-olga-birth-1896
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 49, image 525: \"Olga 4-24-1896, Mary Carlson, Gust Hackerson\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_525
+    type: record
+  - id: fs-img-wilkes-reviere-1822-minutes
+    title: "Georgia. Court of Ordinary (Wilkes County), Minutes, 1799–1827, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (\"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600 (catalog koha:159132)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YG-29PJ-X?view=fullText&lang=en&i=0&cat=koha%3A159132
+    type: record

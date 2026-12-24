@@ -3,7 +3,10 @@ id: friedricka-brunsch
 name: Friedricka (Brunsch) Suko
 sex: F
 living: false
-confidence: U
+confidence: P
+also_known_as:
+  - Friederika Brunsch
+  - Friederike Brunsch
 birth:
   date: "1813"
   place: Poland
@@ -15,4 +18,14 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 spouses:
   - person: joachim-suko
-sources: [bonnie-roloff-ancestor-chart]
+    marriage:
+      date: 23 Feb 1831
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [o3-bess-early-marriage]
+facts:
+  - type: Marriage (index)
+    text: "Odessa3 early Bessarabian marriages: 'Suko, Joachim 23 Feb 1831 Brunsch, Friederika Tarutino'; film 1766564-2 p8 (P)."
+    confidence: P
+    sources: [o3-bess-early-marriage]
+sources: [bonnie-roloff-ancestor-chart, o3-bess-early-marriage]

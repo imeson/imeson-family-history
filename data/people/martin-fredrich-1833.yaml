@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martin-fredrich-1833
+name: Martin Fredrich
+sex: M
+living: false
+confidence: P
+birth:
+  date: "30 Oct 1833"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: gottlieb-fredrich
+  mother: eva-christina-banko
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1883193/2 p102 #44; baptised 5 Nov (P)."
+sources: [o3-bes183xb]

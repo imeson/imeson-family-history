@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-petersson-berghem
+name: Johannes Petersson
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: maja-lena-bjorklund
+facts:
+  - type: Birth register (daughter)
+    text: "Named as father, 'Torp. Johannes Petersson' (torpare, a crofter), in the Skärstad birth register entry for Maja Stina, born 18 Feb 1828 (C:4, p. 159, No. 9)."
+    confidence: C
+    sources: [ra-skarstad-c4-1828-maja-stina]
+  - type: Residence
+    text: Berghem Skattegård, Skärstad, Jönköping, Sweden, in February 1828.
+    confidence: C
+    sources: [ra-skarstad-c4-1828-maja-stina]
+open_questions:
+  - Find his birth and parents in the Skärstad household books for Berghem Skattegård, about 1825-1830.
+sources: [ra-skarstad-c4-1828-maja-stina]

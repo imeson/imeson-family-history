@@ -9,34 +9,55 @@ also_known_as:
   - Gus Hackerson
 birth:
   date: 6 Nov 1851
-  place: Sweden
+  place: Boarp, Tofteryd parish, Jönköping County, Småland, Sweden
   confidence: C
-  sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7]
+  sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp, aca-appeal-1928-gust-hackerson, fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7]
 death:
   date: 12 Oct 1928
   place: Albert City, Buena Vista Co., Iowa
-  confidence: P
-  sources: [fs-LZVY-QP6]
+  confidence: C
+  sources: [aca-appeal-1928-gust-hackerson, fs-LZVY-QP6]
 burial:
   place: Fairfield Cemetery, Albert City, Iowa
-  confidence: P
-  sources: [fs-LZVY-QP6]
+  confidence: C
+  sources: [aca-appeal-1928-gust-hackerson, fs-LZVY-QP6]
 parents:
   father: hakan-johannesson
   mother: stina-kajsa-hakansdotter
-  confidence: P
+  confidence: C
+  sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp, fs-Q292-4XB8]
 spouses:
   - name: Mathilda Mari Malinda Peterson
-    note: First wife; married 24 Apr 1878 in Paxton, Illinois (Illinois County Marriages); children Minnie and Martin. She was born Indiana per the 1880 census.
+    note: First wife; married 24 Apr 1878 in Paxton, Illinois (Illinois County Marriages); children Minnie and Martin. She was born Indiana per the 1880 census. Died 1885 per the 18 Oct 1928 Albert City Appeal obituary.
     confidence: C
-    sources: [fs-Q292-4XB8, fs-MXJF-LCM]
+    sources: [fs-Q292-4XB8, fs-MXJF-LCM, aca-appeal-1928-gust-hackerson]
   - person: maria-christina-carlson
     marriage:
       date: 7 Jan 1893
       place: Laurens, Pocahontas Co., Iowa
       confidence: C
-      sources: [fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QP6]
+      sources: [laurens-vr-hackerson-marriage-1893, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, aca-appeal-1928-gust-hackerson, fs-LZVY-QP6]
 facts:
+  - type: Birth
+    text: "Tofteryd C I/4 (1835–1860), image 83: born and baptised 6 Nov 1851 at Boarp; legitimate son of hemmansägare Håkan Johansson and Stina Caja Håkansdotter, age 32. Americanized surname \"Hackerson\" is probably from the patronymic Håkansson (P)."
+    confidence: C
+    sources: [ra-tofteryd-c4-gustaf-1851]
+  - type: Household
+    text: "Tofteryd A I/18 (1851–1855), p. 36, Boarp: Gustaf (b. 6 Nov 1851) in the household of Håkan Johansson and Stina Caja Håkansdotter with siblings Carl Johan, Johanna Maria, August (†), Anders Johan, and Wilhelmina (siblings named in the book only — not separate person pages)."
+    confidence: C
+    sources: [ra-tofteryd-ai18-boarp]
+  - type: Obituary
+    text: "Albert City Appeal, 18 Oct 1928, p. 1 (Storm Lake Register same day, p. 3, verbatim reprint): born 6 Nov 1851 in Skillingaryd, Småland, Sweden; emigrated 1869 to Paxton, Illinois; married Mathilda Peterson 24 Apr 1878 (children Minnie & Martin; Mathilda d. 1885); moved to Laurens, IA in 1892 and Albert City in 1911; died Friday 12 Oct 1928 (age 76y 11m 6d); buried Fairfield Cemetery; survived by wife, two daughters, and \"two brothers in Sweden\" (probably Carl Johan & Anders Johan, P)."
+    confidence: C
+    sources: [aca-appeal-1928-gust-hackerson]
+  - type: Marriage (transcription)
+    text: "Laurens Vital Records 1872–2005, p. 86, image 94: \"Gust Hackerson and Mary Carlson, January 7, 1893\"."
+    confidence: C
+    sources: [laurens-vr-hackerson-marriage-1893]
+  - type: Child (transcription)
+    text: "Laurens Vital Records 1872–2005, p. 49, image 525: \"Olga 4-24-1896, Mary Carlson, Gust Hackerson\"."
+    confidence: C
+    sources: [laurens-vr-olga-birth-1896]
   - type: Census
     text: '1880 census, Patton Township, Ford Co., Illinois: "Gust Hackerson", 29, born Sweden, farmer; wife Tilda, 22, Indiana; daughter Minnie, 1 month.'
     confidence: C
@@ -50,14 +71,16 @@ facts:
     confidence: C
     sources: [fs-M8B3-FJ7]
   - type: Immigration
-    text: Arrived 1868 per the 1920 census.
+    text: Arrived 1868 per the 1920 census; the 18 Oct 1928 Albert City Appeal obituary says emigrated 1869 to Paxton, Illinois.
     confidence: C
-    sources: [fs-M8B3-FJ7]
+    sources: [fs-M8B3-FJ7, aca-appeal-1928-gust-hackerson]
   - type: Census
     text: 'Iowa state census 1895, Pocahontas Co.: "Gust Hackerson", 43, with Marry, Minnie, Mortin and Albert.'
     confidence: C
     sources: [fs-VTQC-CLH]
-notes: "Olga's father. Sweden birth confirmed by the 1880, 1910 and 1920 censuses (C). Parents named only on the 1878 Paxton marriage to Matilda Peterson (\"Haken Johanson\" and \"Stina K. Hakansdotter\")—P, and no Swedish record yet names Gustaf as their son. Second marriage to Maria Christina Carlson produced Albert and Olga of the Albert City / Laurens community."
-open_questions:
-  - A Swedish baptism or household book naming Gustaf (b. 6 Nov 1851) under Håkan and Stina (no 1851 entry found in opened Tofteryd sources).
-sources: [fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7, fs-Q292-4XB8, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QP6]
+conflicts:
+  - "Marriage to Maria Christina Carlson: displayed date kept as 7 Jan 1893 (Laurens Vital Records transcription and county marriage index). The 18 Oct 1928 Albert City Appeal obituary says he married her in 1892."
+  - "Immigration year: 1868 (1920 census) vs 1869 (1928 Albert City Appeal obituary)."
+  - "Birthplace wording: baptism at Boarp, Tofteryd parish (C); 1928 obituary says Skillingaryd, Småland — Boarp is next to Skillingaryd (P for the obituary place-name)."
+notes: "Olga's father. Swedish birth and parents confirmed from Tofteryd C I/4 and A I/18 (C). Second marriage to Maria Christina Carlson produced Albert and Olga of the Albert City / Laurens community."
+sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp, aca-appeal-1928-gust-hackerson, laurens-vr-hackerson-marriage-1893, laurens-vr-olga-birth-1896, fs-MXJF-LCM, fs-MGM1-39W, fs-M8B3-FJ7, fs-Q292-4XB8, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QP6]

@@ -1,16 +1,17 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: hakan-johannesson
-name: Håkan Johannesson
+name: Håkan Johansson
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
+  - Håkan Johannesson
   - Haken Johanson (1878 Illinois marriage)
 birth:
   date: 13 Oct 1809
   place: Tofteryd, Jönköping, Sweden
-  confidence: P
-  sources: [fs-LX77-2PS]
+  confidence: C
+  sources: [ra-tofteryd-ai18-boarp]
 death:
   date: 2 Aug 1892
   place: Tofteryd, Jönköping, Sweden
@@ -23,5 +24,18 @@ spouses:
       place: Tofteryd, Jönköping, Sweden
       confidence: P
       sources: [fs-LX77-2PS]
-notes: "Named as father of Gustaf Hackerson on the 1878 Paxton, Illinois, marriage (\"Haken Johanson\")—the only opened record that ties him to Gustaf (P). Tofteryd household books confirm a Håkan Johannesson of that parish with other children, but no opened Swedish record names Gustaf."
-sources: [fs-Q292-4XB8, fs-LX77-2PS]
+facts:
+  - type: Occupation
+    text: "Hemmansägare (farm owner) at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden (C I/4 image 83; A I/18 p. 36)."
+    confidence: C
+    sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp]
+  - type: Household
+    text: "Tofteryd A I/18 (1851–1855), p. 36, Boarp: Håkan Johansson (b. 13 Oct 1809 Tofteryd) with wife Stina Caja Håkansdotter and children Carl Johan (b. 25 Dec 1837), Johanna Maria (b. 7 Mar 1839), August (b. 21 Nov 1843, marked † deceased), Anders Johan (b. 17 Mar 1848), Gustaf (b. 6 Nov 1851), and Wilhelmina (b. 1854, P). Siblings of Gustaf are named in the household book only — not given separate person pages."
+    confidence: C
+    sources: [ra-tofteryd-ai18-boarp]
+  - type: Child
+    text: "Named as father of Gustaf, born and baptised 6 Nov 1851 at Boarp (Tofteryd C I/4 image 83)."
+    confidence: C
+    sources: [ra-tofteryd-c4-gustaf-1851]
+notes: "Father of Gustaf Hackerson. Swedish surname form Johansson on the 1851 birth record; Americanized \"Hackerson\" is probably from the patronymic Håkansson (P). Named \"Haken Johanson\" on Gustaf's 1878 Paxton marriage. Death date remains from FamilySearch tree LX77-2PS (P) — no Swedish death book opened here."
+sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-Q292-4XB8, fs-LX77-2PS]
