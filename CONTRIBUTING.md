@@ -12,6 +12,8 @@ website.
 | Every source (record, obituary, census, book, website) | `data/sources.yaml` |
 | Regional place hubs for the Migrations map | `data/places.yaml` |
 | Front page: greeting, featured stories, journey map | `data/front-page.yaml` |
+| Interactive primary-document scans (tap-to-read) | `data/documents.yaml` + crops in `static/records/` |
+| Narrative story chapters for family readers | `data/chapters.yaml` |
 | Small images of key records | `static/records/` |
 | Site title, start person, family-line colours | `site.config.json` |
 

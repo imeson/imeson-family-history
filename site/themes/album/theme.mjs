@@ -25,10 +25,13 @@ const BOUGH = i => 99 + 149 * i, LIMB = i => (BOUGH(2 * i) + BOUGH(2 * i + 1)) /
 
 export function createTheme(site) {
   function head({ title, desc = '', extraHead = '', lockZoom = false }) {
+    // Apply large-text class before paint to avoid a flash of unscaled type.
+    const largeTextBoot = '<script>(function(){try{if(localStorage.getItem("fh-large-text")==="1")document.documentElement.classList.add("large-text")}catch(e){}})()<\/script>';
     return '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1' + (lockZoom ? ',maximum-scale=1,user-scalable=no' : '') + ',viewport-fit=cover">'
       + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '">' + (site.noindex ? '<meta name="robots" content="noindex">' : '')
       + '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
       + '<link rel="preload" href="' + A + 'fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
+      + largeTextBoot
       + '<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="' + A + 'album.css">'
       + '<script src="' + A + 'album.js" defer></script>' + extraHead;
   }
@@ -38,6 +41,7 @@ export function createTheme(site) {
     const [input, list] = treeSearch ? ['q', 'results'] : ['site-q', 'site-results'];
     return '<header class="top"><a class="brand" href="/">' + esc(site.title) + '</a>'
       + '<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Contents</button>'
+      + '<button type="button" class="text-size-btn" id="text-size-btn" aria-pressed="false" title="Larger text" aria-label="Larger text">A+</button>'
       + '<div class="searchbox"><input id="' + input + '" type="search" placeholder="' + (treeSearch ? 'Find someone on the tree' : 'Name, place or year') + '" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="' + list + '" aria-label="' + (treeSearch ? 'Find someone on the tree' : 'Search the family by name, place or year') + '">'
       + '<ul id="' + list + '" role="listbox" aria-label="Search results" hidden></ul></div>'
       + '<nav id="site-nav" aria-label="Site">' + site.nav.map(n => '<a href="' + esc(n.href) + '"' + (n.href === current ? ' aria-current="page"' : '') + '>' + esc(n.label) + '</a>').join('') + '</nav></header>';
@@ -120,13 +124,23 @@ export function createTheme(site) {
       + (p.siblings.length ? '<section class="folk"><h2>Brothers and sisters</h2><ul>' + p.siblings.map(relative).join('') + '</ul></section>' : '')
       + '</div>';
 
+    const crumbBits = [
+      '<a href="' + esc(p.treeHref) + '">Show on tree</a>',
+      ...p.openTrees.map(t => '<a href="' + esc(t.href) + '">Open ' + esc(t.label) + '</a>'),
+      p.lifeMapHref ? '<a href="' + esc(p.lifeMapHref) + '">View life map</a>' : '',
+      '<button type="button" class="print-btn crumb-btn no-print" data-print>Print / Save PDF</button>',
+    ].filter(Boolean);
     const right = '<div class="page-right"><div class="person-head"><div><h1>' + name(p.name) + '</h1><p class="sub">'
       + [esc(p.lifespan), p.relation ? esc(p.relation) : '', p.branch ? '<span class="branch"><i style="background:' + esc(p.branch.color) + '"></i>' + esc(p.branch.label) + ' line</span>' : ''].filter(Boolean).join('<br>') + '</p></div>'
       + (p.confidence ? '<div class="seal seal-' + esc(p.confidence) + '" title="' + esc(CONFMEANS[p.confidence]) + '"><span>Overall</span><b>' + esc(CONFTXT[p.confidence]) + '</b></div>' : '') + '</div>'
-      + '<p class="crumbs"><a href="' + esc(p.treeHref) + '">Show on tree</a>' + p.openTrees.map(t => ' <a href="' + esc(t.href) + '">Open ' + esc(t.label) + '</a>').join('') + (p.inTree ? '' : ' <span class="muted">(not drawn on the tree; use the links on this page)</span>') + '</p>'
+      + '<p class="crumbs">' + crumbBits.join(' ') + (p.inTree ? '' : ' <span class="muted">(not drawn on the tree; use the links on this page)</span>') + '</p>'
       + divider
       + (p.living ? '<p class="living">Living: names, places and years only.</p>' : '')
       + told
+      + (p.documents?.length ? '<section class="person-docs"><h2>Interactive documents</h2><div class="doc-previews">'
+        + p.documents.map(d => '<a class="doc-preview" href="' + esc(d.href) + '"><img loading="lazy" src="' + esc(d.image) + '" alt=""><span><b>' + name(d.title) + '</b>'
+          + (d.subtitle ? '<span class="muted">' + esc(d.subtitle) + '</span>' : '') + '</span></a>').join('')
+        + '</div></section>' : '')
       + '<section class="evidence"><h2>How sure are we?</h2>' + (p.evidence.length ? '<p class="muted hint">Click a line to see the records behind it.</p>' + p.evidence.map(evidenceRow).join('') : '<p class="muted">No dates or places recorded yet.</p>') + '</section>'
       + (p.origin ? '<p class="origin-line"><b>Origin:</b> ' + p.origin.flagHtml + ' ' + esc(p.origin.label) + ' ' + word(p.origin.confidence) + ' <span class="muted">' + esc(p.origin.reason) + '</span></p>' : '')
       + (p.alsoKnownAs.length ? '<p class="aka"><b>Also recorded as:</b> ' + p.alsoKnownAs.map(esc).join('; ') + '</p>' : '')
@@ -134,8 +148,8 @@ export function createTheme(site) {
 
     const pics = p.images.filter(im => !im.portrait || im.source || im.caption);
     const below = lines(
-      block('Where the records disagree', p.conflicts.length ? '<ul>' + p.conflicts.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '', 'slip'),
-      block('Still looking for', p.questions.length ? '<ul>' + p.questions.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '', 'slip'),
+      block('Where the records disagree', p.conflicts.length ? '<ul>' + p.conflicts.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '', 'slip print-open'),
+      block('Still looking for', p.questions.length ? '<ul>' + p.questions.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '', 'slip print-open'),
       block('Notes', p.notesHtml ? '<p class="story">' + p.notesHtml + '</p>' : ''),
       block('Audio', p.audio.map(a => '<div class="audio"><p><b>' + esc(a.title) + '</b>' + (a.source ? ' <a href="' + esc(a.source.url) + '" rel="noopener">Source</a>' : '') + '</p>' + (a.url ? '<audio controls preload="none" src="' + esc(a.url) + '"></audio><p class="muted small"><a href="' + esc(a.url) + '" rel="noopener">Open audio file</a></p>' : '') + '</div>').join('')),
       block(p.images.some(im => im.photo) ? 'Photos and records' : 'Records', pics.length ? '<div class="scraps">' + pics.map(im => '<figure class="' + (im.photo ? 'photo' : 'record') + '"><a href="' + esc(im.src) + '"><img loading="lazy" src="' + esc(im.src) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' <a href="' + esc(im.source.url) + '" rel="noopener">Source</a>' : '') + '</figcaption></figure>').join('') + '</div>' : ''),
@@ -144,7 +158,7 @@ export function createTheme(site) {
     return page({
       title: p.name + ' | ' + site.title, desc: [p.name, p.lifespan].filter(Boolean).join(' '),
       body: '<main class="person"><div class="spread">' + left + right + '</div><div class="below">' + below
-        + '<p class="edit">' + (p.editUrl ? '<a href="' + esc(p.editUrl) + '">Suggest a correction to this person</a>' : 'Data file: <code>data/people/' + esc(p.id) + '.yaml</code>') + '</p></div></main>',
+        + '<p class="edit no-print">' + (p.editUrl ? '<a href="' + esc(p.editUrl) + '">Suggest a correction to this person</a>' : 'Data file: <code>data/people/' + esc(p.id) + '.yaml</code>') + '</p></div></main>',
     });
   }
 
