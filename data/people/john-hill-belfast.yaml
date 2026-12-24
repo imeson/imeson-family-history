@@ -11,7 +11,7 @@ open_questions:
 notes: "Father of Dr. Robert Hill (born Belfast 1868), as named on Robert's Find a Grave memorial. One source only."
 facts:
   - type: Birth record (possible)
-    text: "The County Down index entry for a Robert born 9 Apr 1866 to Sarah Sales of Bangor may be his son. It does not name the father; the full civil record should."
+    text: "The County Down index entry for a Robert born 9 Apr 1866 to Sarah Sales of Bangor may be his son. It gives neither the child's surname nor a father, and the birth may have been registered with no father named."
     confidence: U
     sources: [rosdavies-sailes]
 sources: [fag-35949254]
