@@ -3275,6 +3275,22 @@ sources:
     title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1851 (St. Petersburg Consistory), film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, Malojaroslawetz; parents Johann Finkbeiner and Katharina geb. Hartmann (index 1:1:VT91-1RD). Visually verified 2026-12-23"
     url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN
     type: familysearch
+  - id: yprs-howden-32
+    title: "The Registers of the Parish of Howden, Yorkshire Parish Register Society vol. 32 (1909): burials 1659–1723, marriages and baptisms about 1703–1725; text search for Iveson and Imeson"
+    url: https://archive.org/details/registersofparis32howd
+    type: book
+  - id: jowitt-howden-coverage
+    title: "Jowett One-Name Study: coverage and gaps of the printed Howden registers"
+    url: http://www.jowitt1.org.uk/prhowd01.htm
+    type: web
+  - id: grewelthorpe-imeson
+    title: "Grewelthorpe Family History: Imeson family of Masham and Kirkby Malzeard"
+    url: https://www.grewelthorpe.org.uk/family-history/imeson-family
+    type: tree
+  - id: wikitree-imeson-surname
+    title: "WikiTree: Imeson surname list (seen as a search summary only)"
+    url: https://www.wikitree.com/genealogy/IMESON
+    type: tree
 
   # Pass 17 — Gustaf Hackerson Swedish primary + Iowa vital/obituary; Wilkes Revier court minute
   - id: ra-tofteryd-c4-gustaf-1851
