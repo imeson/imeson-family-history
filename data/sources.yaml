@@ -3078,6 +3078,142 @@ sources:
     url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
     type: book
 
+  # Riviere line, Wilkes and Upson Co., Georgia (Dec 2026)
+  - id: combs-wilkes-deed-1789
+    title: "Combs &c. Families of Wilkes Co., Georgia: abstract of Deed Book BB, p. 36, Francis Smith to Hickerson Cosby, 2 Apr 1789, land adjoining George Greshem, John Combs and Richard Revear"
+    url: https://combs-families.org/combs/records/ga/wilkes/
+    type: index
+  - id: wilkes-inferior-court-1798-1811
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1798-1811 (abstracts): Lawson and Richard Reviere, p. 399, Aug 1809"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1798-1811.htm
+    type: index
+  - id: wilkes-inferior-court-1811-1817
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1811-1817 (abstracts): Richard Reviere, security, p. 88, 1814"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1811-1817.htm
+    type: index
+  - id: wilkes-tax-digest-1785
+    title: "Wilkes Co. GAGenWeb: Remnant Tax Digest 1785, Capt. McCain's District: Richard Reviere"
+    url: https://thegagenweb.com/gawilkes/Records/Tax_Digest_1785.htm
+    type: index
+  - id: wilkes-original-papers-fm
+    title: "Wilkes Co. GAGenWeb: Original Papers F-M (estate abstracts): George Gresham Sr., sale 22 Feb 1817"
+    url: https://thegagenweb.com/gawilkes/Records/Original_Papers_FM.htm
+    type: index
+  - id: wolfe-henry-l-river
+    title: "Janet and Robert Wolfe Genealogy: Henry L River (1774-1845), son of John Riveer and Mary Lawson"
+    url: https://websites.umich.edu/~bobwolfe/gen/person/g45758.htm
+    type: tree
+  - id: cherokee-lottery-17-1
+    title: "James F. Smith, The Cherokee Land Lottery (1832), 17th District, 1st Section: Milton Reviere, 494th, Upson, lot 118"
+    url: https://accessgenealogy.com/georgia/17th-district-1st-section-cherokee.htm
+    type: book
+
+  # Katie's other lines (Dec 2026)
+  - id: zimbelmann-flaig
+    title: "Zimbelmann database: Christoph Flaig and Maria Flaig, family sheet F79801"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79801&tree=tree1
+    type: compiled
+  - id: zimbelmann-baesch
+    title: "Zimbelmann database: Andreas Baesch and Maria Agnes Wolf, family sheet F41374"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41374&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner
+    title: "Zimbelmann database: Jakob Widmer and Anna Wößner, family sheet F41367"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41367&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner-parents
+    title: "Zimbelmann database: Georg Wößner and Anna Jäckle, family sheet F88452"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F88452&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion
+    title: "Zimbelmann database: Johann Friedrich Irion and Anna Maria Schlenker, family sheet F39907"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F39907&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion-1792
+    title: "Zimbelmann database: Samuel Irion and Maria Elisabeth Neipp, family sheet F79343"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79343&tree=tree1
+    type: compiled
+  - id: zimbelmann-widmer-irion
+    title: "Zimbelmann database: Jakob Widmer (1826) and Friederika Irion, family sheet F41822"
+    url: http://www.uwe-zimbelmann.de/familygroup.php?familyID=F41822&tree=tree1
+    type: compiled
+  - id: egf-margaretha-flaig
+    title: "Eine große Familie (von Goetze): Margaretha Flaig and her ancestors"
+    url: https://www.einegrossefamilie.de/person.php?p=27243&sprache=de
+    type: compiled
+  - id: zimbelmann-martin-flaig
+    title: "Zimbelmann database: Martin Flaig (1731-1810)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232053&tree=tree1
+    type: compiled
+  - id: zimbelmann-hackenjoos
+    title: "Zimbelmann database: Anna Hackenjoos (1739-1798)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232054&tree=tree1
+    type: compiled
+  - id: zimbelmann-jakob-flaig
+    title: "Zimbelmann database: Jakob Flaig (1731-1765)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232050&tree=tree1
+    type: compiled
+  - id: egf-flaig-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Margaretha Flaig"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=27243&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-christina-baesch
+    title: "Eine große Familie (von Goetze): Christina Baesch, descendants"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=stammbaum_tabelle&person_id=28617&anzahl_generationen=3&sprache=de
+    type: compiled
+  - id: egf-widmer-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Johann Georg Widmer (1790)"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=31543&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-friederike-irion
+    title: "Eine große Familie (von Goetze): Friederike Irion (1831-1906)"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=person_zeigen&person_id=27284&sprache=de
+    type: compiled
+  - id: geneanet-bohnet-widmer
+    title: "Geneanet, Michael Bohnet: Johann Georg Widmer (1790-1841); cites the Jakobstal and Wittenberg family books"
+    url: https://gw.geneanet.org/corinne22?lang=de&n=widmer&p=johann+georg
+    type: compiled
+  - id: wittenberg-immigrants
+    title: "Wittenberg-Bessarabien.de: list of immigrants to Wittenberg (Widmer, Irion, Flaig)"
+    url: https://www.wittenberg-bessarabien.de/einwanderer-in-wittenberg/
+    type: web
+  - id: schwarzwald-emigrants
+    title: "Wittenberg-Bessarabien.de: Black Forest emigrants to Prussian Poland, 1799-1806"
+    url: https://www.wittenberg-bessarabien.de/schwarzw%C3%A4lder-auswanderer/
+    type: web
+  - id: wittenberg-vorfahren
+    title: "Wittenberg-Bessarabien.de: Meine Vorfahren (Irion, Flaig, Schlenker)"
+    url: https://www.wittenberg-bessarabien.de/meine-vorfahren/
+    type: web
+  - id: niermann-stemwede-names
+    title: "Wilhelm F. Niermann, list of emigrants from Stemwede, Westphalia: Emshoff, Bosse, Homburg"
+    url: https://hf-gen.de/wp-content/uploads/informationen/amerikanetz/Namensliste-Stemwede-Auswanderer.pdf
+    type: index
+  - id: fag-82041554
+    title: "Find a Grave: Charlotte Homburg Weiss (1831-1920) (seen as a search title only)"
+    url: https://www.findagrave.com/memorial/82041554/charlotte-weiss
+    type: grave
+  - id: confessional-robert-hill-2019
+    title: "Confessional Presbyterian, 2019: Robert Hill and the Sea"
+    url: https://confessional.org/blog/2019-robert-hill-and-the-sea
+    type: article
+  - id: rosdavies-sailes
+    title: "Ros Davies, Co. Down family history index: Sailes and Sales entries"
+    url: https://sites.rootsweb.com/~rosdavies/SURNAMES/S/SaSc.htm
+    type: index
+  - id: drefs-kulm-births-misc
+    title: "R. Drefs, Kulm (Bessarabia) births, miscellaneous years (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/drefs/kulm-births-misc.pdf
+    type: index
+  - id: stpete-kulm-births-184x
+    title: "St. Petersburg Lutheran registers: Kulm births 1840s (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/st-petes/kulm-births-184x.pdf
+    type: index
+  - id: kulm-homeland-book
+    title: "Kulm Community Homeland Book (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/konrad/Kulm%20Community%20Homeland%20Book.pdf
+    type: compiled
+
   - id: o3-bess-early-births
     title: "Odessa3: Bessarabian Village Birth Records, 1815-1832 (R. Drefs)"
     url: http://www.odessa3.org/collections/bess/early/link/births.txt
@@ -3155,3 +3291,29 @@ sources:
     title: "WikiTree: Imeson surname list (seen as a search summary only)"
     url: https://www.wikitree.com/genealogy/IMESON
     type: tree
+
+  # Pass 17 — Gustaf Hackerson Swedish primary + Iowa vital/obituary; Wilkes Revier court minute
+  - id: ra-tofteryd-c4-gustaf-1851
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/4 (1835–1860), C0023369, image 83 (left page, ~p. 138 P): Gustaf, born and baptised 6 Nov 1851 at Boarp; legitimate son of hemmansägare Håkan Johansson and Stina Caja Håkansdotter, age 32"
+    url: https://sok.riksarkivet.se/bildvisning/C0023369_00083
+    type: record
+  - id: ra-tofteryd-ai18-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/18 (1851–1855), C0023354, p. 36 (Boarp), image 49: Håkan Johansson (b. 13 Oct 1809 Tofteryd), Stina Caja Håkansdotter (b. 28 Nov 1818 Fryeled/Fryele), and children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf (b. 6 Nov 1851), Wilhelmina (b. 1854, P)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023354_00049
+    type: record
+  - id: aca-appeal-1928-gust-hackerson
+    title: "Albert City Appeal (Albert City, Buena Vista Co., Iowa), 18 Oct 1928, p. 1: Gust Hackerson obituary (born 6 Nov 1851 Skillingaryd, Småland; emigrated 1869; married Mathilda Peterson 24 Apr 1878; moved Laurens 1892 / Albert City 1911; died 12 Oct 1928; buried Fairfield). Storm Lake Register, 18 Oct 1928, p. 3 is a verbatim reprint (one source)"
+    url: http://albertcity.advantage-preservation.com/viewer/?fn=albert_city_appeal_usa_iowa_albert_city_19281018_english_1
+    type: obituary
+  - id: laurens-vr-hackerson-marriage-1893
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 86, image 94: \"Gust Hackerson and Mary Carlson, January 7, 1893\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_94
+    type: record
+  - id: laurens-vr-olga-birth-1896
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 49, image 525: \"Olga 4-24-1896, Mary Carlson, Gust Hackerson\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_525
+    type: record
+  - id: fs-img-wilkes-reviere-1822-minutes
+    title: "Georgia. Court of Ordinary (Wilkes County), Minutes, 1799–1827, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (\"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600 (catalog koha:159132)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YG-29PJ-X?view=fullText&lang=en&i=0&cat=koha%3A159132
+    type: record

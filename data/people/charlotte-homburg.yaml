@@ -22,11 +22,15 @@ facts:
     text: One of nine children; voyage to Texas took 13 weeks (typed family history).
     confidence: U
     sources: [mohr-family-history-typed]
-notes: "Lydia Weiss's mother. The thirteen-week crossing and Wehdem origin are family-compiled memories (U), waiting on church books and passenger lists."
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+  - type: Possible family
+    text: "Niermann's Stemwede emigrant list has a Johann Heinrich Homburg, born 24 Aug 1798 in Wehdem, emigrated 1866. A Henriette Homburg born Dreyer (1806) and four younger Homburgs born 1843-1850 left the same year. He could be the Henry Homburg named as Charlotte's father, joining children already in Texas, but his wife's name does not match Williamine and Charlotte is not on the list."
+    confidence: U
+    sources: [niermann-stemwede-names]
+notes: "Lydia Weiss's mother. Find a Grave lists her as Charlotte Homburg Weiss, 1831-1920 (seen as a search title only). The thirteen-week crossing and Wehdem origin are family-compiled memories (U), waiting on church books and passenger lists."
+sources: [niermann-stemwede-names, fag-82041554, mohr-family-history-typed, maydell-mohr-ancestor-chart]
 origin:
   flag: de
   confidence: P
   reason: German-born per family records (Wehdem, Westphalia, U for the village); married the Posen-born J. F. Weiss in Washington Co., Texas, in 1858 (county index, C) within the Wehdem-to-Washington County chain migration (the Emshoff family went the same way in 1858).
 open_questions:
-  - Wilhelm Niermann's Stemwede emigrant database (http://www.stemwedegenealogy.com/StemwedeEmigrantDatabase.pdf) should list a Homburg family from Wehdem; the PDF could not be downloaded in Dec 2026 (connection dropped).
+  - Wilhelm Niermann's Stemwede emigrant database (http://www.stemwedegenealogy.com/StemwedeEmigrantDatabase.pdf) should list a Homburg family from Wehdem; the PDF could not be downloaded in Dec 2026 (connection dropped). A names-only version was read on 23 Dec 2026 and does not list Charlotte.

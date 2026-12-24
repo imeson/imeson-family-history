@@ -1,0 +1,37 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christoph-flaig-1759
+name: Christoph Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 3 Nov 1759
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [wittenberg-immigrants, schwarzwald-emigrants]
+death:
+  date: 13 Feb 1850
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [wittenberg-immigrants]
+parents:
+  father: martin-flaig-1731
+  mother: anna-hackenjos
+  confidence: P
+  sources: [zimbelmann-flaig, egf-margaretha-flaig]
+spouses:
+  - person: maria-flaig-1762
+    marriage:
+      date: 13 Apr 1790
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-flaig, wittenberg-immigrants]
+facts:
+  - type: Emigration
+    text: "Emigrated in 1800 with his family of seven to Grömbach in Prussian Poland, then to Bessarabia in 1814-15. A cooper; the Wittenberg village history counts him among the founders of Grömbach and of Wittenberg, where he had farm 9."
+    confidence: P
+    sources: [wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren]
+conflicts:
+  - "Birth: 3 Nov 1759 (Wittenberg immigrant list) vs 3 Sep 1759 (Zimbelmann). Death: 13 Feb 1850 vs 13 Jan 1850 in the same two sources."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren, zimbelmann-flaig]

@@ -5,6 +5,7 @@ sex: M
 living: false
 confidence: P
 birth:
+  date: about Aug 1779
   place: Poland
   confidence: P
   sources:
@@ -16,5 +17,10 @@ death:
   sources:
     - brp-i18267
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+facts:
+  - type: Age at death
+    text: "Aged 73 years 5 months at his death on 6 Jan 1853, so born about August 1779."
+    confidence: P
+    sources: [brp-i18267]
 sources:
   - brp-i18267

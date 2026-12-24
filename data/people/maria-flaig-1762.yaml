@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-flaig-1762
+name: Maria (Flaig) Flaig
+sex: F
+living: false
+confidence: P
+birth:
+  date: 29 Oct 1762
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-flaig, schwarzwald-emigrants]
+death:
+  date: 14 Jan 1818
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-flaig]
+parents:
+  father: jakob-flaig-1731
+  mother: christina-weisser
+  confidence: P
+  sources: [zimbelmann-flaig]
+conflicts:
+  - "Maiden name: Flaig (Zimbelmann, both Wittenberg emigrant lists) vs Kugele (Eine große Familie)."
+notes: "Born a Flaig and married a Flaig. From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-flaig, schwarzwald-emigrants, wittenberg-immigrants]

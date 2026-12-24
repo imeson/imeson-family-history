@@ -18,21 +18,30 @@ death:
   sources: [bonnie-roloff-ancestor-chart]
 parents:
   father: andreas-widmer
-  confidence: U
+  mother: christina-baesch
+  confidence: P
+  sources: [zimbelmann-widmer, wittenberg-immigrants, geneanet-bohnet-widmer]
 spouses:
   - person: margaretha-flaig
     marriage:
       date: 5 Nov 1818
-      confidence: U
-      sources: [bonnie-roloff-ancestor-chart]
+      place: Wittenberg, Bessarabia
+      confidence: P
+      sources: [zimbelmann-widmer, geneanet-bohnet-widmer, bonnie-roloff-ancestor-chart]
+  - name: Friederika Schulz
+    note: First wife, died 1817 (Bohnet).
+  - name: Friederika Krause
+    note: Married 21 Jul 1841, a week before his death (Bohnet).
 facts:
   - type: Named on child's baptism
     text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 397 / book p. 58: named as \"Vater Georg Widmer\" of Jacob, b. 28 Feb 1826, mother Margaretha geb. Flaig (C). Visually verified on FamilySearch 2026-12-23."
     confidence: C
     sources: [fs-img-wittenberg-bapt-1766619]
   - type: Marriage
-    text: Married 5 Nov 1818 per Dick Suko ancestor chart (spouse name uncertain across taped seam; parish image later names Margaretha Flaig as mother of Jakob, 1826).
+    text: Married 5 Nov 1818 per Dick Suko ancestor chart (spouse name uncertain across taped seam; parish image later names Margaretha Flaig as mother of Jakob, 1826). Two compiled trees give the same date with Margaretha Flaig as the bride.
     confidence: U
     sources: [bonnie-roloff-ancestor-chart, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+conflicts:
+  - "Birth: 21 Jan 1790 (family chart, Zimbelmann) vs 21 Feb 1790 (Bohnet, Eine große Familie)."
 notes: "Wittenberg parish image lists Jakob Widmer's father as Georg with mother Margaretha Flaig (C), supporting identification with this Johann Georg."
-sources: [bonnie-roloff-ancestor-chart, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+sources: [zimbelmann-widmer, geneanet-bohnet-widmer, wittenberg-immigrants, egf-widmer-ancestors, bonnie-roloff-ancestor-chart, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

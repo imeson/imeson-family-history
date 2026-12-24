@@ -49,8 +49,16 @@ export function loadFamily(root) {
   if (storiesDoc && !Array.isArray(storiesDoc.stories)) errors.push('interesting-history.yaml: missing stories list');
   const stories = Array.isArray(storiesDoc?.stories) ? storiesDoc.stories : [];
 
+  const documentsDoc = readYaml('documents.yaml', false);
+  if (documentsDoc && !Array.isArray(documentsDoc.documents)) errors.push('documents.yaml: missing documents list');
+  const documents = Array.isArray(documentsDoc?.documents) ? documentsDoc.documents : [];
+
+  const chaptersDoc = readYaml('chapters.yaml', false);
+  if (chaptersDoc && !Array.isArray(chaptersDoc.chapters)) errors.push('chapters.yaml: missing chapters list');
+  const chapters = Array.isArray(chaptersDoc?.chapters) ? chaptersDoc.chapters : [];
+
   return {
-    config, people, sources, stories, errors, warnings,
+    config, people, sources, stories, documents, chapters, errors, warnings,
     placesDoc: readYaml('places.yaml', true),
     frontPage: readYaml('front-page.yaml', false) || {},
     aboutHtml: fs.readFileSync(path.join(root, 'site', 'about.html'), 'utf8'),

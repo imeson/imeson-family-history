@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-irion-1761
+name: Samuel Irion
+sex: M
+living: false
+confidence: P
+birth:
+  date: 26 Jun 1761
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-irion-1792]
+death:
+  date: 2 Sep 1836
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-irion-1792, wittenberg-immigrants]
+spouses:
+  - person: maria-elisabeth-neipp
+facts:
+  - type: Emigration
+    text: "A stocking knitter (Stricker). Settled at Wilhelmshorst in Prussian Poland about 1799-1800 with a family of seven, and came to Wittenberg, Bessarabia, in 1815, where he had farm 32."
+    confidence: P
+    sources: [wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren]
+conflicts:
+  - "Birth: 26 Jun 1761 (Zimbelmann) vs 28 Jun 1761 (both Wittenberg lists)."
+  - "Marriage: 13 Nov 1787 (Wittenberg immigrant list) vs 13 Nov 1791 (Zimbelmann)."
+open_questions:
+  - "Two compiled trees give his parents as Jakob Friedrich Irion (born 1723) and Maria (Katharina) Rath, but one has her born in 1715, which would make her 46 at his birth. Not added."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-irion-1792, wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren]

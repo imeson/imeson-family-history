@@ -29,8 +29,16 @@ spouses:
       date: 7 Jan 1893
       place: Laurens, Pocahontas Co., Iowa
       confidence: C
-      sources: [fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, fs-LZVY-QRK]
+      sources: [laurens-vr-hackerson-marriage-1893, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, aca-appeal-1928-gust-hackerson, fs-LZVY-QRK]
 facts:
+  - type: Marriage (transcription)
+    text: 'Laurens Vital Records 1872–2005, p. 86, image 94: "Gust Hackerson and Mary Carlson, January 7, 1893".'
+    confidence: C
+    sources: [laurens-vr-hackerson-marriage-1893]
+  - type: Child (transcription)
+    text: 'Laurens Vital Records 1872–2005, p. 49, image 525: "Olga 4-24-1896, Mary Carlson, Gust Hackerson".'
+    confidence: C
+    sources: [laurens-vr-olga-birth-1896]
   - type: Death certificate
     text: '1930 Iowa death certificate (original image; cert. no. 9498 / reg. 89): Mary Hackerson died 10 May 1930 in Fort Dodge, Webster Co., Iowa (Wahkonsa Township); buried 12 May 1930 at Fairfield Cemetery, Albert City; informant daughter Mrs. A. W. Peterson; cause nephritis and myocarditis; father "Carlson", mother "Unknown". Index at fs-68CR-NTFD.'
     confidence: C
@@ -69,6 +77,7 @@ facts:
     sources: [ra-folk-1880-jonkoping-match-factory, ra-ryssby-c-1853-nov]
 conflicts:
   - 'Birth date kept as 10 Nov 1853 (displayed; Albert City Appeal obituary, 15 May 1930). 1930 Iowa death certificate gives 10 Nov 1854 — a 1-year conflict; standing rule leaves the displayed date unchanged.'
+  - 'Marriage to Gust Hackerson: displayed date kept as 7 Jan 1893 (Laurens Vital Records transcription and county marriage index). Gust''s 18 Oct 1928 Albert City Appeal obituary says they married in 1892.'
   - 'Parents: death certificate father "Carlson", mother "Unknown"; 1925 Iowa census father "Carlson", mother blank; 1893 marriage index "Charles Swanson" and "Catherina Swanson"; FamilySearch tree "Charles Carlson" and "Catherina Swanson". Not added as people — U until a Swedish birth record.'
 notes: "Olga's mother, named Mary C. Carlson on the 1915 marriage. Swedish-born (C); Jönköping, Småland per the Albert City Appeal obituary (P). Died at Fort Dodge in daughter Olga Peterson's household area; buried Fairfield Cemetery, Albert City. Swedish birth not yet found — see research notes."
 open_questions:
@@ -78,6 +87,9 @@ sources:
   - fs-img-ia-death-mary-hackerson-1930
   - fs-68CR-NTFD
   - aca-appeal-1930-mary-hackerson
+  - aca-appeal-1928-gust-hackerson
+  - laurens-vr-hackerson-marriage-1893
+  - laurens-vr-olga-birth-1896
   - fs-XJZS-PV8
   - iagenweb-bv-1925-albert-city
   - fs-XMK8-8GS
