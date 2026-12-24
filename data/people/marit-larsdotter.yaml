@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marit-larsdotter
+name: Marit Larsdotter
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: ake-larsson
+facts:
+  - type: Birth register (son)
+    text: "Ölmstad C/2 (1742–1790), p. 114, Dec 1748 No. 25 (C0023790_00066): named as mother — 'd 23, föddes Åke Larssons och Hust: Marit Larsdotters Son i Udderyd, och Christnades d 28 Dito, N: Peder.'"
+    confidence: C
+    sources: [ra-olmstad-c2-1748-per]
+  - type: Residence
+    text: Resident of Udderyd, Ölmstad, Jönköping, Sweden, when son Per (Peder) was born 23 Dec 1748.
+    confidence: C
+    sources: [ra-olmstad-c2-1748-per]
+notes: "Confirmed mother (C) of Per Åkesson (b. 23 Dec 1748) of Udderyd, Ölmstad. Named with husband Åke Larsson on Per's Ölmstad C/2 baptism entry."
+sources: [ra-olmstad-c2-1748-per]

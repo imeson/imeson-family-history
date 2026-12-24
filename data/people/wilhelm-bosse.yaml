@@ -26,7 +26,13 @@ facts:
     text: "Private, Co. B, Waul's Texas Legion CSA (in and out). Confirmed by NPS Civil War Soldiers and Sailors (NARA Film M227 Roll 4) and his Friedens grave listing — not Co. C as the typed family abstract said. NPS general note: see also Timmons' Regt Tex Inf. Family abstract (U for personal dates) adds: enlisted 16 Jun 1862 Camp Waul; captured and paroled Vicksburg 4 Jul 1863; consolidated into Timmons' Regiment; paroled Houston 28 Jun 1865."
     confidence: C
     sources: [nps-bosse-wauls, txgenweb-friedens, mohr-family-history-typed, wendish-wauls-legion]
+  - type: Emigrant list (probable)
+    text: "Niermann's Stemwede emigrant list has Johann Friedrich Bosse, born 5 Apr 1835 at Oppendorf no. 57 (Stemwede, Westphalia), emigrated 1858. The birth date is exactly Wilhelm's, and the Emshoffs left the neighboring village the same year, so this is probably him under his other baptismal names. The list gives no parents."
+    confidence: P
+    sources: [niermann-stemwede-names]
 military:
   conflict: "Civil War — Confederate, Waul's Texas Legion"
+open_questions:
+  - "The Wehdem parish baptism of 5 Apr 1835 (Oppendorf no. 57, a farm also called Spreen) should give his full name and parents."
 notes: "Father of Wilhelmine (Minnie) Bosse Mohr. NPS Soldiers and Sailors plus Friedens Cemetery confirm Co. B of Waul's Texas Legion. Married Henriette Emshof 30 Dec 1861 (county index, C). The typed history's Co. C reading is corrected."
-sources: [nps-bosse-wauls, txgenweb-friedens, txgenweb-wash-marr-male-b, mohr-family-history-typed, maydell-mohr-ancestor-chart, wendish-wauls-legion]
+sources: [niermann-stemwede-names, nps-bosse-wauls, txgenweb-friedens, txgenweb-wash-marr-male-b, mohr-family-history-typed, maydell-mohr-ancestor-chart, wendish-wauls-legion]

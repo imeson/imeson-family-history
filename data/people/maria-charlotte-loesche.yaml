@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-charlotte-loesche
+name: Maria Charlotte (Lösche) Emshoff
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maria Charlotte Loesche
+birth:
+  date: 2 Sep 1814
+  place: Wehdem, Westphalia, Germany
+  confidence: P
+  sources: [niermann-stemwede-names]
+facts:
+  - type: Immigration
+    text: "Emigrated in 1858 with her husband and children."
+    confidence: P
+    sources: [niermann-stemwede-names, gths-emshoff-1996]
+notes: "Mother of Henrietta Bosse."
+sources: [niermann-stemwede-names, gths-emshoff-1996]

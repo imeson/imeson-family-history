@@ -19,8 +19,15 @@ death:
 parents:
   father: andreas-struemske
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+notes: From a compiled online tree that cites the Kulm family book; Odessa3 names him with Christine Radach as parents of Louise (1832) and Justine (1835) (P).
 spouses:
   - person: anna-christina-radach
+facts:
+  - type: Birth register index
+    text: "A Kulm birth index has a daughter Louise, 26 Oct 1832, to Samuel Struemske and Christine Radach, which supports the marriage."
+    confidence: P
+    sources: [drefs-kulm-births-misc]
 sources:
   - brp-i15448
+  - o3-bess-early-births
+  - o3-bes183xb

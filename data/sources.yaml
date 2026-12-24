@@ -1764,6 +1764,38 @@ sources:
     title: "FamilySearch Family Tree: Maria Christina Carlson (LZVY-QRK)"
     url: https://ancestors.familysearch.org/en/LZVY-QRK/maria-christina-carlson-1853-1930
     type: tree
+  - id: fs-img-ia-death-mary-hackerson-1930
+    title: "FamilySearch image: 1930 Iowa death certificate, Mary Hackerson, Fort Dodge, Webster Co. (cert. no. 9498 / reg. 89); buried Fairfield Cemetery, Albert City"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ7-YSZJ-G
+    type: familysearch
+  - id: fs-68CR-NTFD
+    title: "FamilySearch: Iowa Death Records index, Mary Hackerson, 10 May 1930, Fort Dodge"
+    url: https://www.familysearch.org/ark:/61903/1:1:68CR-NTFD
+    type: familysearch
+  - id: aca-appeal-1930-mary-hackerson
+    title: "Albert City Appeal, 15 May 1930, p. 1: Mary Hackerson obituary (born 10 Nov 1853, Jönköping; emigrated 1888; married Gust Hackerson 1893)"
+    url: https://albertcity.advantage-preservation.com/viewer/?k=hackerson&i=f&by=1930&bdd=1930&d=05101930-05311930&m=between&ord=k1&fn=albert_city_appeal_usa_iowa_albert_city_19300515_english_1&df=1&dt=3
+    type: obituary
+  - id: fs-XJZS-PV8
+    title: "FamilySearch: Iowa County Marriages index, Pocahontas Co., Gust Hackerson and Maria Christina Carlson, 1893 (bride's parents Charles Swanson and Catherina Swanson; image unavailable)"
+    url: https://www.familysearch.org/ark:/61903/1:1:XJZS-PV8
+    type: familysearch
+  - id: iagenweb-bv-1925-albert-city
+    title: "IAGenWeb: 1925 Iowa State Census transcription, Albert City, Buena Vista Co. (FHL film 1429236), Mary Hackerson — father Carlson, mother blank"
+    url: http://www.iagenweb.org/buenavista/Census/StateCensusRecords/1925StateCensus/1925AlbertCity.html
+    type: census
+  - id: ra-jonkoping-kristina-c-1853-nov10
+    title: "Riksarkivet: Jönköpings Kristina birth book, image C0022105_00264 — negative check for Maria Christina born 10 Nov 1853"
+    url: https://sok.riksarkivet.se/bildvisning/C0022105_00264
+    type: record
+  - id: ra-folk-1880-jonkoping-match-factory
+    title: "Riksarkivet: 1880 census, Jönköping town, match-factory worker born 1853 in Ryssby, Kronobergs län (Folk_806133-090) — closest hit, not a match"
+    url: https://sok.riksarkivet.se/bildvisning/Folk_806133-090
+    type: census
+  - id: ra-ryssby-c-1853-nov
+    title: "Riksarkivet: Ryssby (Kronobergs län) C I/7, image C0025591_00072 — negative check vs 10 Nov 1853 for the 1880 Jönköping match-factory candidate"
+    url: https://sok.riksarkivet.se/bildvisning/C0025591_00072
+    type: record
   - id: fs-LZVY-W87
     title: "FamilySearch Family Tree: Peter Svensson (LZVY-W87)"
     url: https://ancestors.familysearch.org/en/LZVY-W87/peter-svensson-1832-1912
@@ -2470,7 +2502,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-S4G1
     type: familysearch
   - id: fs-img-skarstad-births-1828-bjorklund
-    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Drng. Johannes Petersson and Maja Jonasd. Björklund of Borghem Skatteg., born 18 baptised 22"
+    title: "FamilySearch: Skärstad parish (Jönköping län, Sweden), birth book, image 85, February, entry No 9, 'Maja Stina', daughter of Torp. Johannes Petersson and Maja Lena Björklund of Berghem Skatteg., born 18 baptised 22"
     url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GPZ6-9KWX
     type: familysearch
   - id: fs-img-olmstad-births-1829-johanna
@@ -2744,7 +2776,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00114
     type: record
   - id: ra-olmstad-ai10-udderyd-p16
-    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24: destination page for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/10 (1811–1815), fol. 16, Udderyd, image 24 (C0023776_00024): Per Åkesson (b. 23 Dec 1748; '1815 18/1 död.'), H. Ingrid Svensdotter (b. 22/2 1750); also destination for Marit Eriksdotter's move from Ölmsta Storgård before her 9 Feb 1812 marriage to Sven Persson"
     url: https://sok.riksarkivet.se/bildvisning/C0023776_00024
     type: record
   - id: ra-skarstad-c2-1775-erik-kerstin
@@ -2909,6 +2941,22 @@ sources:
     title: "Riksarkivet: Ölmstad husförhörslängd A I/6, image 33: Soldaten Carl Jönsson (b. 11 Feb 1729) and Brita Jonsdotter (b. 27 Dec 1724) at Höfvaskog — probable parents of Ingrid Carlsdotter"
     url: https://sok.riksarkivet.se/bildvisning/C0023772_00033
     type: record
+  - id: ra-olmstad-c2-1785-sven
+    title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), image 205, Jan 1785, entry No. 1: Sven, born 6 Jan baptised 9 Jan 1785, 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00205
+    type: record
+  - id: ra-olmstad-c2-1748-per
+    title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker, C/2 (1742–1790), p. 114, Dec 1748 No. 25, image 66 (C0023790_00066): 'd 23, föddes Åke Larssons och Hust: Marit Larsdotters Son i Udderyd, och Christnades d 28 Dito, N: Peder.'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00066
+    type: record
+  - id: ra-olmstad-ai7-udderyd
+    title: "Riksarkivet: Ölmstad husförhörslängd A I/7 (1785–1786), Udderyds Rote, image 25 (C0023773_00025): Per Åkesson baptism listed 12/28 1748; Ingrid Svensdotter birth listed '17 2/22 50 Ölmstad'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023773_00025
+    type: record
+  - id: ra-skarstad-c4-1828-maja-stina
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker, SE/VALA/00339/C/4 (1817–1852), image 86, p. 159, Feb 1828, entry No. 9: Maja Stina, born 18 Feb baptised 22 Feb 1828, parents 'Torp. Johannes Petersson H. Maja Lena Björklund 18 år' at Berghem Skattegård"
+    url: https://sok.riksarkivet.se/bildvisning/C0023092_00086
+    type: record
   - id: census1950-tyler-mary-riviere
     title: "1950 U.S. Census search: Tyler, Smith Co., Texas, ED 212-31 — Mary (Hill) Riviere bookkeeper/owner of bottling works; Ella H. Whitman; J. Carl Lochner next door"
     url: https://1950census.archives.gov/search/?county=Smith&ed=212-31&page=1&state=TX
@@ -2994,7 +3042,7 @@ sources:
     url: https://www.huguenotmanakin.org/manakintown-huguenot-ship-list
     type: index
   - id: casey-revere
-    title: "Casey / Bryan Family History: Revere family of Lancaster Co., Virginia, citing a manuscript at the Mary Ball Washington library (seen as search-engine extracts only)"
+    title: "Casey / Bryan Family History: Revere family of Lancaster Co., Virginia (live page verified; quotes Mary Ball Memorial Library manuscript without primary record citations; secondary/U)"
     url: http://www.rcasey.net/bryan/bryrevva.htm
     type: tree
   - id: wolfe-riveer
@@ -3005,3 +3053,251 @@ sources:
     title: "Georgia Archives RG 257-2-2: Wilkes County unbound estate records, folder list (Reviere, folders 1513-1517)"
     url: https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG257/257-02-002.htm
     type: index
+  - id: fs-img-lancaster-deed-1725-gift
+    title: "FamilySearch image: Lancaster Co., Virginia, Deed Book 11, pp. 277–278 (film 007820284, image 152): Peter Reviere Senr deed of gift to Peter Reviere Junr, 24 Dec 1725; acknowledged in open court 12 Jan 1725/6"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSSH-5NF6
+    type: familysearch
+  - id: fs-img-lancaster-deed-1725-alderson
+    title: "FamilySearch image: Lancaster Co., Virginia, Deed Book 11, p. 279 (film 007820284, image 153): John Alderson to Peter Riviere, 120 acres in St. Mary's White Chapel Parish, 9 Nov 1725"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSSH-5N6X
+    type: familysearch
+  - id: fs-img-lancaster-ob8-1737-riviere
+    title: "FamilySearch image: Lancaster Co., Virginia, Order Book 8, image 300: appraisement of estate of Peter Riviere Junr decd returned by George Brent admr, ordered recorded 14 Oct 1737"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TK-97P4
+    type: familysearch
+  - id: fs-img-lancaster-wi13-1737-riviere
+    title: "FamilySearch image: Lancaster Co., Virginia, Wills & Inventories 13, image 42: inventory/settlement of Peter Revere Junr (total £37-14-2; widow for coffin & funeral; Kirk estate settlement), Oct–Nov 1737"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TK-9WLK
+    type: familysearch
+  - id: early-records-ga-wilkes-harris-1792
+    title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Richard Reviere appraiser of Archelaus Harris estate, Nov 1792 (Vol. 2)"
+    url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+  - id: early-records-ga-wilkes-wyatt
+    title: "Grace Gillam Davidson, Early Records of Georgia, Volume I & II: Wilkes County (1932; Internet Archive): Wyatt Revier (carpenter) 200 acres on Little River 6 Nov 1789; 1810–1811 estate partition names widow Leannah, daughter m. John Charlton, and minor son William only"
+    url: http://archive.org/download/earlyrecordsofge00davi/earlyrecordsofge00davi.pdf
+    type: book
+
+  # Riviere line, Wilkes and Upson Co., Georgia (Dec 2026)
+  - id: combs-wilkes-deed-1789
+    title: "Combs &c. Families of Wilkes Co., Georgia: abstract of Deed Book BB, p. 36, Francis Smith to Hickerson Cosby, 2 Apr 1789, land adjoining George Greshem, John Combs and Richard Revear"
+    url: https://combs-families.org/combs/records/ga/wilkes/
+    type: index
+  - id: wilkes-inferior-court-1798-1811
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1798-1811 (abstracts): Lawson and Richard Reviere, p. 399, Aug 1809"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1798-1811.htm
+    type: index
+  - id: wilkes-inferior-court-1811-1817
+    title: "Wilkes Co. GAGenWeb: Inferior Court Minutes 1811-1817 (abstracts): Richard Reviere, security, p. 88, 1814"
+    url: https://thegagenweb.com/gawilkes/Records/Inferior_Court_1811-1817.htm
+    type: index
+  - id: wilkes-tax-digest-1785
+    title: "Wilkes Co. GAGenWeb: Remnant Tax Digest 1785, Capt. McCain's District: Richard Reviere"
+    url: https://thegagenweb.com/gawilkes/Records/Tax_Digest_1785.htm
+    type: index
+  - id: wilkes-original-papers-fm
+    title: "Wilkes Co. GAGenWeb: Original Papers F-M (estate abstracts): George Gresham Sr., sale 22 Feb 1817"
+    url: https://thegagenweb.com/gawilkes/Records/Original_Papers_FM.htm
+    type: index
+  - id: wolfe-henry-l-river
+    title: "Janet and Robert Wolfe Genealogy: Henry L River (1774-1845), son of John Riveer and Mary Lawson"
+    url: https://websites.umich.edu/~bobwolfe/gen/person/g45758.htm
+    type: tree
+  - id: cherokee-lottery-17-1
+    title: "James F. Smith, The Cherokee Land Lottery (1832), 17th District, 1st Section: Milton Reviere, 494th, Upson, lot 118"
+    url: https://accessgenealogy.com/georgia/17th-district-1st-section-cherokee.htm
+    type: book
+
+  # Katie's other lines (Dec 2026)
+  - id: zimbelmann-flaig
+    title: "Zimbelmann database: Christoph Flaig and Maria Flaig, family sheet F79801"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79801&tree=tree1
+    type: compiled
+  - id: zimbelmann-baesch
+    title: "Zimbelmann database: Andreas Baesch and Maria Agnes Wolf, family sheet F41374"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41374&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner
+    title: "Zimbelmann database: Jakob Widmer and Anna Wößner, family sheet F41367"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F41367&tree=tree1
+    type: compiled
+  - id: zimbelmann-woessner-parents
+    title: "Zimbelmann database: Georg Wößner and Anna Jäckle, family sheet F88452"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F88452&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion
+    title: "Zimbelmann database: Johann Friedrich Irion and Anna Maria Schlenker, family sheet F39907"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F39907&tree=tree1
+    type: compiled
+  - id: zimbelmann-irion-1792
+    title: "Zimbelmann database: Samuel Irion and Maria Elisabeth Neipp, family sheet F79343"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F79343&tree=tree1
+    type: compiled
+  - id: zimbelmann-widmer-irion
+    title: "Zimbelmann database: Jakob Widmer (1826) and Friederika Irion, family sheet F41822"
+    url: http://www.uwe-zimbelmann.de/familygroup.php?familyID=F41822&tree=tree1
+    type: compiled
+  - id: egf-margaretha-flaig
+    title: "Eine große Familie (von Goetze): Margaretha Flaig and her ancestors"
+    url: https://www.einegrossefamilie.de/person.php?p=27243&sprache=de
+    type: compiled
+  - id: zimbelmann-martin-flaig
+    title: "Zimbelmann database: Martin Flaig (1731-1810)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232053&tree=tree1
+    type: compiled
+  - id: zimbelmann-hackenjoos
+    title: "Zimbelmann database: Anna Hackenjoos (1739-1798)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232054&tree=tree1
+    type: compiled
+  - id: zimbelmann-jakob-flaig
+    title: "Zimbelmann database: Jakob Flaig (1731-1765)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I232050&tree=tree1
+    type: compiled
+  - id: egf-flaig-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Margaretha Flaig"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=27243&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-christina-baesch
+    title: "Eine große Familie (von Goetze): Christina Baesch, descendants"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=stammbaum_tabelle&person_id=28617&anzahl_generationen=3&sprache=de
+    type: compiled
+  - id: egf-widmer-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Johann Georg Widmer (1790)"
+    url: https://www.vongoetze.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=31543&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-friederike-irion
+    title: "Eine große Familie (von Goetze): Friederike Irion (1831-1906)"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=person_zeigen&person_id=27284&sprache=de
+    type: compiled
+  - id: geneanet-bohnet-widmer
+    title: "Geneanet, Michael Bohnet: Johann Georg Widmer (1790-1841); cites the Jakobstal and Wittenberg family books"
+    url: https://gw.geneanet.org/corinne22?lang=de&n=widmer&p=johann+georg
+    type: compiled
+  - id: wittenberg-immigrants
+    title: "Wittenberg-Bessarabien.de: list of immigrants to Wittenberg (Widmer, Irion, Flaig)"
+    url: https://www.wittenberg-bessarabien.de/einwanderer-in-wittenberg/
+    type: web
+  - id: schwarzwald-emigrants
+    title: "Wittenberg-Bessarabien.de: Black Forest emigrants to Prussian Poland, 1799-1806"
+    url: https://www.wittenberg-bessarabien.de/schwarzw%C3%A4lder-auswanderer/
+    type: web
+  - id: wittenberg-vorfahren
+    title: "Wittenberg-Bessarabien.de: Meine Vorfahren (Irion, Flaig, Schlenker)"
+    url: https://www.wittenberg-bessarabien.de/meine-vorfahren/
+    type: web
+  - id: niermann-stemwede-names
+    title: "Wilhelm F. Niermann, list of emigrants from Stemwede, Westphalia: Emshoff, Bosse, Homburg"
+    url: https://hf-gen.de/wp-content/uploads/informationen/amerikanetz/Namensliste-Stemwede-Auswanderer.pdf
+    type: index
+  - id: fag-82041554
+    title: "Find a Grave: Charlotte Homburg Weiss (1831-1920) (seen as a search title only)"
+    url: https://www.findagrave.com/memorial/82041554/charlotte-weiss
+    type: grave
+  - id: confessional-robert-hill-2019
+    title: "Confessional Presbyterian, 2019: Robert Hill and the Sea"
+    url: https://confessional.org/blog/2019-robert-hill-and-the-sea
+    type: article
+  - id: rosdavies-sailes
+    title: "Ros Davies, Co. Down family history index: Sailes and Sales entries"
+    url: https://sites.rootsweb.com/~rosdavies/SURNAMES/S/SaSc.htm
+    type: index
+  - id: drefs-kulm-births-misc
+    title: "R. Drefs, Kulm (Bessarabia) births, miscellaneous years (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/drefs/kulm-births-misc.pdf
+    type: index
+  - id: stpete-kulm-births-184x
+    title: "St. Petersburg Lutheran registers: Kulm births 1840s (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/st-petes/kulm-births-184x.pdf
+    type: index
+  - id: kulm-homeland-book
+    title: "Kulm Community Homeland Book (Black Sea German Research)"
+    url: https://www.blackseagr.org/pdfs/konrad/Kulm%20Community%20Homeland%20Book.pdf
+    type: compiled
+
+  - id: o3-bess-early-births
+    title: "Odessa3: Bessarabian Village Birth Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/births.txt
+    type: church-index
+  - id: o3-bess-early-marriage
+    title: "Odessa3: Bessarabian Village Marriage Records, 1815-1832 (R. Drefs)"
+    url: http://www.odessa3.org/collections/bess/early/link/marriage.txt
+    type: church-index
+  - id: o3-bess-koblenz-kloest
+    title: "Odessa3: Koblenz EWZ ancestor cards (Kloest extraction)"
+    url: http://www.odessa3.org/collections/bess/koblenz/link/kloest.txt
+    type: index
+  - id: o3-bes184xb
+    title: "Odessa3: Bessarabia births 184x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes184xb.txt
+    type: church-index
+  - id: o3-bes185xb
+    title: "Odessa3: Bessarabia births 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xb.txt
+    type: church-index
+  - id: o3-bes185xd
+    title: "Odessa3: Bessarabia deaths 185x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes185xd.txt
+    type: church-index
+  - id: o3-bes186xb
+    title: "Odessa3: Bessarabia births 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xb.txt
+    type: church-index
+  - id: o3-bes186xd
+    title: "Odessa3: Bessarabia deaths 186x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes186xd.txt
+    type: church-index
+  - id: o3-bes187xb
+    title: "Odessa3: Bessarabia births 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xb.txt
+    type: church-index
+  - id: o3-bes187xd
+    title: "Odessa3: Bessarabia deaths 187x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes187xd.txt
+    type: church-index
+  - id: o3-bes188xb
+    title: "Odessa3: Bessarabia births 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xb.txt
+    type: church-index
+  - id: o3-bes188xd
+    title: "Odessa3: Bessarabia deaths 188x (St. Petersburg consistory)"
+    url: http://www.odessa3.org/collections/stpete/bess/link/bes188xd.txt
+    type: church-index
+
+  - id: fs-img-wittenberg-bapt-1766619
+    title: "FamilySearch: Wittenberg Lutheran Parish Register, Baptisms 1816–1855, film 1766619 Item 6 (DGS 008004094); catalog 489648. Visually verified 2026-12-23 for Johannes Finkbeiner (image 386 / p. 37), Jacob Widmer (image 397 / p. 58), and Friederike Irion (image 410 / p. 84)"
+    url: https://www.familysearch.org/en/search/catalog/489648
+    type: familysearch
+  - id: fs-img-bess-dup-1835-rauther
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1835 (St. Petersburg Consistory), film 1882645 Item 2 (DGS 004156086), image 306, p. 101 No. 56: Gottlieb Rauther, born 11 Feb baptized 13 Feb 1835, Kulm; parents Johann Rauther and Catharina geb. Bautz (index 1:1:XTD5-MTY). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-B9D
+    type: familysearch
+  - id: fs-img-bess-dup-1851-finkbeiner
+    title: "FamilySearch image: Bessarabia Lutheran Church Book Duplicate 1851 (St. Petersburg Consistory), film 1883181 Item 1 (DGS 004239501), image 229, p. 236 No. 3: Dorothea Finkbeiner, born 12 Jan baptized 18 Jan 1851, Malojaroslawetz; parents Johann Finkbeiner and Katharina geb. Hartmann (index 1:1:VT91-1RD). Visually verified 2026-12-23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DC47-JHN
+    type: familysearch
+
+  # Pass 17 — Gustaf Hackerson Swedish primary + Iowa vital/obituary; Wilkes Revier court minute
+  - id: ra-tofteryd-c4-gustaf-1851
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/4 (1835–1860), C0023369, image 83 (left page, ~p. 138 P): Gustaf, born and baptised 6 Nov 1851 at Boarp; legitimate son of hemmansägare Håkan Johansson and Stina Caja Håkansdotter, age 32"
+    url: https://sok.riksarkivet.se/bildvisning/C0023369_00083
+    type: record
+  - id: ra-tofteryd-ai18-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/18 (1851–1855), C0023354, p. 36 (Boarp), image 49: Håkan Johansson (b. 13 Oct 1809 Tofteryd), Stina Caja Håkansdotter (b. 28 Nov 1818 Fryeled/Fryele), and children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf (b. 6 Nov 1851), Wilhelmina (b. 1854, P)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023354_00049
+    type: record
+  - id: aca-appeal-1928-gust-hackerson
+    title: "Albert City Appeal (Albert City, Buena Vista Co., Iowa), 18 Oct 1928, p. 1: Gust Hackerson obituary (born 6 Nov 1851 Skillingaryd, Småland; emigrated 1869; married Mathilda Peterson 24 Apr 1878; moved Laurens 1892 / Albert City 1911; died 12 Oct 1928; buried Fairfield). Storm Lake Register, 18 Oct 1928, p. 3 is a verbatim reprint (one source)"
+    url: http://albertcity.advantage-preservation.com/viewer/?fn=albert_city_appeal_usa_iowa_albert_city_19281018_english_1
+    type: obituary
+  - id: laurens-vr-hackerson-marriage-1893
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 86, image 94: \"Gust Hackerson and Mary Carlson, January 7, 1893\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_94
+    type: record
+  - id: laurens-vr-olga-birth-1896
+    title: "Laurens Vital Records 1872–2005 transcriptions, p. 49, image 525: \"Olga 4-24-1896, Mary Carlson, Gust Hackerson\""
+    url: http://laurens.advantage-preservation.com/viewer/?fn=vital_records_usa_iowa_laurens_19000101_english_525
+    type: record
+  - id: fs-img-wilkes-reviere-1822-minutes
+    title: "Georgia. Court of Ordinary (Wilkes County), Minutes, 1799–1827, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (\"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600 (catalog koha:159132)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YG-29PJ-X?view=fullText&lang=en&i=0&cat=koha%3A159132
+    type: record

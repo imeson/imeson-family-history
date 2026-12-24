@@ -101,6 +101,45 @@ main.migrations {
 }
 .mig-btn:hover, .mig-btn:focus-visible { border-color: var(--accent); outline: 2px solid transparent; }
 .mig-btn:disabled { opacity: .45; cursor: default; }
+.mig-person-group select {
+  max-width: min(280px, 70vw);
+  padding: 5px 8px;
+  font: inherit;
+  font-size: .88rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+.mig-stories.is-disabled { opacity: .45; pointer-events: none; }
+.mig-life-list { list-style: none; padding: 0; margin: .6em 0; }
+.mig-life-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.mig-life-jump {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 4px;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+.mig-life-jump:hover { background: #f7f4ec; }
+.mig-conf {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 700;
+  padding: .15em .5em;
+  border-radius: 3px;
+  color: #fff;
+}
+.mig-conf-C { background: #2e7d32; }
+.mig-conf-P { background: #c77c02; }
+.mig-conf-U { background: #9e9e9e; }
+.life-stop-num { pointer-events: none; }
 .mig-stories {
   display: flex;
   flex-wrap: wrap;

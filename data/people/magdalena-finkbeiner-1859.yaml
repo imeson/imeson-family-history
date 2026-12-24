@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: magdalena-finkbeiner-1859
+name: Magdalena Finkbeiner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1 Nov 1859"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1884093/2 p72 #73 (P)."
+sources: [o3-bes185xb]

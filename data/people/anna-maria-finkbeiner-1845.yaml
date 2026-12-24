@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-finkbeiner-1845
+name: Anna Maria Finkbeiner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "19 Feb 1845"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1882636/2 p44 #5 (P)."
+sources: [o3-bes184xb]

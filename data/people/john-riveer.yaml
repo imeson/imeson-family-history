@@ -8,6 +8,7 @@ also_known_as:
   - John Riveer Sr.
   - John Revere
   - John L. Riveer
+  - John Reviere
 birth:
   date: about 1720
   place: Christ Church Parish, Lancaster Co., Virginia
@@ -28,6 +29,7 @@ parents:
     - wikitree-rivoire-1
     - fs-PWGQ-MCC
     - fs-LY3S-4JW
+    - fs-img-lancaster-deed-1725-gift
 spouses:
   - person: joannah-james
     marriage:
@@ -41,14 +43,28 @@ facts:
     confidence: C
     sources:
       - gcom-carter-14773
+  - type: Named in deed
+    text: "Named \"John Reviere Second Son of the aforsd Peter Reviere Senr\" in Peter Sr.'s 24 Dec 1725 deed of gift (Lancaster Deed Book 11, pp. 277–278), visually verified on FamilySearch. Remainder after Peter Junr and the heirs of his body."
+    confidence: C
+    sources:
+      - fs-img-lancaster-deed-1725-gift
+  - type: Estate (Peter Junr)
+    text: "Peter Reviere/Revere Junr (named heir apparent in the 1725 deed) died intestate by Oct 1737, leaving a widow: Lancaster Order Book 8, 14 Oct 1737 appraisement returned by George Brent admr; Wills & Inventories 13, inventory £37-14-2 including payment \"To ye widow for Coffin & Funl Expen\". Visually verified on FamilySearch. Relevant to whether brother Johnson Riveer (named in this John's 1775 will; WikiTree puts Johnson's birth at 1738) was a son of Peter Junr rather than of Peter Sr."
+    confidence: C
+    sources:
+      - fs-img-lancaster-ob8-1737-riviere
+      - fs-img-lancaster-wi13-1737-riviere
 conflicts:
-  - "Possible missing generation: this John's 1775 will names a brother Johnson Riveer, but Peter's December 1725 deed names only sons Peter, John and William, and Peter died soon after. WikiTree (search summary only) puts Johnson's birth at 1738 and lists a separate John Revere Sr. (1704-1767). If those are right, this John was Peter's grandson, not his son. Not proved."
+  - "Possible missing generation: this John's 1775 will names a brother Johnson Riveer, but Peter's December 1725 deed names only sons Peter, John and William. Peter Sr. was still alive 12 Jan 1725/6 but Peter Junr died intestate by Oct 1737 leaving a widow. WikiTree (search summary only) puts Johnson's birth at 1738 and lists a separate John Revere Sr. (1704-1767). If those are right, this John was Peter's grandson (via Peter Junr), not his son. Not proved."
 open_questions:
   - Find the parents of Johnson Riveer; that would show whether this John was Peter's son or grandson.
-  - Whether son Richard of this will is the same man as Richard Revier of Wilkes Co., Georgia (d. 1816) is unproven (U).
+  - "Whether son Richard of this will is the same man as Richard Revier of Wilkes Co., Georgia (d. 1816) is unproven (U). The Wilkes Richard held land there by April 1789, which makes him old enough to be of this John's children's generation, but a family manuscript says this John's Richard died in Virginia before 1792 (see Richard Reviere of Wilkes)."
   - Wife's maiden name James is U (FamilySearch tree L8YQ-HF4).
-notes: "Christ Church Parish, Lancaster Co., Virginia. FamilySearch tree LY3S-4JW. The 1725 deed of Peter Revere/Rivers names John Rivers as second son (P for the father link)."
+notes: "FamilySearch tree LY3S-4JW gives Christ Church Parish; the visually verified 1725 deeds place Peter Reviere Sr. in St. Mary's White Chapel Parish. The 1725 deed names John Reviere as second son (P for the father link pending the missing-generation question)."
 sources:
+  - fs-img-lancaster-deed-1725-gift
+  - fs-img-lancaster-ob8-1737-riviere
+  - fs-img-lancaster-wi13-1737-riviere
   - gcom-carter-14773
   - wikitree-rivoire-1
   - fs-LY3S-4JW

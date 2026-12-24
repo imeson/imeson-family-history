@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: reinhold-widmer-1885
+name: Reinhold Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "17 Aug 1885"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xb]
+parents:
+  father: jacob-widmer
+  mother: dorothea-finkbeiner
+  confidence: P
+  sources: [o3-bes188xb]
+notes: "Odessa3: film 1897695/1 p496 #44 (P)."
+sources: [o3-bes188xb]

@@ -11,6 +11,7 @@ birth:
   sources:
     - fag-14812978
     - brp-i16018
+    - o3-bes186xb
 death:
   date: 24 Mar 1944
   place: Warden, Grant Co., Washington
@@ -27,6 +28,8 @@ parents:
   father: samuel-roloff-1832
   mother: justina-fredrich
   confidence: P
+  sources:
+    - o3-bes186xb
 spouses:
   - person: magdalena-rauther
     marriage:
@@ -37,6 +40,10 @@ spouses:
         - fag-14812978
         - brp-i16018
 facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 186x: 'Roloff, Samuel 7 Sep 1863 Culm Samuel Fredrich, Justine'; film 1884099/3 p357 #56 pb 179 (P)."
+    confidence: P
+    sources: [o3-bes186xb]
   - type: Immigration
     text: Came to the United States in 1901 and homesteaded 3.5 miles south of Warden; charter member of Warden Congregational church (Ritzville Journal-Times obituary, 30 Mar 1944, transcribed on Find a Grave).
     confidence: C
@@ -45,3 +52,4 @@ facts:
 sources:
   - fag-14812978
   - brp-i16018
+  - o3-bes186xb

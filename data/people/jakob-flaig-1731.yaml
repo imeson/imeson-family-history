@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-flaig-1731
+name: Jakob Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 7 Dec 1731
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-jakob-flaig]
+death:
+  date: 3 Apr 1765
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+parents:
+  father: bartholomaeus-flaig
+  mother: elisabetha-jaeckle
+  confidence: P
+  sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+spouses:
+  - person: christina-weisser
+    marriage:
+      date: 28 Nov 1758
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-jakob-flaig]
+conflicts:
+  - "Birth: 7 Dec 1731 (Zimbelmann) vs 1737 (Eine große Familie)."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]

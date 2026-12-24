@@ -10,10 +10,27 @@ birth:
   confidence: P
   sources:
     - brp-i12106
+    - o3-bes183xb
 parents:
   father: samuel-struemske
   mother: anna-christina-radach
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+  sources:
+    - o3-bes183xb
+spouses:
+  - person: gottlieb-rauther
+    marriage:
+      date: 22 Oct 1853
+      place: Kulm, Bessarabia
+      confidence: P
+      sources: [o3-bess185m, drefs-bess-185m]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 183x: 'Struempske, Justine 15 Mar 1835 Kulm Samuel Radach, Christine'; baptised 22 Mar; film 1882645/2 p102 #95 (P)."
+    confidence: P
+    sources: [o3-bes183xb]
+notes: From a compiled online tree that cites the Kulm family book; Odessa3 confirms the birth and names parents Samuel and Christine Radach (P).
 sources:
   - brp-i12106
+  - o3-bes183xb
+  - o3-bess185m

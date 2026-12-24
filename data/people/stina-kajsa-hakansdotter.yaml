@@ -1,17 +1,18 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: stina-kajsa-hakansdotter
-name: Stina Kajsa Håkansdotter
+name: Stina Caja Håkansdotter
 sex: F
 living: false
-confidence: P
+confidence: C
 also_known_as:
-  - Stina K. Hakansdotter (1878 Illinois marriage)
+  - Stina Kajsa Håkansdotter
   - Stina Cajsa Håkansdotter
+  - Stina K. Hakansdotter (1878 Illinois marriage)
 birth:
   date: 28 Jul 1818
-  place: Tofteryd, Jönköping, Sweden
+  place: Fryele, Jönköping, Sweden
   confidence: P
-  sources: [fs-LX77-L4M]
+  sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-LX77-L4M]
 death:
   date: 20 Sep 1863
   place: Tofteryd, Jönköping, Sweden
@@ -24,5 +25,21 @@ spouses:
       place: Tofteryd, Jönköping, Sweden
       confidence: P
       sources: [fs-LX77-2PS]
-notes: "Named as mother of Gustaf Hackerson on the 1878 Paxton marriage (\"Stina K. Hakansdotter\")—P only; no Swedish record opened that names Gustaf as her son. Tofteryd baptisms for other children of Håkan and Stina Cajsa exist on FamilySearch."
-sources: [fs-Q292-4XB8, fs-LX77-L4M]
+facts:
+  - type: Residence
+    text: "Household at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden, with husband Håkan Johansson (A I/18 p. 36; also named on Gustaf's 1851 birth, C I/4 image 83)."
+    confidence: C
+    sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851]
+  - type: Household
+    text: "Tofteryd A I/18 (1851–1855), p. 36, Boarp: listed as Stina Caja Håkansdotter, born 28 Nov 1818 in Fryeled/Fryele; children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf, and Wilhelmina (siblings of Gustaf named in the book only — not separate person pages)."
+    confidence: C
+    sources: [ra-tofteryd-ai18-boarp]
+  - type: Child
+    text: "Named as mother of Gustaf, born and baptised 6 Nov 1851 at Boarp; mother's age given as 32 (Tofteryd C I/4 image 83)."
+    confidence: C
+    sources: [ra-tofteryd-c4-gustaf-1851]
+conflicts:
+  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819. Standing date-conflict rule leaves the displayed date unchanged."
+  - "Birthplace: FamilySearch tree had Tofteryd; A I/18 gives Fryeled/Fryele (C). Place updated to Fryele."
+notes: "Mother of Gustaf Hackerson. Confirmed on Tofteryd C I/4 (1851 birth) and A I/18 Boarp household. Death date remains from FamilySearch tree LX77-L4M (U) — no Swedish death book opened here."
+sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]

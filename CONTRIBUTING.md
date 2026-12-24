@@ -14,6 +14,8 @@ website.
 | Surname spellings, farm names and other name rules | `data/names.yaml` |
 | The About page | `data/about.html` |
 | Front page: greeting, featured stories, journey map | `data/front-page.yaml` |
+| Interactive primary-document scans (tap-to-read) | `data/documents.yaml` + crops in `static/records/` |
+| Narrative story chapters for family readers | `data/chapters.yaml` |
 | Small images of key records | `static/records/` |
 | Site title, start person, the two sides of the family (`a` and `b`), family-line colours | `site.config.json` |
 

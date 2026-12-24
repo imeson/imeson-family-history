@@ -398,6 +398,8 @@ export function computeMigrations(people, placesApi, config) {
     ? { min: Math.min(...allYears), max: Math.max(...allYears) }
     : { min: 1650, max: 1960 };
 
+  const journeys = computeAllLifeJourneys(people, placesApi, peopleMeta);
+
   return {
     hubs: hubs.map((h) => ({
       id: h.id,
@@ -408,6 +410,16 @@ export function computeMigrations(people, placesApi, config) {
     })),
     hops,
     people: peopleMeta,
+    journeys,
+    lifePeople: Object.keys(journeys)
+      .map((id) => ({
+        id,
+        name: peopleMeta[id]?.name || people.get(id)?.name || id,
+        side: peopleMeta[id]?.side || 'neither',
+        stopCount: journeys[id].stops.length,
+      }))
+      .filter((p) => p.stopCount >= 2 && p.side !== 'neither')
+      .sort((a, b) => a.name.localeCompare(b.name, 'en')),
     sides: sides.map((s) => ({
       key: s.key, name: s.name, color: s.color, rootId: s.root,
       count: [...s.ids].filter((id) => people.get(id) && !people.get(id).living).length,
@@ -417,4 +429,159 @@ export function computeMigrations(people, placesApi, config) {
     views: placesApi.views,
     fileName: (config.fileSlug || 'family') + '-migrations.svg',
   };
+}
+
+/**
+ * Build chronological geolocated life stops for one person (birth, marriage,
+ * residence/census/immigration facts that resolve to a hub, death/burial).
+ */
+export function lifeStopsFor(p, resolvePlace) {
+  if (!p || p.living) return [];
+  const stops = [];
+  const push = (stop) => {
+    if (!stop.hub) return;
+    stops.push(stop);
+  };
+
+  if (p.birth?.place) {
+    push({
+      kind: 'birth',
+      label: 'Born',
+      year: yearOf(p.birth.date),
+      date: p.birth.date || null,
+      place: p.birth.place,
+      hub: resolvePlace(p.birth.place),
+      confidence: p.birth.confidence || p.confidence || 'U',
+      text: [p.birth.date, p.birth.place].filter(Boolean).join(', '),
+      sources: p.birth.sources || [],
+    });
+  }
+
+  for (const s of p.spouses || []) {
+    const m = s.marriage;
+    if (!m?.place) continue;
+    push({
+      kind: 'marriage',
+      label: 'Married',
+      spouseId: s.person || null,
+      spouseName: s.name || null,
+      year: yearOf(m.date),
+      date: m.date || null,
+      place: m.place,
+      hub: resolvePlace(m.place),
+      confidence: m.confidence || 'U',
+      text: [m.date, m.place].filter(Boolean).join(', '),
+      sources: m.sources || [],
+    });
+  }
+
+  for (const f of p.facts || []) {
+    const type = String(f.type || '');
+    if (!/immigration|emigration|residence|census|homestead|moved|migration/i.test(type)) continue;
+    const text = String(f.text || '');
+    const hub = resolvePlace(text);
+    if (!hub) continue;
+    const years = [...text.matchAll(/\b(1[0-9]{3}|20[0-9]{2})\b/g)].map((m) => +m[1]);
+    push({
+      kind: /immigration|emigration/i.test(type) ? 'migration' : 'residence',
+      label: type,
+      year: years.length ? Math.min(...years) : null,
+      date: years.length ? String(Math.min(...years)) : null,
+      place: text.slice(0, 120),
+      hub,
+      confidence: f.confidence || 'U',
+      text,
+      sources: f.sources || [],
+    });
+  }
+
+  if (p.death?.place) {
+    push({
+      kind: 'death',
+      label: 'Died',
+      year: yearOf(p.death.date),
+      date: p.death.date || null,
+      place: p.death.place,
+      hub: resolvePlace(p.death.place),
+      confidence: p.death.confidence || p.confidence || 'U',
+      text: [p.death.date, p.death.place].filter(Boolean).join(', '),
+      sources: p.death.sources || [],
+    });
+  } else if (p.burial?.place) {
+    push({
+      kind: 'burial',
+      label: 'Buried',
+      year: yearOf(p.burial.date),
+      date: p.burial.date || null,
+      place: p.burial.place,
+      hub: resolvePlace(p.burial.place),
+      confidence: p.burial.confidence || p.confidence || 'U',
+      text: [p.burial.date, p.burial.place].filter(Boolean).join(', '),
+      sources: p.burial.sources || [],
+    });
+  }
+
+  // Stable chronological order; unknown years last but keep relative kind order.
+  const kindRank = { birth: 0, migration: 1, residence: 2, marriage: 3, death: 4, burial: 5 };
+  stops.sort((a, b) => {
+    const ay = a.year ?? 9999, by = b.year ?? 9999;
+    if (ay !== by) return ay - by;
+    return (kindRank[a.kind] ?? 9) - (kindRank[b.kind] ?? 9);
+  });
+
+  return stops.map((s, i) => ({ ...s, n: i + 1 }));
+}
+
+function computeAllLifeJourneys(people, placesApi, peopleMeta) {
+  const { resolvePlace, hubs } = placesApi;
+  const hubById = new Map(hubs.map((h) => [h.id, h]));
+  const out = {};
+  for (const p of people.values()) {
+    if (p.living) continue;
+    const raw = lifeStopsFor(p, resolvePlace);
+    if (raw.length < 2) continue;
+    const stops = raw.map((s) => {
+      const hub = hubById.get(s.hub);
+      let label = s.label;
+      if (s.kind === 'marriage') {
+        const spouse = s.spouseId && people.get(s.spouseId);
+        const who = spouse?.name || s.spouseName;
+        if (who) label = 'Married (' + who + ')';
+      }
+      return {
+        n: s.n,
+        kind: s.kind,
+        label,
+        year: s.year,
+        date: s.date,
+        place: s.place,
+        hub: s.hub,
+        hubLabel: hub?.label || s.hub,
+        lat: hub?.lat ?? null,
+        lon: hub?.lon ?? null,
+        confidence: s.confidence,
+        text: s.text,
+        sources: s.sources || [],
+      };
+    }).filter((s) => s.lat != null && s.lon != null);
+    if (stops.length < 2) continue;
+    out[p.id] = {
+      id: p.id,
+      name: p.name,
+      side: peopleMeta[p.id]?.side || 'neither',
+      stops,
+    };
+  }
+  return out;
+}
+
+/** People with enough geolocated stops for a "View life map" link. */
+export function lifeMapEligibleIds(people, placesApi) {
+  const { resolvePlace } = placesApi;
+  const ids = new Set();
+  for (const p of people.values()) {
+    if (p.living) continue;
+    if (lifeStopsFor(p, resolvePlace).length >= 2) ids.add(p.id);
+  }
+  return ids;
 }

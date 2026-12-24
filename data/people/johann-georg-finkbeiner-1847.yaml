@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-finkbeiner-1847
+name: Johann Georg Finkbeiner
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johann Geogr Finkbeiner
+birth:
+  date: "16 Apr 1847"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: johannes-finkbeiner
+  mother: katharina-hartmann
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1882639/1 p191 #17; given name typed Geogr in the index (P)."
+sources: [o3-bes184xb]

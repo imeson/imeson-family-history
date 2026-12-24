@@ -16,6 +16,9 @@ death:
   confidence: P
   sources:
     - brp-i18324
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records. Odessa3 early births name Wilhelmine Selcho/Selgo with Christian Roloff as parents of several Kulm children including Samuel (P).
 sources:
   - brp-i18324
+  - o3-bess-early-births
+  - o3-bes183xb
+  - o3-bes184xb

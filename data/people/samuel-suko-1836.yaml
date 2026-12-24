@@ -10,7 +10,7 @@ birth:
   date: 5 Jul 1836
   place: Tarutino, Bessarabia, Russian Empire
   confidence: P
-  sources: [wikitree-sucko-2, fag-141418056, bonnie-roloff-ancestor-chart]
+  sources: [o3-bes183xb, wikitree-sucko-2, fag-141418056, bonnie-roloff-ancestor-chart]
 death:
   date: "1897"
   place: Bessarabia
@@ -20,6 +20,7 @@ parents:
   father: joachim-suko
   mother: friedricka-brunsch
   confidence: P
+  sources: [o3-bes183xb]
 spouses:
   - name: Julianne Roloff
     marriage:
@@ -33,8 +34,17 @@ spouses:
       date: 27 Nov 1859
       place: Tarutino, Bessarabia
       confidence: C
-      sources: [drefs-bess-185m]
+      sources: [drefs-bess-185m, o3-bess185m]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 183x: 'Sucko, Samuel 5 Jul 1836 Tarutino Joachim Brunsch, Friederike'; baptised 11 Jul; film 1882646/2 p148 #217 (P)."
+    confidence: P
+    sources: [o3-bes183xb]
+  - type: Marriage (index)
+    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47 (P / C with Drefs)."
+    confidence: P
+    sources: [o3-bess185m]
 conflicts:
   - "1990 printouts give birth 1835 and Justina dates 1837-1870; chart/site prefer 1836 and 1840-1871."
 notes: "Drefs Bessarabian marriage index confirms Samuel Sucko × Wilhelmine Uttecht, 27 Nov 1859, Tarutino (C). An earlier 1855 marriage to Julianne Roloff appears in the same files (P)."
-sources: [drefs-bess-185m, wikitree-sucko-2, fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]
+sources: [drefs-bess-185m, o3-bess185m, o3-bes183xb, wikitree-sucko-2, fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

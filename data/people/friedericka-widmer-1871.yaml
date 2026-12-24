@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedericka-widmer-1871
+name: Friedericka Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "18 May 1871"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes187xb]
+notes: "Odessa3: film 1884125/2 p379 #26 (P)."
+sources: [o3-bes187xb]

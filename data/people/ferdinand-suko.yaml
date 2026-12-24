@@ -12,6 +12,7 @@ birth:
   confidence: P
   sources:
     - fag-141418056
+    - o3-bes186xb
 death:
   date: 21 Dec 1940
   place: Warden, Grant Co., Washington
@@ -28,6 +29,8 @@ parents:
   father: samuel-suko-1836
   mother: wilhelmine-uttecht
   confidence: C
+  sources:
+    - o3-bes186xb
 spouses:
   - person: marie-gearman
     confidence: U
@@ -40,6 +43,10 @@ spouses:
         - fag-141418056
         - suko-roloff-1990-printouts
 facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 186x: 'Sucko, Ferdinand 26 Oct 1864 Tarutino Samuel Uttecht, Wilhelmine'; film 1884124/2 p354 #108 pb 153 (P)."
+    confidence: P
+    sources: [o3-bes186xb]
   - type: Immigration
     text: Children born in Bessarabia through Oct 1900; Clara born Warden Jul 1902—arrival about 1901-02.
     confidence: U
@@ -58,3 +65,4 @@ sources:
   - suko-roloff-1990-printouts
   - bonnie-roloff-ancestor-chart
   - wa-death-ferdinand-suko
+  - o3-bes186xb

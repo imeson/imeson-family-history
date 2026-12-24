@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rosina-widmer-1863
+name: Rosina Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "9 Oct 1863"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+death:
+  date: "16 Feb 1870"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xd]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3 birth film 1884099/3 p350 #53 pb 32; death film 1884111/2 p412 #15 (P)."
+sources: [o3-bes186xb, o3-bes187xd]

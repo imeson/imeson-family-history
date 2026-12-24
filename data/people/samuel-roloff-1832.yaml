@@ -16,21 +16,31 @@ death:
   confidence: P
   sources:
     - brp-i15689
+    - o3-bes187xd
 parents:
   father: christian-roloff
   mother: wilhelmine-selcho
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+  sources:
+    - o3-bess-early-births
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms parents and death date (P). Displayed birth date remains 6 May.
 spouses:
   - person: justina-fredrich
 facts:
   - type: Birth record (index)
-    text: "Odessa3, 'Bessarabian Births 1815-1832 (R. Drefs)': 'Roloff, Samuel 8 May 1832 Kulm Christian Selgo, Wilhelmine' (film 1766535-2, entry 102). This confirms the compiled parents Christian Roloff and Wilhelmine (Selcho) (P). Births of siblings to the same parents at Kulm: Maria 1825, Johann 1826, Georg Adam 1828 and Karl Gottlieb 1829."
+    text: "Odessa3, Bessarabian Births 1815-1832 (R. Drefs): 'Roloff, Samuel 8 May 1832 Kulm Christian Selgo, Wilhelmine' (film 1766535-2, entry 102). Confirms parents Christian Roloff and Wilhelmine (Selcho) (P)."
     confidence: P
     sources:
+      - o3-bess-early-births
       - odessa3-bess-births-roloff
+  - type: Death record (index)
+    text: "Odessa3 Bessarabia deaths 187x: Samuel Roloff died 27 Jun 1871; film 1884125/2 p424 #16 (P)."
+    confidence: P
+    sources: [o3-bes187xd]
 conflicts:
-  - "Birth date: 6 May 1832 (compiled tree, brp-i15689) vs 8 May 1832 (Odessa3 Bessarabian births index)."
+  - "Birth date: 6 May 1832 (compiled tree, brp-i15689, displayed) vs 8 May 1832 (Odessa3 Bessarabian births index, film 1766535-2 p102)."
 sources:
   - brp-i15689
+  - o3-bess-early-births
   - odessa3-bess-births-roloff
+  - o3-bes187xd

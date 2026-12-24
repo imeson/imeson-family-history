@@ -1,0 +1,281 @@
+# Narrative chapters for family readers (/stories/).
+# Keep every date, place, and name grounded in data/people, data/sources, or data/interesting-history.
+# Use [[person-id]] for links. featured people appear in the "Who's in this story?" strip.
+# side: a or b (the sides in site.config.json), or combined.
+# research_notes: longer citations and conflicts — shown collapsed below the narrative.
+
+chapters:
+  - id: wurttemberg-to-bessarabia-dakotas
+    title: From Württemberg to the Bessarabian Steppe and the Dakotas
+    side: b
+    dek: >-
+      Katie’s Widmer, Finkbeiner, Irion, and Rauther lines — German colonists who
+      settled the Black Sea steppe, then crossed to the Dakotas and Washington.
+    hero_document: wittenberg-bapt-johannes-finkbeiner-1822
+    people:
+      - johannes-finkbeiner
+      - conradt-finkbeiner
+      - anna-maria-bross
+      - jacob-widmer-1826
+      - johann-georg-widmer
+      - margaretha-flaig
+      - friederika-irion
+      - friedrich-irion
+      - anna-maria-schlenker
+      - jacob-widmer
+      - dorothea-finkbeiner
+      - anna-maria-widmer
+      - bertha-suko
+      - ewald-roloff
+      - magdalena-rauther
+      - samuel-roloff-1863
+    documents:
+      - wittenberg-bapt-johannes-finkbeiner-1822
+      - wittenberg-bapt-jakob-widmer-1826
+      - wittenberg-bapt-friederike-irion-1831
+    body:
+      - >-
+        Long before Katie’s grandparents farmed near Warden, Washington, their
+        people were German-speaking colonists on the Bessarabian steppe — the
+        grassland north of the Black Sea that Russian emperors opened to settlers
+        in the early 1800s. Three of those colonists’ baptisms still survive in
+        the Wittenberg Lutheran register, and you can read the handwriting itself
+        on this site.
+      - >-
+        On 29 January 1822 the parish clerk wrote entry No. 47 for
+        [[johannes-finkbeiner]], son of [[conradt-finkbeiner]] and
+        [[anna-maria-bross]] (written “geb. Brossin” in the register). Four years
+        later, on 28 February 1826, the same book recorded [[jacob-widmer-1826]]
+        — “Jacob No. 53” — son of [[johann-georg-widmer]] and
+        [[margaretha-flaig]]. In 1831 it recorded [[friederika-irion]], daughter
+        of [[friedrich-irion]] and [[anna-maria-schlenker]]. Those three pages are
+        the interactive scans linked from this chapter.
+      - >-
+        Jakob Widmer (1826) and Friederika Irion married at Tarutino, Bessarabia,
+        on 28 October 1848. Their son [[jacob-widmer]] (born 1849) married
+        [[dorothea-finkbeiner]] — Johannes’s granddaughter — at Tarutino on
+        20 November 1870. Their daughter [[anna-maria-widmer]] later married
+        into the Suko family; her daughter [[bertha-suko]] was born at Tarutino
+        in 1899.
+      - >-
+        On the Roloff side, [[samuel-roloff-1863]] was born at Kulm in Bessarabia,
+        came to the United States in 1901, and homesteaded south of Warden,
+        Washington. His wife [[magdalena-rauther]] (born at Kulm in 1865) arrived
+        with the family on the steamship Fürst Bismarck on 3 May 1901. Their son
+        [[ewald-roloff]], born at Kulm in 1896, married Bertha at Freudenfeld
+        Congregational Church in Warden in 1918. From Württemberg roots through
+        Wittenberg’s parish books to the Columbia Basin — that is the path that
+        leads to Katie.
+    research_notes:
+      - >-
+        Wittenberg baptisms: FamilySearch film 1766619 Item 6 (catalog 489648),
+        visually verified 2026-12-23 for Johannes (image 386 / p. 37), Jakob
+        (image 397 / p. 58), and Friederike (image 410 / p. 84).
+      - >-
+        Johannes’s displayed birth place remains Kulm on his person page; the
+        parish image places the baptism at Wittenberg (conflict noted there).
+      - >-
+        Friederika’s displayed birth date remains 7 Feb 1831 on her person page;
+        the parish register reads 7 Jul 1831 (conflict noted there).
+      - >-
+        Tarutino marriages: Drefs Bessarabian marriage indexes for Widmer × Irion
+        (1848) and Widmer × Finkbeiner (1870).
+      - >-
+        Roloff immigration and homestead: compiled tree and Ritzville
+        Journal-Times obituary memories for Samuel (1901 arrival; homestead
+        3.5 miles south of Warden). Magdalena’s Fürst Bismarck arrival is from a
+        compiled tree (probable).
+
+  - id: virginia-georgia-to-tyler
+    title: From Virginia & Georgia to the Tyler Riviere House and Dr. Pepper Bottling Co.
+    side: b
+    dek: >-
+      Katie’s Revere / Riviere line — from early southern roots to a Queen Anne
+      house on North Bois d’Arc Avenue and a family bottling works in Tyler, Texas.
+    people:
+      - peter-revere
+      - richard-andrews-riviere
+      - mollie-beaird
+      - roy-reaves-riviere-sr
+      - mary-hill
+      - paul-riviere
+    body:
+      - >-
+        Katie’s Riviere grandparents belonged to a Tyler, Texas family that left
+        a visible mark on the town: a Queen Anne house and, across the street, a
+        bottling plant that eventually carried the Dr. Pepper name.
+      - >-
+        The line reaches back through [[peter-revere]] (also recorded as Pierre
+        Riviere / Peter Reviere) and later southern generations into East Texas.
+        By about 1890 a Queen Anne house on North Bois d’Arc Avenue in Tyler had
+        been built for [[richard-andrews-riviere]]; family memory says his wife
+        [[mollie-beaird]] helped shape the design. Their son
+        [[roy-reaves-riviere-sr]] grew up in that world. Badly damaged by fire in
+        2011, the house was documented by Historic Tyler and demolished in early
+        March 2021.
+      - >-
+        Across the avenue the family ran a bottling business that changed names
+        with the decades: Riviere Mineral Water by 1914–15 (still using the
+        “R A Riviere” name after Richard’s 1903 death), Riviere Bottling Works by
+        1920, then Riviere Chero-Cola Bottling Co. in 1922–23. By 1949 it was
+        Riviere Dr. Pepper Bottling Co., bottling Dr. Pepper and Delaware Punch.
+      - >-
+        After Roy Sr’s death in July 1948, a Texas Jewish Post ad named
+        “Mrs. Roy Riviere” — [[mary-hill]] — alongside J. Carl Lochner. The April
+        1950 census shows Mary on North Bois d’Arc as a widowed bookkeeper in her
+        own bottling works, working long weeks, with Lochner living next door as
+        salaried manager; he purchased the firm by May 1954. A 1951 Texas appeals
+        case quotes Roy’s brother [[paul-riviere]] on selling his interest in
+        Riviere Bottling & Mfg. Co. The house and the plant are gone, but the
+        records still tell how the family worked and lived on that street.
+    research_notes:
+      - >-
+        Queen Anne Riviere House: Historic Tyler documentation; fire 2011;
+        demolition early March 2021. Design contribution attributed to Mollie
+        Beaird in family memory.
+      - >-
+        Bottling timeline and census detail: city directories, Texas Jewish Post
+        (1949), 1950 U.S. census, and the 1951 Texas appeals case naming Paul
+        Riviere — see interesting-history entries riviere-queen-anne and
+        riviere-dr-pepper-bottling, and the person pages for Roy Sr, Mary Hill,
+        Richard Andrews Riviere, and Paul Riviere.
+      - >-
+        Texas death certificate for Roy Sr names father R. A. Riviere.
+
+  - id: sweden-finland-to-iowa
+    title: Across the Atlantic from Sweden & Finland to Iowa
+    side: combined
+    dek: >-
+      Nordic immigrant stories on both sides of the family — Jönköping and
+      Ostrobothnia to Illinois, Michigan, and Iowa.
+    people:
+      - carl-johan-rudolf-petersson
+      - anna-sophia-mork
+      - gustaf-hackerson
+      - maria-christina-carlson
+      - christian-williamson
+      - matts-wilhelm-nissila
+      - erik-eriksson-witik-1753
+      - anna-ersdotter-1757
+    body:
+      - >-
+        Two northern threads run through this family. On Katie’s side, Swedish
+        immigrants left Jönköping County for the American Midwest. On Blake’s
+        side, Finnish Ostrobothnian farmers left the Gulf of Bothnia for
+        Michigan’s Upper Peninsula — and left church-book images you can still
+        open on their person pages.
+      - >-
+        [[carl-johan-rudolf-petersson]] was born 30 March 1860 at Ölmstad,
+        Jönköping, Sweden, son of Peter Svensson and Maja Stina Björklund. The
+        1900 census places him in Wall Township, Ford County, Illinois, as
+        “C J R Peterson,” arrived 1881, married eleven years to Annie S —
+        [[anna-sophia-mork]]. They married at Paxton, Illinois, on 8 June 1889.
+        He died 13 October 1932 in Bethany Township, Gratiot County, Michigan.
+      - >-
+        [[maria-christina-carlson]] was born 10 November 1853 in Jönköping,
+        Småland, Sweden, and emigrated in 1888 to Paxton, Illinois. She married
+        [[gustaf-hackerson]] at Laurens, Pocahontas County, Iowa, on
+        7 January 1893. Gustaf, born in Sweden in 1851, had arrived earlier
+        (1868 per the 1920 census) and farmed in Illinois and Iowa. Mary died
+        10 May 1930 at Fort Dodge, Iowa; her Albert City Appeal obituary
+        retells the Jönköping-to-Paxton path.
+      - >-
+        Blake’s Finnish line is older in the church books. [[erik-eriksson-witik-1753]]
+        and [[anna-ersdotter-1757]] appear in Kaarlela parish records that still
+        survive as scanned images on this site. Generations later,
+        [[matts-wilhelm-nissila]] and [[christian-williamson]] carried the line
+        from Lohtaja toward Ishpeming, Michigan — Christian’s 1898 marriage
+        register crop is among the records on his page. Sweden and Finland were
+        different kingdoms and languages, but both stories end in the same
+        Midwestern farm-and-mine world that feeds into this tree.
+    research_notes:
+      - >-
+        Carl Johan Rudolf: Sweden Household Examination Books (Ölmstad birth);
+        1900 U.S. census (arrival 1881); Paxton marriage 1889; Michigan death
+        1932 — see his person page sources.
+      - >-
+        Mary Hackerson: Albert City Appeal obituary 15 May 1930 (Jönköping birth;
+        1888 emigration); Iowa death certificate 1930; marriage records at
+        Laurens, 1893.
+      - >-
+        Gustaf Hackerson: Tofteryd C I/4 birth 6 Nov 1851 at Boarp (parents
+        Håkan Johansson & Stina Caja Håkansdotter); A I/18 Boarp household;
+        Albert City Appeal 18 Oct 1928; Laurens Vital Records marriage 7 Jan
+        1893 and Olga birth 24 Apr 1896; 1880/1910/1920 censuses (arrival 1868
+        vs obituary 1869).
+      - >-
+        Finnish Kaarlela and Lohtaja images: static/records crops linked from
+        Erik Eriksson Witik, Anna Ersdotter, Matts Johansson Havela, Matts
+        Wilhelm Nissilä, and Christian Williamson.
+
+  - id: bellon-hildenbrand-vaatz
+    title: The Bellon, Hildenbrand, and Vaatz Journey
+    side: a
+    dek: >-
+      Blake’s maternal Black Sea German line — from a Huguenot baker in the
+      Queyras to Crimea, Kulm, and Lehr, North Dakota.
+    people:
+      - blaise-bellon-serre
+      - marie-tiers
+      - andreas-bellon
+      - johann-georg-bellon
+      - karolina-vaatz
+      - friedrich-vaatz
+      - johann-bellon
+      - maria-hildenbrand
+      - victor-bellon
+    body:
+      - >-
+        Blake’s Bellon line begins as a refugee story. [[blaise-bellon-serre]],
+        a baker from Abriès in the Queyras valley of the French Dauphiné, fled
+        with other Huguenot and Waldensian Protestants at the end of the
+        seventeenth century. After the Duke of Savoy’s 1698 expulsion of
+        French-born Protestants, Blaise and his wife [[marie-tiers]] spent the
+        bitter winter of 1698–99 at Wilchingen in Schaffhausen; a clothing-relief
+        list there names “Blaise Bellon, with Marie, born Thiers, and son David.”
+        By 1699 they were at Dürrmenz in Württemberg, where Blaise baked white
+        bread and later tangled with the German bakers’ guild.
+      - >-
+        Generations later the family was again on the move. [[andreas-bellon]],
+        born 1806 at Schönenberg in Württemberg, emigrated to the Ukraine in
+        1832–33 and worked as a sheep breeder in the Crimea. In 1879 he bought
+        an abandoned sheep farm north of Eupatoria and was from then on called
+        Agai-Bellon. His son [[johann-georg-bellon]] (“Hansjörg”) became an
+        estate administrator in the Crimea, speaking German, Russian, and Tatar;
+        he married [[karolina-vaatz]], daughter of [[friedrich-vaatz]] (born 1794
+        at Drohndorf, Anhalt, and later of Waterloo near Odessa).
+      - >-
+        Their son [[johann-bellon]] — Johann Friedrich “John” Bellon Sr. — was
+        born 25 June 1862 in the Worms / Crimea district. Family memory says he
+        spoke five languages and played accordion in a South Russian marching
+        band. In the winter of 1893–94 he and [[maria-hildenbrand]] (born 1866 at
+        Borodino, Bessarabia) left with five children by Warsaw, Berlin, and
+        Hamburg, reaching Kulm, North Dakota, in spring 1894. They began in a
+        sod house in McIntosh County; later John ran the creamery at Lehr,
+        walking beside the road with his express wagon while Maria watched from
+        the window.
+      - >-
+        Their son [[victor-bellon]] grew up in that Dakota world — a first home
+        in a sod house, later a 640-acre farm at Lehr, and a 1932 barn with a
+        hardwood floor that hosted weekend dances where Lawrence Welk played.
+        From Queyras to Dürrmenz to Crimea to Lehr, the Bellon–Hildenbrand–Vaatz
+        path is one of the longest arcs on Blake’s map.
+    research_notes:
+      - >-
+        Blaise and Marie: Neu-Isenburg French Reformed registers; Wilchingen
+        clothing list 1698–99; Eugen Bellon’s Scattered to All the Winds and the
+        family binder — see blaise-bellon-serre and interesting-history entries
+        blaise-bakery-guild and blaise-cold-winter.
+      - >-
+        Andreas Agai-Bellon and Hansjörg: Eugen Bellon; Stumpp; Odessa3 indexes;
+        see andreas-bellon and johann-georg-bellon.
+      - >-
+        Friedrich Vaatz: Stumpp (emigration 1835 from Neuplatendorf/Merseburg);
+        Odessa3 death at Waterloo 1853.
+      - >-
+        John and Maria’s emigration and Lehr creamery: family book and LaVern
+        Stump memories; Wishek News obituary 1939; John’s own story paragraphs
+        on his person page.
+      - >-
+        Victor and Lawrence Welk: family memory recorded in interesting-history
+        victor-lawrence-welk.

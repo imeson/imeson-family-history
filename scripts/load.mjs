@@ -8,6 +8,8 @@
 //   people       Map of id -> person
 //   sources      Map of id -> source
 //   stories      list of short stories, with [[person-id]] links in the text
+//   documents    interactive scans; documentsText is the wording around them
+//   chapters     long stories for /stories/
 //   placesDoc    places.yaml: map hubs, featured routes, map views and origin rules, or null
 //   namesDoc     name rules for this family ({} if it needs none)
 //   frontPage    front-page words, featured stories and journey ({} if the family has none yet)
@@ -50,8 +52,17 @@ export function loadFamily(root) {
   if (storiesDoc && !Array.isArray(storiesDoc.stories)) errors.push('interesting-history.yaml: missing stories list');
   const stories = Array.isArray(storiesDoc?.stories) ? storiesDoc.stories : [];
 
+  const documentsDoc = readYaml('documents.yaml', false);
+  if (documentsDoc && !Array.isArray(documentsDoc.documents)) errors.push('documents.yaml: missing documents list');
+  const documents = Array.isArray(documentsDoc?.documents) ? documentsDoc.documents : [];
+  const documentsText = documentsDoc?.page || {};
+
+  const chaptersDoc = readYaml('chapters.yaml', false);
+  if (chaptersDoc && !Array.isArray(chaptersDoc.chapters)) errors.push('chapters.yaml: missing chapters list');
+  const chapters = Array.isArray(chaptersDoc?.chapters) ? chaptersDoc.chapters : [];
+
   return {
-    config, people, sources, stories, errors, warnings,
+    config, people, sources, stories, documents, documentsText, chapters, errors, warnings,
     placesDoc: readYaml('places.yaml', true),
     namesDoc: readYaml('names.yaml', false) || {},
     frontPage: readYaml('front-page.yaml', false) || {},

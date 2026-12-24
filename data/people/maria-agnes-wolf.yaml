@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-agnes-wolf
+name: Maria Agnes (Wolf) Baesch
+sex: F
+living: false
+confidence: P
+birth:
+  date: 26 Jul 1718
+  place: Erzingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-baesch]
+death:
+  date: 31 Oct 1777
+  place: Marschalkenzimmern, Württemberg
+  confidence: P
+  sources: [zimbelmann-baesch]
+open_questions:
+  - "The same tree names her parents as Martin Wolf and Anna Catharina Haffner, without dates on the page read."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
+sources: [zimbelmann-baesch]

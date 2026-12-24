@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-widmer-1851
+name: Friedrich Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "11 Jan 1851"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [o3-bes185xb]
+notes: "Odessa3: film 1883181/1 p236 #2. 1848 marriage lists surname as Wie (P)."
+sources: [o3-bes185xb]

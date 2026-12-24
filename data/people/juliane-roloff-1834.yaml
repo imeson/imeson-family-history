@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: juliane-roloff-1834
+name: Juliane Roloff
+sex: F
+living: false
+confidence: P
+birth:
+  date: "17 Dec 1834"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: christian-roloff
+  mother: wilhelmine-selcho
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1882643/1 p171 #378; baptised 23 Dec (P)."
+sources: [o3-bes183xb]

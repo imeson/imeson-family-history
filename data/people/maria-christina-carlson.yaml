@@ -10,36 +10,91 @@ also_known_as:
   - Marry Hackerson (1895 Iowa census)
 birth:
   date: 10 Nov 1853
-  place: Sweden
+  place: Jönköping, Småland, Sweden
   confidence: C
-  sources: [fs-XMK8-8GS]
+  sources: [aca-appeal-1930-mary-hackerson, fs-XMK8-8GS]
 death:
   date: 10 May 1930
-  place: Albert City, Buena Vista Co., Iowa
-  confidence: P
-  sources: [fs-LZVY-QRK]
+  place: Fort Dodge, Webster Co., Iowa
+  confidence: C
+  sources: [fs-img-ia-death-mary-hackerson-1930, fs-68CR-NTFD, aca-appeal-1930-mary-hackerson]
 burial:
-  place: Fairfield Cemetery, Albert City, Iowa
-  confidence: P
-  sources: [fs-LZVY-QRK]
+  date: 12 May 1930
+  place: Fairfield Cemetery, Albert City, Buena Vista Co., Iowa
+  confidence: C
+  sources: [fs-img-ia-death-mary-hackerson-1930, aca-appeal-1930-mary-hackerson]
 spouses:
   - person: gustaf-hackerson
     marriage:
       date: 7 Jan 1893
       place: Laurens, Pocahontas Co., Iowa
       confidence: C
-      sources: [fs-XJL8-11D, fs-VTQC-CLH, fs-LZVY-QRK]
+      sources: [laurens-vr-hackerson-marriage-1893, fs-XJZS-PV8, fs-VTQC-CLH, aca-appeal-1930-mary-hackerson, aca-appeal-1928-gust-hackerson, fs-LZVY-QRK]
 facts:
+  - type: Marriage (transcription)
+    text: 'Laurens Vital Records 1872–2005, p. 86, image 94: "Gust Hackerson and Mary Carlson, January 7, 1893".'
+    confidence: C
+    sources: [laurens-vr-hackerson-marriage-1893]
+  - type: Child (transcription)
+    text: 'Laurens Vital Records 1872–2005, p. 49, image 525: "Olga 4-24-1896, Mary Carlson, Gust Hackerson".'
+    confidence: C
+    sources: [laurens-vr-olga-birth-1896]
+  - type: Death certificate
+    text: '1930 Iowa death certificate (original image; cert. no. 9498 / reg. 89): Mary Hackerson died 10 May 1930 in Fort Dodge, Webster Co., Iowa (Wahkonsa Township); buried 12 May 1930 at Fairfield Cemetery, Albert City; informant daughter Mrs. A. W. Peterson; cause nephritis and myocarditis; father "Carlson", mother "Unknown". Index at fs-68CR-NTFD.'
+    confidence: C
+    sources: [fs-img-ia-death-mary-hackerson-1930, fs-68CR-NTFD]
+  - type: Obituary
+    text: 'Albert City Appeal, 15 May 1930, p. 1: born 10 Nov 1853 in Jönköping, Småland, Sweden; emigrated 1888 to Paxton, Illinois; married Gust Hackerson in 1893; lived in Laurens until 1911, then Albert City (Mission Church); buried Fairfield Cemetery.'
+    confidence: P
+    sources: [aca-appeal-1930-mary-hackerson]
+  - type: Immigration
+    text: Emigrated 1888 to Paxton, Illinois, per the 15 May 1930 Albert City Appeal obituary.
+    confidence: P
+    sources: [aca-appeal-1930-mary-hackerson]
   - type: Census
     text: 'Iowa state census 1895, Pocahontas Co.: "Marry Hackerson", 41, in Gust Hackerson''s household with Minnie, Mortin and Albert.'
     confidence: C
     sources: [fs-VTQC-CLH]
   - type: Census
+    text: '1925 Iowa State Census transcription, Albert City, Buena Vista Co. (FHL film 1429236): father only as "Carlson", mother blank; parents married in Sweden.'
+    confidence: C
+    sources: [iagenweb-bv-1925-albert-city]
+  - type: Census
     text: '1930 census, Fort Dodge, in daughter Olga Peterson''s household: "Mary Hackerson", maternal grandmother, age 76, born Sweden.'
     confidence: C
     sources: [fs-XMK8-8GS]
-
-notes: "Olga's mother, named Mary C. Carlson on the 1915 marriage. Swedish-born per the 1930 census in Doris's Fort Dodge household (C). The FamilySearch tree lists parents Charles Carlson and Catherina Swanson with no dates or marriage; not added as people—unverified tree-only names. Immigration years on the tree conflict (1855 vs 1881–1892)."
+  - type: Marriage index (parents)
+    text: '1893 Pocahontas County marriage index (image unavailable): bride''s parents listed as "Charles Swanson" and "Catherina Swanson". Explains how secondary trees blended "Carlson" with "Charles/Catherina Swanson", consistent with a Swedish patronymic father Carl Svensson; parents remain U until matched to a Swedish birth record. Not added as people.'
+    confidence: P
+    sources: [fs-XJZS-PV8]
+  - type: Research note (Jönköpings Kristina birth negative)
+    text: 'No Maria Christina born 10 Nov 1853 in Jönköpings Kristina birth book (Riksarkivet C0022105_00264).'
+    confidence: C
+    sources: [ra-jonkoping-kristina-c-1853-nov10]
+  - type: Research note (1880 Jönköpings län census negative)
+    text: 'No matching unmarried Maria Christina Carlsdotter in a Carl Svensson / Catharina household in the 1880 Jönköpings län census. Closest Jönköping town hit — match-factory worker born 1853 in Ryssby, Kronobergs län (Folk_806133-090) — did not match Ryssby C I/7 for 10 Nov 1853 (C0025591_00072).'
+    confidence: C
+    sources: [ra-folk-1880-jonkoping-match-factory, ra-ryssby-c-1853-nov]
+conflicts:
+  - 'Birth date kept as 10 Nov 1853 (displayed; Albert City Appeal obituary, 15 May 1930). 1930 Iowa death certificate gives 10 Nov 1854 — a 1-year conflict; standing rule leaves the displayed date unchanged.'
+  - 'Marriage to Gust Hackerson: displayed date kept as 7 Jan 1893 (Laurens Vital Records transcription and county marriage index). Gust''s 18 Oct 1928 Albert City Appeal obituary says they married in 1892.'
+  - 'Parents: death certificate father "Carlson", mother "Unknown"; 1925 Iowa census father "Carlson", mother blank; 1893 marriage index "Charles Swanson" and "Catherina Swanson"; FamilySearch tree "Charles Carlson" and "Catherina Swanson". Not added as people — U until a Swedish birth record.'
+notes: "Olga's mother, named Mary C. Carlson on the 1915 marriage. Swedish-born (C); Jönköping, Småland per the Albert City Appeal obituary (P). Died at Fort Dodge in daughter Olga Peterson's household area; buried Fairfield Cemetery, Albert City. Swedish birth not yet found — see research notes."
 open_questions:
-  - Resolve immigration year against the New York passenger list attached on the tree (not opened).
-sources: [fs-XMK8-8GS, fs-VTQC-CLH, fs-XJL8-11D, fs-LZVY-QRK]
+  - Find a Swedish birth or household book for Maria Christina (Carlsdotter / Carlson), born about 10 Nov 1853 (or 1854), likely Jönköping / Småland, daughter of Carl Svensson (or similar) and Catharina.
+  - Resolve immigration year against any New York passenger list attached on the FamilySearch tree (not opened); obituary gives 1888 to Paxton.
+sources:
+  - fs-img-ia-death-mary-hackerson-1930
+  - fs-68CR-NTFD
+  - aca-appeal-1930-mary-hackerson
+  - aca-appeal-1928-gust-hackerson
+  - laurens-vr-hackerson-marriage-1893
+  - laurens-vr-olga-birth-1896
+  - fs-XJZS-PV8
+  - iagenweb-bv-1925-albert-city
+  - fs-XMK8-8GS
+  - fs-VTQC-CLH
+  - fs-LZVY-QRK
+  - ra-jonkoping-kristina-c-1853-nov10
+  - ra-folk-1880-jonkoping-match-factory
+  - ra-ryssby-c-1853-nov

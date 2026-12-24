@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-steiger
+name: Anna Margaretha (Steiger) Hackenjoos
+sex: F
+living: false
+confidence: P
+birth:
+  date: 18 Apr 1700
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-hackenjoos]
+death:
+  date: 19 Jan 1764
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]

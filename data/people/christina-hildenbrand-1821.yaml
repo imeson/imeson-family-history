@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-hildenbrand-1821
+name: Christina Hildenbrand
+sex: F
+living: false
+confidence: P
+birth:
+  date: "26 Oct 1821"
+  place: "Borodino, Bessarabia"
+  confidence: P
+  sources: [o3-bess-early-births]
+parents:
+  father: johannes-hildenbrand-1789
+  mother: christina-ruff
+  confidence: P
+  sources: [o3-bess-early-births]
+notes: "Odessa3 early births: film 1198710 #21, twin of Magdalena. Father listed only as Johann (P)."
+sources: [o3-bess-early-births]

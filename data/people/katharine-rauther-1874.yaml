@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharine-rauther-1874
+name: Katharine Rauther
+sex: F
+living: false
+confidence: P
+birth:
+  date: "18 May 1874"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes187xb]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes187xb]
+notes: "Odessa3: film 1884120/1 p262 #36 (P)."
+sources: [o3-bes187xb]

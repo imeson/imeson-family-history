@@ -8,7 +8,12 @@ birth:
   date: 6 Jan 1785
   place: Ölmstad, Jönköping, Sweden
   confidence: C
-  sources: [ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd, ra-olmstad-ai12-udderyd-p22]
+  sources: [ra-olmstad-c2-1785-sven, ra-olmstad-ai15-udderyd, ra-olmstad-ai14-udderyd, ra-olmstad-ai12-udderyd-p22]
+parents:
+  father: per-akesson
+  mother: ingrid-svensdotter
+  confidence: C
+  sources: [ra-olmstad-c2-1785-sven]
 spouses:
   - person: marit-eriksdotter
     marriage:
@@ -17,6 +22,10 @@ spouses:
       confidence: C
       sources: [ra-olmstad-ei1-1812-sven-marit]
 facts:
+  - type: Birth register
+    text: "Ölmstad C:2 (1742–1790), image 205, Jan 1785 entry No. 1 (C0023790_00205): Sven, born 6 Jan baptised 9 Jan 1785, 'Per åkessons og H. Ingrid Svensdott barn i Udderyd — Sven'."
+    confidence: C
+    sources: [ra-olmstad-c2-1785-sven]
   - type: Marriage
     text: "Ölmstad E I/1, 1812 entry 1 (C0023792_00025): Enk. och H.man Sven Persson i Udderyd married Pig. Marith Ericsd. ibidem on 9 Feb 1812 (banns 12 Jan); bride had father's consent."
     confidence: C
@@ -37,8 +46,9 @@ facts:
     text: "Children listed with Sven Persson at Udderyd (A I/14 and A I/15): Anna 31/5 1813; Johannes 12/9 1815; Nils 5/11 1820; Inga Maria 27/4 1823; Stina 6/3 1825; Karin 24/2 1827; Johanna 1829; Maria Juliana 16/2 1835 (C as their children in these books)."
     confidence: C
     sources: [ra-olmstad-ai14-udderyd, ra-olmstad-ai15-udderyd]
-notes: "Confirmed father (C) of Johanna Svensdotter of Udderyd, Ölmstad: named Bonden Sven Persson on Johanna's June 1829 birth entry and listed with D. Johanna in Ölmstad household books A I/14 and A I/15. Married Marit Eriksdotter 9 Feb 1812 (C)."
+notes: "Confirmed father (C) of Johanna Svensdotter of Udderyd, Ölmstad: named Bonden Sven Persson on Johanna's June 1829 birth entry and listed with D. Johanna in Ölmstad household books A I/14 and A I/15. Married Marit Eriksdotter 9 Feb 1812 (C). Parents Per Åkesson and Ingrid Svensdotter confirmed (C) from Ölmstad C:2 baptism entry."
 sources:
+  - ra-olmstad-c2-1785-sven
   - ra-olmstad-ai14-udderyd
   - ra-olmstad-ai15-udderyd
   - ra-olmstad-ai12-udderyd-p22

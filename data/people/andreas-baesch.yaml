@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-baesch
+name: Andreas Baesch
+sex: M
+living: false
+confidence: P
+birth:
+  date: 13 Mar 1717
+  place: Marschalkenzimmern, Württemberg
+  confidence: P
+  sources: [zimbelmann-baesch]
+death:
+  date: 3 Dec 1794
+  place: Marschalkenzimmern, Württemberg
+  confidence: P
+  sources: [zimbelmann-baesch]
+spouses:
+  - person: maria-agnes-wolf
+    marriage:
+      date: 14 Nov 1741
+      place: Marschalkenzimmern, Württemberg
+      confidence: P
+      sources: [zimbelmann-baesch]
+open_questions:
+  - "The same tree names his parents as Georg Besch and Anna Maria Brandstetter, without dates on the page read."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
+sources: [zimbelmann-baesch]

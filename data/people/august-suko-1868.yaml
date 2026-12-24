@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: august-suko-1868
+name: August Suko
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - August Sucko
+birth:
+  date: "26 Jul 1868"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: samuel-suko-1836
+  mother: wilhelmine-uttecht
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884092/1 p315 #64 (P)."
+sources: [o3-bes186xb]

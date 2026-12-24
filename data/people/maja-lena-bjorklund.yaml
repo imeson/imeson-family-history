@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-lena-bjorklund
+name: Maja Lena Björklund
+sex: F
+living: false
+confidence: P
+birth:
+  date: about 1810
+  confidence: P
+  sources: [ra-skarstad-c4-1828-maja-stina]
+spouses:
+  - person: johannes-petersson-berghem
+facts:
+  - type: Birth register (daughter)
+    text: "Named as mother, 'H. Maja Lena Björklund', aged 18, in the Skärstad birth register entry for Maja Stina, born 18 Feb 1828 (C:4, p. 159, No. 9)."
+    confidence: C
+    sources: [ra-skarstad-c4-1828-maja-stina]
+  - type: Possible relative
+    text: "A godfather at the baptism was 'Dr. Carl Björklund i Staffanstorp', perhaps a brother. The entry states no relationship."
+    confidence: U
+    sources: [ra-skarstad-c4-1828-maja-stina]
+conflicts:
+  - "First name: read earlier as 'Maja Jonasd.' (Jonasdotter); re-read as 'Maja Lena'. The end of the word is written over, so check it against a household book."
+open_questions:
+  - Confirm her name and birth date in the Skärstad household books, then look for her parents and for Carl Björklund of Staffanstorp.
+sources: [ra-skarstad-c4-1828-maja-stina]

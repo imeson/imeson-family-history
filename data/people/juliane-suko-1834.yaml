@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: juliane-suko-1834
+name: Juliane Suko
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Juliane Sukko
+birth:
+  date: "14 Feb 1834"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes183xb]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: P
+  sources: [o3-bes183xb]
+notes: "Odessa3: film 1882643/1 p151 #38; baptised 14 Feb (P)."
+sources: [o3-bes183xb]

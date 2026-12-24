@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-suko-1847
+name: Christina Suko
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Christina Sucko
+birth:
+  date: "16 Sep 1847"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes184xb]
+parents:
+  father: joachim-suko
+  mother: friedricka-brunsch
+  confidence: P
+  sources: [o3-bes184xb]
+notes: "Odessa3: film 1882639/1 p189 #40 (P)."
+sources: [o3-bes184xb]

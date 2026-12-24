@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pauline-widmer-1882
+name: Pauline Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "13 Oct 1882"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xb]
+death:
+  date: "4 Nov 1882"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes188xd]
+parents:
+  father: jacob-widmer
+  mother: dorothea-finkbeiner
+  confidence: P
+  sources: [o3-bes188xb]
+notes: "Odessa3 birth film 1895610/1 p466 #70; death film 1895610/1 p505 #37, age 18d (P)."
+sources: [o3-bes188xb, o3-bes188xd]

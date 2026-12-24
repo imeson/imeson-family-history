@@ -13,6 +13,11 @@ birth:
   place: Wehdem, Germany
   confidence: P
   sources: [gths-emshoff-1996, mohr-family-history-typed]
+parents:
+  father: friedrich-wilhelm-emshoff
+  mother: maria-charlotte-loesche
+  confidence: P
+  sources: [gths-emshoff-1996]
 spouses:
   - person: wilhelm-bosse
     marriage:
@@ -25,5 +30,9 @@ facts:
     text: "Family emigrated Wehdem to Houston on the Weser, 1858 (parents Friedrich Wilhelm Emshoff and Maria Charlotte Loesche)—GTHS emigrant database extract (P)."
     confidence: P
     sources: [gths-emshoff-1996]
+  - type: Emigrant list
+    text: "Niermann's Stemwede emigrant list has a Charlotte Emshoff born 23 Apr 1842 at Wehdem no. 132, emigrated 1858: the same birth date, house and year as the family."
+    confidence: P
+    sources: [niermann-stemwede-names]
 notes: "Mother of Wilhelmine; died when Wilhelmina was a baby (typed history, U). Birth and Weser voyage Probable from the GTHS Emshoff extract; marriage Confirmed."
-sources: [txgenweb-wash-marr-male-b, gths-emshoff-1996, mohr-family-history-typed, maydell-mohr-ancestor-chart]
+sources: [niermann-stemwede-names, txgenweb-wash-marr-male-b, gths-emshoff-1996, mohr-family-history-typed, maydell-mohr-ancestor-chart]

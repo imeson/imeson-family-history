@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: justine-rauther-1863
+name: Justine Rauther
+sex: F
+living: false
+confidence: P
+birth:
+  date: "14 Jul 1863"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884099/3 p356 #40 pb 168; place Culm in the index (P)."
+sources: [o3-bes186xb]

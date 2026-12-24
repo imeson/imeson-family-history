@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-bross
+name: Anna Maria (Bross) Finkbeiner
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: conradt-finkbeiner
+facts:
+  - type: Named on child's baptism
+    text: "Wittenberg Lutheran baptisms, film 1766619 Item 6 (DGS 008004094), image 386 / book p. 37: named as \"Mutter Anna Maria geb. Brossin\" of Johannes, b. 29 Jan 1822, father Conradt Finkbeiner (C). Visually verified on FamilySearch 2026-12-23."
+    confidence: C
+    sources: [fs-img-wittenberg-bapt-1766619]
+  - type: "Parentage (index)"
+    text: "Odessa3 early Bessarabian births: mother of Johannes Finkbeiner, b. 29 Jan 1822, father Conradt Finkbeiner; film 1766619-6 p37 (P)."
+    confidence: P
+    sources: [o3-bess-early-births]
+notes: "Named as mother of Johannes Finkbeiner (b. 29 Jan 1822) on the Wittenberg parish baptism image (C)."
+sources: [o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

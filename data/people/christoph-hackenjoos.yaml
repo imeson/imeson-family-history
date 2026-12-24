@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christoph-hackenjoos
+name: Christoph Hackenjoos
+sex: M
+living: false
+confidence: P
+birth:
+  date: 16 Dec 1701
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-hackenjoos]
+death:
+  date: 31 Jan 1769
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+spouses:
+  - person: margaretha-steiger
+    marriage:
+      date: 18 Feb 1721
+      place: Tennenbronn, Baden
+      confidence: P
+      sources: [zimbelmann-hackenjoos]
+conflicts:
+  - "Birth: 16 Dec 1701 (Zimbelmann) vs 1697 (Eine große Familie)."
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
+sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]

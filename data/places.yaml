@@ -42,7 +42,12 @@ hubs:
     match:
       - Ölmstad
       - Olmstad
+      - Udderyd
       - Tofteryd
+      - Boarp
+      - Skillingaryd
+      - Fryele
+      - Fryeled
       - Gränna
       - Granna
       - Skärstad
@@ -221,6 +226,13 @@ hubs:
       - Goppingen
       - Füllmenbacherhof
       - Marschalkenzimmern
+      - Mönchweiler
+      - Tennenbronn
+      - Sulgen
+      - Erzingen
+      - Trossingen
+      - Schwenningen
+      - Tuningen
       - Sengach
       - Wurmberg
       - Neu-Isenburg
@@ -249,6 +261,7 @@ hubs:
     lon: 8.55
     match:
       - Wehdem
+      - Oppendorf
 
   - id: germany-other
     label: Germany (other)
@@ -276,6 +289,8 @@ hubs:
       - Dembau
       - Dębowo
       - Posen
+      - Grömbach, Poland
+      - Wilhelmshorst, Poland
       - Mogoweitz
 
   # --- Europe / Black Sea: colonists ---
@@ -555,7 +570,9 @@ hubs:
       - Pocahontas Co
       - Fort Dodge
       - Webster Co., Iowa
+      - Webster County, Iowa
       - Fairfield Cemetery
+      - Buena Vista County
       - Iowa
 
   - id: illinois

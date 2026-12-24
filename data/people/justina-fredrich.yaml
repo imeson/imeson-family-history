@@ -14,6 +14,14 @@ parents:
   father: gottlieb-fredrich
   mother: eva-christina-banko
   confidence: P
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records.
+spouses:
+  - person: samuel-roloff-1832
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; not checked against the original records. Her own 1840 birth is in the published St. Petersburg register index; siblings Ludwig (1829), Martin (1833) and Daniel (1838) appear in Odessa3 for Gottlieb Fredrich × Eva Banko at Kulm (P).
+facts:
+  - type: Birth register index
+    text: "Kulm births: Justina Fredrich, 21 Aug 1840, father Gottlieb, mother Eva Banko. This index was made from the church registers, separately from the compiled tree, and supports both parents."
+    confidence: P
+    sources: [stpete-kulm-births-184x]
 sources:
+  - stpete-kulm-births-184x
   - brp-i15694

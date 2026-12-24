@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-suko-1861
+name: Daniel Suko
+sex: M
+living: false
+confidence: P
+birth:
+  date: "6 Apr 1861"
+  place: "Tarutino, Bessarabia"
+  confidence: P
+  sources: [o3-bes186xb]
+parents:
+  father: samuel-suko-1836
+  mother: wilhelmine-uttecht
+  confidence: P
+  sources: [o3-bes186xb]
+notes: "Odessa3: film 1884094/2 p7 #35 pb 97 (P)."
+sources: [o3-bes186xb]
