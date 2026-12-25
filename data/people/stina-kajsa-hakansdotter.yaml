@@ -12,12 +12,12 @@ birth:
   date: 28 Jul 1818
   place: Fryele, Jönköping, Sweden
   confidence: P
-  sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-LX77-L4M]
+  sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-LX77-L4M]
 death:
   date: 20 Sep 1863
   place: Tofteryd, Jönköping, Sweden
-  confidence: U
-  sources: [fs-LX77-L4M]
+  confidence: C
+  sources: [ra-tofteryd-ci5-death-stina-1863, fs-LX77-L4M]
 spouses:
   - person: hakan-johannesson
     marriage:
@@ -27,19 +27,28 @@ spouses:
       sources: [fs-LX77-2PS]
 facts:
   - type: Residence
-    text: "Household at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden, with husband Håkan Johansson (A I/18 p. 36; also named on Gustaf's 1851 birth, C I/4 image 83)."
+    text: "Household at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden, with husband Håkan Johansson (A I/18 p. 36; A I/20 p. 38; also named on Gustaf's 1851 birth, C I/4 image 83)."
     confidence: C
-    sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851]
+    sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851]
   - type: Household
     text: "Tofteryd A I/18 (1851–1855), p. 36, Boarp: listed as Stina Caja Håkansdotter, born 28 Nov 1818 in Fryeled/Fryele; children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf, and Wilhelmina (siblings of Gustaf named in the book only — not separate person pages)."
     confidence: C
     sources: [ra-tofteryd-ai18-boarp]
+  - type: Household
+    text: "Tofteryd A I/20 (1856–1860), p. 38, Boarp, image 46: household continues with younger children Justina (b. 8 May 1857, C) and Alfred (b. 1859 P, d. 31 Oct 1859 C). Named in the book only — not separate person pages."
+    confidence: C
+    sources: [ra-tofteryd-ai20-boarp]
   - type: Child
     text: "Named as mother of Gustaf, born and baptised 6 Nov 1851 at Boarp; mother's age given as 32 (Tofteryd C I/4 image 83)."
     confidence: C
     sources: [ra-tofteryd-c4-gustaf-1851]
+  - type: Death
+    text: "Tofteryd C I/5 (1861–1874), Död- och begravningsbok 1863, p. 167, entry no. 21, image 88: \"Håkansdr Stina Caisa, H. Eg:s Hustr. Boarp\" (farm owner's wife); died 29 Sep 1863, buried 11 Oct 1863, married (Gift), age 45 years, 2 months, 1 day (calculates back to 28 Jul 1818, supporting the displayed birth date over A I/18's 28 Nov 1818), cause of death Lungsot (tuberculosis), household folio 55."
+    confidence: C
+    sources: [ra-tofteryd-ci5-death-stina-1863]
 conflicts:
-  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819. Standing date-conflict rule leaves the displayed date unchanged."
+  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Exact age at death on Tofteryd C I/5 (45y 2m 1d on 29 Sep 1863) calculates directly to 28 Jul 1818, supporting the displayed date over A I/18's 28 Nov 1818. Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819. Standing date-conflict rule leaves the displayed date unchanged."
   - "Birthplace: FamilySearch tree had Tofteryd; A I/18 gives Fryeled/Fryele (C). Place updated to Fryele."
-notes: "Mother of Gustaf Hackerson. Confirmed on Tofteryd C I/4 (1851 birth) and A I/18 Boarp household. Death date remains from FamilySearch tree LX77-L4M (U) — no Swedish death book opened here."
-sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]
+  - "Death date kept as 20 Sep 1863 (displayed; FamilySearch tree LX77-L4M, standing date-conflict rule). Primary Tofteryd death book C I/5 proves she died 29 Sep 1863 (buried 11 Oct 1863). The tree's \"20 Sep\" was likely misread from 29 or from entry no. 18's 20 Sep burial date on the same page."
+notes: "Mother of Gustaf Hackerson. Confirmed on Tofteryd C I/4 (1851 birth), A I/18–A I/20 Boarp household, and C I/5 death book (died 29 Sep 1863 of lungsot). Displayed death date kept as 20 Sep 1863 per standing date-conflict rule. Younger children Justina and Alfred appear in A I/20 only — not separate person pages."
+sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]

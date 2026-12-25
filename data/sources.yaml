@@ -3301,6 +3301,42 @@ sources:
     title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/18 (1851–1855), C0023354, p. 36 (Boarp), image 49: Håkan Johansson (b. 13 Oct 1809 Tofteryd), Stina Caja Håkansdotter (b. 28 Nov 1818 Fryeled/Fryele), and children Carl Johan, Johanna Maria, August (†), Anders Johan, Gustaf (b. 6 Nov 1851), Wilhelmina (b. 1854, P)"
     url: https://sok.riksarkivet.se/bildvisning/C0023354_00049
     type: record
+  - id: ra-tofteryd-ai20-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/20 (1856–1860), C0023356, p. 38 (Boarp), image 46: Håkan Johansson, Stina Caja Håkansdotter, and children Carl Johan, Johanna Maria, August, Anders Johan, Gustaf, Wilhelmina, Justina (b. 8 May 1857), and Alfred (b. 1859 P, d. 31 Oct 1859)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023356_00046
+    type: record
+  - id: ra-tofteryd-ai23-boarp
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/23 (1866–1875), C0023359, p. 55 (Boarp), image 61: Håkan Johansson (und.), August (row 4, Jönköping 6 Sep 1867), Anders Johan (row 5, Amerika förteckning 1869), and Gustaf (row 6, moving-out no. 2 to America, 24 Mar 1869)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023359_00061
+    type: record
+  - id: ra-tofteryd-ci5-death-stina-1863
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse-, vigsel- och dödböcker C I/5 (1861–1874), Död- och begravningsbok 1863, p. 167, entry no. 21, image 88: Håkansdotter Stina Caisa, hemmansägares hustru, Boarp; died 29 Sep 1863, buried 11 Oct 1863, married, age 45y 2m 1d, cause lungsot (tuberculosis), household folio 55"
+    url: https://sok.riksarkivet.se/bildvisning/A0007502_00088
+    type: record
+  - id: ra-tofteryd-ci6-death-hakan-1892
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse-, vigsel- och dödböcker C I/6 (1875–1894), Död- och begravningsbok 1892, p. 175, entry no. 7, image 93: Undantagsmannen Håkan Johannesson, Boarp; died 8 Feb 1892, buried 28 Feb 1892, widower (enkling), age 82y 3m 25d, cause slag (stroke), household folio 19"
+    url: https://sok.riksarkivet.se/bildvisning/A0007503_00093
+    type: record
+  - id: ra-folk-1880-august-boarp
+    title: "Riksarkivet: 1880 Swedish census — August Håkansson, unmarried hemmansägare, born 1843 Tofteryd, living at Boarp, Tofteryd (Folk_119807694)"
+    url: https://sok.riksarkivet.se/folkrakningar/?postid=Folk_119807694&tab=post
+    type: census
+  - id: ra-folk-1890-august-boarp
+    title: "Riksarkivet: 1890 Swedish census — August Håkansson, unmarried hemmansägare, born 1843 Tofteryd, living at Boarp, Tofteryd (Folk_101183098)"
+    url: https://sok.riksarkivet.se/folkrakningar/?postid=Folk_101183098&tab=post
+    type: census
+  - id: ra-folk-1900-august-boarp
+    title: "Riksarkivet: 1900 Swedish census — August Håkansson, unmarried hemmansägare, born 1843 Tofteryd, living at Boarp, Tofteryd (Folk_112903971)"
+    url: https://sok.riksarkivet.se/folkrakningar/?postid=Folk_112903971&tab=post
+    type: census
+  - id: ra-folk-1910-august-boarp
+    title: "Riksarkivet: 1910 Swedish census — August Håkansson, unmarried hemmansägare, born 1843 Tofteryd, living at Boarp, Tofteryd (Folk_124084663); also indexed 1930 (Folk_132739454), confirming he lived in Sweden past Gustaf's 1928 death"
+    url: https://sok.riksarkivet.se/folkrakningar/?postid=Folk_124084663&tab=post
+    type: census
+  - id: ra-folk-1930-august-boarp
+    title: "Riksarkivet: 1930 Swedish census index — August Håkansson at Boarp, Tofteryd (Folk_132739454), confirming he lived in Sweden past Gustaf Hackerson's 1928 death"
+    url: https://sok.riksarkivet.se/folkrakningar/?postid=Folk_132739454&tab=post
+    type: census
   - id: aca-appeal-1928-gust-hackerson
     title: "Albert City Appeal (Albert City, Buena Vista Co., Iowa), 18 Oct 1928, p. 1: Gust Hackerson obituary (born 6 Nov 1851 Skillingaryd, Småland; emigrated 1869; married Mathilda Peterson 24 Apr 1878; moved Laurens 1892 / Albert City 1911; died 12 Oct 1928; buried Fairfield). Storm Lake Register, 18 Oct 1928, p. 3 is a verbatim reprint (one source)"
     url: http://albertcity.advantage-preservation.com/viewer/?fn=albert_city_appeal_usa_iowa_albert_city_19281018_english_1
