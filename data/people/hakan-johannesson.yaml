@@ -9,14 +9,19 @@ also_known_as:
   - Haken Johanson (1878 Illinois marriage)
 birth:
   date: 13 Oct 1809
-  place: Tofteryd, Jönköping, Sweden
+  place: Boarp, Tofteryd, Jönköping, Sweden
   confidence: C
-  sources: [ra-tofteryd-ai18-boarp]
+  sources: [ra-tofteryd-c3-1809-hakan, ra-tofteryd-ai18-boarp]
 death:
   date: 2 Aug 1892
   place: Tofteryd, Jönköping, Sweden
   confidence: C
   sources: [ra-tofteryd-ci6-death-hakan-1892, fs-LX77-2PS]
+parents:
+  father: johannes-hakansson-boarp
+  mother: maja-stina-jonsdotter-boarp
+  confidence: C
+  sources: [ra-tofteryd-c3-1809-hakan]
 spouses:
   - person: stina-kajsa-hakansdotter
     marriage:
@@ -25,6 +30,10 @@ spouses:
       confidence: P
       sources: [fs-LX77-2PS]
 facts:
+  - type: Birth register
+    text: "Tofteryd C I/3 (1781–1834), C0023368, p. 126, image 72: born 13 Oct 1809 at Boarp, baptised 14 Oct 1809, child Håkan; parents Johannes Håkansson and H. Maja Stina Jönsdotter i Boarp (only Håkan in 1809 Tofteryd; mother's age not written)."
+    confidence: C
+    sources: [ra-tofteryd-c3-1809-hakan]
   - type: Occupation
     text: "Hemmansägare (farm owner) at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden (C I/4 image 83; A I/18 p. 36). By A I/23 he is marked und. (undantagsman / retired on the farm)."
     confidence: C
@@ -51,5 +60,5 @@ facts:
     sources: [ra-tofteryd-ci6-death-hakan-1892]
 conflicts:
   - "Death date kept as 2 Aug 1892 (displayed; FamilySearch tree LX77-2PS, standing date-conflict rule). Primary Tofteryd death book C I/6 proves he died 8 Feb 1892 (buried 28 Feb 1892); no Håkan is recorded in August 1892. The tree's \"2 Aug 1892\" is almost certainly a day/month swap (8/2 vs 2/8)."
-notes: "Father of Gustaf Hackerson. Swedish surname form Johansson on the 1851 birth record; Americanized \"Hackerson\" is probably from the patronymic Håkansson (P). Named \"Haken Johanson\" on Gustaf's 1878 Paxton marriage. Primary death book (C I/6) confirms death at Boarp on 8 Feb 1892 as undantagsman; displayed date kept as 2 Aug 1892 per standing date-conflict rule. Son August remained hemmansägare at Boarp through at least 1930."
-sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-ai23-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci6-death-hakan-1892, ra-folk-1880-august-boarp, ra-folk-1890-august-boarp, ra-folk-1900-august-boarp, ra-folk-1910-august-boarp, ra-folk-1930-august-boarp, fs-Q292-4XB8, fs-LX77-2PS]
+notes: "Father of Gustaf Hackerson. Swedish surname form Johansson on the 1851 birth record; Americanized \"Hackerson\" is probably from the patronymic Håkansson (P). Named \"Haken Johanson\" on Gustaf's 1878 Paxton marriage. Parents Johannes Håkansson and Maja Stina Jönsdotter confirmed (C) on Tofteryd C I/3 birth/baptism. Primary death book (C I/6) confirms death at Boarp on 8 Feb 1892 as undantagsman; displayed date kept as 2 Aug 1892 per standing date-conflict rule. Son August remained hemmansägare at Boarp through at least 1930."
+sources: [ra-tofteryd-c3-1809-hakan, ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-ai23-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci6-death-hakan-1892, ra-folk-1880-august-boarp, ra-folk-1890-august-boarp, ra-folk-1900-august-boarp, ra-folk-1910-august-boarp, ra-folk-1930-august-boarp, fs-Q292-4XB8, fs-LX77-2PS]

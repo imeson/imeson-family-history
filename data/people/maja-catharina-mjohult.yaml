@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-catharina-mjohult
+name: Maja Catharina
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maja Katarina
+spouses:
+  - person: hakan-jonsson-mjohult
+facts:
+  - type: Birth register (daughter)
+    text: "Named as mother — \"Maja Catharina\" (no patronymic and no mother's age visible) — in the Fryele birth/baptism entry for Stina Cajsa, born 28 Jul 1818 at Mjöhult (C/3, C0021479, image 79, left page, top entry)."
+    confidence: P
+    sources: [ra-fryele-c3-1818-stina-cajsa]
+  - type: Residence
+    text: Associated with Mjöhult, Fryele, Jönköping, Sweden, when daughter Stina Cajsa was born in July 1818 (place P from the register reading).
+    confidence: P
+    sources: [ra-fryele-c3-1818-stina-cajsa]
+notes: "Probable mother (P) of Stina Cajsa Håkansdotter (b. 28 Jul 1818) of Fryele. Patronymic not readable on the Fryele C/3 entry."
+open_questions:
+  - Recover her patronymic and birth details from Fryele household books around 1818.
+sources: [ra-fryele-c3-1818-stina-cajsa]

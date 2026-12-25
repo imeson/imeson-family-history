@@ -14,13 +14,22 @@ death:
   sources: [txgenweb-krueger-cem]
 spouses:
   - person: gottliebe-kerner
+facts:
+  - type: Immigration
+    text: "Galveston passenger manifest, ship Iris, 13 May 1867 from Bremen (Film/DGS 007699388, image 162): Jacob Kerner (58), Gottliebe (52), and Carl (12); origin listed only as \"Germany\" (C for the manifest; P for identity match to this couple)."
+    confidence: C
+    sources: [fs-iris-galveston-1867-kerner]
+  - type: Negative check
+    text: "Galveston Historical Foundation family-name index for the Christian Krueger party on the Gaston, 16 Dec 1860 (ID 16498), lists no Kerner, Karner, or Jaissle family row."
+    confidence: C
+    sources: [ghf-gaston-1860-krueger-no-kerner]
 conflicts:
   - "Handwritten chart once read 17 Nov 1886; Krueger Cemetery transcription confirms 27 Nov 1886."
-notes: "Buried in the Krueger family cemetery; stone transcription settles the November death day at 27."
-sources: [txgenweb-krueger-cem, cj-krueger-booklet, maydell-mohr-ancestor-chart, gths-gaston-1991]
+notes: "Buried in the Krueger family cemetery; stone transcription settles the November death day at 27. Iris 1867 passenger list is the primary Galveston arrival evidence (C/P); the 1860 Gaston index does not name this family."
+sources: [fs-iris-galveston-1867-kerner, ghf-gaston-1860-krueger-no-kerner, txgenweb-krueger-cem, cj-krueger-booklet, maydell-mohr-ancestor-chart, gths-gaston-1991]
 origin:
   flag: de
   confidence: P
-  reason: "Strong circumstantial: born 1809/1817 abroad and died in Washington Co., Texas; their daughter Friedericke came from Bremen in 1860 with the Krueger family (GTHS 1991 member query). The family also recalls a Jaissle connection, a Württemberg surname (U)."
+  reason: "Strong circumstantial: born 1809/1817 abroad and died in Washington Co., Texas; Iris 1867 manifest lists origin only as Germany; their daughter Friedericke came from Bremen in 1860 with the Krueger family (GTHS 1991 member query). The family also recalls a Jaissle connection, a Württemberg surname (U)."
 open_questions:
-  - Birthplace in Germany. The Galveston arrival list for the Gaston (Bremen, 13 Oct 1860; NARA M575 / GHF database) should name the Kerners. The Jaissle tradition hints at Württemberg (U).
+  - Birthplace in Germany (Iris 1867 lists only "Germany"). The Jaissle tradition hints at Württemberg (U).

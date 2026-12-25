@@ -11,9 +11,9 @@ birth:
   sources: [txgenweb-friedens, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof]
 death:
   date: 7 Dec 1920
-  place: Washington, Texas
+  place: Washington Co., Texas
   confidence: C
-  sources: [txgenweb-friedens]
+  sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, txgenweb-friedens]
 parents:
   father: christof-mohr
   mother: henrietta-schloegel
@@ -21,6 +21,10 @@ parents:
 spouses:
   - person: katherine-wanderlich
 facts:
+  - type: Death certificate
+    text: "Texas death certificate, cert. 39454 (C): died 7 Dec 1920, Washington Co., Texas; widowed, age 73; parents and birthplace blank/illegible on the certificate."
+    confidence: C
+    sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index]
   - type: Immigration
     text: Came to the US about 1875; settled Washington Co., Texas (George was 5-6). Marriage not in Washington Co. index—fits a marriage before emigrating.
     confidence: U
@@ -29,10 +33,14 @@ facts:
     text: Ancestry tree summaries name him Johann Heinrich Mohr, wife Anna Katharina Wunderlich, with sons Gustav "Gus" Mohr (b. 24 May 1873 Hof, Bavaria; d. 1 Nov 1949 Washington, Texas) and Gottfried Friedrich "Fritz" Mohr (b. 13 Dec 1878 Washington, Texas). Gustav, Heinrich and Kathrine lie in Friedens Cemetery beside George E. Mohr.
     confidence: P
     sources: [ancestry-gus-mohr-hof, txgenweb-friedens]
+  - type: Family
+    text: "Son Gustav \"Gus\" Mohr's 1949 Texas death certificate (cert. 55895, C): died 1 Nov 1949, Washington Co., Texas; father listed as Hy Mohr; mother Katherine Wunderlich; birthplace Germany. Cited on the parents only — no separate person file for Gustav."
+    confidence: C
+    sources: [fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index]
 conflicts:
   - "Exact town unproven. The family's \"Silbiz\" is best read as Selbitz, a small town in the Hof district of Upper Franconia, Bavaria; Ancestry tree summaries give Hof, Bavaria as the 1873 birthplace of his son Gustav. Bavaria/Germany origin: P (family history plus compiled trees). Town: U."
-notes: "Father of George E. Mohr. Friedens Cemetery confirms Heinrich 11 Sep 1847–7 Dec 1920 (C)."
-sources: [txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof]
+notes: "Father of George E. Mohr. Friedens Cemetery confirms Heinrich 11 Sep 1847–7 Dec 1920 (C). 1920 Texas death certificate confirms the 7 Dec 1920 Washington Co. death (C)."
+sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof]
 origin:
   flag: de
   confidence: P

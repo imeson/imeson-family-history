@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maja-stina-jonsdotter-boarp
+name: Maja Stina Jönsdotter
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - H. Maja Stina Jönsdr
+  - Maja Stina Jönsdr
+spouses:
+  - person: johannes-hakansson-boarp
+facts:
+  - type: Birth register (son)
+    text: "Named as mother — \"H. Maja Stina Jönsdr i Boarp\" — in the Tofteryd birth/baptism entry for Håkan, born 13 Oct 1809 at Boarp, baptised 14 Oct 1809 (C I/3, C0023368, p. 126, image 72). Mother's age not written."
+    confidence: C
+    sources: [ra-tofteryd-c3-1809-hakan]
+  - type: Residence
+    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, when son Håkan was born in October 1809.
+    confidence: C
+    sources: [ra-tofteryd-c3-1809-hakan]
+notes: "Confirmed mother (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Named with husband Johannes Håkansson on Håkan's Tofteryd C I/3 baptism entry."
+sources: [ra-tofteryd-c3-1809-hakan]

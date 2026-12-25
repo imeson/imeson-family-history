@@ -3461,3 +3461,77 @@ sources:
     title: "Georgia Archives, 1805 Land Lottery, registration law and published finding aids"
     url: "https://www.georgiaarchives.org/research/1805_land_lottery/index.html"
     type: index
+
+  # Pass 18 — Katie-side Gen 6 ancestors + primary citations (Swedish, Texas German, Wilkes, Ulster)
+  - id: ra-tofteryd-c3-1809-hakan
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/3 (1781–1834), C0023368, p. 126, image 72: Håkan, born 13 Oct 1809 at Boarp, baptised 14 Oct 1809; parents Johannes Håkansson and H. Maja Stina Jönsdotter i Boarp (only Håkan in 1809 Tofteryd; mother's age not written)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023368_00072
+    type: record
+  - id: ra-fryele-c3-1818-stina-cajsa
+    title: "Riksarkivet: Fryele kyrkoarkiv, Födelse- och dopböcker C/3 (1785–1849), C0021479, image 79, left page, top entry: Stina Cajsa, born 28 Jul 1818 at Mjöhult (P); father Håkan Jönsson (af sold… running into gutter — possible discharged soldier, P/U); mother Maja Catharina (no patronymic or mother's age visible, P)"
+    url: https://sok.riksarkivet.se/bildvisning/C0021479_00079
+    type: record
+  - id: fs-tx-dc-katherine-mohr-1915
+    title: "Texas Death Certificate, state file no. 71352: Anna Katharine / Katherine Mohr, died 21 Feb 1915, Washington, Washington Co., Texas; born 26 Jun 1848, Asch, Bohemia; father John Wunderlich; mother Sophia née Reiner (both Asch, Bohemia). FamilySearch record ark:/61903/1:1:K7D8-6M1"
+    url: https://www.familysearch.org/ark:/61903/3:1:33S7-9Y1J-NXB
+    type: record
+  - id: fs-tx-dc-katherine-mohr-1915-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — Katherine Mohr, 21 Feb 1915, Washington Co., Texas (state file 71352; ark:/61903/1:1:K7D8-6M1)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K7D8-6M1
+    type: familysearch
+  - id: ra-skarstad-ai9-masstugan
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9 (1826–1830), C0023074, p. 46, image 55: Masstugan (soldier's croft under Berghem Skattegård) — Johannes Petersson (b. 1 May 1801) and wife Maja Lena Björklund (b. 1810) with daughter Maja Stina (b. 18 Feb 1828); moved in 1827 (probably from Ölmstad, moving-in no. 341, P), left 1828 (moving-out no. 322)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00055
+    type: record
+  - id: ra-skarstad-c3-1801-negative
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker C:3, C0023091, image 148 — negative check: Johannes Petersson born 1 May 1801 is not recorded in the Skärstad birth book around that date (C)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023091_00148
+    type: record
+  - id: fs-tx-dc-henry-mohr-1920
+    title: "Texas Death Certificate, cert. 39454: Henry / Heinrich Mohr, died 7 Dec 1920, Washington Co., Texas; widowed, age 73; parents and birthplace blank/illegible. FamilySearch record ark:/61903/1:1:K36M-C3D"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GY1V-LPX
+    type: record
+  - id: fs-tx-dc-henry-mohr-1920-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — Henry Mohr, 7 Dec 1920, Washington Co., Texas (cert. 39454; ark:/61903/1:1:K36M-C3D)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K36M-C3D
+    type: familysearch
+  - id: fs-tx-dc-gus-mohr-1949
+    title: "Texas Death Certificate, cert. 55895: Gustav \"Gus\" Mohr, died 1 Nov 1949, Washington Co., Texas; father Hy Mohr; mother Katherine Wunderlich; birthplace Germany. FamilySearch record ark:/61903/1:1:K3SQ-ZDR (cited on parents only — no person file for Gustav)"
+    url: https://www.familysearch.org/ark:/61903/3:1:33S7-9YBB-9RV4
+    type: record
+  - id: fs-tx-dc-gus-mohr-1949-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — Gustav Mohr, 1 Nov 1949, Washington Co., Texas (cert. 55895; ark:/61903/1:1:K3SQ-ZDR)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K3SQ-ZDR
+    type: familysearch
+  - id: fs-iris-galveston-1867-kerner
+    title: "Galveston passenger manifest, ship Iris, arrived 13 May 1867 from Bremen: Jacob Kerner (58), Gottliebe Kerner (52), and Carl Kerner (12); origin listed only as \"Germany\". FamilySearch Film/DGS 007699388, image 162"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YK-V9R6-R
+    type: record
+  - id: ghf-gaston-1860-krueger-no-kerner
+    title: "Galveston Historical Foundation family-name index: Christian Krueger party, ship Gaston, 16 Dec 1860 (ID 16498) — negative check: no Kerner, Karner, or Jaissle family row on this index entry"
+    url: http://ghf.destinationnext.com/immigration/SearchDetails.aspx?ID=16498
+    type: index
+  - id: fs-img-wilkes-marr-thompson-reviere-1819
+    title: "Wilkes County, Georgia, Marriage Book, p. 135: James Thompson and Dicy Reviere, 21 Nov 1819 (no \"Mrs.\" or \"widow\" label). FamilySearch Film 163532, DGS 7724940, image 102 (catalog koha:147794)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BK-LWSF-L
+    type: record
+  - id: fs-img-wilkes-marr-paschal-gresham-1820
+    title: "Wilkes County, Georgia, Marriage Book, p. 168: Dennis Paschal and Dycy Gresham, 7 Sep 1820 (spelling Dycy, not Dyey; no \"Mrs.\" or \"widow\" label). FamilySearch Film 163532, DGS 7724940, image 120 (catalog koha:147794)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BK-LWSP-8
+    type: record
+  - id: fs-wilkes-marr-catalog-147794
+    title: "FamilySearch catalog: Georgia, Wilkes County marriages (Film 163532 / DGS 7724940; koha:147794)"
+    url: https://www.familysearch.org/en/search/catalog/koha:147794
+    type: index
+  - id: ie-death-robert-sailes-1879
+    title: "IrishGenealogy GRO civil death: Robert Sailes, died 27 Apr 1879, Carrickfergus; widower, age 68, occupation Teacher (record_id cide-6381049). Family link to Rev. James Thomas Sailes is unverified (U). Street name omitted under privacy rules"
+    url: https://www.irishgenealogy.ie/view/?record_id=cide-6381049
+    type: record
+  - id: ie-marr-sailes-simons-1864
+    title: "IrishGenealogy GRO civil marriage: James Thomas Sailes and Ellen Simons, Ballycarry, 6 May 1864 (record_id cima-3048536); groom's father Robert Sailes, occupation Farmer on this register"
+    url: https://www.irishgenealogy.ie/view/?record_id=cima-3048536
+    type: record
+  - id: ie-marr-negative-sailes-1864-1878
+    title: "IrishGenealogy.ie civil marriage search 1864–1878 — negative check: no marriage found for James Thomas Sailes × Mary Watson Davidson or Sarah Sailes × John Hill"
+    url: https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&yearStart=1864&yearEnd=1878&lastname=Sailes
+    type: index

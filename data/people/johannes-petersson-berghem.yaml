@@ -4,17 +4,29 @@ name: Johannes Petersson
 sex: M
 living: false
 confidence: C
+birth:
+  date: 1 May 1801
+  confidence: C
+  sources: [ra-skarstad-ai9-masstugan]
 spouses:
   - person: maja-lena-bjorklund
 facts:
+  - type: Household
+    text: "Skärstad husförhörslängd A I/9 (1826–1830), p. 46, image 55: lived at Masstugan (soldier's croft under Berghem Skattegård, Skärstad) in 1827–1828 with wife Maja Lena Björklund and daughter Maja Stina (b. 18 Feb 1828). Johannes Petersson listed born 1 May 1801. Moved in 1827 (probably from Ölmstad, moving-in no. 341, P); left 1828 (moving-out no. 322)."
+    confidence: C
+    sources: [ra-skarstad-ai9-masstugan]
   - type: Birth register (daughter)
     text: "Named as father, 'Torp. Johannes Petersson' (torpare, a crofter), in the Skärstad birth register entry for Maja Stina, born 18 Feb 1828 (C:4, p. 159, No. 9)."
     confidence: C
     sources: [ra-skarstad-c4-1828-maja-stina]
   - type: Residence
-    text: Berghem Skattegård, Skärstad, Jönköping, Sweden, in February 1828.
+    text: Berghem Skattegård / Masstugan, Skärstad, Jönköping, Sweden, in 1827–1828.
     confidence: C
-    sources: [ra-skarstad-c4-1828-maja-stina]
+    sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina]
+  - type: Negative check
+    text: "Johannes born 1 May 1801 is confirmed absent from Skärstad C:3 around that date (C0023091, image 148) — he was not baptised in Skärstad."
+    confidence: C
+    sources: [ra-skarstad-c3-1801-negative]
 open_questions:
-  - Find his birth and parents in the Skärstad household books for Berghem Skattegård, about 1825-1830.
-sources: [ra-skarstad-c4-1828-maja-stina]
+  - Find his birth parish (not Skärstad) and parents; household book suggests a move from Ölmstad in 1827 (P).
+sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative]

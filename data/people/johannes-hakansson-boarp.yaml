@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-hakansson-boarp
+name: Johannes Håkansson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Johannes Håkanssons
+spouses:
+  - person: maja-stina-jonsdotter-boarp
+facts:
+  - type: Birth register (son)
+    text: "Named as father — \"Johannes Håkanssons\" — in the Tofteryd birth/baptism entry for Håkan, born 13 Oct 1809 at Boarp, baptised 14 Oct 1809 (C I/3, C0023368, p. 126, image 72)."
+    confidence: C
+    sources: [ra-tofteryd-c3-1809-hakan]
+  - type: Residence
+    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, when son Håkan was born in October 1809.
+    confidence: C
+    sources: [ra-tofteryd-c3-1809-hakan]
+notes: "Confirmed father (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Named with wife Maja Stina Jönsdotter on Håkan's Tofteryd C I/3 baptism entry (only Håkan recorded in Tofteryd in 1809)."
+sources: [ra-tofteryd-c3-1809-hakan]

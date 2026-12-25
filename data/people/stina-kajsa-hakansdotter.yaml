@@ -11,13 +11,18 @@ also_known_as:
 birth:
   date: 28 Jul 1818
   place: Fryele, Jönköping, Sweden
-  confidence: P
-  sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-LX77-L4M]
+  confidence: C
+  sources: [ra-fryele-c3-1818-stina-cajsa, ra-tofteryd-ci5-death-stina-1863, ra-tofteryd-ai18-boarp, fs-LX77-L4M]
 death:
   date: 20 Sep 1863
   place: Tofteryd, Jönköping, Sweden
   confidence: C
   sources: [ra-tofteryd-ci5-death-stina-1863, fs-LX77-L4M]
+parents:
+  father: hakan-jonsson-mjohult
+  mother: maja-catharina-mjohult
+  confidence: P
+  sources: [ra-fryele-c3-1818-stina-cajsa]
 spouses:
   - person: hakan-johannesson
     marriage:
@@ -26,6 +31,10 @@ spouses:
       confidence: P
       sources: [fs-LX77-2PS]
 facts:
+  - type: Birth register
+    text: "Fryele C/3 (1785–1849), C0021479, image 79, left page, top entry: child Stina Cajsa, born 28 Jul 1818 (C); place Mjöhult (P); father Håkan Jönsson (\"af sold…\" into gutter — possible discharged soldier, P/U); mother Maja Catharina (no patronymic or mother's age visible, P)."
+    confidence: C
+    sources: [ra-fryele-c3-1818-stina-cajsa]
   - type: Residence
     text: "Household at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden, with husband Håkan Johansson (A I/18 p. 36; A I/20 p. 38; also named on Gustaf's 1851 birth, C I/4 image 83)."
     confidence: C
@@ -47,8 +56,8 @@ facts:
     confidence: C
     sources: [ra-tofteryd-ci5-death-stina-1863]
 conflicts:
-  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Exact age at death on Tofteryd C I/5 (45y 2m 1d on 29 Sep 1863) calculates directly to 28 Jul 1818, supporting the displayed date over A I/18's 28 Nov 1818. Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819. Standing date-conflict rule leaves the displayed date unchanged."
-  - "Birthplace: FamilySearch tree had Tofteryd; A I/18 gives Fryeled/Fryele (C). Place updated to Fryele."
+  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M and now confirmed C by Fryele C/3 image 79). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Exact age at death on Tofteryd C I/5 (45y 2m 1d on 29 Sep 1863) calculates directly to 28 Jul 1818, matching Fryele C/3 and supporting the displayed date over A I/18's 28 Nov 1818. Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819."
+  - "Birthplace: FamilySearch tree had Tofteryd; A I/18 gives Fryeled/Fryele (C). Place kept as Fryele (parish). Fryele C/3 places the birth at Mjöhult (P) within Fryele."
   - "Death date kept as 20 Sep 1863 (displayed; FamilySearch tree LX77-L4M, standing date-conflict rule). Primary Tofteryd death book C I/5 proves she died 29 Sep 1863 (buried 11 Oct 1863). The tree's \"20 Sep\" was likely misread from 29 or from entry no. 18's 20 Sep burial date on the same page."
-notes: "Mother of Gustaf Hackerson. Confirmed on Tofteryd C I/4 (1851 birth), A I/18–A I/20 Boarp household, and C I/5 death book (died 29 Sep 1863 of lungsot). Displayed death date kept as 20 Sep 1863 per standing date-conflict rule. Younger children Justina and Alfred appear in A I/20 only — not separate person pages."
-sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]
+notes: "Mother of Gustaf Hackerson. Birth 28 Jul 1818 confirmed (C) on Fryele C/3; parents Håkan Jönsson and Maja Catharina are Probable (P) from the same entry. Also confirmed on Tofteryd C I/4 (1851 birth), A I/18–A I/20 Boarp household, and C I/5 death book (died 29 Sep 1863 of lungsot). Displayed death date kept as 20 Sep 1863 per standing date-conflict rule. Younger children Justina and Alfred appear in A I/20 only — not separate person pages."
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]

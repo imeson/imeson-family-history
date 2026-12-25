@@ -48,10 +48,13 @@ hubs:
       - Skillingaryd
       - Fryele
       - Fryeled
+      - Mjöhult
+      - Mjohult
       - Gränna
       - Granna
       - Skärstad
       - Skarstad
+      - Masstugan
       - Lommaryd
       - Lumared
       - Lappatorpet
@@ -277,6 +280,7 @@ hubs:
       - Anhalt
       - Bavaria
       - Selbitz
+      - Hof, Bavaria
       - Königshetz
       - Konigshetz
       - Brinkendorf
@@ -292,6 +296,17 @@ hubs:
       - Grömbach, Poland
       - Wilhelmshorst, Poland
       - Mogoweitz
+
+  - id: bohemia-asch
+    label: Asch / Bohemia
+    region: Europe
+    lat: 50.22
+    lon: 12.19
+    match:
+      - Asch, Bohemia
+      - Asch
+      - Aš
+      - Bohemia
 
   # --- Europe / Black Sea: colonists ---
   - id: bessarabia
