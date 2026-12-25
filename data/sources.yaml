@@ -3413,3 +3413,51 @@ sources:
     title: "Rolf Hanak, Hans Martin Schlenker and Anna Maria Kohler, fam00252"
     url: "https://familytrees.genopro.com/rolf_hanak/family-HansMartinSchlenkerAndAnnaMariaKohler-fam00252.htm"
     type: tree
+  - id: lancaster-riveer-will-1787
+    title: "Lancaster County, Virginia, Will Book 22, pp. 151–152. John Riveer Sr., will and probate, 18 June 1787. Hannah Webb gallery, first two images in reverse page order"
+    url: "https://bellenfant-descendants.pages.dev/hannahwebb-records"
+    type: image
+  - id: lancaster-riveer-division-1790
+    title: "Lancaster County, Virginia, Will Book 22, pp. 242–243. Division of John Riveer’s personal estate, returned 18 January 1790. Hannah Webb gallery, image 3"
+    url: "https://bellenfant-descendants.pages.dev/hannahwebb-03-full.jpg"
+    type: image
+  - id: lva-riveer-1782
+    title: "Library of Virginia, Lancaster County Chancery Causes 1782-001. John James v. Peter Riveer, image 3"
+    url: "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=103-1782-001"
+    type: record
+  - id: lva-riveer-1793
+    title: "Library of Virginia, Lancaster County Chancery Causes 1793-007. John Yerby estate, summons of 9 May 1793, image 3"
+    url: "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=103-1793-007"
+    type: record
+  - id: lva-riveer-1796
+    title: "Library of Virginia, Lancaster County Chancery Causes 1796-005. William Riveer’s administrator v. Johnson Riveer, images 3, 6, 12, 18, 32, 36 and 40"
+    url: "https://old.lva.virginia.gov/chancery/case_detail.asp?CFN=103-1796-005"
+    type: record
+  - id: lva-lancaster-reels
+    title: "Library of Virginia, Lancaster County microfilm inventory. Deeds, orders, marriage bonds and estate indexes"
+    url: "https://www.lva.virginia.gov/collections/ccmf/VA/VA147"
+    type: index
+  - id: nchs-bryant-riviere
+    title: "Northumberland County Historical Society, card catalog, William C. Bryant Jr., Lancaster County Riviere family history, Fam R 1 a"
+    url: "https://northumberlandvahistory.org/wp-content/uploads/2023/12/NCHSCardCatalog.pdf#page=4"
+    type: index
+  - id: brent-margaret-112
+    title: "Chester Horton Brent, The Descendants of Hugh Brent, p. 77, no. 112, Margaret Brent and Richard Riveer"
+    url: "https://www.seekingmyroots.com/members/files/G000215.pdf#page=81"
+    type: book
+  - id: wilkes-lottery-1803
+    title: "Wilkes County, Georgia, registration for the land lottery, 13 June 1803, Revier entries. GAGenWeb transcription"
+    url: "https://thegagenweb.com/gawilkes/Records/Land_Lotteries_1803.htm"
+    type: index
+  - id: ga-1805-fortunate-drawers
+    title: "1805 Georgia Land Lottery, index to fortunate drawers, N–Z, Richard Revier"
+    url: "https://1805georgialandlottery.com/fortunate-drawers-and-grantees/index-to-fortunate-drawers-n-z/"
+    type: index
+  - id: ga-1805-grantees
+    title: "1805 Georgia Land Lottery, index to grantees, N–Z, Richard Revier"
+    url: "https://1805georgialandlottery.com/fortunate-drawers-and-grantees/index-to-grantees-n-z/"
+    type: index
+  - id: ga-archives-lottery-1805
+    title: "Georgia Archives, 1805 Land Lottery, registration law and published finding aids"
+    url: "https://www.georgiaarchives.org/research/1805_land_lottery/index.html"
+    type: index

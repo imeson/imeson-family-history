@@ -39,10 +39,23 @@ spouses:
         - gcom-carter-14773
 facts:
   - type: Will
-    text: "Will dated 24 Jan 1775, recorded 18 Jun 1787 (Lancaster Co., Virginia, Will Book 22, pp. 150–151). Names wife Joannah; sons Peter, Wyatt, Richard, Bushrod and John Riveer; daughters Amy, Agge Riveer, Hannah Webb and Sarah Brown; granddaughter Milly Brown. Executors: his wife, brother Johnson Riveer and son Richard Riveer."
+    text: "Will dated 24 Jan 1775, recorded 18 Jun 1787 (Lancaster Co., Virginia, Will Book 22, pp. 151–152). Names wife Joannah; sons Peter, Wyatt, Richard, Bushrod and John Riveer; daughters Amy, Agge Riveer, Hannah Webb and Sarah Brown; granddaughter Milly Brown. Executors: his wife, brother Johnson Riveer and son Richard Riveer."
     confidence: C
     sources:
       - gcom-carter-14773
+      - lancaster-riveer-will-1787
+  - type: Land
+    text: "In his will John Sr. of Christ Church Parish gave Peter the plantation east of his spring branch and Richard the home plantation west of it. Richard’s share would pass to Wyatt if Richard died without a lawful heir of his body. Peter and Richard were each to pay Wyatt £6."
+    confidence: P
+    sources: [lancaster-riveer-will-1787]
+  - type: Probate
+    text: "On 18 June 1787 Peter produced the will after a summons at Richard’s request. Richard, a named executor, sought probate and gave bond and security. This identifies John’s son in the Virginia proceedings but leaves his later residence open."
+    confidence: P
+    sources: [lancaster-riveer-will-1787]
+  - type: Estate
+    text: "The division returned on 18 January 1790 placed the share of Bushrod’s orphans, John W. and Wyatt, in Peter’s hands. The middle name appears to read Wilks. A 1782 summons names Peter as administrator of Bushrod’s estate and a 1793 summons identifies him as the boys’ guardian. Richard received land separately, so his absence from the division of personal property cannot date his death."
+    confidence: P
+    sources: [lancaster-riveer-will-1787, lancaster-riveer-division-1790, lva-riveer-1782, lva-riveer-1793]
   - type: Named in deed
     text: "Named \"John Reviere Second Son of the aforsd Peter Reviere Senr\" in Peter Sr.'s 24 Dec 1725 deed of gift (Lancaster Deed Book 11, pp. 277–278), visually verified on FamilySearch. Remainder after Peter Junr and the heirs of his body."
     confidence: C
@@ -57,11 +70,18 @@ facts:
 conflicts:
   - "Possible missing generation: this John's 1775 will names a brother Johnson Riveer, but Peter's December 1725 deed names only sons Peter, John and William. Peter Sr. was still alive 12 Jan 1725/6 but Peter Junr died intestate by Oct 1737 leaving a widow. WikiTree (search summary only) puts Johnson's birth at 1738 and lists a separate John Revere Sr. (1704-1767). If those are right, this John was Peter's grandson (via Peter Junr), not his son. Not proved."
 open_questions:
-  - Find the parents of Johnson Riveer; that would show whether this John was Peter's son or grandson.
+  - "Was the Johnson whom William called his brother in Lancaster chancery case 1796-005 the same Johnson named in John’s will? Ann Bell’s deposition names Peter and Ann as William’s parents but does not identify John."
+  - "Trace both sides of the spring branch through the deed index (Library of Virginia reel 17) and Deed Books 21 and 23 (reels 7 and 8). Look for a spouse releasing dower or a grantor living in Georgia."
   - "Whether son Richard of this will is the same man as Richard Revier of Wilkes Co., Georgia (d. 1816) is unproven (U). The Wilkes Richard held land there by April 1789, which makes him old enough to be of this John's children's generation, but a family manuscript says this John's Richard died in Virginia before 1792 (see Richard Reviere of Wilkes)."
   - Wife's maiden name James is U (FamilySearch tree L8YQ-HF4).
-notes: "FamilySearch tree LY3S-4JW gives Christ Church Parish; the visually verified 1725 deeds place Peter Reviere Sr. in St. Mary's White Chapel Parish. The 1725 deed names John Reviere as second son (P for the father link pending the missing-generation question)."
+notes: "John’s will places him in Christ Church Parish. His birthplace remains unverified. The visually verified 1725 deeds place Peter Reviere Sr. in St. Mary's White Chapel Parish. The 1725 deed names John Reviere as second son (P for the father link pending the missing-generation question)."
 sources:
+  - lancaster-riveer-will-1787
+  - lancaster-riveer-division-1790
+  - lva-riveer-1782
+  - lva-riveer-1793
+  - lva-riveer-1796
+  - lva-lancaster-reels
   - fs-img-lancaster-deed-1725-gift
   - fs-img-lancaster-ob8-1737-riviere
   - fs-img-lancaster-wi13-1737-riviere
