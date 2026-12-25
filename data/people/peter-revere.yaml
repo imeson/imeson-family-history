@@ -79,15 +79,21 @@ facts:
       - nnvhs-magazine-index
       - fswiki-lancaster-genealogies
 conflicts:
+  - "On 29 April 1794 Ann Bell testified that her parents Peter and Ann Riveer had seven children, four sons and three daughters. Lydia was eldest and William second. Richard Goodridge recalled Ann acknowledging Lydia as her daughter. Charles and John Bell reported William calling Johnson his brother. That William would be the first son in Ann Bell’s account, whereas the 1725 deed calls William the third son. The testimony does not distinguish the two Peters or give Ann’s maiden name. The records may concern different families."
   - "Death date: some online trees give 1 Dec 1725. He acknowledged a deed in open Lancaster County Court on 12 January 1725/6, so he was alive then. Displayed death remains about 1725/26 (P)."
   - "Arrival: a WikiTree profile (seen as a search summary only) says he left Southampton in July 1700 and arrived 20 Oct 1700. No Riviere or Rivers was found on the three surviving 1700-1701 ship lists, and the ship of 20 Oct 1700 has no known list, so the claim cannot be checked."
   - "Birth: about 1678 (FamilySearch tree) vs 1664 (WikiTree). No record found for either."
 open_questions:
-  - Get Bryant's 2009 article and book; they should cite the records for his origin, wife and children.
+  - "Check Bryant’s 2009 article and the family history cataloged at Northumberland County Historical Society under Fam R 1 a for a record naming Peter’s birthplace or linking him to the Manakin petition. Only the catalog entry has been checked for the book."
   - Read Deed Book 11, pp. 125-126, 174-175 and 227-228 (about 33 acres of Lee's 413-acre total still unaccounted for after the verified 120-acre Alderson purchase).
   - Birth in France is not stated in any opened record (U only).
 notes: "Earliest known man of the Lancaster Co., Virginia, Revere/Riveer/Rivers family. Online trees that give him parents in Blois and Sainte-Foy-la-Grande come from confusion with Paul Revere's unrelated Rivoire family of Boston (Sainte-Foy-la-Grande was Apollos Rivoire's hometown). Treat that parentage as U, probably wrong. FamilySearch tree PWGQ-MCC. Parish of record in 1725 was St. Mary's White Chapel, not Christ Church."
 sources:
+  - huguenot-emigration-va
+  - nnvhs-magazine-index
+  - fswiki-lancaster-genealogies
+  - lva-riveer-1796
+  - nchs-bryant-riviere
   - fs-img-lancaster-deed-1725-gift
   - fs-img-lancaster-deed-1725-alderson
   - fs-img-lancaster-ob8-1737-riviere
