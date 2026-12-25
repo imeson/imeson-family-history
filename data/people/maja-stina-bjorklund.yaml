@@ -26,7 +26,7 @@ parents:
   father: johannes-petersson-berghem
   mother: maja-lena-bjorklund
   confidence: C
-  sources: [ra-skarstad-c4-1828-maja-stina]
+  sources: [ra-skarstad-c4-1828-maja-stina, ra-skarstad-ai9-masstugan]
 spouses:
   - person: peter-svensson
     marriage:
@@ -39,8 +39,12 @@ facts:
     text: "Skärstad C:4 (1817–1852), image 86, p. 159, Feb 1828 entry No. 9 (C0023092_00086), image viewed: born 18, baptised 22 Feb 1828, child 'Maja Stina', parents 'Torp. Johannes Petersson H. Maja Lena Björklund 18 år', Berghem Skattegård; godparents include 'Dr. Carl Björklund i Staffanstorp'. The month heading 'Febr.' stands above No. 7 and 'Mars' first appears above No. 11."
     confidence: C
     sources: [ra-skarstad-c4-1828-maja-stina, fs-img-skarstad-births-1828-bjorklund]
+  - type: Household
+    text: "Skärstad A I/9 (1826–1830), p. 46, image 55: infant Maja Stina (b. 18 Feb 1828) with parents Johannes Petersson (b. 1 May 1801) and Maja Lena Björklund (b. 1810) at Masstugan under Berghem Skattegård."
+    confidence: C
+    sources: [ra-skarstad-ai9-masstugan]
 conflicts:
   - "Birth: 18 Feb 1828 (Skärstad birth register; Find a Grave index QVL5-N4HX) vs 18 Mar 1828 (Sweden Household Examination Books). The birth register was written at the time, so February is shown."
-  - "Mother's name: an earlier reading of the register was 'Maja Jonasd. Björklund', and the father's title was read as 'Drng.' (farmhand). On re-reading the image they are 'Maja Lena Björklund' and 'Torp.' (torpare, crofter). The end of 'Lena' is written over, so that name is Probable."
+  - "Mother's name: an earlier reading of the register was 'Maja Jonasd. Björklund', and the father's title was read as 'Drng.' (farmhand). On re-reading the image they are 'Maja Lena Björklund' and 'Torp.' (torpare, crofter). Skärstad A I/9 household book confirms Maja Lena Björklund (C)."
 notes: "Mother of Carl Johan Rudolf Petersson. Household examinations place her birth at Skärstad and name her as Peter's wife and Karl Johan Rudolf's mother (C). Buried Glen Cemetery, Paxton."
-sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, fs-QVL5-N4HX, fs-Q292-HMTJ, fs-LZVY-4CC, fs-img-skarstad-births-1828-bjorklund, ra-skarstad-c4-1828-maja-stina]
+sources: [fs-QLGK-KHP6, fs-QLGJ-1XRF, fs-QVL5-N4HX, fs-Q292-HMTJ, fs-LZVY-4CC, fs-img-skarstad-births-1828-bjorklund, ra-skarstad-c4-1828-maja-stina, ra-skarstad-ai9-masstugan]

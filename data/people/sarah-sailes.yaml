@@ -11,7 +11,11 @@ facts:
     text: "A County Down index lists a Sarah Sales of Bangor (mother of Robert, born 9 Apr 1866) and an Elizabeth Sailes of Bangor, daughter of Robert Sailes, married 1854. J. T. Sailes also appears as Sales in some records, and one 1864 marriage names his father as Robert. This is a lead only: it does not prove that this Sarah was Robert Hill's mother or J. T.'s sister."
     confidence: U
     sources: [rosdavies-sailes]
+  - type: Negative check
+    text: "IrishGenealogy.ie civil marriages 1864–1878 show no marriage for Sarah Sailes × John Hill (nor for James Thomas Sailes × Mary Watson Davidson, who married in Philadelphia)."
+    confidence: C
+    sources: [ie-marr-negative-sailes-1864-1878]
 open_questions:
   - "Whether she was a sister of Rev. James Thomas Sailes (FamilySearch tree L5X6-Y5X lists a sister Sarah). Marked U: no opened record ties them."
 notes: "Mother of Dr. Robert Hill per his Find a Grave memorial. Her son later married Elizabeth Sailes, so a Sailes kinship is possible but unproven (U)."
-sources: [rosdavies-sailes, fag-35949254, fs-L5X6-Y5X]
+sources: [rosdavies-sailes, fag-35949254, fs-L5X6-Y5X, ie-marr-negative-sailes-1864-1878]

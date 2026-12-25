@@ -25,12 +25,12 @@ burial:
   sources: [fs-7QMW-2W6Z]
 spouses:
   - name: Ellen Simons
-    note: Married 6 May 1864 at Ballycarry, Larne, Ireland (civil registration); father of the groom given as Robert Sailes. May be an earlier marriage of this man, or a different James Thomas Sailes—unresolved.
+    note: Married 6 May 1864 at Ballycarry, Larne, Ireland (civil registration; IrishGenealogy cima-3048536 / FamilySearch); father of the groom given as Robert Sailes, Farmer. May be an earlier marriage of this man, or a different James Thomas Sailes—unresolved.
     marriage:
       date: 6 May 1864
       place: Ballycarry, Co. Antrim, Ireland
       confidence: P
-      sources: [fs-QGV8-53HH]
+      sources: [ie-marr-sailes-simons-1864, fs-QGV8-53HH]
   - person: mary-wd-sailes
     marriage:
       date: 15 Jun 1867
@@ -58,11 +58,21 @@ facts:
     text: "Presbyterian minister and evangelist in Arkansas, Louisiana and Texas: Arcadia and Ruston (Red River Presbytery), Cameron and Belton (Central Texas), later Monroe and Delhi. Author of Baptism, its doctrine and mode (1907). Grand Chaplain of the Louisiana Grand Lodge of Masons, 1921."
     confidence: C
     sources: [ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes]
+  - type: Possible relative
+    text: "IrishGenealogy civil death (C for the record; U for the family link): Robert Sailes died 27 Apr 1879, Carrickfergus; widower, age 68, occupation Teacher. The 1864 Ballycarry marriage (cima-3048536) names a Robert Sailes as father of a James Thomas Sailes and gives that Robert's occupation as Farmer — occupation differs from Teacher on the 1879 death. Street name omitted under privacy rules."
+    confidence: U
+    sources: [ie-death-robert-sailes-1879, ie-marr-sailes-simons-1864, fs-QGV8-53HH]
+  - type: Negative check
+    text: "IrishGenealogy.ie civil marriages 1864–1878 show no marriage for James Thomas Sailes × Mary Watson Davidson (they married in Philadelphia in 1867) or for Sarah Sailes × John Hill."
+    confidence: C
+    sources: [ie-marr-negative-sailes-1864-1878]
 conflicts:
   - "Father named Thomas Sailes on the 1931 Texas death record vs Robert Sailes on the 1864 Ballycarry marriage and the FamilySearch tree. Unresolved whether the 1864 marriage is this man."
   - "Parents' birthplaces vary by census: both Scotland (1880), father Ireland / mother Scotland (1920), both Ireland (1930)."
+  - "If the 1879 Carrickfergus death of Robert Sailes (Teacher, age 68) is the same man named as Farmer on the 1864 Ballycarry marriage, the occupations conflict (U for the identity link)."
 open_questions:
   - Whether Robert Hill's mother Sarah Sailes was his sister (FamilySearch tree lists a sister Sarah)—marked U; no record opened ties them.
   - Donaghmore No. 2 school, Co. Donegal, 1862 head teacher "James T. Sailes" remains an unproven lead (U).
+  - Whether the 1879 Carrickfergus Robert Sailes (Teacher) is the father named on the 1864 Ballycarry marriage (Farmer) — U.
 notes: "Elizabeth (Sailes) Hill's father. Ireland birth is C from every census and the Texas death record; Belfast is from the Houston Chronicle obituary of 5 Apr 1931, which also names daughters Mrs Marie Booth and Mrs Robert Hill. Married Mary Watson Davidson in Philadelphia in 1867; both born Ireland."
-sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z, fs-Q2WN-CRSP, fs-7QMW-2W6Z, fs-QGV8-53HH, fs-L5X6-Y5X, ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes, dallas-journal-2008-oakland]
+sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z, fs-Q2WN-CRSP, fs-7QMW-2W6Z, fs-QGV8-53HH, ie-marr-sailes-simons-1864, ie-death-robert-sailes-1879, ie-marr-negative-sailes-1864-1878, fs-L5X6-Y5X, ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes, dallas-journal-2008-oakland]
