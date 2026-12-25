@@ -51,7 +51,8 @@ export function createTheme(site) {
     const corner = ['tl', 'tr', 'bl', 'br'].map(c => '<img class="corner ' + c + '" src="' + A + 'corner.svg" alt="">').join('');
     return '<!doctype html><html lang="en"><head>' + head({ title, desc, extraHead }) + '</head><body class="album">'
       + header({ current }) + '<div class="sheet"><div class="sheet-rule" aria-hidden="true"></div>' + corner + body + '</div>'
-      + '<footer class="foot"><span>Every fact keeps its source. <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unproven.</span><a href="/family.ged">Download GEDCOM</a></footer></body></html>';
+      + '<footer class="foot"><span>Every fact keeps its source. <b>C</b> confirmed, <b>P</b> probable, <b>U</b> unproven.</span>'
+      + '<span class="foot-links"><a href="/booklets/">Keepsake booklets</a> · <a href="/family.ged">Download GEDCOM</a></span></footer></body></html>';
   }
 
   const mounted = (inner, cls = '') => '<div class="mount ' + cls + '">' + inner + '<i></i><i></i><i></i><i></i></div>';
@@ -128,6 +129,7 @@ export function createTheme(site) {
       '<a href="' + esc(p.treeHref) + '">Show on tree</a>',
       ...p.openTrees.map(t => '<a href="' + esc(t.href) + '">Open ' + esc(t.label) + '</a>'),
       p.lifeMapHref ? '<a href="' + esc(p.lifeMapHref) + '">View life map</a>' : '',
+      p.bookletHref ? '<a href="' + esc(p.bookletHref) + '">Open booklet</a>' : '',
       '<button type="button" class="print-btn crumb-btn no-print" data-print>Print / Save PDF</button>',
     ].filter(Boolean);
     const right = '<div class="page-right"><div class="person-head"><div><h1>' + name(p.name) + '</h1><p class="sub">'

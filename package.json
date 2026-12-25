@@ -5,8 +5,9 @@
   "description": "Imeson / Bellon family history: data, static site, GEDCOM",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check",
+    "build": "node scripts/build.mjs && node scripts/check-privacy.mjs --html dist",
+    "check": "node scripts/check-privacy.mjs && node scripts/build.mjs --check",
+    "check:privacy": "node scripts/check-privacy.mjs",
     "serve": "node scripts/serve.mjs",
     "prepare-maps": "node scripts/prepare-maps.mjs",
     "deploy": "npm run build && wrangler deploy"
