@@ -628,3 +628,73 @@ export function computeSideInsights(people, origins, sides, rules = NO_RULES) {
   }
   return out;
 }
+
+/**
+ * Direct-ancestor lifespan rows for the "Who was alive together" Insights chart.
+ * Living people are omitted (privacy: no exact dates; they also lack death years).
+ */
+export function computeContemporaries(people, sides) {
+  const sideSets = (sides || []).map(s => ({
+    key: s.key,
+    name: s.name,
+    color: s.color,
+    ids: collectAncestorsDirect(people, s.root),
+  }));
+
+  function sideOf(id) {
+    const on = sideSets.filter(s => s.ids.has(id));
+    return on.length > 1 ? 'both' : on.length ? on[0].key : 'neither';
+  }
+
+  const rows = [];
+  const seen = new Set();
+  for (const s of sideSets) {
+    for (const id of s.ids) {
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const p = people.get(id);
+      if (!p || p.living) continue;
+      const birth = yearOf(p.birth?.date);
+      const death = yearOf(p.death?.date);
+      if (birth === 9999 && death === 9999) continue;
+      const b = birth === 9999 ? null : birth;
+      const d = death === 9999 ? null : death;
+      if (b == null && d == null) continue;
+      rows.push({
+        id: p.id,
+        name: p.name,
+        side: sideOf(p.id),
+        birth: b,
+        death: d,
+        // Open-ended bars when only one end is known (cap for chart scale).
+        birthChart: b ?? (d != null ? d - 70 : null),
+        deathChart: d ?? (b != null ? Math.min(b + 90, new Date().getFullYear()) : null),
+      });
+    }
+  }
+
+  rows.sort((a, b) => (a.birth ?? 9999) - (b.birth ?? 9999) || a.name.localeCompare(b.name, 'en'));
+  const years = rows.flatMap(r => [r.birthChart, r.deathChart]).filter(y => y != null);
+  const yearMin = years.length ? Math.min(...years) : 1650;
+  const yearMax = years.length ? Math.max(...years) : new Date().getFullYear();
+  return {
+    people: rows,
+    sides: sideSets.map(s => ({ key: s.key, name: s.name, color: s.color })),
+    yearMin,
+    yearMax,
+  };
+}
+
+/** Direct ancestors only (root + parents recursively), including the root. */
+function collectAncestorsDirect(people, rootId) {
+  const set = new Set();
+  function walk(id) {
+    if (!id || !people.has(id) || set.has(id)) return;
+    set.add(id);
+    const p = people.get(id);
+    walk(p.parents?.father);
+    walk(p.parents?.mother);
+  }
+  if (people.has(rootId)) walk(rootId);
+  return set;
+}
