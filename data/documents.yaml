@@ -103,8 +103,8 @@ documents:
     people: [friederika-irion, friedrich-irion, anna-maria-schlenker]
     summary: >-
       Parish entry for Friederike, daughter of Friedrich Irion and Anna Maria
-      geb. Schlenker. The family chart keeps a February display date; the
-      register itself reads July (see her person page).
+      geb. Schlenker. The register reads 7 July; the family chart has
+      7 February (see her person page).
     lines:
       - id: date
         box: { x: 0.16, y: 0.52, w: 0.18, h: 0.36 }
