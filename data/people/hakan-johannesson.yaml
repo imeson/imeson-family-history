@@ -15,8 +15,8 @@ birth:
 death:
   date: 2 Aug 1892
   place: Tofteryd, Jönköping, Sweden
-  confidence: P
-  sources: [fs-LX77-2PS]
+  confidence: C
+  sources: [ra-tofteryd-ci6-death-hakan-1892, fs-LX77-2PS]
 spouses:
   - person: stina-kajsa-hakansdotter
     marriage:
@@ -26,16 +26,30 @@ spouses:
       sources: [fs-LX77-2PS]
 facts:
   - type: Occupation
-    text: "Hemmansägare (farm owner) at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden (C I/4 image 83; A I/18 p. 36)."
+    text: "Hemmansägare (farm owner) at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden (C I/4 image 83; A I/18 p. 36). By A I/23 he is marked und. (undantagsman / retired on the farm)."
     confidence: C
-    sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp]
+    sources: [ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ai18-boarp, ra-tofteryd-ai23-boarp]
   - type: Household
     text: "Tofteryd A I/18 (1851–1855), p. 36, Boarp: Håkan Johansson (b. 13 Oct 1809 Tofteryd) with wife Stina Caja Håkansdotter and children Carl Johan (b. 25 Dec 1837), Johanna Maria (b. 7 Mar 1839), August (b. 21 Nov 1843, marked † deceased), Anders Johan (b. 17 Mar 1848), Gustaf (b. 6 Nov 1851), and Wilhelmina (b. 1854, P). Siblings of Gustaf are named in the household book only — not given separate person pages."
     confidence: C
     sources: [ra-tofteryd-ai18-boarp]
+  - type: Household
+    text: "Tofteryd A I/20 (1856–1860), p. 38, Boarp, image 46: household continues with younger children Justina (b. 8 May 1857, C) and Alfred (b. 1859 P, d. 31 Oct 1859 C). Named in the book only — not separate person pages."
+    confidence: C
+    sources: [ra-tofteryd-ai20-boarp]
+  - type: Household
+    text: "Tofteryd A I/23 (1866–1875), p. 55, Boarp, image 61: Håkan Johansson marked und. (undantag); son August (row 4) alive Sep 1867; Anders Johan (row 5) Amerika förteckning 1869; Gustaf (row 6) moving out to America 24 Mar 1869. Son August continued as unmarried hemmansägare at Boarp in the 1880–1910 Swedish censuses (and 1930 index)."
+    confidence: C
+    sources: [ra-tofteryd-ai23-boarp, ra-folk-1880-august-boarp, ra-folk-1890-august-boarp, ra-folk-1900-august-boarp, ra-folk-1910-august-boarp, ra-folk-1930-august-boarp]
   - type: Child
     text: "Named as father of Gustaf, born and baptised 6 Nov 1851 at Boarp (Tofteryd C I/4 image 83)."
     confidence: C
     sources: [ra-tofteryd-c4-gustaf-1851]
-notes: "Father of Gustaf Hackerson. Swedish surname form Johansson on the 1851 birth record; Americanized \"Hackerson\" is probably from the patronymic Håkansson (P). Named \"Haken Johanson\" on Gustaf's 1878 Paxton marriage. Death date remains from FamilySearch tree LX77-2PS (P) — no Swedish death book opened here."
-sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-c4-gustaf-1851, fs-Q292-4XB8, fs-LX77-2PS]
+  - type: Death
+    text: "Tofteryd C I/6 (1875–1894), Död- och begravningsbok 1892, p. 175, entry no. 7, image 93: \"Undantagsmannen Håkan Johannesson, Boarp\"; died 8 Feb 1892, buried 28 Feb 1892, widower (enkling), age 82 years, 3 months, 25 days (calculates to 13 Oct 1809, exact match to A I/18), cause of death Slag (stroke), household folio 19."
+    confidence: C
+    sources: [ra-tofteryd-ci6-death-hakan-1892]
+conflicts:
+  - "Death date kept as 2 Aug 1892 (displayed; FamilySearch tree LX77-2PS, standing date-conflict rule). Primary Tofteryd death book C I/6 proves he died 8 Feb 1892 (buried 28 Feb 1892); no Håkan is recorded in August 1892. The tree's \"2 Aug 1892\" is almost certainly a day/month swap (8/2 vs 2/8)."
+notes: "Father of Gustaf Hackerson. Swedish surname form Johansson on the 1851 birth record; Americanized \"Hackerson\" is probably from the patronymic Håkansson (P). Named \"Haken Johanson\" on Gustaf's 1878 Paxton marriage. Primary death book (C I/6) confirms death at Boarp on 8 Feb 1892 as undantagsman; displayed date kept as 2 Aug 1892 per standing date-conflict rule. Son August remained hemmansägare at Boarp through at least 1930."
+sources: [ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-ai23-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci6-death-hakan-1892, ra-folk-1880-august-boarp, ra-folk-1890-august-boarp, ra-folk-1900-august-boarp, ra-folk-1910-august-boarp, ra-folk-1930-august-boarp, fs-Q292-4XB8, fs-LX77-2PS]
