@@ -394,9 +394,15 @@ export function computeMigrations(people, placesApi, config) {
   hops.sort((a, b) => b.count - a.count || a.id.localeCompare(b.id));
 
   const allYears = hops.flatMap((h) => [h.yearMin, h.yearMax]).filter((y) => y != null);
-  const yearRange = allYears.length
-    ? { min: Math.min(...allYears), max: Math.max(...allYears) }
-    : { min: 1650, max: 1960 };
+  for (const meta of Object.values(peopleMeta)) {
+    if (meta.birthYear != null) allYears.push(meta.birthYear);
+    if (meta.deathYear != null) allYears.push(meta.deathYear);
+  }
+  // Reader time-ruler span: full historical window (~1650–present).
+  const yearRange = {
+    min: Math.min(1650, allYears.length ? Math.min(...allYears) : 1650),
+    max: Math.max(new Date().getFullYear(), allYears.length ? Math.max(...allYears) : 1960),
+  };
 
   const journeys = computeAllLifeJourneys(people, placesApi, peopleMeta);
 

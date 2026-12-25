@@ -42,7 +42,7 @@ header.top nav a[aria-current]{text-decoration:underline;text-decoration-color:v
 html.large-text body{font-size:24px;line-height:1.65}
 html.large-text h1{font-size:clamp(42px,5vw,66px)}
 html.large-text h2{font-size:clamp(30px,3vw,38px)}
-html.large-text .told,html.large-text .story-body,html.large-text .intro,html.large-text .lede,html.large-text .ev-text,html.large-text .doc-panel,html.large-text table{font-size:1.12em;line-height:1.7}
+html.large-text .told,html.large-text .story-body,html.large-text .intro,html.large-text .lede,html.large-text .ev-text,html.large-text .doc-panel,html.large-text table,html.large-text .booklet-timeline,html.large-text .booklet-people,html.large-text .alive-chart{font-size:1.12em;line-height:1.7}
 html.large-text .plist,html.large-text .slist,html.large-text .srclist,html.large-text .story-chips{font-size:1.08em;line-height:1.65}
 html.large-text header.top nav{font-size:20px}
 @media (max-width:640px){html.large-text body{font-size:22px}}

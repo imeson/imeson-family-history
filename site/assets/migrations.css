@@ -80,7 +80,7 @@ main.migrations {
   color: #fff;
 }
 .mig-toolbar input[type="range"] {
-  width: min(220px, 36vw);
+  width: min(280px, 42vw);
   vertical-align: middle;
 }
 .mig-year-readout {
@@ -88,6 +88,22 @@ main.migrations {
   font-weight: 650;
   min-width: 3.2em;
 }
+.mig-era-jumps .mig-btn[aria-pressed="true"] {
+  background: #e8f0fa;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.mig-alive-readout {
+  margin: 0;
+  padding: 0 12px 8px;
+  font-size: .88rem;
+  color: var(--muted);
+  line-height: 1.4;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.mig-alive-readout[hidden] { display: none !important; }
 .mig-btn {
   appearance: none;
   background: #fff;

@@ -9,10 +9,15 @@ import { loadFamily } from './load.mjs';
 import { createViews, validateFrontPage } from './views.mjs';
 import { esc, linkify, CONFTXT, badge } from './html.mjs';
 import { computeOrigins, validateOriginRules, FLAG_META, flagImgHtml } from './origin.mjs';
-import { compileNameRules, computeInsights, computeSideInsights, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
-import { validatePlaces, computeMigrations, lifeMapEligibleIds } from './migrations.mjs';
+import { compileNameRules, computeInsights, computeSideInsights, computeContemporaries, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
+import { validatePlaces, computeMigrations, lifeMapEligibleIds, collectAncestors } from './migrations.mjs';
 import { validateDocuments, validateDocumentsText, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
 import { validateChapters, chapterPageHtml, chaptersIndexHtml } from './chapters.mjs';
+import { computeOccupations } from './occupations.mjs';
+import {
+  bookletsIndexHtml, sideBookletHtml, placeBookletHtml, personBookletHtml,
+  topHubBooklets, bookletPersonIds,
+} from './booklets.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'dist');
@@ -368,16 +373,23 @@ function migrationsPage(migData) {
   h += '</select></label>';
   h += '<button type="button" class="mig-btn" id="mig-person-clear" hidden>Clear person</button>';
   h += '</div>';
-  h += '<div class="group">';
-  h += '<label>Year <input id="mig-year" type="range" min="' + y0 + '" max="' + y1 + '" value="' + y1 + '" aria-valuemin="' + y0 + '" aria-valuemax="' + y1 + '"> <span class="mig-year-readout" id="mig-year-out">all years</span></label>';
+  h += '<div class="group mig-year-group">';
+  h += '<label for="mig-year">Year <input id="mig-year" type="range" min="' + y0 + '" max="' + y1 + '" value="' + y1 + '" aria-valuemin="' + y0 + '" aria-valuemax="' + y1 + '"> <span class="mig-year-readout" id="mig-year-out">all years</span></label>';
   h += '<label><input id="mig-show-all" type="checkbox" checked> Show all</label>';
-  h += '<button type="button" class="mig-btn" id="mig-play" disabled>Play</button>';
+  h += '<button type="button" class="mig-btn" id="mig-play" disabled aria-pressed="false">Play</button>';
+  h += '</div>';
+  h += '<div class="group mig-era-jumps no-print" role="group" aria-label="Jump to era">';
+  for (const era of [1750, 1800, 1850, 1900, 1950]) {
+    h += '<button type="button" class="mig-btn mig-era" data-era="' + era + '">' + era + '</button>';
+  }
+  h += '<button type="button" class="mig-btn mig-era" data-era="all">All years</button>';
   h += '</div>';
   h += '<div class="group">';
   h += '<label><input id="mig-include-u" type="checkbox"> Include unproven</label>';
   h += '<button type="button" class="mig-btn no-print" id="mig-print">Print / Save PDF</button>';
   h += '<button type="button" class="mig-btn no-print" id="mig-download">Download SVG</button>';
   h += '</div>';
+  h += '<p class="mig-alive-readout no-print" id="mig-alive-out" hidden></p>';
   h += '<div class="group mig-view-controls no-print" role="group" aria-label="Map view">';
   h += '<button type="button" class="mig-btn" id="mig-zin" title="Zoom in" aria-label="Zoom in">+</button>';
   h += '<button type="button" class="mig-btn" id="mig-zout" title="Zoom out" aria-label="Zoom out">&minus;</button>';
@@ -680,8 +692,11 @@ function insightsPage() {
   h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
   h += '<li><a href="#interesting-history">Interesting History</a></li>';
   h += '<li><a href="#military">Military &amp; conflicts</a></li>';
+  h += '<li><a href="#contemporaries">Who was alive together</a></li>';
+  h += '<li><a href="#occupations">Trades &amp; occupations</a></li>';
   h += '<li><a href="#surnames">Last names (<span data-toc-count="surnames">' + tocSurname + '</span>)</a></li>';
   h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
+  h += '<li><a href="/booklets/">Keepsake booklets</a></li>';
   h += '</ul></nav></div>';
 
   // Stable section ids; each section pre-renders a panel per side, plus Combined (the last one is visible without JS).
@@ -721,6 +736,63 @@ function insightsPage() {
   h += sidePanels((key, data) => renderMilitary(data));
   h += '</section>';
 
+  {
+    const contemp = computeContemporaries(people, SIDES);
+    const occSideSets = SIDES.map(s => ({ key: s.key, ids: collectAncestors(people, s.root) }));
+    const sideOfOcc = (id) => {
+      const on = occSideSets.filter(s => s.ids.has(id));
+      return on.length > 1 ? 'both' : on.length ? on[0].key : 'neither';
+    };
+    const occ = computeOccupations(people, { sideOf: sideOfOcc });
+
+    h += '<section id="contemporaries"><h2>Who was alive together</h2>';
+    h += '<p>Direct ancestors whose lifespans overlap. Pick a year or an ancestor to see who shared the world at the same time. Living relatives are omitted (years only on the rest of the site).</p>';
+    h += '<div class="alive-controls no-print">';
+    if (TWO_SIDES) {
+      h += '<div class="insight-sides" role="tablist" aria-label="Side for lifespan chart">';
+      h += '<button type="button" class="insight-side-tab insight-side-tab-local" data-side="combined" aria-selected="true">Combined</button>';
+      for (const s of SIDES) {
+        h += '<button type="button" class="insight-side-tab insight-side-tab-local" data-side="' + s.key + '" aria-selected="false">' + esc(s.name) + '</button>';
+      }
+      h += '</div>';
+    }
+    h += '<label>Year <input id="alive-year" type="range" min="' + contemp.yearMin + '" max="' + contemp.yearMax + '" value="' + contemp.yearMax + '"> <span id="alive-year-out" class="mig-year-readout">' + contemp.yearMax + '</span></label>';
+    h += '<label for="alive-person">Ancestor <select id="alive-person"><option value="">Any (scrub the year)</option>';
+    for (const pe of contemp.people) {
+      h += '<option value="' + esc(pe.id) + '">' + esc(pe.name) + '</option>';
+    }
+    h += '</select></label></div>';
+    h += '<p class="alive-summary" id="alive-summary"></p>';
+    h += '<div id="alive-chart" class="alive-chart" role="img" aria-label="Lifespan overlap chart"></div>';
+    h += '<script id="contemporaries-data" type="application/json">' + JSON.stringify(contemp).replace(/</g, '\\u003c') + '</script>';
+    h += '</section>';
+
+    h += '<section id="occupations"><h2>Trades &amp; occupations</h2>';
+    h += '<p>Roles parsed at build time from Occupation facts and notes (farmers and <i>hemmansägare</i>, teachers, weavers, smiths, stockingers, carpenters, shoemakers, soldiers, ministers, tailors, and more). Living people are omitted.</p>';
+    if (!occ.roles.length) {
+      h += '<p class="muted">No occupations recorded yet.</p>';
+    } else {
+      h += '<div class="occ-roles no-print" role="group" aria-label="Trade">';
+      occ.roles.forEach((role, i) => {
+        h += '<button type="button" class="mig-btn" data-occ-role="' + esc(role.key) + '" aria-pressed="' + (i === 0 ? 'true' : 'false') + '">'
+          + esc(role.label) + ' (' + role.count + ')</button>';
+      });
+      h += '</div>';
+      occ.roles.forEach((role, i) => {
+        h += '<div data-occ-panel="' + esc(role.key) + '"' + (i === 0 ? '' : ' hidden') + '>';
+        h += '<ul class="insight-mil">';
+        for (const pe of role.people) {
+          h += '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
+            + (pe.trade ? ' <span class="muted">\u2014 ' + esc(pe.trade) + '</span>' : '')
+            + '</li>';
+        }
+        h += '</ul></div>';
+      });
+      h += '<p class="muted small">' + occ.total + ' people with a recorded trade or matching note.</p>';
+    }
+    h += '</section>';
+  }
+
   h += '<section id="surnames">';
   h += sidePanels((key, data) => renderSurnames(data));
   h += '</section>';
@@ -741,7 +813,7 @@ function insightsPage() {
     + 'const raw=(location.hash||"").replace(/^#/,"");'
     + 'return keyOf((raw.match(/^side=(.+)$/i)||[])[1])||DEFAULT}'
     + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
-    + 'return /^(overall|ancestry|interesting-history|military|surnames|first-names)$/.test(raw)?raw:""}'
+    + 'return /^(overall|ancestry|interesting-history|military|contemporaries|occupations|surnames|first-names)$/.test(raw)?raw:""}'
     + 'function setUrl(side,section){const url=new URL(location.href);'
     + 'if(side===DEFAULT)url.searchParams.delete("side");else url.searchParams.set("side",SLUGS[side]);'
     + 'const path=url.pathname+url.search+(section?"#"+section:"");'
@@ -820,6 +892,7 @@ function insightsPage() {
     + '});'
     + '})();'
     + '})()<\/script>';
+  h += '<script src="/assets/insights-extra.js"><\/script>';
   h += '</main>';
   return h;
 }
@@ -993,6 +1066,71 @@ for (const doc of documents) {
     extraHead: '<link rel="stylesheet" href="/assets/migrations.css">',
   }));
   console.log('Migrations: ' + migData.hubs.length + ' hubs, ' + migData.hops.length + ' routes, ' + (migData.lifePeople?.length || 0) + ' life journeys, years ' + migData.yearRange.min + '–' + migData.yearRange.max + '.');
+
+  // Keepsake booklets (sides, hubs, single ancestors)
+  const bookletCss = '<link rel="stylesheet" href="/assets/booklets.css">';
+  const sideBooklets = SIDES.map(s => {
+    const ids = [...collectAncestors(people, s.root)];
+    return {
+      ...s,
+      slug: s.slug || s.key,
+      count: ids.filter(id => people.get(id) && !people.get(id).living).length,
+      ids,
+    };
+  });
+  const hubBooklets = topHubBooklets(people, placesValidation.places, config, 14);
+  write('booklets/index.html', page({
+    current: '/insights/',
+    title: 'Keepsake booklets | ' + config.title,
+    desc: 'Print-ready keepsake booklets for family sides, ancestral hubs, and single ancestors.',
+    body: bookletsIndexHtml({ config, sides: sideBooklets, hubs: hubBooklets, peopleCount: people.size }),
+    extraHead: bookletCss,
+  }));
+  for (const s of sideBooklets) {
+    write('booklets/side/' + s.slug + '/index.html', page({
+      current: '/insights/',
+      title: s.name + ' family booklet | ' + config.title,
+      desc: 'Keepsake booklet of ancestors on ' + s.name + '\'s side.',
+      body: sideBookletHtml({ side: s, people, ancestors: s.ids, sources }),
+      extraHead: bookletCss,
+    }));
+  }
+  for (const hub of hubBooklets) {
+    const hubMeta = placesValidation.places.hubs.find(h => h.id === hub.id) || hub;
+    write('booklets/place/' + hub.id + '/index.html', page({
+      current: '/insights/',
+      title: hub.label + ' booklet | ' + config.title,
+      desc: 'Keepsake booklet for ancestors at ' + hub.label + '.',
+      body: placeBookletHtml({
+        hub: hubMeta,
+        people,
+        personIds: hub.people,
+        placesApi: placesValidation.places,
+        sources,
+      }),
+      extraHead: bookletCss,
+    }));
+  }
+  let bookletPeople = 0;
+  for (const id of bookletPersonIds(people)) {
+    const p = people.get(id);
+    const relation = views.person(id).relation;
+    write('booklets/person/' + id + '/index.html', page({
+      current: '/insights/',
+      title: p.name + ' booklet | ' + config.title,
+      desc: 'Keepsake booklet for ' + p.name + '.',
+      body: personBookletHtml({
+        person: p,
+        people,
+        sources,
+        placesApi: placesValidation.places,
+        relation,
+      }),
+      extraHead: bookletCss,
+    }));
+    bookletPeople++;
+  }
+  console.log('Booklets: ' + sideBooklets.length + ' sides, ' + hubBooklets.length + ' hubs, ' + bookletPeople + ' people.');
 }
 write('about/index.html', page({ current: '/about/', title: 'About | ' + config.title, body: '<main class="list prose">' + aboutHtml + '</main>' }));
 write('404.html', page({ title: 'Not found | ' + config.title, body: '<main class="list"><h1>Page not found</h1><p><a href="/">Back to the front page</a></p></main>' }));

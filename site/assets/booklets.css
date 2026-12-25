@@ -1,0 +1,63 @@
+/* Printable keepsake booklets */
+main.booklets, main.booklet {
+  max-width: 42em;
+}
+.booklet-cover {
+  margin: 0 0 1.4em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid var(--line, #cdb98a);
+}
+.booklet-kicker {
+  margin: 0 0 .35em;
+  font-family: var(--fell, "IM Fell English", Georgia, serif);
+  font-size: 1.15rem;
+  color: var(--muted, #5f4f3a);
+  letter-spacing: .02em;
+}
+.booklet-cover h1 {
+  margin: 0 0 .25em;
+}
+.booklet-meta {
+  margin: .6em 0 0;
+  font-size: .95em;
+}
+.booklet-tools {
+  margin: 0 0 1em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em 1em;
+  align-items: center;
+}
+.booklet-index, .booklet-people, .booklet-kin, .booklet-facts, .booklet-timeline {
+  padding-left: 1.2em;
+}
+.booklet-index li, .booklet-people li, .booklet-kin li, .booklet-facts li {
+  margin: .45em 0;
+  line-height: 1.45;
+}
+.booklet-person {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.booklet-mini {
+  font-size: .88em;
+  margin-left: .35em;
+  white-space: nowrap;
+}
+.booklet-timeline {
+  list-style: decimal;
+}
+.booklet-timeline li {
+  margin: .55em 0;
+}
+
+@media print {
+  .booklet-cover {
+    border-bottom-color: #bbb;
+    margin-bottom: 8mm;
+  }
+  .booklet-cover h1 { font-size: 22pt; }
+  .booklet-kicker { font-size: 12pt; }
+  main.booklet section { break-inside: avoid; }
+  .booklet-timeline li, .booklet-person { break-inside: avoid; }
+}

@@ -145,10 +145,63 @@
     return false;
   }
 
+  /** Was this ancestor alive in year Y? Uses birth/death from people meta. */
+  function aliveInYear(pe, y) {
+    const meta = DATA.people?.[pe.id];
+    const b = meta?.birthYear ?? null;
+    const d = meta?.deathYear ?? null;
+    if (b != null && d != null) return b <= y && y <= d;
+    if (b != null) return b <= y && y <= b + 100;
+    if (d != null) return y <= d && y >= d - 100;
+    // Fall back to the hop year when lifespan is unknown.
+    if (pe.year == null) return true;
+    return Math.abs(pe.year - y) <= 25;
+  }
+
   function filterPeople(list) {
     return list.filter((pe) => confOk(pe.confidence) && personOnSide(pe) && (
-      state.showAll || pe.year == null || pe.year <= state.year
+      state.showAll || aliveInYear(pe, state.year)
     ));
+  }
+
+  function ancestorsAliveInYear(y) {
+    const out = [];
+    for (const id of Object.keys(DATA.people || {})) {
+      const meta = DATA.people[id];
+      if (!meta || meta.living) continue;
+      if (state.side !== 'combined' && meta.side !== 'both' && meta.side !== state.side) continue;
+      if (!aliveInYear({ id, year: null }, y)) continue;
+      out.push(meta);
+    }
+    return out;
+  }
+
+  function updateAliveReadout() {
+    const el = document.getElementById('mig-alive-out');
+    if (!el) return;
+    if (state.showAll || state.personId) {
+      el.hidden = true;
+      el.textContent = '';
+      return;
+    }
+    const alive = ancestorsAliveInYear(state.year);
+    const hubCounts = new Map();
+    for (const pe of alive) {
+      const hubId = pe.birthHub || pe.deathHub;
+      if (!hubId) continue;
+      hubCounts.set(hubId, (hubCounts.get(hubId) || 0) + 1);
+    }
+    const top = [...hubCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3);
+    const topTxt = top.length
+      ? top.map(([id, n]) => {
+        const hub = hubById.get(id);
+        return (hub?.label || id) + ' (' + n + ')';
+      }).join(', ')
+      : 'places still unmapped';
+    el.hidden = false;
+    el.textContent = alive.length
+      + ' ancestor' + (alive.length === 1 ? '' : 's') + ' alive in ' + state.year
+      + (alive.length ? ' · concentrated in ' + topTxt : '');
   }
 
   function hopVisible(hop) {
@@ -316,7 +369,10 @@
       renderLegend();
       return;
     }
-    const stops = journey.stops || [];
+    const allStops = journey.stops || [];
+    const stops = state.showAll
+      ? allStops
+      : allStops.filter((s) => s.year == null || s.year <= state.year);
     const color = (SIDES.find((s) => s.key === journey.side) || SIDES[0]).color;
     const activeHubs = new Set(stops.map((s) => s.hub));
 
@@ -405,10 +461,14 @@
   }
 
   function showLifeOverview(journey) {
+    const stops = state.showAll
+      ? (journey.stops || [])
+      : (journey.stops || []).filter((s) => s.year == null || s.year <= state.year);
     let html = '<h2>' + esc(journey.name) + '</h2>';
-    html += '<p class="empty">Numbered stops follow this person from place to place. Tap a stop for the story, date, confidence, and sources.</p>';
+    html += '<p class="empty">Numbered stops follow this person from place to place. Tap a stop for the story, date, confidence, and sources.'
+      + (state.showAll ? '' : ' Showing stops up to ' + state.year + '.') + '</p>';
     html += '<ol class="mig-life-list">';
-    for (const s of journey.stops) {
+    for (const s of stops) {
       html += '<li><button type="button" class="mig-life-jump" data-stop="' + s.n + '">'
         + '<b>' + s.n + '. ' + esc(s.label) + '</b>'
         + '<span>' + esc([s.year, s.hubLabel].filter(Boolean).join(' · ')) + '</span>'
@@ -763,6 +823,25 @@
     els.play.disabled = state.showAll;
     els.yearOut.textContent = state.showAll ? 'all years' : String(state.year);
     if (state.showAll) stopPlay();
+    document.querySelectorAll('.mig-era').forEach((btn) => {
+      const era = btn.dataset.era;
+      const on = era === 'all' ? state.showAll : (!state.showAll && String(state.year) === era);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    updateAliveReadout();
+  }
+
+  function setYear(year, { all = false } = {}) {
+    if (all) {
+      state.showAll = true;
+      if (els.showAll) els.showAll.checked = true;
+    } else {
+      state.showAll = false;
+      if (els.showAll) els.showAll.checked = false;
+      state.year = year;
+      if (els.yearRange) els.yearRange.value = String(year);
+    }
+    redraw();
   }
 
   function redraw() {
@@ -837,6 +916,12 @@
     els.play.addEventListener('click', () => {
       if (playTimer) stopPlay();
       else startPlay();
+    });
+    document.querySelectorAll('.mig-era').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.era === 'all') setYear(state.year, { all: true });
+        else setYear(+btn.dataset.era);
+      });
     });
     document.querySelectorAll('.mig-story').forEach((btn) => {
       btn.addEventListener('click', () => {

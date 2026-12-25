@@ -130,6 +130,7 @@ export function createViews({ config, people, sources, stories, frontPage, origi
         image: '/' + d.image,
       })),
       lifeMapHref: lifeMapIds.has(id) ? '/migrations/?person=' + encodeURIComponent(id) : null,
+      bookletHref: '/booklets/person/' + id + '/',
       sources: srcs(used),
       editUrl: config.repoUrl ? config.repoUrl.replace(/\/$/, '') + '/edit/' + (config.branch || 'main') + '/data/people/' + id + '.yaml' : null,
     };
