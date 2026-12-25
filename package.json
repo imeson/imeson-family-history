@@ -6,8 +6,9 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs && node scripts/check-privacy.mjs --html dist",
-    "check": "node scripts/check-privacy.mjs && node scripts/build.mjs --check",
+    "check": "node scripts/check-privacy.mjs && node scripts/check-chronology.mjs && node scripts/build.mjs --check",
     "check:privacy": "node scripts/check-privacy.mjs",
+    "check:chronology": "node scripts/check-chronology.mjs",
     "serve": "node scripts/serve.mjs",
     "prepare-maps": "node scripts/prepare-maps.mjs",
     "deploy": "npm run build && wrangler deploy"

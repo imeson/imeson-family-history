@@ -13,6 +13,8 @@ import { compileNameRules, computeInsights, computeSideInsights, computeContempo
 import { validatePlaces, computeMigrations, lifeMapEligibleIds, collectAncestors } from './migrations.mjs';
 import { validateDocuments, validateDocumentsText, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
 import { validateChapters, chapterPageHtml, chaptersIndexHtml } from './chapters.mjs';
+import { computeMysteries, mysteriesPageHtml } from './mysteries.mjs';
+import { computeLifelines } from './lifelines.mjs';
 import { computeOccupations } from './occupations.mjs';
 import {
   bookletsIndexHtml, sideBookletHtml, placeBookletHtml, personBookletHtml,
@@ -335,6 +337,7 @@ const theme = createTheme({
     { href: '/people/', label: 'People' },
     { href: '/documents/', label: 'Documents' },
     { href: '/insights/', label: 'Insights' },
+    { href: '/mysteries/', label: 'Mysteries' },
     { href: '/migrations/', label: 'Migrations' },
     { href: '/sources/', label: 'Sources' },
     { href: '/about/', label: 'About' },
@@ -692,10 +695,12 @@ function insightsPage() {
   h += '<li><a href="#ancestry">Ancestry by nation</a></li>';
   h += '<li><a href="#interesting-history">Interesting History</a></li>';
   h += '<li><a href="#military">Military &amp; conflicts</a></li>';
+  h += '<li><a href="#lifelines">Lifelines horizon</a></li>';
   h += '<li><a href="#contemporaries">Who was alive together</a></li>';
   h += '<li><a href="#occupations">Trades &amp; occupations</a></li>';
   h += '<li><a href="#surnames">Last names (<span data-toc-count="surnames">' + tocSurname + '</span>)</a></li>';
   h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
+  h += '<li><a href="/mysteries/">Mysteries &amp; brick walls</a></li>';
   h += '<li><a href="/booklets/">Keepsake booklets</a></li>';
   h += '</ul></nav></div>';
 
@@ -735,6 +740,27 @@ function insightsPage() {
   h += '<section id="military"><h2>Military &amp; conflicts</h2>';
   h += sidePanels((key, data) => renderMilitary(data));
   h += '</section>';
+
+  {
+    const lifelines = computeLifelines(people, SIDES);
+    h += '<section id="lifelines"><h2>Lifelines horizon</h2>';
+    h += '<p>Every dated direct ancestor as a hairline on a shared time axis — earliest lives at the foot, climbing toward the present. Colour marks confidence: <span class="lifeline-swatch lifeline-C"></span> confirmed, <span class="lifeline-swatch lifeline-P"></span> probable, <span class="lifeline-swatch lifeline-U"></span> unverified. Hover for a name; click through to the person. Living relatives are omitted.</p>';
+    h += '<div class="lifelines-controls no-print">';
+    if (TWO_SIDES) {
+      h += '<div class="insight-sides" role="tablist" aria-label="Side for lifelines">';
+      h += '<button type="button" class="insight-side-tab insight-side-tab-local" data-side="combined" aria-selected="true">All</button>';
+      for (const s of SIDES) {
+        h += '<button type="button" class="insight-side-tab insight-side-tab-local" data-side="' + s.key + '" aria-selected="false">' + esc(s.name) + '\'s side</button>';
+      }
+      h += '</div>';
+    }
+    h += '</div>';
+    h += '<p class="lifelines-summary muted" id="lifelines-summary"></p>';
+    h += '<div class="lifelines-frame"><div id="lifelines-chart" class="lifelines-chart" role="img" aria-label="Ancestor lifespan horizon chart"></div>';
+    h += '<div id="lifelines-tip" class="lifelines-tip" hidden role="tooltip"></div></div>';
+    h += '<script id="lifelines-data" type="application/json">' + JSON.stringify(lifelines).replace(/</g, '\\u003c') + '</script>';
+    h += '</section>';
+  }
 
   {
     const contemp = computeContemporaries(people, SIDES);
@@ -813,7 +839,7 @@ function insightsPage() {
     + 'const raw=(location.hash||"").replace(/^#/,"");'
     + 'return keyOf((raw.match(/^side=(.+)$/i)||[])[1])||DEFAULT}'
     + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
-    + 'return /^(overall|ancestry|interesting-history|military|contemporaries|occupations|surnames|first-names)$/.test(raw)?raw:""}'
+    + 'return /^(overall|ancestry|interesting-history|military|lifelines|contemporaries|occupations|surnames|first-names)$/.test(raw)?raw:""}'
     + 'function setUrl(side,section){const url=new URL(location.href);'
     + 'if(side===DEFAULT)url.searchParams.delete("side");else url.searchParams.set("side",SLUGS[side]);'
     + 'const path=url.pathname+url.search+(section?"#"+section:"");'
@@ -893,6 +919,7 @@ function insightsPage() {
     + '})();'
     + '})()<\/script>';
   h += '<script src="/assets/insights-extra.js"><\/script>';
+  h += '<script src="/assets/lifelines.js"><\/script>';
   h += '</main>';
   return h;
 }
@@ -1016,6 +1043,19 @@ for (const t of types) { const list = [...sources.values()].filter(s => (s.type 
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ current: '/sources/', title: 'Sources | ' + config.title, body: sb }));
 write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
+{
+  const mysteries = computeMysteries(people, SIDES);
+  write('mysteries/index.html', page({
+    current: '/mysteries/',
+    title: 'Mysteries & brick walls | ' + config.title,
+    desc: 'Open questions, source conflicts, and end-of-line brick walls waiting for a record.',
+    body: mysteriesPageHtml(mysteries, { twoSides: TWO_SIDES }),
+  }));
+  console.log('Mysteries: ' + mysteries.counts.all + ' entries ('
+    + mysteries.counts.brick + ' brick walls, '
+    + mysteries.counts.question + ' open questions, '
+    + mysteries.counts.conflict + ' conflicts).');
+}
 write('documents/index.html', page({
   current: '/documents/',
   title: 'Documents | ' + config.title,
