@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: john-wunderlich
+name: John Wunderlich
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johann Wunderlich
+facts:
+  - type: Death certificate (daughter)
+    text: "Named as father — \"John Wunderlich\" of Asch, Bohemia — on the 1915 Texas death certificate of Anna Katharine / Katherine Mohr (state file 71352). Confirms the surname Wunderlich (not Wanderlich)."
+    confidence: P
+    sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+  - type: Residence
+    text: Associated with Asch, Bohemia (Aš; near Hof/Selbitz, Bavaria), on daughter Katherine's 1915 Texas death certificate (county transcript / informant details, P).
+    confidence: P
+    sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+notes: "Probable father (P) of Anna Katharine / Katherine (Wunderlich) Mohr (b. 26 Jun 1848; d. 21 Feb 1915). Named on her Texas death certificate; no Bohemian parish record opened yet."
+open_questions:
+  - Find his Bohemian / Asch parish records and marriage to Sophia Reiner.
+sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]

@@ -43,15 +43,19 @@ facts:
     sources:
       - fs-img-wilkes-reviere-1822-minutes
   - type: Marriage (identity uncertain)
-    text: "Wilkes Co. marriage list: James Thompson and Dicy Reviere, 21 Nov 1819 (p. 135). The FamilySearch Georgia County Marriages index gives the same marriage as James Thompson and Dicy Revere, 21 Nov 1819. Whether this Dicy is the widow Dysa remarrying or a daughter Dicy is unresolved (U)."
+    text: "Wilkes Co. Marriage Book p. 135, image 102 (Film 163532, DGS 7724940): James Thompson and Dicy Reviere, 21 Nov 1819 (C for the register image; no \"Mrs.\" or \"widow\" label). FamilySearch Georgia County Marriages index and Early Records of Georgia list the same marriage. Whether this Dicy is the widow Dysa remarrying or a daughter Dicy is unresolved (U)."
     confidence: U
     sources:
+      - fs-img-wilkes-marr-thompson-reviere-1819
+      - fs-wilkes-marr-catalog-147794
       - early-records-ga-wilkes-marriages
       - fs-Q289-CWH8
   - type: Marriage (identity uncertain)
-    text: "Wilkes Co. marriage list: Dennis Paschal and Dyey Gresham, 7 Sept 1820 (p. 168). The FamilySearch Georgia County Marriages index gives Dennis Paschal and Dycy Gresham, 7 Sep 1820. Dennis Paschall (b. 1796) is a brother of Mary (Paschall) Elliott in a compiled Paschal genealogy. Nothing shows the bride is this Dicey, and a widow would usually marry under her married name, so the bride is more likely an unmarried Gresham (U)."
+    text: "Wilkes Co. Marriage Book p. 168, image 120 (Film 163532, DGS 7724940): Dennis Paschal and Dycy Gresham, 7 Sep 1820 (C for the register image; spelling Dycy, correcting the earlier \"Dyey\" transcription; no \"Mrs.\" or \"widow\" label). FamilySearch Georgia County Marriages index agrees. Dennis Paschall (b. 1796) is a brother of Mary (Paschall) Elliott in a compiled Paschal genealogy. Nothing shows the bride is this Dicey, and a widow would usually marry under her married name, so the bride is more likely an unmarried Gresham (U)."
     confidence: U
     sources:
+      - fs-img-wilkes-marr-paschal-gresham-1820
+      - fs-wilkes-marr-catalog-147794
       - early-records-ga-wilkes-marriages
       - paschal-genealogy-aqwg04
       - fs-Q289-CFJL
@@ -69,13 +73,13 @@ facts:
       - early-records-ga-wilkes-harris-1792
 conflicts:
   - "Death date kept as about 1826 (displayed; FamilySearch tree LCTP-88Z, U). The primary Wilkes Court of Ordinary minute of 4 Nov 1822 proves Richard's widow was already dead by that date, contradicting the unsourced \"about 1826\" estimate. Standing date-conflict rule leaves the displayed date unchanged. The minute still does not resolve whether the \"Dicy Reviere\" who married James Thompson on 21 Nov 1819 was the widow or a daughter."
-  - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dyey Gresham who married Dennis Paschal in 1820 need re-checking."
-  - "Dyey Gresham married Dennis Paschal on 7 Sept 1820 under the surname Gresham; identity unknown (U)."
+  - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dycy Gresham who married Dennis Paschal in 1820 need re-checking."
+  - "Dycy Gresham married Dennis Paschal on 7 Sep 1820 under the surname Gresham (original register spelling Dycy, not Dyey); identity unknown (U)."
 open_questions:
   - "Read the Wilkes estate papers of George Gresham Sr. (administrators William Oneal, John Gresham and Samuel Paschall; sale 22 Feb 1817) for a share paid to Dicey or to the Reviere heirs (Georgia Archives RG 257-2-2, folder 723)."
-  - Identify the Dicy Reviere who married James Thompson in 1819 and the Dyey Gresham who married Dennis Paschal in 1820, from the original Wilkes marriage records.
+  - Identify the Dicy Reviere who married James Thompson in 1819 and the Dycy Gresham who married Dennis Paschal in 1820 (original register images now cited; identity still unresolved).
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
-notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C)."
+notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C). Original Wilkes Marriage Book images confirm the 1819 Thompson–Reviere and 1820 Paschal–Gresham entries (C for the images)."
 sources:
   - combs-wilkes-deed-1789
   - wilkes-original-papers-fm
@@ -85,6 +89,9 @@ sources:
   - early-records-ga-wilkes-estates
   - early-records-ga-wilkes-marriages
   - fs-img-wilkes-reviere-1822-minutes
+  - fs-img-wilkes-marr-thompson-reviere-1819
+  - fs-img-wilkes-marr-paschal-gresham-1820
+  - fs-wilkes-marr-catalog-147794
   - paschal-genealogy-aqwg04
   - fs-Q289-CWH8
   - fs-Q289-CFJL

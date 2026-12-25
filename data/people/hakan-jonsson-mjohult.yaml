@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hakan-jonsson-mjohult
+name: Håkan Jönsson
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Hakan Jonsson
+spouses:
+  - person: maja-catharina-mjohult
+facts:
+  - type: Birth register (daughter)
+    text: "Named as father — \"Håkan Jönsson\" (followed by \"af sold…\" running into the gutter — possible discharged soldier, P/U) — in the Fryele birth/baptism entry for Stina Cajsa, born 28 Jul 1818 at Mjöhult (C/3, C0021479, image 79, left page, top entry)."
+    confidence: P
+    sources: [ra-fryele-c3-1818-stina-cajsa]
+  - type: Residence
+    text: Associated with Mjöhult, Fryele, Jönköping, Sweden, when daughter Stina Cajsa was born in July 1818 (place P from the register reading).
+    confidence: P
+    sources: [ra-fryele-c3-1818-stina-cajsa]
+notes: "Probable father (P) of Stina Cajsa Håkansdotter (b. 28 Jul 1818) of Fryele. Named with mother Maja Catharina on the Fryele C/3 entry; the \"af sold…\" note is incomplete in the gutter."
+open_questions:
+  - Clarify the truncated "af sold…" note (discharged soldier?) and find his birth and parents in Fryele household books.
+sources: [ra-fryele-c3-1818-stina-cajsa]
