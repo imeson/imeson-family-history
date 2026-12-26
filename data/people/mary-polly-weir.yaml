@@ -6,6 +6,7 @@ living: false
 confidence: P
 also_known_as:
   - Mary Wear
+  - Mary Ware
   - Mary Hood
   - Mary Olinger
 birth:
@@ -41,6 +42,10 @@ spouses:
       sources:
         - txgenweb-hood-estate
 facts:
+  - type: Family history
+    text: "The Cowan sketch names Mary Ware and J.C.S. Hood as parents of Erskin, Onslow, Samuel, Belle, Roxie and Mary. It identifies the younger Mary as James W. Cowan’s wife. The published Bible index supplies a lead for this couple, but the Bible text has yet to be checked."
+    confidence: P
+    sources: [cowan-hood-bell-1893, cowan-hood-bible-index]
   - type: Guardianship
     text: "1859 Tarrant County: \"Mary Olinger ... mother and only surviving parent of Mary Hood\" made guardian, with surety Syl Olinger."
     confidence: C
@@ -54,9 +59,13 @@ facts:
 conflicts:
   - Some secondary pages give her death as 1864, which contradicts the 1870 census line and the 1902 date used here.
 open_questions:
+  - "Can the 1850 Fort Osage households and Missouri estate papers link the Hood family to John and Jane Weir? The tree lists Mary and Sarena together, but the Cowan sketch gives no grandparents."
   - 'Parents John Weir and Jane "Jenny" (Beard?) Weir added Dec 2026 at U: descendant posts and an unedited WikiTree import only.'
 notes: Maiden name Weir/Wear. Olinger was her second married name after J. C. S. Hood's death, not a birth surname.
 sources:
+  - cowan-hood-bell-1893
+  - cowan-hood-bible-index
+  - fs-2SXQ-BXP
   - txgenweb-hood-estate
   - genforum-hood-1539
   - wikitree-weir-945

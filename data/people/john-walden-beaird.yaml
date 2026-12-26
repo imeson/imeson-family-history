@@ -4,6 +4,9 @@ name: John Walden Beaird
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - John Waldon Beaird
+  - J W Beard
 birth:
   date: 22 Jan 1834
   place: Bibb Co., Alabama
@@ -30,8 +33,20 @@ spouses:
       sources:
         - fag-270508483
         - alagenealogy-edmund-beaird
+facts:
+  - type: Family records
+    text: "The death indexes for daughters Dora Ella Hurst (Los Angeles, 1943) and Mollie C Riviere (Tyler, 1945) both identify the Beaird and Hood parents. Dora’s entry gives John Waldon Beaird and Isabelle Hood. Mollie’s gives John W Beaird and Isabell Jane Hood."
+    confidence: C
+    sources: [fs-QG2T-VXD1, fs-K393-5JZ]
+  - type: Census
+    text: "In 1860 the Dallas County census listed J W Beard, 26, born in Alabama, and Isabella J, 20, born in Missouri, with Mary C, one, and Dora E, an infant, both born in Texas. The names and ages match the Beaird family. The census does not specify relationships."
+    confidence: P
+    sources: [fs-MXFN-H91, fs-QG2T-VXD1, fs-K393-5JZ]
 notes: Parents raised from U to P using Loughery's 1897 biography of brother B. B. Beaird (Benjamin and Caroline C. McCullars) together with the compiled Descendants of Edmund Beaird list of fourteen children, which includes John Walden born 22 Jan 1834 in Bibb Co., Alabama.
 sources:
+  - fs-K393-5JZ
+  - fs-MXFN-H91
+  - fs-QG2T-VXD1
   - fag-270508483
   - loughery-bb-beaird
   - alagenealogy-edmund-beaird

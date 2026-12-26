@@ -31,6 +31,10 @@ parents:
   sources:
     - fs-K393-5JZ
 facts:
+  - type: Census
+    text: "In 1860 the Dallas County census listed J W Beard, 26, born in Alabama, and Isabella J, 20, born in Missouri, with Mary C, one, and Dora E, an infant, both born in Texas. The names and ages match the Beaird family. The census does not specify relationships."
+    confidence: P
+    sources: [fs-MXFN-H91, fs-QG2T-VXD1, fs-K393-5JZ]
   - type: Death record
     text: "Texas death index: Mollie C Riviere, born 2 Feb 1859 Denton, Texas, widowed, died 12 Oct 1945 Tyler, Smith Co.; father John W Beaird, mother Isabell Jane Hood; certificate 45798. A duplicate index entry is filed under R A Riviere."
     confidence: C
@@ -54,6 +58,8 @@ conflicts:
   - "A 2007 forum post gave death 1954; the Texas death index gives 12 Oct 1945 (C). The 1954 date is wrong."
 notes: "Death date settled as 12 Oct 1945 by the Texas death index, matching Find a Grave. The death falls on the same day and month as her 1880 marriage. Parents confirmed by the death index."
 sources:
+  - fs-MXFN-H91
+  - fs-QG2T-VXD1
   - fag-64383230
   - fs-K393-5JZ
   - fs-K393-5J4

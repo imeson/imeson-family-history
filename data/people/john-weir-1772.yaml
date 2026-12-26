@@ -24,6 +24,10 @@ spouses:
       confidence: P
       sources: [wikitree-weir-945, blount-marr-genealogytrails, genforum-hood-2793]
 facts:
+  - type: Possible residence
+    text: "A Henderson family history places Serena Henderson with her father John Weir, born about 1772, in Fort Osage, Jackson County, Missouri, in 1850. The compiled Jane Weir tree lists both Sarena and Mary as daughters. Compare the household with the Hood entries for Fort Osage before identifying this John. Jackson County is distinct from the town of Jackson in Cape Girardeau County."
+    confidence: U
+    sources: [tarrant-henderson-weir, fs-2SXQ-BXP]
   - type: Marriage
     text: "Blount Co., Tennessee, marriage list: 'WEER, John' and 'WEIR, Jenny', 3 Jun 1797. The bride is listed under the surname Weir, not Beard."
     confidence: P
@@ -45,9 +49,12 @@ conflicts:
   - "Death 1850 Cape Girardeau, Missouri (WikiTree) vs 1851 Jackson Co., North Carolina (descendant forum). Marriage 1797 (WikiTree) vs 1792 (forum)."
 open_questions:
   - WikiTree's profile is an unedited import from Ancestry member trees; it names his father as Samuel Weir of Augusta Co., Virginia (U).
-  - Look for Augusta Co., Virginia, records of Samuel and Hugh Weir to test the Irish-born grandfather lead.
+  - "Hugh Weir’s will was filed in Rockbridge County, Virginia, on 3 August 1779. It names sons Samuel and George. Can Samuel’s estate identify John? The filing date also appears as Hugh’s supposed Irish death date in a tree. The abstract gives no proof of an Irish death."
 notes: "Father of Mary \"Polly\" (Weir) Hood Olinger per WikiTree Weir-945 and descendant posts. Weak: compiled trees only."
 sources:
+  - tarrant-henderson-weir
+  - fs-2SXQ-BXP
+  - rockbridge-weir-wills
   - wikitree-weir-945
   - blount-marr-genealogytrails
   - genforum-hood-2793

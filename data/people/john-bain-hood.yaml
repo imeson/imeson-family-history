@@ -28,6 +28,10 @@ spouses:
       confidence: P
       sources: [wikitree-hood-5328]
 facts:
+  - type: Printing
+    text: "The 1809 Tennessee Baptist Association minutes identify a Knoxville printer John B Hood. A newspaper bibliography credits Samuel Miller and John B. Hood with starting the Mobile Centinel at Fort Stoddert on 23 May 1811 and lists John B. Hood as publisher of the Huntsville Gazette on 21 December 1816. The name and trade suggest the same printer."
+    confidence: P
+    sources: [aas-hood-alabama, knox-hood-printer-1809]
   - type: Occupation
     text: "Printer and newspaperman. Published in Camden, South Carolina (1803) and Greene Co., Tennessee (1805); with Samuel Miller founded the Mobile Centinel at Fort Stoddert in May 1811, remembered as the first newspaper in what became Alabama."
     confidence: P
@@ -41,10 +45,11 @@ facts:
     confidence: P
     sources:
       - genforum-hood-5189
+      - athens-hood-notice-1863
 conflicts:
   - "Death place: McMinn Co., Tennessee (1863 Athens Post obituary, as quoted on Genforum, P) vs Cass Co., Georgia (WikiTree)."
   - "Birthplace: son Arthur's 1880 census gives his father born Virginia (P, weak); John Bain's own 1850/1860 census entries say Tennessee; WikiTree says Washington District, North Carolina; Mobile Bay Magazine says North Carolinian."
 open_questions:
   - Parents given on WikiTree as Robert Hood and Elizabeth Stewart (U).
 notes: "Father of Joseph Churchill Strong Hood per WikiTree Hood-5328 and descendant posts. J. C. S. Hood and his brother Samuel Miller Hood later ran the Athens, Tennessee, Gazette, so printing ran in the family. The 1804 marriage rests on the FamilySearch \"Tennessee, County Marriages\" index as cited by WikiTree (image not seen). Probable son Arthur Hood (judge, Cuthbert, GA) reported father born Virginia in 1880."
-sources: [wikitree-hood-5328, genforum-hood-1539, genforum-hood-5189, fs-M8G5-S21]
+sources: [aas-hood-alabama, knox-hood-printer-1809, athens-hood-notice-1863, wikitree-hood-5328, genforum-hood-1539, genforum-hood-5189, fs-M8G5-S21]

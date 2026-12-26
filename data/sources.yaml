@@ -3535,3 +3535,55 @@ sources:
     title: "IrishGenealogy.ie civil marriage search 1864–1878 — negative check: no marriage found for James Thomas Sailes × Mary Watson Davidson or Sarah Sailes × John Hill"
     url: https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&yearStart=1864&yearEnd=1878&lastname=Sailes
     type: index
+  - id: fs-MXFN-H91
+    title: "1860 U.S. census, Dallas County, Texas, Precinct 1, p. 189, household 1312, J W Beard. FamilySearch index, DGS 005171470, image 103"
+    url: "https://www.familysearch.org/ark:/61903/1:1:MXFN-H91"
+    type: census
+  - id: fs-QG2T-VXD1
+    title: "California county death index, Dora Ella Hurst, 28 December 1943, Los Angeles. FamilySearch, DGS 005599878, image 800"
+    url: "https://www.familysearch.org/ark:/61903/1:1:QG2T-VXD1"
+    type: index
+  - id: cowan-hood-bell-1893
+    title: "Tennesseans in Central Texas, p. 175, James W. Cowan. Cox and Bell abstract of A Memorial and Biographical History of McLennan, Falls, Bell and Coryell Counties, Texas (1893), p. 700"
+    url: "https://doczz.net/doc/121261/full-copy---tennessee-genealogical-society"
+    type: article
+  - id: cowan-hood-bible-index
+    title: "Yancey family Bible index, Mary S. Hood and James W. Cowan, Texas DAR GRC series 1, vol. 397, p. 36. Catalog entry only"
+    url: "https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/H/HOOD.htm"
+    type: index
+  - id: wikitree-hood-3541
+    title: "WikiTree, Isabelle Jane Hood, census references for Fort Osage (1850), Dallas (1860) and Bell County (1870)"
+    url: "https://www.wikitree.com/wiki/Hood-3541"
+    type: tree
+  - id: wikitree-hood-5330
+    title: "WikiTree, John Erskin Hood, proposed reading of the 1850 Fort Osage census, FamilySearch MDZZ-TWL"
+    url: "https://www.wikitree.com/wiki/Hood-5330"
+    type: tree
+  - id: loc-hiwassean-hood
+    title: "Library of Congress, Hiwassean & Athens Gazette, Athens, Tennessee, publisher notes, LCCN sn85042652"
+    url: "https://www.loc.gov/item/sn85042652/"
+    type: index
+  - id: aas-hood-alabama
+    title: "American Antiquarian Society, newspaper bibliography, p. 250, Mobile Centinel and Huntsville Gazette"
+    url: "https://www.americanantiquarian.org/sites/default/files/proceedings/44817285.pdf#page=4"
+    type: book
+  - id: knox-hood-printer-1809
+    title: "Tennessee Baptist Association minutes, October 1809, Knoxville printer imprint, transcription"
+    url: "https://www.gwingenealogy.net/GENEALOGY/TENNESSEE/TNBaptAssn18031862.htm"
+    type: record
+  - id: athens-hood-notice-1863
+    title: "McMinn County newspaper abstracts, Athens Post XV-756, 20 March 1863, John B. Hood"
+    url: "https://accessgenealogy.com/tennessee/death-and-marriage-notices-in-newspapers-concerning-mcminn-county-tennessee.htm"
+    type: index
+  - id: tarrant-henderson-weir
+    title: "Tarrant County TXGenWeb, William C. Henderson biography, p. 1, Fort Osage in 1850 and migration in 1851"
+    url: "https://www.txgenwebcounties.fgs-project.com/tarrant/military/henderson_william_c.pdf#page=1"
+    type: article
+  - id: fs-2SXQ-BXP
+    title: "FamilySearch tree, Jane Weir (2SXQ-BXP), linked household and proposed family. Compiled tree"
+    url: "https://ancestors.familysearch.org/en/2SXQ-BXP/jean-beard-weir-1778-1863"
+    type: tree
+  - id: rockbridge-weir-wills
+    title: "Rockbridge County, Virginia, will abstracts, Hugh Weir (1779) and George Weir (1781)"
+    url: "https://genealogytrails.com/vir/rockbridge/wills_abstracts_prior1799.html"
+    type: index
