@@ -19,6 +19,10 @@ death:
 spouses:
   - person: john-weir-1772
 facts:
+  - type: Parentage lead
+    text: "A compiled tree places Beard one generation earlier, naming George Weir and Jane Beard as Jenny’s parents. The Rockbridge will abstract for George Weir, filed 6 November 1781, names wife Jean, son Thomas and unnamed children. It cannot identify Jenny. Seek a guardianship or distribution naming her."
+    confidence: U
+    sources: [fs-2SXQ-BXP, rockbridge-weir-wills]
   - type: Marriage
     text: "Blount Co., Tennessee, marriage list: 'WEER, John' and 'WEIR, Jenny', 3 Jun 1797. The bride is entered as Weir, which conflicts with the maiden name Beard given in forum posts."
     confidence: P
@@ -30,6 +34,8 @@ open_questions:
   - Maiden name Beard rests on forum posts only.
 notes: "Mother of Mary (Weir) Hood Olinger per descendant posts. If the Tarrant Co. death is right, she followed her daughter's family to Texas."
 sources:
+  - fs-2SXQ-BXP
+  - rockbridge-weir-wills
   - genforum-hood-1539
   - wikitree-weir-945
   - blount-marr-genealogytrails

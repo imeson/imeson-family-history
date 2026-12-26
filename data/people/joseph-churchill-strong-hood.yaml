@@ -38,19 +38,25 @@ facts:
     sources:
       - txgenweb-hood-estate
   - type: Occupation
-    text: With his brother, published the Hiwassean & Athens Gazette, Athens, Tennessee, about 1828–1830 ("S.M. & J.C.S. Hood"), per Tennessee Newspaper Project as quoted by descendants.
+    text: "The Library of Congress lists S.M. and J.C.S. Hood as publishers of the Hiwassean & Athens Gazette in 1828–1830. Descendants identify them as brothers."
     confidence: P
     sources:
       - genforum-hood-1539
+      - loc-hiwassean-hood
   - type: Migration
-    text: Moved to Texas in 1847 (descendant accounts).
+    text: "The Cowan biography places the Hood parents’ arrival in Texas in 1851. It assigns the earlier 1847 move to James Cowan and his parents. A reported 1850 census entry for daughter Isabel in Fort Osage, Missouri, fits the later date."
     confidence: P
-    sources:
-      - genforum-hood-1539
+    sources: [cowan-hood-bell-1893, wikitree-hood-3541]
+conflicts:
+  - "Descendant accounts place the move to Texas in 1847. Check the Fort Osage census for John E Hood, indexed under Alex Hood, possibly J C S. The references give different household numbers, 11 and 1241. Neither the handwriting nor the migration year is settled."
 open_questions:
   - Parents added Dec 2026 at P from WikiTree Hood-5328 (citing the FamilySearch Knox Co., Tenn., marriage index, 1804) plus descendant posts. A primary record naming J. C. S. Hood as their son is still wanted.
 notes: Full name and dates are probable from descendant accounts citing a family Bible. The Tarrant County estate confirms he is the father of Isabelle Jane Hood (named Isabel Bierd formerly Isabel Hood) at C for the family link under the initials J. C. S. Hood.
 sources:
+  - cowan-hood-bell-1893
+  - wikitree-hood-3541
+  - wikitree-hood-5330
+  - loc-hiwassean-hood
   - txgenweb-hood-estate
   - genforum-hood-1539
   - wikitree-hood-5328

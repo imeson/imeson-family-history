@@ -6,6 +6,7 @@ living: false
 confidence: P
 also_known_as:
   - Isabelle Jane Beaird
+  - Isabella J Beard
   - Isabel Bierd
   - Isabel Hood
 birth:
@@ -34,16 +35,36 @@ spouses:
     note: second husband
     confidence: P
 facts:
+  - type: Family history
+    text: "The biography of James W. Cowan, husband of Mary Hood, identifies Belle as one of six children of J.C.S. and Mary (Ware) Hood. It names both of Belle’s husbands in order, J.W. Beaird and W.L. Garner. The probate partition independently identifies Isabel under her first married name."
+    confidence: P
+    sources: [cowan-hood-bell-1893, txgenweb-hood-estate]
+  - type: Family records
+    text: "The death indexes for daughters Dora Ella Hurst (Los Angeles, 1943) and Mollie C Riviere (Tyler, 1945) both identify the Beaird and Hood parents. Dora’s entry gives John Waldon Beaird and Isabelle Hood. Mollie’s gives John W Beaird and Isabell Jane Hood."
+    confidence: C
+    sources: [fs-QG2T-VXD1, fs-K393-5JZ]
+  - type: Census
+    text: "In 1860 the Dallas County census listed J W Beard, 26, born in Alabama, and Isabella J, 20, born in Missouri, with Mary C, one, and Dora E, an infant, both born in Texas. The names and ages match the Beaird family. The census does not specify relationships."
+    confidence: P
+    sources: [fs-MXFN-H91, fs-QG2T-VXD1, fs-K393-5JZ]
   - type: Estate
     text: "Tarrant County estate of J. C. S. Hood (Feb 1860 partition) names \"Isabel Bierd formerly Isabel Hood\" among the heirs — confirming her father as J. C. S. Hood."
     confidence: C
     sources:
       - txgenweb-hood-estate
+conflicts:
+  - "The Dallas census gives Missouri as Isabella’s birthplace. A compilation cites Tennessee in 1850 (Isabel Hood, Fort Osage, Missouri, roll 402, p. 321a, line 32) and 1870 (Jane J Garnae, Bell County, Texas, p. 27A). Check both images before revising her birthplace."
 open_questions:
   - Full names and dates for J. C. S. Hood and Mary Weir remain probable (descendant accounts / family Bible); the estate proves the father link under the initials.
-  - Next Hood generation (John Bain Hood and Isabella Miller; John Weir and Jane Beard) left as unverified leads only.
+  - "Check the Cowan–Hood family Bible for Belle’s parents and birthplace. The Texas DAR index points to series 1, volume 397, page 36."
 notes: Mother Mary "Polly" Weir later remarried Sylvanus Olinger; Olinger is a second married name, not her maiden name.
 sources:
+  - cowan-hood-bell-1893
+  - cowan-hood-bible-index
+  - wikitree-hood-3541
+  - fs-K393-5JZ
+  - fs-MXFN-H91
+  - fs-QG2T-VXD1
   - fag-13531952
   - txgenweb-hood-estate
   - genforum-hood-1539
