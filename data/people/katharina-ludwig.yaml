@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-ludwig
+name: Katharina (Ludwig) Reiner
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Katharina née Ludwig
+  - Catharina née Ludwig
+  - Katharina Ludwig
+spouses:
+  - person: karl-reiner
+facts:
+  - type: Marriage register (daughter)
+    text: "Named as mother — Katharina née Ludwig of Asch — in the 1844 Asch Evangelical marriage of eldest daughter Sophia Reiner to Johann Wunderlich (Aš-evangelická 28, folio 30, entry 9). Confirms the Ludwig surname (C)."
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Baptism register (granddaughter)
+    text: "Named as maternal grandmother — Catharina née Ludwig of Asch — on the 1848 Asch Evangelical baptism of Anna Katharina Wunderlich (Aš-evangelická 14, folio 381, entry 66)."
+    confidence: C
+    sources: [pf-asch-ev-14-1848-anna-katharina]
+notes: "Confirmed mother (C) of Sophia (Reiner) Wunderlich on the 18 Feb 1844 Asch Evangelical marriage; also named on granddaughter Anna Katharina's 1848 baptism. Spelling Katharina (marriage) / Catharina (baptism)."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]

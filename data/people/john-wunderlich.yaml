@@ -3,19 +3,42 @@ id: john-wunderlich
 name: John Wunderlich
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Johann Wunderlich
+birth:
+  date: about 1819-1820
+  place: Asch district, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+parents:
+  father: erhard-wunderlich
+  mother: anna-katharina-heinrich
+  confidence: C
+  sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+spouses:
+  - person: sophia-reiner
+    marriage:
+      date: 18 Feb 1844
+      place: Asch, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-28-1844-wunderlich-reiner]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 28 (marriages 1840–1864), folio 30, 1844, entry 9: Johann Wunderlich, weaver of Asch, age 24 (implies birth about 1819–1820), unmarried, eldest son of Erhard Wunderlich (mason in Steinpöhl) and Anna Katharina née Heinrich of Niederreuth, married Sophia Reiner on 18 Feb 1844 in Asch (Evangelical). Witnesses: Johannes Wunderlich (master shoemaker, Asch) and Erhard Wunderlich (mason in Steinpöhl)."
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Baptism register (daughter)
+    text: "Named as father — Johann Wunderlich, weaver of Asch — on the 1848 Asch Evangelical baptism of Anna Katharina Wunderlich, born 26 Jun 1848 (Aš-evangelická 14, folio 381, entry 66)."
+    confidence: C
+    sources: [pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index]
   - type: Death certificate (daughter)
-    text: "Named as father — \"John Wunderlich\" of Asch, Bohemia — on the 1915 Texas death certificate of Anna Katharine / Katherine Mohr (state file 71352). Confirms the surname Wunderlich (not Wanderlich)."
+    text: "Named as father — \"John Wunderlich\" of Asch, Bohemia — on the 1915 Texas death certificate of Anna Katharine / Katherine Mohr (state file 71352). Confirms the surname Wunderlich (not Wanderlich). Bridge from the Asch weaver to the Texas mother remains P."
     confidence: P
     sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
-  - type: Residence
-    text: Associated with Asch, Bohemia (Aš; near Hof/Selbitz, Bavaria), on daughter Katherine's 1915 Texas death certificate (county transcript / informant details, P).
-    confidence: P
-    sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
-notes: "Probable father (P) of Anna Katharine / Katherine (Wunderlich) Mohr (b. 26 Jun 1848; d. 21 Feb 1915). Named on her Texas death certificate; no Bohemian parish record opened yet."
-open_questions:
-  - Find his Bohemian / Asch parish records and marriage to Sophia Reiner.
-sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+  - type: Occupation
+    text: Weaver of Asch on the 1844 marriage and 1848 baptism entries.
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
+notes: "Confirmed (C) in Asch Evangelical records as Johann Wunderlich, weaver, son of Erhard Wunderlich and Anna Katharina née Heinrich; married Sophia Reiner 18 Feb 1844. Probable father (P) of Texas Anna Katharine / Katherine (Wunderlich) Mohr via matching 26 Jun 1848 Asch birth and parents on her 1915 Texas death certificate."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]

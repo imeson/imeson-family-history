@@ -25,7 +25,8 @@ burial:
 parents:
   father: henry-mohr
   mother: katherine-wanderlich
-  confidence: U
+  confidence: P
+  sources: [pth-navasota-examiner-1957-09-26-mohr]
 spouses:
   - person: wilhelmine-bosse
     marriage:
@@ -34,6 +35,10 @@ spouses:
       confidence: C
       sources: [txgenweb-wash-marr-male-m, maydell-mohr-ancestor-chart]
 facts:
+  - type: Obituary
+    text: "The Navasota Examiner and Grimes County Review, 26 Sep 1957, image 5: \"born in Germany on December 14, 1871, the son of Katherine Wunderlich and Henry Mohr\"; died 24 Sep 1957 at Navasota, Grimes Co., Texas. C for the newspaper text; P for the parent link."
+    confidence: C
+    sources: [pth-navasota-examiner-1957-09-26-mohr]
   - type: Occupation
     text: Farmer and carpenter; played the church organ (typed history).
     confidence: U
@@ -44,9 +49,10 @@ facts:
     sources: [mohr-family-history-typed]
 conflicts:
   - "Marriage day: county index 14 Nov 1893 vs family chart 16 Nov 1893—year Confirmed; day open."
-notes: "Walter Sr.'s father. Friedens stone dates Confirmed. Married Wilhelmine Bosse in 1893 (county index C). Eight children with Minnie; Pitch games and curly hair after typhoid are the small domestic details the typed history preserved (U)."
+notes: "Walter Sr.'s father. Friedens stone dates Confirmed. Married Wilhelmine Bosse in 1893 (county index C). 1957 Navasota Examiner names him son of Katherine Wunderlich and Henry Mohr (C for text / P for parents). Eight children with Minnie; Pitch games and curly hair after typhoid are the small domestic details the typed history preserved (U)."
 sources:
   - fag-70989555
   - txgenweb-friedens
   - txgenweb-wash-marr-male-m
+  - pth-navasota-examiner-1957-09-26-mohr
   - mohr-family-history-typed
