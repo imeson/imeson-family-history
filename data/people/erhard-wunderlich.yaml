@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erhard-wunderlich
+name: Erhard Wunderlich
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Erhard Wunderlich (Maurer)
+spouses:
+  - person: anna-katharina-heinrich
+facts:
+  - type: Marriage register (son)
+    text: "Named as father — Erhard Wunderlich, mason (Maurer) in Steinpöhl (Asch district, Bohemia) — in the 1844 Asch Evangelical marriage of eldest son Johann Wunderlich to Sophia Reiner (Aš-evangelická 28, folio 30, entry 9)."
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Occupation
+    text: Mason (Maurer) in Steinpöhl, Asch district, Bohemia, when son Johann married in February 1844.
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Witness
+    text: An Erhard Wunderlich, mason in Steinpöhl, also appears as a witness on the same 1844 marriage entry (likely this man; identity as witness vs father not separately proven beyond the shared name and place, P).
+    confidence: P
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+notes: "Confirmed father (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage. No separate person pages for other household members."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner]

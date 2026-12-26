@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-katharina-heinrich
+name: Anna Katharina (Heinrich) Wunderlich
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Anna Katharina née Heinrich
+  - Anna Katharina Heinrich
+spouses:
+  - person: erhard-wunderlich
+facts:
+  - type: Marriage register (son)
+    text: "Named as mother — Anna Katharina née Heinrich of Niederreuth (Asch district, Bohemia) — in the 1844 Asch Evangelical marriage of eldest son Johann Wunderlich to Sophia Reiner (Aš-evangelická 28, folio 30, entry 9)."
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Residence
+    text: Of Niederreuth, Asch district, Bohemia, on son Johann's 1844 marriage entry.
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+notes: "Confirmed mother (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner]

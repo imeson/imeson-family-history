@@ -27,6 +27,10 @@ facts:
     text: "Johannes born 1 May 1801 is confirmed absent from Skärstad C:3 around that date (C0023091, image 148) — he was not baptised in Skärstad."
     confidence: C
     sources: [ra-skarstad-c3-1801-negative]
+  - type: Negative check
+    text: "Ölmstad C:3 (C0023791), image 46 — negative check (C): no Johannes Petersson born 1 May 1801. The May 1801 Johannes entry (no. 8) was born 6 May to Måns Jansson and Britta Larsdotter at Råstorp Hult."
+    confidence: C
+    sources: [ra-olmstad-c3-1801-johannes-negative]
 open_questions:
-  - Find his birth parish (not Skärstad) and parents; household book suggests a move from Ölmstad in 1827 (P).
-sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative]
+  - Find his birth parish (not Skärstad; not the May 1801 Ölmstad Johannes at Råstorp Hult) and parents; household book suggests a move from Ölmstad in 1827 (P).
+sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative, ra-olmstad-c3-1801-johannes-negative]

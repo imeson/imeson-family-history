@@ -6,16 +6,28 @@ living: false
 confidence: C
 also_known_as:
   - Johannes Håkanssons
+birth:
+  date: 18 Jun 1771
+  confidence: C
+  sources: [ra-tofteryd-ai9-boarp-1808]
+death:
+  date: 11 Mar 1812
+  confidence: C
+  sources: [ra-tofteryd-ai9-boarp-1808]
 spouses:
   - person: maja-stina-jonsdotter-boarp
 facts:
+  - type: Household
+    text: "Tofteryd husförhörslängd A I/9 (C0023345, 1808–1814), Boarp, p. 82, image 90: Johannes Håkansson born 18 Jun 1771, died 11 Mar 1812; wife Maja Stina Jönsdotter born 1776; household includes son Håkan (13 Oct 1809) and five siblings named in the book only (not separate person pages). A 1735 widow who died 27 Jan 1811 is also in the household (named in the book only)."
+    confidence: C
+    sources: [ra-tofteryd-ai9-boarp-1808]
   - type: Birth register (son)
     text: "Named as father — \"Johannes Håkanssons\" — in the Tofteryd birth/baptism entry for Håkan, born 13 Oct 1809 at Boarp, baptised 14 Oct 1809 (C I/3, C0023368, p. 126, image 72)."
     confidence: C
     sources: [ra-tofteryd-c3-1809-hakan]
   - type: Residence
-    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, when son Håkan was born in October 1809.
+    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, in the 1808–1814 household book and when son Håkan was born in October 1809.
     confidence: C
-    sources: [ra-tofteryd-c3-1809-hakan]
-notes: "Confirmed father (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Named with wife Maja Stina Jönsdotter on Håkan's Tofteryd C I/3 baptism entry (only Håkan recorded in Tofteryd in 1809)."
-sources: [ra-tofteryd-c3-1809-hakan]
+    sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-c3-1809-hakan]
+notes: "Confirmed father (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Birth 18 Jun 1771 and death 11 Mar 1812 from Tofteryd A I/9 Boarp (C). Named with wife Maja Stina Jönsdotter on Håkan's Tofteryd C I/3 baptism entry. Siblings of Håkan and the 1735 widow are noted in the household book only — no separate person pages."
+sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-c3-1809-hakan]

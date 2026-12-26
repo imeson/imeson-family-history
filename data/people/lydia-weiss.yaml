@@ -17,6 +17,7 @@ parents:
   father: john-frederick-weiss
   mother: charlotte-homburg
   confidence: U
+  sources: [pth-brenham-banner-1902-11-23-weiss]
 spouses:
   - person: charlie-j-krueger
     marriage:
@@ -24,5 +25,10 @@ spouses:
       place: Washington Co., Texas
       confidence: C
       sources: [txgenweb-wash-marr-male-k, cj-krueger-booklet]
-notes: "Hilda's mother—not Malinda Loesch. Stone at Krueger Cemetery names her wife of J. Krueger (C). She died at 31 when Hilda was about 15 months old. Marriage day conflict 6 vs 9 Oct 1890 remains open."
-sources: [txgenweb-krueger-cem, txgenweb-wash-marr-male-k, cj-krueger-booklet, mohr-family-history-typed]
+facts:
+  - type: Obituary
+    text: "Brenham Daily Banner, 23 Nov 1902, image 4: \"The wife of Charley Kraeger, of Whitman, died on the 19th inst. She was a daughter of the late Mr. Fritz Weis of the Salem community.\" C for the newspaper text; father link to John Frederick Weiss upgraded to P; mother Charlotte Homburg is not named, so the paired parents.confidence stays U and the mother link remains U."
+    confidence: C
+    sources: [pth-brenham-banner-1902-11-23-weiss]
+notes: "Hilda's mother—not Malinda Loesch. Stone at Krueger Cemetery names her wife of J. Krueger (C). She died at 31 when Hilda was about 15 months old. 1902 Brenham notice names her daughter of the late Fritz Weis of Salem (C/P for father; mother still U). Marriage day conflict 6 vs 9 Oct 1890 remains open."
+sources: [txgenweb-krueger-cem, txgenweb-wash-marr-male-k, cj-krueger-booklet, pth-brenham-banner-1902-11-23-weiss, mohr-family-history-typed]

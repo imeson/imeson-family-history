@@ -23,8 +23,12 @@ facts:
     text: "A godfather at the baptism was 'Dr. Carl Björklund i Staffanstorp', perhaps a brother. The entry states no relationship."
     confidence: U
     sources: [ra-skarstad-c4-1828-maja-stina]
+  - type: Negative check
+    text: "Ölmstad C:3 (C0023791), images 69–72 — negative check (C): no Maja Lena / Maria Lena / Lena among 1810 births."
+    confidence: C
+    sources: [ra-olmstad-c3-1810-maja-lena-negative]
 conflicts:
   - "First name: an earlier reading of the 1828 birth register was 'Maja Jonasd.' (Jonasdotter); re-read as 'Maja Lena'. Skärstad A I/9 household book confirms Maja Lena Björklund (b. 1810) as Johannes Petersson's wife (C)."
 open_questions:
-  - Find her parents and exact birth date; check Carl Björklund of Staffanstorp as a possible brother.
-sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina]
+  - Find her parents and exact birth date (not in Ölmstad 1810 births on C:3 images 69–72); check Carl Björklund of Staffanstorp as a possible brother.
+sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-olmstad-c3-1810-maja-lena-negative]

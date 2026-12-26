@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karl-reiner
+name: Karl Reiner
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Carl Reiner
+  - Karl Reiner (master tailor)
+spouses:
+  - person: katharina-ludwig
+facts:
+  - type: Marriage register (daughter)
+    text: "Named as father — master tailor Karl Reiner of Asch — in the 1844 Asch Evangelical marriage of eldest daughter Sophia Reiner to Johann Wunderlich (Aš-evangelická 28, folio 30, entry 9)."
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Baptism register (granddaughter)
+    text: "Named as maternal grandfather — Carl Reiner, tailor of Asch — on the 1848 Asch Evangelical baptism of Anna Katharina Wunderlich (Aš-evangelická 14, folio 381, entry 66)."
+    confidence: C
+    sources: [pf-asch-ev-14-1848-anna-katharina]
+  - type: Occupation
+    text: Master tailor (and tailor) of Asch, Bohemia, on the 1844 marriage and 1848 baptism entries.
+    confidence: C
+    sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
+notes: "Confirmed father (C) of Sophia (Reiner) Wunderlich on the 18 Feb 1844 Asch Evangelical marriage; also named on granddaughter Anna Katharina's 1848 baptism. Spelling Karl (marriage) / Carl (baptism)."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]

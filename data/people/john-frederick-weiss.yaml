@@ -29,5 +29,10 @@ spouses:
     sources: [txgenweb-wash-marr-female-h]
 conflicts:
   - "Wife's given name unresolved: Charlotte (family charts) vs Loise / Wilhelmine Homburg in county index and compiled trees."
-notes: "Father of Lydia Weiss. Dec 2026: WikiTree's Weiss Name Study profile of his daughter Pauline (Weiss) Zernial gives Johann Friedrich Weiss 29 Sep 1816 - 2 Mar 1900, of Dembau, Posen, Prussia, the same dates as Maydell Mohr's chart, which also said \"Posen in Prussia\". Two independent compilations agree, so his identity and Posen origin are now P. His first wife died in Nov 1856, which fits a second marriage to a Homburg in Washington County on 14 Apr 1858 (index \"Frederick Weip\"; Pauline's 1859 marriage uses the same \"Weip\" spelling). The family narrative's \"Wehdem\" belongs to his second wife's Homburg family, not to him."
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, txgenweb-wash-marr-female-h, wikitree-weiss-2256]
+facts:
+  - type: Parish geography
+    text: "Dębowo / Dembowo (Kreis Wirsitz) belonged to the Sadke (Sadki) Evangelical parish (P) — GOV DEMOWOJO83RE and AGOFF parish notes."
+    confidence: P
+    sources: [gov-demowo-jo83re, agoff-sadke-parish]
+notes: "Father of Lydia Weiss. Dec 2026: WikiTree's Weiss Name Study profile of his daughter Pauline (Weiss) Zernial gives Johann Friedrich Weiss 29 Sep 1816 - 2 Mar 1900, of Dembau, Posen, Prussia, the same dates as Maydell Mohr's chart, which also said \"Posen in Prussia\". Two independent compilations agree, so his identity and Posen origin are now P. His first wife died in Nov 1856, which fits a second marriage to a Homburg in Washington County on 14 Apr 1858 (index \"Frederick Weip\"; Pauline's 1859 marriage uses the same \"Weip\" spelling). The family narrative's \"Wehdem\" belongs to his second wife's Homburg family, not to him. Dębowo/Dembowo parish affiliation: Sadke (Sadki) Evangelical (P)."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, txgenweb-wash-marr-female-h, wikitree-weiss-2256, gov-demowo-jo83re, agoff-sadke-parish]

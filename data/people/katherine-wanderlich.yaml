@@ -13,7 +13,7 @@ birth:
   date: 26 Jun 1848
   place: Asch, Bohemia
   confidence: C
-  sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index, txgenweb-friedens]
+  sources: [pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index, txgenweb-friedens]
 death:
   date: 21 Feb 1915
   place: Washington, Washington Co., Texas
@@ -23,10 +23,14 @@ parents:
   father: john-wunderlich
   mother: sophia-reiner
   confidence: P
-  sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+  sources: [pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
 spouses:
   - person: henry-mohr
 facts:
+  - type: Baptism
+    text: "Aš-evangelická 14 (births 1837–1849), folio 381, viewer image 383, entry 66: Anna Katharina Wunderlich, born 26 Jun 1848 at 11 p.m. in Asch, baptised 29 Jun; father Johann Wunderlich, weaver of Asch; mother Sophia, daughter of Carl Reiner (tailor of Asch) and Catharina née Ludwig of Asch. Same-volume index image 463 notes the same chain. C for the Asch baptism (birth date/place C; baptism day 29 Jun P from the reading); P for the bridge to Texas Anna Katharine / Katherine Mohr."
+    confidence: C
+    sources: [pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index]
   - type: Death certificate
     text: "Texas death certificate, state file 71352 (C for death; P for parents and birthplace from the county transcript): died 21 Feb 1915, Washington, Washington Co., Texas; born 26 Jun 1848 in Asch, Bohemia (Aš, ~15 miles from Hof/Selbitz, Bavaria); father John Wunderlich; mother Sophia née Reiner (both Asch, Bohemia). Confirms surname Wunderlich."
     confidence: C
@@ -37,9 +41,9 @@ facts:
     sources: [fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index]
 conflicts:
   - "Surname: family charts used Wanderlich; 1915 Texas death certificate and son Gustav's 1949 death certificate both give Wunderlich (usual Franconian/Bohemian form). Displayed married name updated to Wunderlich; Wanderlich kept as an alternate spelling."
-notes: "Mother of George E. Mohr. Friedens Cemetery confirms Kathrine 26 Jun 1848–21 Feb 1915, wife of Heinrich (C). 1915 Texas death certificate confirms death date/place (C) and names parents John Wunderlich and Sophia née Reiner of Asch, Bohemia (P)."
-sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, maydell-mohr-ancestor-chart, mohr-family-history-typed, ancestry-gus-mohr-hof]
+notes: "Mother of George E. Mohr. Friedens Cemetery confirms Kathrine 26 Jun 1848–21 Feb 1915, wife of Heinrich (C). 1848 Asch Evangelical baptism of Anna Katharina Wunderlich matches the Texas birth date/place and parents (C for the Bohemian record; P for identity with the Texas mother). 1915 Texas death certificate confirms death date/place (C) and names parents John Wunderlich and Sophia née Reiner of Asch, Bohemia (P)."
+sources: [pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, maydell-mohr-ancestor-chart, mohr-family-history-typed, ancestry-gus-mohr-hof]
 origin:
   flag: de
   confidence: P
-  reason: Came from the Hof/Selbitz Bavarian area with her husband about 1875; birthplace Asch, Bohemia (near Hof) on her 1915 Texas death certificate (P); son Gustav born at Hof, Bavaria, in 1873 per Ancestry tree summaries.
+  reason: Came from the Hof/Selbitz Bavarian area with her husband about 1875; birthplace Asch, Bohemia (near Hof) on her 1915 Texas death certificate and the 1848 Asch Evangelical baptism (C for the baptism; P for the Texas identity bridge); son Gustav born at Hof, Bavaria, in 1873 per Ancestry tree summaries.

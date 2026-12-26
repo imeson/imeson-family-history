@@ -34,12 +34,16 @@ spouses:
       confidence: C
       sources: [txgenweb-wash-marr-male-k, mohr-family-history-typed]
 facts:
+  - type: Obituary
+    text: "Brenham Banner-Press, 8 Mar 1941, image 1, and Navasota Daily Examiner, 11 Mar 1941, image 2: primary obituaries for Charlie J. Krueger. Brother Albert C. Krueger's Brenham Banner-Press obituary, 20 Aug 1935, image 1, corroborates birth in Berlin, Washington Co., Texas, 29 Jul 1870. Washington Co. death index target noted for follow-up: KRUEGER, J C, 03/08/1941, clerk file 1085, inst. 21799."
+    confidence: C
+    sources: [pth-brenham-banner-1941-03-08-krueger, pth-navasota-examiner-1941-03-11-krueger, pth-brenham-banner-1935-08-20-albert-krueger]
   - type: Occupation
     text: Farmer (corn, cotton, cattle) and storekeeper with brother Albert; home built 1899.
     confidence: U
     sources: [cj-krueger-booklet, mohr-family-history-typed]
 conflicts:
-  - "Birth day: Friedens cemetery transcription supports 29 Jul 1870 (P); booklet variants 28 Jul / 29 Jun rejected."
+  - "Birth day: Friedens cemetery transcription supports 29 Jul 1870 (P); booklet variants 28 Jul / 29 Jun rejected. 1941/1935 obituaries also support 29 Jul 1870 at Berlin, Washington Co., Texas (C for the notices)."
   - "Lydia marriage: county index 6 Oct 1890 vs booklet Salem Church 9 Oct 1890—likely license vs ceremony; leave open."
-notes: "Father of Hilda by first wife Lydia Weiss (married 1890), and of Ben and other half-siblings by second wife Malinda Loesch (married 1903). Both marriages Confirmed in the Washington County index."
-sources: [txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, mohr-family-history-typed]
+notes: "Father of Hilda by first wife Lydia Weiss (married 1890), and of Ben and other half-siblings by second wife Malinda Loesch (married 1903). Both marriages Confirmed in the Washington County index. Parents remain U. 1941 obituaries and brother Albert's 1935 notice are primary newspaper evidence for identity and birthplace."
+sources: [txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, pth-brenham-banner-1941-03-08-krueger, pth-navasota-examiner-1941-03-11-krueger, pth-brenham-banner-1935-08-20-albert-krueger, mohr-family-history-typed]

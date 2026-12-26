@@ -3535,6 +3535,60 @@ sources:
     title: "IrishGenealogy.ie civil marriage search 1864–1878 — negative check: no marriage found for James Thomas Sailes × Mary Watson Davidson or Sarah Sailes × John Hill"
     url: https://www.irishgenealogy.ie/search/?church-or-civil=civil&event-marriage=1&yearStart=1864&yearEnd=1878&lastname=Sailes
     type: index
+
+  # Pass 19 — Katie-side Gen 7 Asch ancestors + primary citations (Bohemia, Swedish, Texas, Posen/Bessarabia)
+  - id: pf-asch-ev-14-1848-anna-katharina
+    title: "Porta fontium: Aš-evangelická 14 (births 1837–1849), folio 381, viewer image 383, entry 66: Anna Katharina Wunderlich, born 26 Jun 1848 at 11 p.m. in Asch, baptised 29 Jun; father Johann Wunderlich, weaver of Asch; mother Sophia, daughter of Carl Reiner (tailor of Asch) and Catharina née Ludwig of Asch"
+    url: https://www.portafontium.eu/iipimage/30060072/as-evangelicka-14_3850-n
+    type: record
+  - id: pf-asch-ev-14-1848-index
+    title: "Porta fontium: Aš-evangelická 14 index, viewer image 463 — same source chain for Anna Katharina Wunderlich 1848 baptism (folio 381 / entry 66)"
+    url: https://www.portafontium.eu/iipimage/30060072/as-evangelicka-14_4670-r
+    type: index
+  - id: pf-asch-ev-28-1844-wunderlich-reiner
+    title: "Porta fontium: Aš-evangelická 28 (marriages 1840–1864), folio 30, 1844, entry 9: Johann Wunderlich (weaver of Asch, age 24), eldest son of Erhard Wunderlich (mason in Steinpöhl) and Anna Katharina née Heinrich of Niederreuth, married Sophia Reiner (age 26), eldest daughter of master tailor Karl Reiner of Asch and Katharina née Ludwig of Asch, 18 Feb 1844 in Asch (Evangelical)"
+    url: https://www.portafontium.eu/iipimage/30060086/as-evangelicka-28_0320-o
+    type: record
+  - id: ra-tofteryd-ai9-boarp-1808
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/9 (1808–1814), C0023345, Boarp, p. 82, image 90: Johannes Håkansson (b. 18 Jun 1771, d. 11 Mar 1812), Maja Stina Jönsdotter (b. 1776), son Håkan (13 Oct 1809) with siblings named in the book only; Anders Petersson (b. 13 Apr 1783) below struck-through Johannes (likely second husband, P); 1735 widow d. 27 Jan 1811 in household"
+    url: https://sok.riksarkivet.se/bildvisning/C0023345_00090
+    type: record
+  - id: ra-olmstad-c3-1801-johannes-negative
+    title: "Riksarkivet: Ölmstads kyrkoarkiv, Födelse- och dopböcker C:3, C0023791, image 46 — negative check: no Johannes Petersson born 1 May 1801; May 1801 Johannes entry no. 8 was born 6 May to Måns Jansson and Britta Larsdotter at Råstorp Hult (C)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00046
+    type: record
+  - id: ra-olmstad-c3-1810-maja-lena-negative
+    title: "Riksarkivet: Ölmstads kyrkoarkiv, Födelse- och dopböcker C:3, C0023791, images 69–72 — negative check: no Maja Lena / Maria Lena / Lena among 1810 births (C)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023791_00069
+    type: record
+  - id: pth-navasota-examiner-1957-09-26-mohr
+    title: "The Navasota Examiner and Grimes County Review, 26 Sep 1957, image 5: George E. Mohr obituary — born in Germany 14 Dec 1871, son of Katherine Wunderlich and Henry Mohr; died 24 Sep 1957, Navasota, Grimes Co., Texas (Portal to Texas History)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1445892/m1/5/
+    type: obituary
+  - id: pth-brenham-banner-1902-11-23-weiss
+    title: "Brenham Daily Banner, 23 Nov 1902, image 4: notice that the wife of Charley Kraeger of Whitman died on the 19th; daughter of the late Mr. Fritz Weis of the Salem community (Portal to Texas History)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth481531/m1/4/
+    type: obituary
+  - id: pth-brenham-banner-1941-03-08-krueger
+    title: "Brenham Banner-Press, 8 Mar 1941, image 1: Charlie J. Krueger obituary (Portal to Texas History)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1354674/m1/1/
+    type: obituary
+  - id: pth-navasota-examiner-1941-03-11-krueger
+    title: "Navasota Daily Examiner, 11 Mar 1941, image 2: Charlie J. Krueger obituary (Portal to Texas History)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1382712/m1/2/
+    type: obituary
+  - id: pth-brenham-banner-1935-08-20-albert-krueger
+    title: "Brenham Banner-Press, 20 Aug 1935, image 1: Albert C. Krueger obituary — corroborates brother Charlie's birth in Berlin, Washington Co., Texas, 29 Jul 1870 (Portal to Texas History)"
+    url: https://texashistory.unt.edu/ark:/67531/metapth1173316/m1/1/
+    type: obituary
+  - id: gov-demowo-jo83re
+    title: "GOV (Genealogy.net): Dębowo / Dembowo (DEMOWOJO83RE), Kreis Wirsitz — Evangelical parish affiliation Sadke / Sadki (P)"
+    url: https://gov.genealogy.net/DEMOWOJO83RE
+    type: web
+  - id: agoff-sadke-parish
+    title: "AGOFF: Sadke (Sadki) Evangelical parish notes — Dębowo/Dembowo in Kreis Wirsitz (P)"
+    url: https://agoff.de/?p=105812
+    type: web
   - id: fs-MXFN-H91
     title: "1860 U.S. census, Dallas County, Texas, Precinct 1, p. 189, household 1312, J W Beard. FamilySearch index, DGS 005171470, image 103"
     url: "https://www.familysearch.org/ark:/61903/1:1:MXFN-H91"
