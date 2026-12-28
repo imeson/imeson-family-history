@@ -34,7 +34,11 @@ facts:
     text: '1880 census, Red Hill, Ouachita Co., Arkansas: "Mary W.", wife of James Thomas Sailes, 36, born Ireland; daughters Elizabeth and Mary.'
     confidence: C
     sources: [fs-MNWJ-CH8]
-notes: "Mother of Elizabeth (Sailes) Hill. Born Ireland (1867 Philadelphia marriage and 1880 census, C). Oakland Cemetery reading: \"SAILES, Mary W. D., 27 Nov 1842 - 1 Mar 1909, Wife of Rev. Jas. Thos. Sailes\"."
+  - type: Research note (PRONI Will Calendar negative)
+    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for Mary Watson Davidson / Mary W. D. Sailes (C for the negative search)."
+    confidence: C
+    sources: [proni-will-calendar-search]
+notes: "Mother of Elizabeth (Sailes) Hill. Born Ireland (1867 Philadelphia marriage and 1880 census, C). Oakland Cemetery reading: \"SAILES, Mary W. D., 27 Nov 1842 - 1 Mar 1909, Wife of Rev. Jas. Thos. Sailes\". No PRONI Will Calendar match (C negative)."
 open_questions:
   - Whether Davidson is her maiden name and Watson a middle name (marriage and stone style her Mary Watson Davidson / Mary W. D.).
-sources: [fs-Q2WN-CRSP, fs-MNWJ-CH8, dallas-journal-2008-oakland, fag-35949253]
+sources: [fs-Q2WN-CRSP, fs-MNWJ-CH8, dallas-journal-2008-oakland, fag-35949253, proni-will-calendar-search]

@@ -1,0 +1,39 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cajsa-andersdotter-boarp
+name: Cajsa Andersdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Cajsa Andersdr
+  - Hustru Cajsa Andersdr
+  - Enkan Cajsa Andersdotter
+birth:
+  date: "1735"
+  place: Boarp, Tofteryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-tofteryd-ai8-boarp-1803]
+death:
+  date: 28 Dec 1811
+  place: Boarp, Tofteryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-tofteryd-c3-1811-1812-deaths]
+spouses:
+  - person: hakan-andersson-boarp
+facts:
+  - type: Household
+    text: "Tofteryd husförhörslängd A I/8 (C0023344, 1803–1807), Boarp, p. 84, image 100: Hustru Cajsa Andersdr (b. 1735) with Håkan Andersson (b. 1726), listed immediately above Johannes Håkansson and Maja Stina Jönsdr (C for the household reading)."
+    confidence: C
+    sources: [ra-tofteryd-ai8-boarp-1803]
+  - type: Death
+    text: "Tofteryd C I/3 (C0023368), image 176: Enkan Cajsa Andersdotter of Boarp died 28 Dec 1811, buried 12 Jan 1812, age 77, cause ålderdomssvaghet (old-age weakness) (C). A I/9 Boarp p. 82 wrote 27 Dec for the same widow (conflict noted; displayed death kept as 28 Dec from C I/3)."
+    confidence: C
+    sources: [ra-tofteryd-c3-1811-1812-deaths, ra-tofteryd-ai9-boarp-1808]
+  - type: Research note (probable son)
+    text: "Probable mother (P) of Johannes Håkansson of Boarp: A I/8 places Cajsa Andersdotter with Håkan Andersson directly above Johannes with fitting ages and the patronymic Håkansson, but a blank line separates the two couples and the book does not say mother/son. Keep P until Tofteryd A I/4–A I/6 confirms the link."
+    confidence: P
+    sources: [ra-tofteryd-ai8-boarp-1803]
+conflicts:
+  - "Death day: Tofteryd C I/3 death book gives 28 Dec 1811 (kept as displayed, C) vs A I/9 Boarp p. 82 writing 27 Dec for the 1735 widow. Earlier low-zoom reading of A I/9 as 27 Jan 1811 is superseded."
+notes: "Probable mother (P) of Johannes Håkansson of Boarp, Tofteryd. Birth year 1735 from Tofteryd A I/8 Boarp (C). Death 28 Dec 1811 from Tofteryd C I/3 (C)."
+sources: [ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1811-1812-deaths, ra-tofteryd-ai9-boarp-1808]

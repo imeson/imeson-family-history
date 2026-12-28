@@ -3550,7 +3550,7 @@ sources:
     url: https://www.portafontium.eu/iipimage/30060086/as-evangelicka-28_0320-o
     type: record
   - id: ra-tofteryd-ai9-boarp-1808
-    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/9 (1808–1814), C0023345, Boarp, p. 82, image 90: Johannes Håkansson (b. 18 Jun 1771, d. 11 Mar 1812), Maja Stina Jönsdotter (b. 1776), son Håkan (13 Oct 1809) with siblings named in the book only; Anders Petersson (b. 13 Apr 1783) below struck-through Johannes (likely second husband, P); 1735 widow d. 27 Jan 1811 in household"
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/9 (1808–1814), C0023345, Boarp, p. 82, image 90: Johannes Håkansson (b. 18 Jun 1771 displayed / zoom 12 Jun 1771, d. 11 Mar 1812), Maja Stina Jönsdotter (b. 1776 displayed / zoom 1778), son Håkan (13 Oct 1809) with siblings named in the book only; Anders Petersson (b. 13 Apr 1783) below struck-through Johannes (likely second husband, P); 1735 widow Cajsa Andersdotter written d. 27 Dec (C I/3: 28 Dec 1811)"
     url: https://sok.riksarkivet.se/bildvisning/C0023345_00090
     type: record
   - id: ra-olmstad-c3-1801-johannes-negative
@@ -3640,4 +3640,62 @@ sources:
   - id: rockbridge-weir-wills
     title: "Rockbridge County, Virginia, will abstracts, Hugh Weir (1779) and George Weir (1781)"
     url: "https://genealogytrails.com/vir/rockbridge/wills_abstracts_prior1799.html"
+    type: index
+
+  # Pass 20–21 — Tofteryd Boarp Gen 7, Georgia Virtual Vault Reviere estate, verified research notes
+  - id: ra-tofteryd-ai8-boarp-1803
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/8 (1803–1807), C0023344, Boarp, p. 84, image 100: Håkan Andersson (b. 1726) and Hustru Cajsa Andersdr (b. 1735) immediately above Johannes Håkansson (b. 1771 12 jun) and Hust. Maja Stina Jönsdr (b. 1778) with children Anders (22 Sep 1800), Anna Margareta (30 Oct 1803), Maja Stina (3 Nov 1806)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023344_00100
+    type: record
+  - id: ra-tofteryd-c3-1811-1812-deaths
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/3 (1781–1834), C0023368, image 176: Enkan Cajsa Andersdotter of Boarp d. 28 Dec 1811, bur. 12 Jan 1812, age 77, ålderdomssvaghet; Johannes Håkansson, Danneman in Boarp, d. 11 Mar 1812, bur. 22 Mar 1812, age 41, bröstfeber"
+    url: https://sok.riksarkivet.se/bildvisning/C0023368_00176
+    type: record
+  - id: ra-tofteryd-c2-1771-june-negative
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/2, C0023367, image 85 right, p. 155 — June 1771 negative check: births only on 2, 5, and 24 June; no Johannes born 12 or 18 June 1771 in Tofteryd"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00085
+    type: record
+  - id: ra-tofteryd-c2-1778-negative
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/2, C0023367, images 105–106 — 1778 births negative check: no Maja Stina daughter of Jöns and no Boarp births"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00105
+    type: record
+  - id: ga-vault-wilkes-reviere-richard-estate
+    title: "Georgia Archives Virtual Vault: Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images) — Dicy/Dyey and Holland Reviere executors; Holland $383 (21 Dec 1818) and Harbert B. Reviere $380 (31 May 1819) proportionate shares; 9 Apr 1818 Dicy receipt $5.75 \"for attending on her Daughter Lucinda\" (P)"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32271/
+    type: record
+  - id: ndk-denkwurdigkeiten-1841-wunderlich
+    title: "Kramerius / NDK: 1841 Denkwürdigkeiten subscriber list — \"Wunderlich Johann, Webermeister in Asch\" (C for print; U for identity match)"
+    url: https://ndk.cz/uuid/9d5b24c0-04e8-11e8-9854-5ef3fc9ae867
+    type: book
+  - id: ndk-prager-zeitung-1837-wunderlich
+    title: "Kramerius / NDK: 1837 Prager Zeitung conscription notice — Johann Wunderlich of Asch, born 1817 (C for print; U for identity match; house number omitted)"
+    url: https://ndk.cz/uuid/b5a9c400-a96e-11ea-8bdc-005056827e51
+    type: article
+  - id: foko-mohr-selbitz
+    title: "FOKO (Genealogy.net familiensuche): Mohr at Evangelical Selbitz, 1550–1778 — surname home-parish corpus (P for surname geography; does not identify Henry Mohr's parents)"
+    url: https://www.genealogy.net/familiensuche/foko/
+    type: index
+  - id: matricula-home
+    title: "Matricula Online — Pass 21 negative check: 0 Selbitz hits for this Mohr line"
+    url: https://data.matricula-online.eu/de/
+    type: index
+  - id: ofb-genealogy-net
+    title: "OFB (Online Ortsfamilienbücher, Genealogy.net) — Pass 21 negative check: 0 Selbitz hits for this Mohr line"
+    url: https://www.genealogy.net/ofb/
+    type: index
+  - id: wikidata-mogoweitz-neg
+    title: "Wikidata search \"Mogoweitz\" — Pass 21 negative check: 0 hits"
+    url: https://www.wikidata.org/w/index.php?search=Mogoweitz
+    type: web
+  - id: nominatim-mogoweitz-neg
+    title: "OpenStreetMap Nominatim search \"Mogoweitz\" — Pass 21 negative check: 0 hits"
+    url: https://nominatim.openstreetmap.org/ui/search.html?q=Mogoweitz
+    type: web
+  - id: wikidata-makowice-mogwitz
+    title: "Wikidata: Makowice (Q3886310), powiat nyski — German alias Mogwitz; nearest Prussian sound-alike for \"Mogoweitz\" (U)"
+    url: https://www.wikidata.org/wiki/Q3886310
+    type: web
+  - id: proni-will-calendar-search
+    title: "PRONI Will Calendars search (Armagh, Belfast, Londonderry districts, 1858–1965) — Pass 21 full paged negative checks for Warke, Morrison, McMahon/Mulvahill, Sailes/Sales/Hill; rare Belfast Sailes/Sales leads Anna Bowden Sailes 1916 and John/Robert Sales 1901 remain U only"
+    url: https://apps.proni.gov.uk/WillsCalendar_IE/willsSearch.aspx
     type: index

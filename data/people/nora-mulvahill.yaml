@@ -28,8 +28,14 @@ facts:
     confidence: C
     sources:
       - census1950-breen-mcmahon
+  - type: Research note (PRONI Will Calendar negative)
+    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for Nora / Hannora Mulvahill / McMahon (C for the negative search)."
+    confidence: C
+    sources:
+      - proni-will-calendar-search
 conflicts:
   - Maiden name Mulvahill (1908 marriage index) / "Muvahill" (grave record); not verified elsewhere.
 sources:
   - fs-MZSG-ZRS
   - census1950-breen-mcmahon
+  - proni-will-calendar-search

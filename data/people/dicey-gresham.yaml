@@ -37,6 +37,16 @@ facts:
     confidence: C
     sources:
       - early-records-ga-wilkes-estates
+  - type: Estate
+    text: "Georgia Archives Virtual Vault, Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images): Dicy/Dyey Reviere served with Holland Reviere as executors (C). Holland receipted $383 on 21 Dec 1818 and Harbert B. Reviere receipted $380 on 31 May 1819, each as a proportionate share under the will (C)."
+    confidence: C
+    sources:
+      - ga-vault-wilkes-reviere-richard-estate
+  - type: Research note (possible daughter Lucinda)
+    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid $5.75 \"for attending on her Daughter Lucinda\" (P — possible unlisted daughter; needs second-reader check; no person file added)."
+    confidence: P
+    sources:
+      - ga-vault-wilkes-reviere-richard-estate
   - type: Court
     text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
     confidence: C
@@ -79,11 +89,12 @@ open_questions:
   - "Read the Wilkes estate papers of George Gresham Sr. (administrators William Oneal, John Gresham and Samuel Paschall; sale 22 Feb 1817) for a share paid to Dicey or to the Reviere heirs (Georgia Archives RG 257-2-2, folder 723)."
   - Identify the Dicy Reviere who married James Thompson in 1819 and the Dycy Gresham who married Dennis Paschal in 1820 (original register images now cited; identity still unresolved).
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
-notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C). Original Wilkes Marriage Book images confirm the 1819 Thompson–Reviere and 1820 Paschal–Gresham entries (C for the images)."
+notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C). Original Wilkes Marriage Book images confirm the 1819 Thompson–Reviere and 1820 Paschal–Gresham entries (C for the images). Georgia Virtual Vault loose estate file confirms her as co-executor with Holland (C)."
 sources:
   - combs-wilkes-deed-1789
   - wilkes-original-papers-fm
   - ga-archives-wilkes-estates
+  - ga-vault-wilkes-reviere-richard-estate
   - early-records-ga-wilkes-wills
   - fs-LCTP-88Z
   - early-records-ga-wilkes-estates

@@ -66,6 +66,10 @@ facts:
     text: "IrishGenealogy.ie civil marriages 1864–1878 show no marriage for James Thomas Sailes × Mary Watson Davidson (they married in Philadelphia in 1867) or for Sarah Sailes × John Hill."
     confidence: C
     sources: [ie-marr-negative-sailes-1864-1878]
+  - type: Research note (PRONI Will Calendar negative)
+    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for Rev. James Thomas Sailes / Sales (C for the negative search). Two rare Belfast Sailes/Sales calendar leads remain U only (no person files): Anna Bowden Sailes 1916; John/Robert Sales 1901."
+    confidence: C
+    sources: [proni-will-calendar-search]
 conflicts:
   - "Father named Thomas Sailes on the 1931 Texas death record vs Robert Sailes on the 1864 Ballycarry marriage and the FamilySearch tree. Unresolved whether the 1864 marriage is this man."
   - "Parents' birthplaces vary by census: both Scotland (1880), father Ireland / mother Scotland (1920), both Ireland (1930)."
@@ -74,5 +78,5 @@ open_questions:
   - Whether Robert Hill's mother Sarah Sailes was his sister (FamilySearch tree lists a sister Sarah)—marked U; no record opened ties them.
   - Donaghmore No. 2 school, Co. Donegal, 1862 head teacher "James T. Sailes" remains an unproven lead (U).
   - Whether the 1879 Carrickfergus Robert Sailes (Teacher) is the father named on the 1864 Ballycarry marriage (Farmer) — U.
-notes: "Elizabeth (Sailes) Hill's father. Ireland birth is C from every census and the Texas death record; Belfast is from the Houston Chronicle obituary of 5 Apr 1931, which also names daughters Mrs Marie Booth and Mrs Robert Hill. Married Mary Watson Davidson in Philadelphia in 1867; both born Ireland."
-sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z, fs-Q2WN-CRSP, fs-7QMW-2W6Z, fs-QGV8-53HH, ie-marr-sailes-simons-1864, ie-death-robert-sailes-1879, ie-marr-negative-sailes-1864-1878, fs-L5X6-Y5X, ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes, dallas-journal-2008-oakland]
+notes: "Elizabeth (Sailes) Hill's father. Ireland birth is C from every census and the Texas death record; Belfast is from the Houston Chronicle obituary of 5 Apr 1931, which also names daughters Mrs Marie Booth and Mrs Robert Hill. Married Mary Watson Davidson in Philadelphia in 1867; both born Ireland. No PRONI Will Calendar match for him (C negative); Anna Bowden Sailes 1916 and John/Robert Sales 1901 stay U leads only."
+sources: [fs-K7DX-3FS, fs-Q5S1-LKWW, fs-MNWJ-CH8, fs-MV7L-RX8, fs-H1WM-16Z, fs-Q2WN-CRSP, fs-7QMW-2W6Z, fs-QGV8-53HH, ie-marr-sailes-simons-1864, ie-death-robert-sailes-1879, ie-marr-negative-sailes-1864-1878, fs-L5X6-Y5X, ministerial-directory-1898, sailes-baptism-1907, bell-presbyterianism-nla, history-presbytery-central-texas, la-mason-1921-sailes, dallas-journal-2008-oakland, proni-will-calendar-search]

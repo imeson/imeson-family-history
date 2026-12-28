@@ -40,5 +40,13 @@ facts:
     text: Weaver of Asch on the 1844 marriage and 1848 baptism entries.
     confidence: C
     sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
-notes: "Confirmed (C) in Asch Evangelical records as Johann Wunderlich, weaver, son of Erhard Wunderlich and Anna Katharina née Heinrich; married Sophia Reiner 18 Feb 1844. Probable father (P) of Texas Anna Katharine / Katherine (Wunderlich) Mohr via matching 26 Jun 1848 Asch birth and parents on her 1915 Texas death certificate."
-sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+  - type: Research note (Kramerius print lead)
+    text: "Czech Kramerius 1841 Denkwürdigkeiten subscriber list prints \"Wunderlich Johann, Webermeister in Asch\" (C for the printed line; U for identity match to this Johann)."
+    confidence: U
+    sources: [ndk-denkwurdigkeiten-1841-wunderlich]
+  - type: Research note (Kramerius print lead)
+    text: "Czech Kramerius 1837 Prager Zeitung conscription notice names Johann Wunderlich of Asch, born 1817 (C for the printed notice; U for identity match; house number omitted under privacy rules)."
+    confidence: U
+    sources: [ndk-prager-zeitung-1837-wunderlich]
+notes: "Confirmed (C) in Asch Evangelical records as Johann Wunderlich, weaver, son of Erhard Wunderlich and Anna Katharina née Heinrich; married Sophia Reiner 18 Feb 1844. Probable father (P) of Texas Anna Katharine / Katherine (Wunderlich) Mohr via matching 26 Jun 1848 Asch birth and parents on her 1915 Texas death certificate. Kramerius print leads (1841 subscriber; 1837 conscription) remain U for identity match."
+sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index, ndk-denkwurdigkeiten-1841-wunderlich, ndk-prager-zeitung-1837-wunderlich]

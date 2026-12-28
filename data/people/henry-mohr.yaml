@@ -37,10 +37,14 @@ facts:
     text: "Son Gustav \"Gus\" Mohr's 1949 Texas death certificate (cert. 55895, C): died 1 Nov 1949, Washington Co., Texas; father listed as Hy Mohr; mother Katherine Wunderlich; birthplace Germany. Cited on the parents only — no separate person file for Gustav."
     confidence: C
     sources: [fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index]
+  - type: Research note (FOKO surname corpus)
+    text: "FOKO surname corpus confirms Mohr at Evangelical Selbitz for 1550–1778 (P for the surname's home parish). Parents stay U. Matricula and OFB searches returned 0 Selbitz hits for this line."
+    confidence: P
+    sources: [foko-mohr-selbitz, matricula-home, ofb-genealogy-net]
 conflicts:
-  - "Exact town unproven. The family's \"Silbiz\" is best read as Selbitz, a small town in the Hof district of Upper Franconia, Bavaria; Ancestry tree summaries give Hof, Bavaria as the 1873 birthplace of his son Gustav. Bavaria/Germany origin: P (family history plus compiled trees). Town: U."
+  - "Exact town unproven. The family's \"Silbiz\" is best read as Selbitz, a small town in the Hof district of Upper Franconia, Bavaria; Ancestry tree summaries give Hof, Bavaria as the 1873 birthplace of his son Gustav. Bavaria/Germany origin: P (family history plus compiled trees). Town: U. FOKO supports Mohr at Evangelical Selbitz 1550–1778 (P for surname home parish only)."
 notes: "Father of George E. Mohr. Friedens Cemetery confirms Heinrich 11 Sep 1847–7 Dec 1920 (C). 1920 Texas death certificate confirms the 7 Dec 1920 Washington Co. death (C)."
-sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof]
+sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof, foko-mohr-selbitz, matricula-home, ofb-genealogy-net]
 origin:
   flag: de
   confidence: P

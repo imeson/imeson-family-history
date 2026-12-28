@@ -73,6 +73,16 @@ facts:
     confidence: C
     sources:
       - early-records-ga-wilkes-estates
+  - type: Estate
+    text: "Georgia Archives Virtual Vault, Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images): Dicy/Dyey Reviere and Holland Reviere served as executors (C). Holland receipted $383 on 21 Dec 1818 and Harbert B. Reviere receipted $380 on 31 May 1819, each as a proportionate share under the will (C)."
+    confidence: C
+    sources:
+      - ga-vault-wilkes-reviere-richard-estate
+  - type: Research note (possible daughter Lucinda)
+    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid $5.75 \"for attending on her Daughter Lucinda\" (P — possible unlisted daughter; needs second-reader check; no person file added)."
+    confidence: P
+    sources:
+      - ga-vault-wilkes-reviere-richard-estate
   - type: Court
     text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
     confidence: C
@@ -97,10 +107,11 @@ conflicts:
 open_questions:
   - "The 1805 Georgia land lottery indexes list Richard Revier as a winner and a grantee. Check the full entry for residence, lot, district and grant date before assigning land to this Richard. Follow any later deed by his heirs for a possible link to Milton."
   - "Two of John Riveer's other sons have Wilkes Co. ties and are candidates for this Richard's father: John Jr. (married Mary Lawson 1771; compiled trees put a son's birth in Wilkes in 1792) and Wyatt (deed 1789; estate 1810–1811). John Jr. is now unlikely: a son of a 1771 marriage would be 18 at most in April 1789, when Richard already held land in Wilkes. That makes Richard more likely one of John Jr. and Wyatt's own generation, perhaps a brother or cousin. Wyatt's published partition names only widow Leannah, a Charlton daughter, and minor son William—no Richard—so Wyatt as father is weakened. Neither link is proved."
-  - "Read the Wilkes Co. estate files at the Georgia Archives (RG 257-2-2): folders 1515 Reviere, Richard; 1516 Reviere, Richard G.; 1517 Reviere, Wyatt."
+  - "Loose estate folders still unread at Georgia Archives RG 257-2-2: 1516 Reviere, Richard G.; 1517 Reviere, Wyatt (folder 1515 / Virtual Vault \"Reviere, Richard\" now cited)."
   - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U); Richard's 1818–1827 estate returns name Dicy, Holland, Harbert B., Cordelia, and John H., with no Milton.
-notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C)."
+  - Second-reader check of the 9 Apr 1818 Lucinda receipt in the Virtual Vault estate file (P; no person file).
+notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C). Georgia Virtual Vault loose estate file confirms Dicy and Holland as executors and Holland/Harbert proportionate-share receipts (C)."
 sources:
   - lva-lancaster-reels
   - brent-margaret-112
@@ -116,6 +127,7 @@ sources:
   - wolfe-henry-l-river
   - wolfe-riveer
   - ga-archives-wilkes-estates
+  - ga-vault-wilkes-reviere-richard-estate
   - early-records-ga-wilkes-wills
   - early-records-ga-wilkes-estates
   - early-records-ga-wilkes-harris-1792
