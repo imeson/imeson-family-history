@@ -3699,3 +3699,73 @@ sources:
     title: "PRONI Will Calendars search (Armagh, Belfast, Londonderry districts, 1858–1965) — Pass 21 full paged negative checks for Warke, Morrison, McMahon/Mulvahill, Sailes/Sales/Hill; rare Belfast Sailes/Sales leads Anna Bowden Sailes 1916 and John/Robert Sales 1901 remain U only"
     url: https://apps.proni.gov.uk/WillsCalendar_IE/willsSearch.aspx
     type: index
+
+  # Pass 22 — Gen 7–8 Bohemia/Saxony/Westphalia ancestors, Boarp/TX confidence upgrades, primary citations
+  - id: pf-asch-ev-10-1818-reiner-ludwig
+    title: "Porta fontium: Aš-evangelická 10, p. 36, #32 (15 Nov 1818): Carl Friedrich Reiner (age 28), 2nd legitimate son of inhabitant & schoolteacher Johann Georg Reiner of Sächsisch Breitenfeld and Eva Maria née Hager of Breitenfeld, master tailor & citizen of Asch (legally immigrated from Saxony), married Anna Katharina Margaretha Ludwig (age 29), youngest legitimate daughter of the late Bürger und Fleischhauer Paul Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_4020-o
+    type: record
+  - id: pf-asch-ev-10-1817-sophia-ludwig
+    title: "Porta fontium: Aš-evangelická 10, p. 117, #102: Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (illegitimate); mother Anna Katharina Margaretha Ludwig; godmother Christiana Sophia Reinerin, eldest legitimate daughter of schoolmaster Joh. Georg Reiner in Sächsisch Breitenfeld; late Paul Ambrosius Ludwig (weil.) and Eleonora née Ploß also in the parental chain"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_1210-n
+    type: record
+  - id: pf-asch-ev-09-1819-wunderlich-heinrich
+    title: "Porta fontium: Aš-evangelická 09, p. 623, #23 (5 May 1819): Erhard (Erhardt) Wunderlich (age 24), mason journeyman in Niederreuth, k.k. Landwehrmann, natural/illegitimate son (leiblicher Sohn) of Anna Katharina Wunderlich of Niederreuth, married Anna Katharina Heinrich (age 26), eldest legitimate daughter of inhabitant & mason journeyman Johann Simon Heinrich of Steinpöhl and Elisabeth née Ludwig of Lauterbach"
+    url: https://www.portafontium.eu/iipimage/30060067/as-evangelicka-09_3090-o
+    type: record
+  - id: fs-tx-dc-charlotte-weiss-1920
+    title: "Texas Death Certificate, state file no. 12290, registered no. 603: Charlotte Weiss, died 9 Mar 1920, Brenham, Washington Co., Texas; age 87y 5m 10d; father Henry Homburg (Westphalia); mother's maiden name Dont Know (Germany); informant Hy Wehmeyer; buried Salem Lutheran Cemetery. FamilySearch record ark:/61903/1:1:K3DT-5P9"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GY1H-GCX
+    type: record
+  - id: fs-tx-dc-charlotte-weiss-1920-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — Charlotte Weiss, 9 Mar 1920, Washington Co., Texas (state file 12290; ark:/61903/1:1:K3DT-5P9)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K3DT-5P9
+    type: familysearch
+  - id: fs-tx-dc-george-e-mohr-1957
+    title: "Texas Death Certificate, state file no. 54844: George E. Mohr, died 24 Sep 1957 at Brazos Valley Hospital, Navasota, Grimes Co., Texas (usual residence Washington, Washington Co., Texas); born 14 Dec 1871, Germany; widowed farmer & carpenter; father Henry Mohr (Germany); mother Katherine Wunderlich (Germany); informant Ed Mohr (Navasota, TX); buried 25 Sep 1957, Friedens Church Cemetery, Washington, TX. FamilySearch record ark:/61903/1:1:K33W-88C"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9Z-Q63M
+    type: record
+  - id: fs-tx-dc-george-e-mohr-1957-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — George E. Mohr, 24 Sep 1957, Grimes Co., Texas (state file 54844; ark:/61903/1:1:K33W-88C)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K33W-88C
+    type: familysearch
+  - id: fs-tx-dc-charlie-j-krueger-1941
+    title: "Texas Death Certificate, state file no. 70814: Charlie J. Krueger, died 8 Mar 1941, Washington, Precinct 1, Washington Co., Texas; born 29 Jul 1870, Washington Co., Texas; father Wm Krueger (Germany); mother No Record; informant Bennie Krueger (San Antonio, TX — street address omitted under privacy rules); buried 9 Mar 1941, Washington, TX; local registrar A. D. Bosse. FamilySearch record ark:/61903/1:1:K3DH-QKP"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GY14-73G8
+    type: record
+  - id: fs-tx-dc-charlie-j-krueger-1941-index
+    title: "FamilySearch: Texas Deaths 1890–1977 index — Charlie J. Krueger, 8 Mar 1941, Washington Co., Texas (state file 70814; ark:/61903/1:1:K3DH-QKP)"
+    url: https://www.familysearch.org/ark:/61903/1:1:K3DH-QKP
+    type: familysearch
+  - id: ra-tofteryd-ai4-boarp-1778
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/4 (1778–1787), C0023340, Boarp, p. 366, image 193: Håkan Andersson — 1726, hust: Cajsa — 1735, Dott: Stina — 1767, Son Johannes — 1770, Dott: anna Catharina — 1773"
+    url: https://sok.riksarkivet.se/bildvisning/C0023340_00193
+    type: record
+  - id: ra-tofteryd-c3-1807-hakan
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/3 (1781–1834), C0023368, image 171: Danneman Håkan Andersson of Boarp died 7 Jan 1807, buried 18 Jan 1807, age 80 years 11 months, cause ålderdoms Swaghet (old-age weakness)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023368_00171
+    type: record
+  - id: ra-tofteryd-c2-1777-1779-maja-neg
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/2, C0023367, images 100–103 (1777) and 107–109 (1779) — negative check: no matching Maja Stina / Boarp baptism; likely born in a neighboring parish"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00100
+    type: record
+  - id: fs-tarutino-1840-wilhelmine-uttecht
+    title: "FamilySearch image: Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39 — Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louisa geb. Erdmann (ark:/61903/1:1:Q242-6ML2)"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6DC9-WMG
+    type: record
+  - id: fs-tarutino-1840-wilhelmine-uttecht-index
+    title: "FamilySearch: Bessarabia birth/baptism index — Wilhelmine Uttecht, 10 Aug 1840, Tarutino (ark:/61903/1:1:Q242-6ML2)"
+    url: https://www.familysearch.org/ark:/61903/1:1:Q242-6ML2
+    type: familysearch
+  - id: fag-125528496-patrick-mcmahon
+    title: "Find a Grave: Patrick McMahon (memorial 125528496) — quotes Iron Mountain News obituary \"County Caray, Ireland\" (likely County Kerry misreading); names daughter Mrs. Martin Tellor/Tellro (Maggie) (U lead)"
+    url: https://www.findagrave.com/memorial/125528496/patrick-mcmahon
+    type: grave
+  - id: fag-125528520-nora-mcmahon
+    title: "Find a Grave: Nora McMahon (memorial 125528520) — lists County Kerry, Ireland (U lead)"
+    url: https://www.findagrave.com/memorial/125528520/nora-mcmahon
+    type: grave
+  - id: michiganology-dickinson-dc-1930-1931-neg
+    title: "Michiganology / Preservica: Dickinson County death certificates 1930–1931 — Pass 22 clean negative check of all 88 digitized certificates; no matching image for Patrick or Nora McMahon"
+    url: https://michigan.access.preservica.com
+    type: index

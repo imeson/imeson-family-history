@@ -15,13 +15,17 @@ facts:
     confidence: C
     sources: [ie-marr-robert-warke-morrison-1894, ie-img-marr-robert-warke-morrison-1894, nai-1911-creggan-road-morrison-warke]
   - type: Census
-    text: "1901 Irish Census (NAI Form A nai000621439): Bishop Street, South Ward No. 2 Urban, Londonderry, house 7 — James Morrison, age 60 (b. ca. 1840–1841, Derry City / County Londonderry), Head of Family, Van Man, Widower, Presbyterian; with unmarried daughter Margaret Morrison (24, House Keeper) and married son John Morrison (33, Plumber)."
+    text: "1901 Irish Census (NAI Form A nai000621439): Bishop Street, South Ward No. 2 Urban, Londonderry, house 7 — James Morrison, age 60 (b. ca. 1840–1841, Derry City / County Londonderry), Head of Family, Van Man, Widower, Presbyterian; with unmarried daughter Margaret Morrison (24, House Keeper) and married son John Morrison (33, Plumber). Already a widower; no wife and no mother-in-law in the household (C)."
     confidence: C
     sources: [nai-1901-bishop-street-morrison]
   - type: Census
-    text: "1911 Irish Census (NAI Form A nai002845359): Creggan Road, Londonderry Urban (4), house 8 — James Morrison, age 69, Boarder, Grocer's Vanman, Widower, Presbyterian, born County Derry; enumerated in the same household as his daughter Elizabeth Warke (age 39, Visitor, Married 17 years [= 1894], 10 children born / 8 living, Presbyterian, born County Derry)."
+    text: "1911 Irish Census (NAI Form A nai002845359): Creggan Road, Londonderry Urban (4), house 8 — James Morrison, age 69, Boarder, Grocer's Vanman, Widower, Presbyterian, born County Derry; enumerated in the same household as his daughter Elizabeth Warke (age 39, Visitor, Married 17 years [= 1894], 10 children born / 8 living, Presbyterian, born County Derry). Still a widower; no wife and no mother-in-law in the household (C)."
     confidence: C
     sources: [nai-1911-creggan-road-morrison-warke]
+  - type: Research note (widower confirmation)
+    text: "Pass 22: 1901 Bishop Street and 1911 Creggan Road returns both list James Morrison as Widower, with neither a wife nor a mother-in-law present in either household (C)."
+    confidence: C
+    sources: [nai-1901-bishop-street-morrison, nai-1911-creggan-road-morrison-warke]
   - type: Children
     text: "Confirmed children (C): Elizabeth Mackey (Morrison) Warke; John Morrison (b. ca. 1867–1868, Plumber); Margaret Morrison (b. ca. 1876–1877, House Keeper)."
     confidence: C
@@ -30,7 +34,7 @@ facts:
     text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for James Morrison, van-man / grocer's vanman of Derry (C for the negative search)."
     confidence: C
     sources: [proni-will-calendar-search]
-notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register and the 1911 Creggan Road household). No PRONI Will Calendar match (C negative)."
+notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register and the 1911 Creggan Road household). Already a widower in both the 1901 Bishop Street and 1911 Creggan Road returns, with no wife or mother-in-law in either household (C). No PRONI Will Calendar match (C negative)."
 sources:
   - ie-marr-robert-warke-morrison-1894
   - ie-img-marr-robert-warke-morrison-1894

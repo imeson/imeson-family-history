@@ -265,6 +265,8 @@ hubs:
     match:
       - Wehdem
       - Oppendorf
+      - Westphalia
+      - Westphalen
 
   - id: germany-other
     label: Germany (other)
@@ -285,6 +287,8 @@ hubs:
       - Konigshetz
       - Brinkendorf
       - Prussia
+      - Breitenfeld
+      - Saxony
       - /^Germany$/i
       - /^Poland$/i
       - Wubudna
@@ -309,6 +313,10 @@ hubs:
       - Bohemia
       - Steinpöhl
       - Niederreuth
+      - Neuberg
+      - Podhradí
+      - Lauterbach
+      - Čistá
       - Asch district, Bohemia
 
   # --- Europe / Black Sea: colonists ---

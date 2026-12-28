@@ -6,27 +6,36 @@ living: false
 confidence: C
 birth:
   date: 14 Dec 1871
+  place: Germany
   confidence: C
   sources:
+    - fs-tx-dc-george-e-mohr-1957
+    - fs-tx-dc-george-e-mohr-1957-index
     - fag-70989555
     - txgenweb-friedens
 death:
   date: 24 Sep 1957
+  place: Navasota, Grimes Co., Texas (Brazos Valley Hospital); usual residence Washington, Washington Co., Texas
   confidence: C
   sources:
+    - fs-tx-dc-george-e-mohr-1957
+    - fs-tx-dc-george-e-mohr-1957-index
     - fag-70989555
     - txgenweb-friedens
 burial:
-  place: Friedens Church of Washington UCC Cemetery, Graball, Washington Co., Texas
+  date: 25 Sep 1957
+  place: Friedens Church Cemetery, Washington, Washington Co., Texas
   confidence: C
   sources:
+    - fs-tx-dc-george-e-mohr-1957
+    - fs-tx-dc-george-e-mohr-1957-index
     - fag-70989555
     - txgenweb-friedens
 parents:
   father: henry-mohr
   mother: katherine-wanderlich
-  confidence: P
-  sources: [pth-navasota-examiner-1957-09-26-mohr]
+  confidence: C
+  sources: [fs-tx-dc-george-e-mohr-1957, fs-tx-dc-george-e-mohr-1957-index, pth-navasota-examiner-1957-09-26-mohr]
 spouses:
   - person: wilhelmine-bosse
     marriage:
@@ -35,22 +44,28 @@ spouses:
       confidence: C
       sources: [txgenweb-wash-marr-male-m, maydell-mohr-ancestor-chart]
 facts:
+  - type: Death certificate
+    text: "Texas death certificate, state file 54844 (C): George E. Mohr died 24 Sep 1957 at Brazos Valley Hospital, Navasota, Grimes Co., Texas; usual residence Washington, Washington Co., Texas; born 14 Dec 1871 in Germany; widowed farmer and carpenter; father Henry Mohr (Germany); mother Katherine Wunderlich (Germany); informant Ed Mohr (Navasota, TX); buried 25 Sep 1957 at Friedens Church Cemetery, Washington, TX. FamilySearch record ark:/61903/1:1:K33W-88C."
+    confidence: C
+    sources: [fs-tx-dc-george-e-mohr-1957, fs-tx-dc-george-e-mohr-1957-index]
   - type: Obituary
-    text: "The Navasota Examiner and Grimes County Review, 26 Sep 1957, image 5: \"born in Germany on December 14, 1871, the son of Katherine Wunderlich and Henry Mohr\"; died 24 Sep 1957 at Navasota, Grimes Co., Texas. C for the newspaper text; P for the parent link."
+    text: "The Navasota Examiner and Grimes County Review, 26 Sep 1957, image 5: \"born in Germany on December 14, 1871, the son of Katherine Wunderlich and Henry Mohr\"; died 24 Sep 1957 at Navasota, Grimes Co., Texas. C for the newspaper text; parents now also C from the death certificate."
     confidence: C
     sources: [pth-navasota-examiner-1957-09-26-mohr]
   - type: Occupation
-    text: Farmer and carpenter; played the church organ (typed history).
-    confidence: U
-    sources: [mohr-family-history-typed]
+    text: Farmer and carpenter; played the church organ (typed history). Death certificate confirms widowed farmer and carpenter (C).
+    confidence: C
+    sources: [fs-tx-dc-george-e-mohr-1957, mohr-family-history-typed]
   - type: Residence
     text: Built a four-room house for Walter and Hilda a mile south of Friedens Church in 1924.
     confidence: U
     sources: [mohr-family-history-typed]
 conflicts:
   - "Marriage day: county index 14 Nov 1893 vs family chart 16 Nov 1893—year Confirmed; day open."
-notes: "Walter Sr.'s father. Friedens stone dates Confirmed. Married Wilhelmine Bosse in 1893 (county index C). 1957 Navasota Examiner names him son of Katherine Wunderlich and Henry Mohr (C for text / P for parents). Eight children with Minnie; Pitch games and curly hair after typhoid are the small domestic details the typed history preserved (U)."
+notes: "Walter Sr.'s father. Friedens stone dates Confirmed. Married Wilhelmine Bosse in 1893 (county index C). 1957 Texas death certificate (state file 54844) and Navasota Examiner name him son of Katherine Wunderlich and Henry Mohr (C). Eight children with Minnie; Pitch games and curly hair after typhoid are the small domestic details the typed history preserved (U)."
 sources:
+  - fs-tx-dc-george-e-mohr-1957
+  - fs-tx-dc-george-e-mohr-1957-index
   - fag-70989555
   - txgenweb-friedens
   - txgenweb-wash-marr-male-m

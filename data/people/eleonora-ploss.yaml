@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eleonora-ploss
+name: Eleonora (Ploß) Ludwig
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Eleonora née Ploß
+  - Eleonora Ploßin
+  - Eleonora Ploss
+spouses:
+  - person: paul-ambrosius-ludwig
+facts:
+  - type: Marriage register (daughter)
+    text: "Named as mother — Eleonora née Ploß (Ploßin) of Neuberg (Podhradí), Bohemia — in the 15 Nov 1818 Asch Evangelical marriage of youngest legitimate daughter Anna Katharina Margaretha Ludwig to Carl Friedrich Reiner, and on the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin (Aš-evangelická 10)."
+    confidence: C
+    sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
+notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig on the 1817 Asch baptism and 1818 Asch marriage registers. Of Neuberg (Podhradí), Bohemia."
+sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]

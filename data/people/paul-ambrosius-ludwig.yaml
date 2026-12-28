@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: paul-ambrosius-ludwig
+name: Paul Ambrosius Ludwig
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Paul Ambrosius Ludwig (Fleischhauer)
+spouses:
+  - person: eleonora-ploss
+facts:
+  - type: Occupation
+    text: "Master butcher and citizen (Bürger und Fleischhauer) of Asch, Bohemia, named on the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin and on the 15 Nov 1818 marriage of youngest legitimate daughter Anna Katharina Margaretha Ludwig. Already deceased (weil.) by 5 Oct 1817."
+    confidence: C
+    sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]
+notes: "Confirmed father (C) of Anna Katharina Margaretha Ludwig on the 1817 Asch baptism and 1818 Asch marriage registers. Deceased by 5 Oct 1817."
+sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]

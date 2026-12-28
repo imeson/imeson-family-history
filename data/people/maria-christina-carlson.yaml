@@ -64,7 +64,7 @@ facts:
     confidence: C
     sources: [fs-XMK8-8GS]
   - type: Marriage index (parents)
-    text: '1893 Pocahontas County marriage index (image unavailable): bride''s parents listed as "Charles Swanson" and "Catherina Swanson". Explains how secondary trees blended "Carlson" with "Charles/Catherina Swanson", consistent with a Swedish patronymic father Carl Svensson; parents remain U until matched to a Swedish birth record. Not added as people.'
+    text: '1893 Pocahontas County marriage index (7 Jan 1893; ark:/61903/1:1:XJZS-PV8): bride''s parents listed as "Charles Swanson" and "Catherina Swanson". Confirmed index-only on FamilySearch ("Image Unavailable") — Pass 22 verified. Explains how secondary trees blended "Carlson" with "Charles/Catherina Swanson", consistent with a Swedish patronymic father Carl Svensson; parents remain U until matched to a Swedish birth record. Not added as people.'
     confidence: P
     sources: [fs-XJZS-PV8]
   - type: Research note (Jönköpings Kristina birth negative)

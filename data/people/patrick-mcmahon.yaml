@@ -48,8 +48,23 @@ facts:
     confidence: C
     sources:
       - proni-will-calendar-search
+  - type: Research note (County Kerry lead)
+    text: "Pass 22 U lead: Find a Grave memorial 125528496 quotes the Iron Mountain News obituary as \"County Caray, Ireland\" — likely a misreading of County Kerry, which Nora's memorial 125528520 also lists; names daughter Mrs. Martin Tellor/Tellro (Maggie). Unverified until a primary death record or the newspaper image is read (U)."
+    confidence: U
+    sources:
+      - fag-125528496-patrick-mcmahon
+      - fag-125528520-nora-mcmahon
+  - type: Research note (Michiganology death-certificate negative)
+    text: "Pass 22: clean negative check of all 88 digitized 1930–1931 Dickinson County death certificates on Michiganology — no matching certificate image located for Patrick McMahon (C for the negative search)."
+    confidence: C
+    sources:
+      - michiganology-dickinson-dc-1930-1931-neg
 open_questions:
-  - Irish county of origin, immigration and marriage.
+  - Irish county of origin (County Kerry remains a U Find a Grave / obituary lead), immigration and marriage.
 sources:
   - census1950-breen-mcmahon
   - proni-will-calendar-search
+  - fag-125528496-patrick-mcmahon
+  - fag-125528520-nora-mcmahon
+  - michiganology-dickinson-dc-1930-1931-neg
+
