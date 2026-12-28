@@ -26,9 +26,14 @@ facts:
     text: "Confirmed children (C): Elizabeth Mackey (Morrison) Warke; John Morrison (b. ca. 1867–1868, Plumber); Margaret Morrison (b. ca. 1876–1877, House Keeper)."
     confidence: C
     sources: [nai-1901-bishop-street-morrison, nai-1911-creggan-road-morrison-warke, ie-marr-robert-warke-morrison-1894]
-notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register and the 1911 Creggan Road household)."
+  - type: Research note (PRONI Will Calendar negative)
+    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for James Morrison, van-man / grocer's vanman of Derry (C for the negative search)."
+    confidence: C
+    sources: [proni-will-calendar-search]
+notes: "Father of Elizabeth \"Lizzie\" Mackey (Morrison) Warke (C from the 1894 marriage register and the 1911 Creggan Road household). No PRONI Will Calendar match (C negative)."
 sources:
   - ie-marr-robert-warke-morrison-1894
   - ie-img-marr-robert-warke-morrison-1894
   - nai-1901-bishop-street-morrison
   - nai-1911-creggan-road-morrison-warke
+  - proni-will-calendar-search

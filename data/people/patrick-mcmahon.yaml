@@ -43,7 +43,13 @@ facts:
     confidence: C
     sources:
       - census1950-breen-mcmahon
+  - type: Research note (PRONI Will Calendar negative)
+    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for Patrick McMahon (C for the negative search)."
+    confidence: C
+    sources:
+      - proni-will-calendar-search
 open_questions:
   - Irish county of origin, immigration and marriage.
 sources:
   - census1950-breen-mcmahon
+  - proni-will-calendar-search
