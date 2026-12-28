@@ -18,17 +18,21 @@ death:
 parents:
   father: hakan-andersson-boarp
   mother: cajsa-andersdotter-boarp
-  confidence: P
-  sources: [ra-tofteryd-ai8-boarp-1803]
+  confidence: C
+  sources: [ra-tofteryd-ai4-boarp-1778]
 spouses:
   - person: maja-stina-jonsdotter-boarp
 facts:
+  - type: Household
+    text: "Tofteryd husförhörslängd A I/4 (C0023340, 1778–1787), Boarp, p. 366, image 193: Son Johannes — 1770 under Håkan Andersson (1726) and hust: Cajsa (1735), with Dott: Stina — 1767 and Dott: anna Catharina — 1773 (C). Upgrades the parent link to C."
+    confidence: C
+    sources: [ra-tofteryd-ai4-boarp-1778]
   - type: Household
     text: "Tofteryd husförhörslängd A I/9 (C0023345, 1808–1814), Boarp, p. 82, image 90: Johannes Håkansson born 18 Jun 1771, died 11 Mar 1812; wife Maja Stina Jönsdotter born 1776; household includes son Håkan (13 Oct 1809) and five siblings named in the book only (not separate person pages). The 1735 widow in the household is Cajsa Andersdotter (now a separate person page); A I/9 wrote her death as 27 Dec (C I/3: 28 Dec 1811)."
     confidence: C
     sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-c3-1811-1812-deaths]
   - type: Household
-    text: "Tofteryd husförhörslängd A I/8 (C0023344, 1803–1807), Boarp, p. 84, image 100: Johannes Håkansson written 1771 12 jun with Hust. Maja Stina Jönsdr (1778) and children Anders (22 Sep 1800), Anna Margareta (30 Oct 1803), and Maja Stina (3 Nov 1806); Håkan Andersson (1726) and Hustru Cajsa Andersdr (1735) stand immediately above, separated by a blank line (C for the reading; P as parents — see parents block)."
+    text: "Tofteryd husförhörslängd A I/8 (C0023344, 1803–1807), Boarp, p. 84, image 100: Johannes Håkansson written 1771 12 jun with Hust. Maja Stina Jönsdr (1778) and children Anders (22 Sep 1800), Anna Margareta (30 Oct 1803), and Maja Stina (3 Nov 1806); Håkan Andersson (1726) and Hustru Cajsa Andersdr (1735) stand immediately above, separated by a blank line (C for the reading)."
     confidence: C
     sources: [ra-tofteryd-ai8-boarp-1803]
   - type: Death
@@ -40,18 +44,14 @@ facts:
     confidence: C
     sources: [ra-tofteryd-c3-1809-hakan]
   - type: Residence
-    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, in the 1803–1807 and 1808–1814 household books and when son Håkan was born in October 1809.
+    text: Resident of Boarp, Tofteryd, Jönköping, Sweden, in the 1778–1787, 1803–1807 and 1808–1814 household books and when son Håkan was born in October 1809.
     confidence: C
-    sources: [ra-tofteryd-ai8-boarp-1803, ra-tofteryd-ai9-boarp-1808, ra-tofteryd-c3-1809-hakan]
-  - type: Research note (probable parents)
-    text: "Probable parents (P): Håkan Andersson (b. 1726) and Cajsa Andersdotter (b. 1735). A I/8 places them directly above Johannes with fitting ages and the patronymic Håkansson, but a blank line separates the couples and the book does not say father/son. Keep P until Tofteryd A I/4–A I/6 confirms the link."
-    confidence: P
-    sources: [ra-tofteryd-ai8-boarp-1803]
+    sources: [ra-tofteryd-ai4-boarp-1778, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-ai9-boarp-1808, ra-tofteryd-c3-1809-hakan]
   - type: Research note (June 1771 birth negative)
     text: "Tofteryd C I/2 (C0023367), image 85 right, p. 155: June 1771 has only births on 2, 5, and 24 June — no Johannes born 12 or 18 June 1771 in Tofteryd (C negative)."
     confidence: C
     sources: [ra-tofteryd-c2-1771-june-negative]
 conflicts:
-  - "Birth date kept as 18 Jun 1771 (displayed; earlier A I/9 reading, C). A I/8 Boarp and a zoomed re-read of A I/9 write 12 Jun 1771. Tofteryd C I/2 June 1771 has neither 12 nor 18 June for a Johannes."
-notes: "Confirmed father (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Displayed birth 18 Jun 1771 kept from the earlier A I/9 reading; death 11 Mar 1812 confirmed in A I/9 and C I/3 (C). Probable parents (P) Håkan Andersson and Cajsa Andersdotter from A I/8 placement. Siblings of Håkan named in the household books only — no separate person pages."
-sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1809-hakan, ra-tofteryd-c3-1811-1812-deaths, ra-tofteryd-c2-1771-june-negative]
+  - "Birth date kept as 18 Jun 1771 (displayed; earlier A I/9 reading, C). A I/8 Boarp and a zoomed re-read of A I/9 write 12 Jun 1771. A I/4 Boarp writes birth year 1770 only (no day/month). Tofteryd C I/2 June 1771 has neither 12 nor 18 June for a Johannes."
+notes: "Confirmed father (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Displayed birth 18 Jun 1771 kept from the earlier A I/9 reading; death 11 Mar 1812 confirmed in A I/9 and C I/3 (C). Parents Håkan Andersson and Cajsa Andersdotter confirmed (C) on Tofteryd A I/4 Boarp. Siblings Stina (1767) and anna Catharina (1773) named in A I/4 only — no separate person pages."
+sources: [ra-tofteryd-ai4-boarp-1778, ra-tofteryd-ai9-boarp-1808, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1809-hakan, ra-tofteryd-c3-1811-1812-deaths, ra-tofteryd-c2-1771-june-negative]

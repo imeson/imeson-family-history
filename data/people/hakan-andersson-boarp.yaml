@@ -3,22 +3,31 @@ id: hakan-andersson-boarp
 name: Håkan Andersson
 sex: M
 living: false
-confidence: P
+confidence: C
 birth:
   date: "1726"
   place: Boarp, Tofteryd, Jönköping, Sweden
   confidence: C
-  sources: [ra-tofteryd-ai8-boarp-1803]
+  sources: [ra-tofteryd-ai8-boarp-1803, ra-tofteryd-ai4-boarp-1778, ra-tofteryd-c3-1807-hakan]
+death:
+  date: 7 Jan 1807
+  place: Boarp, Tofteryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-tofteryd-c3-1807-hakan]
 spouses:
   - person: cajsa-andersdotter-boarp
 facts:
   - type: Household
+    text: "Tofteryd husförhörslängd A I/4 (C0023340, 1778–1787), Boarp, p. 366, image 193: heading Boarp explicitly lists Håkan Andersson — 1726, hust: Cajsa — 1735, Dott: Stina — 1767, Son Johannes — 1770, Dott: anna Catharina — 1773 (C). Confirms Håkan and Cajsa as parents of Johannes."
+    confidence: C
+    sources: [ra-tofteryd-ai4-boarp-1778]
+  - type: Household
     text: "Tofteryd husförhörslängd A I/8 (C0023344, 1803–1807), Boarp, p. 84, image 100: Håkan Andersson (b. 1726) listed with Hustru Cajsa Andersdr (b. 1735) immediately above Johannes Håkansson (b. 1771 12 jun) and Hust. Maja Stina Jönsdr (b. 1778) and their children Anders (22 Sep 1800), Anna Margareta (30 Oct 1803), and Maja Stina (3 Nov 1806) (C for the household reading)."
     confidence: C
     sources: [ra-tofteryd-ai8-boarp-1803]
-  - type: Research note (probable son)
-    text: "Probable father (P) of Johannes Håkansson of Boarp: A I/8 places Håkan Andersson directly above Johannes with fitting ages and the patronymic Håkansson, but a blank line separates the two couples and the book does not say father/son. Keep P until Tofteryd A I/4–A I/6 confirms the link."
-    confidence: P
-    sources: [ra-tofteryd-ai8-boarp-1803]
-notes: "Probable father (P) of Johannes Håkansson (b. displayed 18 Jun 1771) of Boarp, Tofteryd. Birth year 1726 from Tofteryd A I/8 Boarp (C). Pass 20 reading also places him as a godparent in Boarp on 12 Jan 1771 (Tofteryd C I/2)."
-sources: [ra-tofteryd-ai8-boarp-1803]
+  - type: Death
+    text: "Tofteryd C I/3 (C0023368), image 171: Danneman Håkan Andersson of Boarp died 7 Jan 1807, buried 18 Jan 1807, age 80 years 11 months (placing birth about Feb 1726), cause ålderdoms Swaghet / old-age weakness (C)."
+    confidence: C
+    sources: [ra-tofteryd-c3-1807-hakan]
+notes: "Confirmed father (C) of Johannes Håkansson of Boarp, Tofteryd, on Tofteryd A I/4 Boarp (1778–1787). Birth year 1726 from A I/4 / A I/8 and age 80y 11m at death 7 Jan 1807 (C). Pass 20 reading also places him as a godparent in Boarp on 12 Jan 1771 (Tofteryd C I/2)."
+sources: [ra-tofteryd-ai4-boarp-1778, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1807-hakan]

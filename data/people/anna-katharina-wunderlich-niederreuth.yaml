@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-katharina-wunderlich-niederreuth
+name: Anna Katharina Wunderlich
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Anna Katharina Wunderlich of Niederreuth
+facts:
+  - type: Marriage register (son)
+    text: "Named as mother of Erhard (Erhardt) Wunderlich — her natural/illegitimate son (leiblicher Sohn; no father named) — in his 5 May 1819 Evangelical marriage to Anna Katharina Heinrich at Niederreuth/Steinpöhl (Aš-evangelická 09, p. 623, #23). Of Niederreuth (Dolní Paseky), Bohemia."
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+  - type: Residence
+    text: Of Niederreuth (Dolní Paseky), Bohemia, on son Erhard's 5 May 1819 marriage entry.
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+notes: "Confirmed mother (C) of Erhard Wunderlich on the 5 May 1819 Asch Evangelical marriage. No father named for Erhard. Distinct from other Anna Katharina / Catharina Wunderlich entries in the Asch books."
+sources: [pf-asch-ev-09-1819-wunderlich-heinrich]

@@ -1,15 +1,36 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: karl-reiner
-name: Karl Reiner
+name: Carl Friedrich Reiner
 sex: M
 living: false
 confidence: C
 also_known_as:
+  - Karl Reiner
   - Carl Reiner
   - Karl Reiner (master tailor)
+  - Carl Friedrich Reiner (master tailor)
+birth:
+  date: about 1790
+  place: Sächsisch Breitenfeld, Saxony
+  confidence: C
+  sources: [pf-asch-ev-10-1818-reiner-ludwig]
+parents:
+  father: johann-georg-reiner
+  mother: eva-maria-hager
+  confidence: C
+  sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
 spouses:
   - person: katharina-ludwig
+    marriage:
+      date: 15 Nov 1818
+      place: Asch, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-10-1818-reiner-ludwig]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 10, p. 36, #32 (15 Nov 1818): Carl Friedrich Reiner, age 28 (implies birth about 1790), second legitimate son of inhabitant and schoolteacher Johann Georg Reiner of Sächsisch Breitenfeld, Saxony, and Eva Maria née Hager of Breitenfeld; master tailor and citizen of Asch; legally immigrated from Saxony; married Anna Katharina Margaretha Ludwig, age 29, youngest legitimate daughter of the late master butcher Paul Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg."
+    confidence: C
+    sources: [pf-asch-ev-10-1818-reiner-ludwig]
   - type: Marriage register (daughter)
     text: "Named as father — master tailor Karl Reiner of Asch — in the 1844 Asch Evangelical marriage of eldest daughter Sophia Reiner to Johann Wunderlich (Aš-evangelická 28, folio 30, entry 9)."
     confidence: C
@@ -19,8 +40,8 @@ facts:
     confidence: C
     sources: [pf-asch-ev-14-1848-anna-katharina]
   - type: Occupation
-    text: Master tailor (and tailor) of Asch, Bohemia, on the 1844 marriage and 1848 baptism entries.
+    text: Master tailor (and tailor) and citizen of Asch, Bohemia, on the 1818 marriage, 1844 marriage, and 1848 baptism entries.
     confidence: C
-    sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
-notes: "Confirmed father (C) of Sophia (Reiner) Wunderlich on the 18 Feb 1844 Asch Evangelical marriage; also named on granddaughter Anna Katharina's 1848 baptism. Spelling Karl (marriage) / Carl (baptism)."
-sources: [pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
+    sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
+notes: "Confirmed (C) as Carl Friedrich Reiner, master tailor & citizen of Asch, on his 15 Nov 1818 Asch Evangelical marriage; father of Sophia (Reiner) Wunderlich (C). Spelling Carl Friedrich (1818) / Karl (1844) / Carl (1848). Birth about 1790 from age 28 at marriage (C). Legally immigrated from Saxony to Asch."
+sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]

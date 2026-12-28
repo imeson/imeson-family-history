@@ -7,16 +7,35 @@ confidence: C
 also_known_as:
   - Anna Katharina née Heinrich
   - Anna Katharina Heinrich
+birth:
+  date: about 1793
+  place: Steinpöhl (Kamenná), Bohemia
+  confidence: C
+  sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+parents:
+  father: johann-simon-heinrich
+  mother: elisabeth-ludwig-heinrich
+  confidence: C
+  sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
 spouses:
   - person: erhard-wunderlich
+    marriage:
+      date: 5 May 1819
+      place: Niederreuth / Steinpöhl, Asch district, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 09, p. 623, #23 (5 May 1819): Anna Katharina Heinrich, age 26 (implies birth about 1793), eldest legitimate daughter of inhabitant and mason journeyman Johann Simon Heinrich of Steinpöhl (Kamenná, Ober-Neuberg estate) and Elisabeth née Ludwig (Ludwigin) of Lauterbach (Čistá); married Erhard Wunderlich."
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
   - type: Marriage register (son)
     text: "Named as mother — Anna Katharina née Heinrich of Niederreuth (Asch district, Bohemia) — in the 1844 Asch Evangelical marriage of eldest son Johann Wunderlich to Sophia Reiner (Aš-evangelická 28, folio 30, entry 9)."
     confidence: C
     sources: [pf-asch-ev-28-1844-wunderlich-reiner]
   - type: Residence
-    text: Of Niederreuth, Asch district, Bohemia, on son Johann's 1844 marriage entry.
+    text: Of Steinpöhl at her 1819 marriage; of Niederreuth on son Johann's 1844 marriage entry.
     confidence: C
-    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
-notes: "Confirmed mother (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage."
-sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich, pf-asch-ev-28-1844-wunderlich-reiner]
+notes: "Confirmed mother (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage. Own marriage 5 May 1819 (C); birth about 1793 from age 26 at marriage (C)."
+sources: [pf-asch-ev-09-1819-wunderlich-heinrich, pf-asch-ev-28-1844-wunderlich-reiner]

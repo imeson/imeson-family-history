@@ -5,21 +5,44 @@ sex: M
 living: false
 confidence: C
 also_known_as:
+  - Erhardt Wunderlich
   - Erhard Wunderlich (Maurer)
+birth:
+  date: about 1795
+  place: Niederreuth (Dolní Paseky), Bohemia
+  confidence: C
+  sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+parents:
+  mother: anna-katharina-wunderlich-niederreuth
+  confidence: C
+  sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
 spouses:
   - person: anna-katharina-heinrich
+    marriage:
+      date: 5 May 1819
+      place: Niederreuth / Steinpöhl, Asch district, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 09, p. 623, #23 (5 May 1819): Erhard (Erhardt) Wunderlich, age 24 (implies birth about 1795), mason journeyman in Niederreuth, k.k. Landwehrmann; natural/illegitimate son (leiblicher Sohn; no father named) of Anna Katharina Wunderlich of Niederreuth; married Anna Katharina Heinrich, age 26, eldest legitimate daughter of inhabitant and mason journeyman Johann Simon Heinrich of Steinpöhl and Elisabeth née Ludwig of Lauterbach."
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
   - type: Marriage register (son)
     text: "Named as father — Erhard Wunderlich, mason (Maurer) in Steinpöhl (Asch district, Bohemia) — in the 1844 Asch Evangelical marriage of eldest son Johann Wunderlich to Sophia Reiner (Aš-evangelická 28, folio 30, entry 9)."
     confidence: C
     sources: [pf-asch-ev-28-1844-wunderlich-reiner]
   - type: Occupation
-    text: Mason (Maurer) in Steinpöhl, Asch district, Bohemia, when son Johann married in February 1844.
+    text: Mason journeyman in Niederreuth (1819) and mason (Maurer) in Steinpöhl when son Johann married in February 1844; also k.k. Landwehrmann on the 1819 marriage.
     confidence: C
-    sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich, pf-asch-ev-28-1844-wunderlich-reiner]
   - type: Witness
     text: An Erhard Wunderlich, mason in Steinpöhl, also appears as a witness on the same 1844 marriage entry (likely this man; identity as witness vs father not separately proven beyond the shared name and place, P).
     confidence: P
     sources: [pf-asch-ev-28-1844-wunderlich-reiner]
-notes: "Confirmed father (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage. No separate person pages for other household members."
-sources: [pf-asch-ev-28-1844-wunderlich-reiner]
+  - type: Research note (same-name separation)
+    text: "Distinct from Johann Erhardt Wunderlich of Asch who married Anna Catharina Gützlin/Geupel in 1815 — same-name separation (C for the 1819 Niederreuth/Steinpöhl marriage identifying this Erhard)."
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+notes: "Confirmed father (C) of Johann / John Wunderlich of Asch on the 18 Feb 1844 Asch Evangelical marriage. Own marriage 5 May 1819 (C); natural son of Anna Katharina Wunderlich of Niederreuth (C); birth about 1795 from age 24 at marriage (C). No separate person pages for other household members."
+sources: [pf-asch-ev-09-1819-wunderlich-heinrich, pf-asch-ev-28-1844-wunderlich-reiner]

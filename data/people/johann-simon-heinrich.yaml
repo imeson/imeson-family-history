@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-simon-heinrich
+name: Johann Simon Heinrich
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Johann Simon Heinrich (Maurergeselle)
+spouses:
+  - person: elisabeth-ludwig-heinrich
+facts:
+  - type: Occupation
+    text: "Inhabitant and mason journeyman (Einwohner und Maurergeselle) in Steinpöhl (Kamenná, Ober-Neuberg estate), Bohemia, named on the 5 May 1819 marriage of eldest legitimate daughter Anna Katharina Heinrich to Erhard Wunderlich (Aš-evangelická 09, p. 623, #23)."
+    confidence: C
+    sources: [pf-asch-ev-09-1819-wunderlich-heinrich]
+notes: "Confirmed father (C) of Anna Katharina (Heinrich) Wunderlich on the 5 May 1819 Asch Evangelical marriage."
+sources: [pf-asch-ev-09-1819-wunderlich-heinrich]

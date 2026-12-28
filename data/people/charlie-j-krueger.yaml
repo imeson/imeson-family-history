@@ -3,23 +3,31 @@ id: charlie-j-krueger
 name: Charlie J. Krueger
 sex: M
 living: false
-confidence: P
+confidence: C
 also_known_as:
   - Charles J. Krueger
   - Papa Krueger
+  - J C Krueger
 birth:
   date: 29 Jul 1870
-  place: Berlin, Washington Co., Texas
-  confidence: P
-  sources: [txgenweb-friedens, cj-krueger-booklet]
+  place: Washington Co., Texas
+  confidence: C
+  sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index, txgenweb-friedens, cj-krueger-booklet]
 death:
   date: 8 Mar 1941
-  confidence: P
-  sources: [txgenweb-friedens, cj-krueger-booklet]
+  place: Washington, Precinct 1, Washington Co., Texas
+  confidence: C
+  sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index, txgenweb-friedens, cj-krueger-booklet]
+burial:
+  date: 9 Mar 1941
+  place: Washington, Washington Co., Texas
+  confidence: C
+  sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index]
 parents:
   father: william-krueger
   mother: friedricka-kerner
-  confidence: U
+  confidence: P
+  sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index]
 spouses:
   - person: lydia-weiss
     marriage:
@@ -34,6 +42,10 @@ spouses:
       confidence: C
       sources: [txgenweb-wash-marr-male-k, mohr-family-history-typed]
 facts:
+  - type: Death certificate
+    text: "Texas death certificate, state file 70814 (C): Charlie J. Krueger died 8 Mar 1941 in Washington, Precinct 1, Washington Co., Texas; born 29 Jul 1870 in Washington Co., Texas; father Wm Krueger (Germany); mother \"No Record\"; informant Bennie Krueger (San Antonio, TX — street address omitted under privacy rules); buried 9 Mar 1941 in Washington, TX; local registrar A. D. Bosse. FamilySearch record ark:/61903/1:1:K3DH-QKP."
+    confidence: C
+    sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index]
   - type: Obituary
     text: "Brenham Banner-Press, 8 Mar 1941, image 1, and Navasota Daily Examiner, 11 Mar 1941, image 2: primary obituaries for Charlie J. Krueger. Brother Albert C. Krueger's Brenham Banner-Press obituary, 20 Aug 1935, image 1, corroborates birth in Berlin, Washington Co., Texas, 29 Jul 1870. Washington Co. death index target noted for follow-up: KRUEGER, J C, 03/08/1941, clerk file 1085, inst. 21799."
     confidence: C
@@ -42,8 +54,13 @@ facts:
     text: Farmer (corn, cotton, cattle) and storekeeper with brother Albert; home built 1899.
     confidence: U
     sources: [cj-krueger-booklet, mohr-family-history-typed]
+  - type: Research note (mother)
+    text: "Death certificate father Wm Krueger (Germany) confirms William Krueger as father (C for the certificate naming). Mother on the certificate is \"No Record\"; Friedricka Kerner remains a family/secondary identification (U) — overall parents confidence kept P until the mother is confirmed independently."
+    confidence: P
+    sources: [fs-tx-dc-charlie-j-krueger-1941]
 conflicts:
-  - "Birth day: Friedens cemetery transcription supports 29 Jul 1870 (P); booklet variants 28 Jul / 29 Jun rejected. 1941/1935 obituaries also support 29 Jul 1870 at Berlin, Washington Co., Texas (C for the notices)."
+  - "Death day Box 17 clerical slip: physician wrote \"Feb. 8\" in Box 17, then crossed out \"Feb\" and wrote \"March 8\" in Box 18. Age 70y 7m 9d from 29 Jul 1870, burial March 9, 1941, and filing 3-12-1941 all confirm 8 Mar 1941 (kept as displayed, C)."
+  - "Birth day: Friedens cemetery transcription and 1941 death certificate support 29 Jul 1870 (C); booklet variants 28 Jul / 29 Jun rejected. 1941/1935 obituaries also support 29 Jul 1870 at Berlin, Washington Co., Texas (C for the notices)."
   - "Lydia marriage: county index 6 Oct 1890 vs booklet Salem Church 9 Oct 1890—likely license vs ceremony; leave open."
-notes: "Father of Hilda by first wife Lydia Weiss (married 1890), and of Ben and other half-siblings by second wife Malinda Loesch (married 1903). Both marriages Confirmed in the Washington County index. Parents remain U. 1941 obituaries and brother Albert's 1935 notice are primary newspaper evidence for identity and birthplace."
-sources: [txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, pth-brenham-banner-1941-03-08-krueger, pth-navasota-examiner-1941-03-11-krueger, pth-brenham-banner-1935-08-20-albert-krueger, mohr-family-history-typed]
+notes: "Father of Hilda by first wife Lydia Weiss (married 1890), and of Ben and other half-siblings by second wife Malinda Loesch (married 1903). Both marriages Confirmed in the Washington County index. 1941 Texas death certificate (state file 70814) confirms identity, birth, death, and father Wm Krueger (C); mother remains No Record on the certificate."
+sources: [fs-tx-dc-charlie-j-krueger-1941, fs-tx-dc-charlie-j-krueger-1941-index, txgenweb-friedens, txgenweb-wash-marr-male-k, cj-krueger-booklet, pth-brenham-banner-1941-03-08-krueger, pth-navasota-examiner-1941-03-11-krueger, pth-brenham-banner-1935-08-20-albert-krueger, mohr-family-history-typed]

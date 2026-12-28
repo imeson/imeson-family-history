@@ -3,10 +3,23 @@ id: henry-homburg
 name: Henry Homburg
 sex: M
 living: false
-confidence: U
+confidence: C
 also_known_as:
   - Henry Hombarg
+birth:
+  place: Westphalia, Germany
+  confidence: C
+  sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index]
 spouses:
   - person: williamine-homburg
-notes: "Pencil addition on Maydell Mohr's chart: Henry Homburg(?) of Wehdem."
-sources: [maydell-mohr-ancestor-chart]
+facts:
+  - type: Death certificate (daughter)
+    text: "Named as father — Henry Homburg, born Westphalia (Westphalen) — on the 1920 Texas death certificate of Charlotte Weiss (state file 12290, registered no. 603). Mother's maiden name on that certificate: \"Dont Know\" (Germany). Informant Hy Wehmeyer (C)."
+    confidence: C
+    sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index]
+  - type: Research note (family chart)
+    text: "Maydell Mohr's ancestor chart pencil addition names Henry Homburg(?) of Wehdem with wife Williamine — kept as a U family-chart lead for the Wehdem village and for Williamine; the 1920 death certificate confirms Henry of Westphalia as Charlotte's father (C) but does not name the mother."
+    confidence: U
+    sources: [maydell-mohr-ancestor-chart]
+notes: "Confirmed father (C) of Charlotte (Homburg) Weiss on her 1920 Texas death certificate; birthplace Westphalia, Germany (C). Williamine remains a U family-chart spouse identification only."
+sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index, maydell-mohr-ancestor-chart]

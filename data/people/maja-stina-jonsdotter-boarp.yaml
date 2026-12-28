@@ -34,7 +34,11 @@ facts:
     text: "Tofteryd C I/2 (C0023367), images 105–106: all 1778 births read — no Maja Stina daughter of Jöns, and no Boarp births in those pages (C negative)."
     confidence: C
     sources: [ra-tofteryd-c2-1778-negative]
+  - type: Research note (1777 & 1779 birth negatives)
+    text: "Pass 22: clean negative search of Tofteryd C I/2 births for 1777 and 1779 (C0023367, images 100–103 and 107–109) — no matching Maja Stina / Boarp baptism (C negative). Likely born in a neighboring parish."
+    confidence: C
+    sources: [ra-tofteryd-c2-1777-1779-maja-neg]
 conflicts:
-  - "Birth year kept as 1776 (displayed; earlier A I/9 reading, C). A I/8 Boarp and a zoomed re-read of A I/9 write 1778. Tofteryd C I/2 1778 has no matching Maja Stina / Boarp baptism."
+  - "Birth year kept as 1776 (displayed; earlier A I/9 reading, C). A I/8 Boarp and a zoomed re-read of A I/9 write 1778. Tofteryd C I/2 1777–1779 has no matching Maja Stina / Boarp baptism — neighboring parish likely."
 notes: "Confirmed mother (C) of Håkan Johansson (b. 13 Oct 1809) of Boarp, Tofteryd. Displayed birth year 1776 kept from the earlier A I/9 reading. Anders Petersson (b. 13 Apr 1783) below struck-through Johannes is a probable second husband (P) — named in the household book only, no person file."
-sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1809-hakan, ra-tofteryd-c2-1778-negative]
+sources: [ra-tofteryd-ai9-boarp-1808, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1809-hakan, ra-tofteryd-c2-1778-negative, ra-tofteryd-c2-1777-1779-maja-neg]

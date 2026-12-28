@@ -33,9 +33,24 @@ facts:
     confidence: C
     sources:
       - proni-will-calendar-search
+  - type: Research note (County Kerry lead)
+    text: "Pass 22 U lead: Find a Grave memorial 125528520 lists County Kerry, Ireland; Patrick's memorial 125528496 quotes Iron Mountain News \"County Caray, Ireland\" (likely Kerry). Unverified until a primary death record or the newspaper image is read (U)."
+    confidence: U
+    sources:
+      - fag-125528520-nora-mcmahon
+      - fag-125528496-patrick-mcmahon
+  - type: Research note (Michiganology death-certificate negative)
+    text: "Pass 22: clean negative check of all 88 digitized 1930–1931 Dickinson County death certificates on Michiganology — no matching certificate image located for Nora / Hannora McMahon (C for the negative search)."
+    confidence: C
+    sources:
+      - michiganology-dickinson-dc-1930-1931-neg
 conflicts:
   - Maiden name Mulvahill (1908 marriage index) / "Muvahill" (grave record); not verified elsewhere.
 sources:
   - fs-MZSG-ZRS
   - census1950-breen-mcmahon
   - proni-will-calendar-search
+  - fag-125528520-nora-mcmahon
+  - fag-125528496-patrick-mcmahon
+  - michiganology-dickinson-dc-1930-1931-neg
+
