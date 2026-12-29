@@ -3883,3 +3883,35 @@ sources:
     title: "FamilySearch: 1920 census index — Hibbing, St. Louis Co., Minnesota, Martin Tellor household with Margaret Tellor (index)"
     url: https://www.familysearch.org/ark:/61903/1:1:MW1N-LGJ
     type: index
+  - id: fichier-origine-240599
+    title: "Fichier Origine 240599 — Marguerite Breton, Paris baptism and Québec marriage, Jean-Paul Macouin"
+    url: "https://www.fichierorigine.com/fr/repertoire/breton"
+    type: index
+  - id: laborde-breton-8316
+    title: "Fonds Laborde, slip 8316 — Marguerite Breton, Saint-Nicolas-des-Champs, Paris, 22 July 1631 (handwritten extract via Fichier Origine)"
+    url: "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/crm/documents/240599-1768425381.jpg"
+    type: image
+  - id: nosorigines-3787
+    title: "NosOrigines 3787 — Nicolas Patenaude and Marguerite Breton, Québec, 1651"
+    url: "https://www.nosorigines.qc.ca/genealogieQuebec.aspx?genealogie=Patenaude_Nicolas&pid=3787"
+    type: tree
+  - id: gq-1478
+    title: "Généalogie du Québec 1478 — Nicolas Patenaude, parents and marriage"
+    url: "https://genealogie.quebec/stemma4web/info/1478"
+    type: tree
+  - id: gq-1459
+    title: "Généalogie du Québec 1459 — Marie Patenaude, baptism and Plante marriage"
+    url: "https://genealogie.quebec/stemma4web/info/1459"
+    type: tree
+  - id: fichier-origine-243332
+    title: "Fichier Origine 243332 — Jean Plante, Québec marriage and Laleu family burials"
+    url: "https://www.fichierorigine.com/fr/repertoire/plante"
+    type: index
+  - id: nosorigines-914091
+    title: "NosOrigines 914091 — Jacques Laberge, Colomby marriage excerpt citing MSGCF 3, p. 147"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Laberge_Jacques&pid=914091"
+    type: tree
+  - id: wilkes-harris-ellis
+    title: "Georgia Archives, drawer 241, box 71, Wilkes loose estate papers — Archilus Harris, 1792–94, transcription by Bob and Linda Ellis"
+    url: "https://thegagenweb.com/gawilkes/Records/Estate_A-Harris.htm"
+    type: record

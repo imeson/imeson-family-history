@@ -7,9 +7,14 @@ parents:
   father: nicolas-patenaude
   mother: marguerite-breton
   confidence: P
-  sources: [gfan-2061]
+  sources: [gfan-2061, gq-1459]
 birth:
   date: 16 May 1660
   confidence: P
   sources: [gfan-2061]
-sources: [gfan-2061, gfan-217]
+facts:
+  - type: Baptism
+    text: Baptized in Québec on 17 May 1660. The same compilation names her parents and records her marriage to Claude Plante on 7 November 1678.
+    confidence: P
+    sources: [gq-1459]
+sources: [gfan-2061, gfan-217, gq-1459]

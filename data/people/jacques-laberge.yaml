@@ -10,4 +10,6 @@ spouses:
           place: Colomby-sur-Thaon, Calvados, France
           confidence: P
           sources: [fichier-origine-242208]
-sources: [fichier-origine-242208]
+open_questions:
+  - NosOrigines lists Jean Laberge and Jeanne Lecoq as parents. Its excerpt of the 1636 marriage names Charles de la Berge among those present but does not establish the groom’s parents. Check the full Colomby entry and a baptism or marriage contract before linking them.
+sources: [fichier-origine-242208, nosorigines-914091]
