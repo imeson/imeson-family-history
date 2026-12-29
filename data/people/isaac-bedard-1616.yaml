@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isaac-bedard-1616
+name: Isaac Bédard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1616"
+  place: Paris, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 15 Jan 1689
+  place: Charlesbourg, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-girard-1618
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bédard, p. 36."
+sources: [tanguay-v1]

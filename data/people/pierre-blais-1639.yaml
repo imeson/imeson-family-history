@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-blais-1639
+name: Pierre Blais
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1639"
+  place: Diocese of Angoulême, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 18 Feb 1700
+  place: Saint-Jean, Île d’Orléans
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: mathurin-blais
+  mother: francoise-penigaud
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: anne-perrot-1643
+    marriage:
+      date: 12 Oct 1669
+      place: Sainte-Famille, Île d’Orléans
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Blais."
+sources: [tanguay-v1]

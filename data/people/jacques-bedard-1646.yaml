@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-bedard-1646
+name: Jacques Bédard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1646"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 11 Jul 1711
+  place: Charlesbourg, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: isaac-bedard-1616
+  mother: marie-girard-1618
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: isabelle-doucinet
+    marriage:
+      date: 4 Oct 1666
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bédard, p. 36."
+sources: [tanguay-v1]

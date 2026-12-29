@@ -12,8 +12,20 @@ death:
   date: 7 Dec 1693
   confidence: P
   sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+parents:
+  father: jacques-moisan-dieppe
+  mother: francoise-fontaine-moisan
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: barbe-rotteau-1653
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) calls Pierre a pilot, son of Jacques Moisan and Françoise Fontaine of Saint-Jacques, Dieppe, married 11 Sep 1673 at Québec to Barbe Rotteau."
+    confidence: P
+    sources: [tanguay-v1]
+conflicts:
+  - "Birth: 6 Nov 1644 (NosOrigines) vs 1648 (Tanguay, probably from a stated age)."
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne, tanguay-v1]

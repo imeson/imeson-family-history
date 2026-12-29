@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-de-la-mare-1650
+name: Marie (de la Mare) Renaud
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1650"
+  place: Saint-Maclou, Rouen, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 23 Dec 1708
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: david-de-la-mare
+  mother: anne-busevestre
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Regnault."
+sources: [tanguay-v1]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-auclair-1679
+name: Pierre Auclair
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: marie-madeleine-sedilot-1665
+    marriage:
+      date: "1679"
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Auclair. Tanguay contradicts himself on his parents: Pierre's entry says son of Jean and Suzanne Aubineau, but the entry for his brother André says Pierre and Suzanne Aubineau. No parents are linked until this is settled."
+sources: [tanguay-v1]

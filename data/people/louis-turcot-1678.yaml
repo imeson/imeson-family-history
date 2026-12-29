@@ -5,13 +5,18 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1678"
+  date: 18 Aug 1678
   confidence: P
-  sources: [nosorigines-ped-garon]
+  sources: [nosorigines-ped-garon, tanguay-v1]
 death:
   date: "1748"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: abel-turcot-1631
+  mother: marie-girou-1641
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-angelique-plante-1698
     marriage:
@@ -19,6 +24,12 @@ spouses:
       place: Sainte-Famille, Île d’Orléans
       confidence: P
       sources: [gfan-2061]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Louis, baptized 18 Aug 1678, under Abel Turcot and Marie Girou (p. 576)."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
+  - "Tanguay gives this Louis a marriage to Marguerite Lepage on 15 Feb 1706 and does not mention Marie-Angélique Plante. Confirm that the 1721 groom was her widower."
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, tanguay-v1]

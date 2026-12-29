@@ -5,13 +5,23 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1689"
+  date: 27 Nov 1689
   confidence: P
-  sources: [nosorigines-ped-raiche]
+  sources: [nosorigines-ped-raiche, tanguay-v1]
 death:
   date: "1748"
   confidence: P
   sources: [nosorigines-ped-raiche]
+parents:
+  father: guillaume-renaud-1644
+  mother: marie-de-la-mare-1650
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Marie-Thérèse, baptized 27 Nov 1689, married 11 Jan 1712 to Pierre Voyer at Lorette, under Guillaume Renaud and Marie de la Mare."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche]
+sources: [nosorigines-ped-raiche, tanguay-v1]

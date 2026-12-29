@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-guyon-1657
+name: Marie-Madeleine (Guyon) Rocheron
+sex: F
+living: false
+confidence: P
+birth:
+  date: 20 Sep 1657
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: claude-guyon-1626
+  mother: catherine-colin-1638
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Guyon. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

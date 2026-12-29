@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rene-bisson-1635
+name: René Bisson dit Lépine
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1635"
+  place: Diocese of Poitiers, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 21 Mar 1708
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: anne-laisne
+    marriage:
+      date: 5 Nov 1685
+      place: Charlesbourg, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bisson. His first wife was Louise Valet. Marie-Anne is from the second marriage."
+sources: [tanguay-v1]

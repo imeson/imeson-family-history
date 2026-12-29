@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mathurin-huot-1646
+name: Mathurin Huot
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1646"
+  place: Diocese of Angers, France
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-letartre-1653
+    marriage:
+      date: 25 Nov 1671
+      place: L’Ange-Gardien, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Huot."
+sources: [tanguay-v1]

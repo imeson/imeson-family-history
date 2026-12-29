@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claude-poulin-1615
+name: Claude Poulin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1615"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 17 Dec 1687
+  place: Sainte-Anne-de-Beaupré, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: jeanne-mercier-1622
+    marriage:
+      date: 8 Aug 1639
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Poulain."
+sources: [tanguay-v1]

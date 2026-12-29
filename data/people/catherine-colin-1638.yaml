@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catherine-colin-1638
+name: Catherine (Colin) Guyon
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1638"
+  place: Saint-Germain-l’Auxerrois, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 12 Jan 1688
+  place: Sainte-Famille, Île d’Orléans
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: jacques-colin
+  mother: madeleine-de-baubuse
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Guyon."
+sources: [tanguay-v1]

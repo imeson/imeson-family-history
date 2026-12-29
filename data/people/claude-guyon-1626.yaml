@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claude-guyon-1626
+name: Claude Guyon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1626"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 23 Feb 1694
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: jean-guyon-founder
+  mother: mathurine-robin
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: catherine-colin-1638
+    marriage:
+      date: 7 Feb 1655
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Guyon, p. 294."
+sources: [tanguay-v1]

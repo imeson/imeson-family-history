@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeanne-bitouset-1636
+name: Jeanne (Bitouset) Barette
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1636"
+  place: Saint-Étienne-du-Mont, Paris, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 11 Feb 1707
+  place: Sainte-Anne-de-Beaupré, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: antoine-bitouset
+  mother: nicole-lecoq
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Barette, p. 25. Widow of Louis Guimont when she married Jean Barette."
+sources: [tanguay-v1]

@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: robert-gagnon-1632
+name: Robert Gagnon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1632"
+  place: La Ventrouse, Perche, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 2 Sep 1703
+  place: Sainte-Famille, Île d’Orléans
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: jean-gagnon-ventrouse
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-parenteau-1641
+    marriage:
+      date: 3 Oct 1657
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Gagnon, pp. 246-247. The mother's surname could not be read reliably from the scanned text of p. 246, so she is not linked."
+sources: [tanguay-v1]

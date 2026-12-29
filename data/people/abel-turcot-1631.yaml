@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: abel-turcot-1631
+name: Abel Turcot
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1631"
+  place: Mouilleron, Poitou, France
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 17 Sep 1687
+  place: Sainte-Famille, Île d’Orléans
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-girou-1641
+    marriage:
+      date: 27 Nov 1662
+      place: Château-Richer, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Turcault, p. 576."
+sources: [tanguay-v1]

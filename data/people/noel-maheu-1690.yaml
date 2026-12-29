@@ -5,11 +5,21 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1690"
+  date: 28 Dec 1690
   confidence: P
-  sources: [nosorigines-ped-garon]
+  sources: [nosorigines-ped-garon, tanguay-v1]
+parents:
+  father: charles-maheu-1666
+  mother: marie-charlotte-garnier-1667
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: madeleine-menard-1699
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Noël, baptized 28 Dec 1690, married second on 8 Nov 1717 to Marie-Madeleine Ménard, under Charles Maheu and Marie-Charlotte Garnier."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, tanguay-v1]

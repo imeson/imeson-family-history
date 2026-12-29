@@ -12,8 +12,18 @@ death:
   date: "1753"
   confidence: P
   sources: [nosorigines-ped-poirier]
+parents:
+  father: robert-gagnon-1632
+  mother: marie-parenteau-1641
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: madeleine-rochon-1676
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Jacques, born 1666, married 24 Jan 1695 to Madeleine Rocheron, under Robert Gagnon and Marie Parenteau (p. 247)."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+sources: [nosorigines-ped-poirier, tanguay-v1]
