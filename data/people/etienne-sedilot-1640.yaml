@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: etienne-sedilot-1640
+name: Étienne Sédilot dit Desnoyers
+sex: M
+living: false
+confidence: P
+birth:
+  date: 9 Sep 1640
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1688"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 10 Nov 1688
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: louis-sedilot-1600
+  mother: marie-grimoult
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: madeleine-carbonnet
+    marriage:
+      date: 11 Aug 1664
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Sédilot. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

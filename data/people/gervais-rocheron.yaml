@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gervais-rocheron
+name: Gervais Rocheron
+sex: M
+living: false
+confidence: P
+birth:
+  place: Saint-Côme-le-Vert, Le Mans, France
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: julien-rocheron
+  mother: martine-lemaire
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-madeleine-guyon-1657
+    marriage:
+      date: 26 Oct 1671
+      place: Sainte-Famille, Île d’Orléans
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Rocheron."
+sources: [tanguay-v1]

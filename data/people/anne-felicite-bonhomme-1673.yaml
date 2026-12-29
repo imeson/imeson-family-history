@@ -5,14 +5,24 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1673"
+  date: 8 Oct 1673
   confidence: P
-  sources: [nosorigines-ped-thibodeau]
+  sources: [nosorigines-ped-thibodeau, tanguay-v1]
 death:
   date: "1757"
   confidence: P
   sources: [nosorigines-ped-thibodeau]
+parents:
+  father: ignace-bonhomme-1647
+  mother: agnes-morin-1641
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Anne-Félicité, baptized 8 Oct 1673, married first Louis Lefebvre (1697), then Étienne Ayotte on 20 Jan 1702, under Ignace Bonhomme and Agnès Morin."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 notes: "Not the same woman as Anne-Félicité Bonhomme (1693-1741), wife of Étienne Moisan, who is also an ancestor. NosOrigines gives them separate entries (16800 and 49885)."
-sources: [nosorigines-ped-thibodeau]
+sources: [nosorigines-ped-thibodeau, tanguay-v1]

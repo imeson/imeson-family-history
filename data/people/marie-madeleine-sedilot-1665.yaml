@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-sedilot-1665
+name: Marie-Madeleine (Sédilot) Auclair
+sex: F
+living: false
+confidence: P
+birth:
+  date: 12 Jun 1665
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: etienne-sedilot-1640
+  mother: madeleine-carbonnet
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Sédilot. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

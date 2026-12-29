@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-garnier-1636
+name: Charles Garnier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1636"
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1717"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: Feb 1717
+  place: Beauport, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: louise-vezina-1642
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Garnier."
+sources: [tanguay-v1]

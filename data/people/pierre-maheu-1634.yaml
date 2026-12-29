@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-maheu-1634
+name: Pierre Maheu
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1634"
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1717"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 13 May 1717
+  place: Beauport, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: jeanne-drouin-1647
+    marriage:
+      date: 10 Nov 1659
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Maheu."
+sources: [tanguay-v1]

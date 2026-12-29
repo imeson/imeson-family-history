@@ -5,15 +5,25 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1690"
+  date: 31 Dec 1690
   confidence: P
-  sources: [nosorigines-ped-garon]
+  sources: [nosorigines-ped-garon, tanguay-v1]
 death:
   date: "1759"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: martin-poulin-1648
+  mother: jeanne-barette-1668
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-therese-caron-1695
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists André, baptized 31 Dec 1690, married second on 5 Feb 1725 to Marie-Thérèse Caron, under Martin Poulin and Jeanne Barette."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, tanguay-v1]

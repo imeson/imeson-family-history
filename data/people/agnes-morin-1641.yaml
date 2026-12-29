@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: agnes-morin-1641
+name: Agnès (Morin) Bonhomme
+sex: F
+living: false
+confidence: P
+birth:
+  date: 21 Jan 1641
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1687"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 31 Aug 1687
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: noel-morin-1616
+  mother: helene-desportes
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Morin; Bonhomme. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

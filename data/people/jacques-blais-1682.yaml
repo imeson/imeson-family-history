@@ -5,15 +5,25 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1682"
+  date: 8 Apr 1682
   confidence: P
-  sources: [nosorigines-ped-paquin]
+  sources: [nosorigines-ped-paquin, tanguay-v1]
 death:
   date: "1759"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: pierre-blais-1639
+  mother: anne-perrot-1643
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: louise-angelique-cartier-1690
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Jacques, baptized 8 Apr 1682, married 30 Jun 1713 to Angélique-Louise Cartier, under Pierre Blais and Anne Perrot."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, tanguay-v1]

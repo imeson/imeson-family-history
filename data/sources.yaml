@@ -3883,6 +3883,14 @@ sources:
     title: "FamilySearch: 1920 census index — Hibbing, St. Louis Co., Minnesota, Martin Tellor household with Margaret Tellor (index)"
     url: https://www.familysearch.org/ark:/61903/1:1:MW1N-LGJ
     type: index
+  - id: tanguay-v1
+    title: "Tanguay, Dictionnaire généalogique des familles canadiennes, vol. 1, 1608-1700 (1871)"
+    url: https://archive.org/details/dictionnaireg01tang
+    type: book
+  - id: dcb-desportes
+    title: "Dictionary of Canadian Biography: Hélène Desportes (Hébert; Morin)"
+    url: https://www.biographi.ca/en/bio/desportes_helene_1E.html
+    type: article
   - id: fichier-origine-240599
     title: "Fichier Origine 240599 — Marguerite Breton, Paris baptism and Québec marriage, Jean-Paul Macouin"
     url: "https://www.fichierorigine.com/fr/repertoire/breton"

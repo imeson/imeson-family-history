@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catherine-goujet-1616
+name: Catherine (Goujet) Bonhomme
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1616"
+  place: Thury, Normandy, France
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1679"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 9 Apr 1679
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: leonard-goujet
+  mother: catherine-dufrancoys
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bonhomme."
+sources: [tanguay-v1]

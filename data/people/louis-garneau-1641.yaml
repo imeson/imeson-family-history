@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-garneau-1641
+name: Louis Garneau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1641"
+  place: La Grimaudière, Poitou, France
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: pierre-garneau
+  mother: jeanne-barault
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-mazoue
+    marriage:
+      date: 23 Jul 1663
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Garnaud. Tanguay notes that this Louis was also an ancestor of the author of the Histoire du Canada (the historian François-Xavier Garneau)."
+sources: [tanguay-v1]

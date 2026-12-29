@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isabelle-doucinet
+name: Isabelle (Doucinet) Bédard
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1647"
+  place: Notre-Dame de Cogne, La Rochelle, France
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1710"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 21 Nov 1710
+  place: Charlesbourg, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: pierre-doucinet
+  mother: florence-canton
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bédard, p. 36."
+sources: [tanguay-v1]

@@ -5,15 +5,25 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1704"
+  date: Mar 1704
   confidence: P
-  sources: [nosorigines-ped-lacroix]
+  sources: [nosorigines-ped-lacroix, tanguay-v1]
 death:
   date: "1780"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: francois-bedard-1671
+  mother: marie-madeleine-auclair-1680
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-madeleine-garneau-1706
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Étienne, baptized Mar 1704, married 1725 to Madeleine Garneau, under François Bédard and Marie-Madeleine Auclair (p. 36)."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, tanguay-v1]

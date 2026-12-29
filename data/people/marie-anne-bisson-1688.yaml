@@ -12,6 +12,16 @@ death:
   date: "1747"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: rene-bisson-1635
+  mother: anne-laisne
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Marie-Anne, married 27 Feb 1702 to Jacques Barbeau, under René Bisson and Anne Laisné. No birth date is given there."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, tanguay-v1]

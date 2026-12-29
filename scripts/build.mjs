@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadFamily } from './load.mjs';
+import { validateTreeData, validateTreeJs } from './check-tree.mjs';
 import { createViews, validateFrontPage } from './views.mjs';
 import { esc, linkify, CONFTXT, badge } from './html.mjs';
 import { computeOrigins, validateOriginRules, FLAG_META, flagImgHtml } from './origin.mjs';
@@ -220,34 +221,47 @@ const rootFirst = people.get(ROOTID).name.split(' ')[0];
 // ---------- tree layout (ancestors up, siblings beside) ----------
 const W = 190, H = 84, GAP = 14, FAMGAP = 30, ROWH = 150, FANG = 3, FANLIFT = 450;
 function layout(withSiblings, rowh) {
-  function block(id, side) {
+  let nextK = 0;
+  // g counts along this branch: a repeated ancestor can sit in two different generations.
+  function block(id, side, g = 0) {
     const nodes = [], links = [];
-    const g = gen.get(id), p = people.get(id);
+    const p = people.get(id);
     const f = p.parents?.father, m = p.parents?.mother;
     let x = 0;
     const parents = [f, m].filter(Boolean);
+    let parentKeys = [];
     if (parents.length) {
-      const bs = parents.map((pid, i) => block(pid, parents.length === 2 ? (i === 0 ? 'L' : 'R') : side));
+      const bs = parents.map((pid, i) => block(pid, parents.length === 2 ? (i === 0 ? 'L' : 'R') : side, g + 1));
       let merged = bs[0];
       if (bs[1]) merged = pack(bs[0], bs[1], FAMGAP);
       nodes.push(...merged.nodes); links.push(...merged.links);
-      const px = parents.map(pid => merged.nodes.find(n => n.id === pid).x);
+      parentKeys = bs.map(b => b.selfK);
+      const byK = new Map(merged.nodes.map(n => [n.k, n]));
+      const px = parentKeys.map(k => byK.get(k).x);
       x = px.reduce((a, b) => a + b, 0) / px.length;
-      links.push({ kind: 'parent', from: parents, to: id });
-      if (parents.length === 2) links.push({ kind: 'couple', a: parents[0], b: parents[1] });
     }
-    nodes.push({ id, x, g, kind: id === ROOTID ? 'root' : 'ancestor' });
+    const selfK = nextK++;
+    nodes.push({ id, k: selfK, x, g, kind: id === ROOTID ? 'root' : 'ancestor' });
+    if (parents.length) {
+      links.push({ kind: 'parent', from: parents, to: id, fk: parentKeys, tk: selfK });
+      if (parents.length === 2) links.push({ kind: 'couple', a: parents[0], b: parents[1], ak: parentKeys[0], bk: parentKeys[1] });
+    }
     if (withSiblings) {
       const sibs = siblingsOf(id);
       const dir = side === 'L' ? -1 : 1;
       let cx = x;
+      const memberKeys = [selfK];
       for (const [sid, kind] of (dir < 0 ? sibs.slice().reverse() : sibs)) {
         cx += dir * (W + GAP);
-        nodes.push({ id: sid, x: cx, g, kind: 'sibling', half: kind === 'half', of: id });
+        const sk = nextK++;
+        memberKeys.push(sk);
+        nodes.push({ id: sid, k: sk, x: cx, g, kind: 'sibling', half: kind === 'half', of: id });
       }
-      if (sibs.length) links.push({ kind: 'sibgroup', from: parents, members: [id, ...sibs.map(s => s[0])], to: id });
+      if (sibs.length) links.push({ kind: 'sibgroup', from: parents, members: [id, ...sibs.map(s => s[0])], to: id, fk: parentKeys, mk: memberKeys, tk: selfK });
     }
-    return mk(nodes, links);
+    const out = mk(nodes, links);
+    out.selfK = selfK;
+    return out;
   }
   function mk(nodes, links) { const c = new Map(); for (const n of nodes) { const e = c.get(n.g) || [Infinity, -Infinity]; e[0] = Math.min(e[0], n.x - W / 2); e[1] = Math.max(e[1], n.x + W / 2); c.set(n.g, e); } return { nodes, links, c }; }
   function pack(a, b, gap) {
@@ -261,7 +275,8 @@ function layout(withSiblings, rowh) {
   if (!withSiblings) {
     // Keep the first generations close together (a neat pedigree near the start person);
     // older generations keep their packed positions and fan out above with curved lines.
-    const rx = root.nodes.find(n => n.id === ROOTID).x, byId = new Map(root.nodes.map(n => [n.id, n]));
+    const rx = root.nodes.find(n => n.id === ROOTID).x, byId = new Map();
+    for (const n of root.nodes) if (!byId.has(n.id)) byId.set(n.id, n);
     const place = (id, g, i) => {
       const n = byId.get(id); if (!n || g > FANG) return;
       if (g > 0) n.x = rx + (i - (2 ** g - 1) / 2) * (W + GAP) * 2 ** (FANG - g);
@@ -274,7 +289,8 @@ function layout(withSiblings, rowh) {
   // root's spouse(s) to the left of the root
   const nodes = root.nodes; const rx = nodes.find(n => n.id === ROOTID).x; let sx = rx;
   const links = root.links;
-  for (const sid of spouses.get(ROOTID)?.keys() || []) if (!nodes.some(n => n.id === sid)) { sx -= W + GAP; nodes.push({ id: sid, x: sx, g: 0, kind: 'spouse' }); links.push({ kind: 'couple', a: sid, b: ROOTID }); }
+  const rootK = nodes.find(n => n.id === ROOTID).k;
+  for (const sid of spouses.get(ROOTID)?.keys() || []) if (!nodes.some(n => n.id === sid)) { sx -= W + GAP; const sk = nextK++; nodes.push({ id: sid, k: sk, x: sx, g: 0, kind: 'spouse' }); links.push({ kind: 'couple', a: sid, b: ROOTID, ak: sk, bk: rootK }); }
   const minX = Math.min(...nodes.map(n => n.x)) - W / 2;
   for (const n of nodes) { n.x = Math.round(n.x - minX); n.y = -n.g * rowh - (!withSiblings && n.g > FANG ? FANLIFT : 0); }
   // one big label per family line, shown when zoomed out
@@ -310,11 +326,14 @@ return { ROOTID, gen, branch, branches, relName, rootFirst, layouts, onTree, tre
 }
 const MAIN = buildTree(config.rootPerson, config.branches || []);
 const { ROOTID, gen, branch, branches, relName, rootFirst, layouts, onTree, treeData } = MAIN;
+validateTreeJs(fs.readFileSync(path.join(ROOT, 'site', 'assets', 'tree.js'), 'utf8'));
+validateTreeData(treeData, '/tree/');
 // Extra trees (for example a spouse's ancestors) get their own page and are linked from the root person's card.
 const EXTRA = (config.trees || []).map(t => { if (!people.has(t.root)) { console.error('error: site.config.json trees: root "' + t.root + '" not found'); process.exit(1); } return { ...t, T: buildTree(t.root, t.branches || []) }; });
 for (const t of EXTRA) {
   if (treeData.people[t.root]) { treeData.people[t.root].tr = t.path; treeData.people[t.root].tl = 'Open ' + (t.navLabel || t.label); }
   const back = t.T.treeData.people[ROOTID]; if (back) { back.tr = '/tree/'; back.tl = 'Open ' + (config.treeLabel || rootFirst + "'s tree"); }
+  validateTreeData(t.T.treeData, t.path);
 }
 
 // ---------- theme ----------
