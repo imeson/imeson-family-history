@@ -6,23 +6,29 @@ living: false
 confidence: C
 birth:
   date: 1 May 1801
+  place: Vireda, Jönköping, Sweden
   confidence: C
-  sources: [ra-skarstad-ai9-masstugan]
+  sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai8-berghem, ra-skarstad-ai9-onnarp]
 spouses:
   - person: maja-lena-bjorklund
+    marriage:
+      date: 4 Nov 1827
+      place: Skärstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-siringe]
 facts:
   - type: Household
-    text: "Skärstad husförhörslängd A I/9 (1826–1830), p. 46, image 55: lived at Masstugan (soldier's croft under Berghem Skattegård, Skärstad) in 1827–1828 with wife Maja Lena Björklund and daughter Maja Stina (b. 18 Feb 1828). Johannes Petersson listed born 1 May 1801. Moved in 1827 (probably from Ölmstad, moving-in no. 341, P); left 1828 (moving-out no. 322)."
+    text: "Skärstad husförhörslängd A I/9 (1826–1830), p. 46, image 55: lived at Masstugan (soldier's croft under Berghem Skattegård, Skärstad) in 1827–1828 with wife Maja Lena Björklund and daughter Maja Stina (b. 18 Feb 1828). Johannes Petersson listed born 1 May 1801 in Vireda, arrived from Ölmstad 1822, married 4 Nov 1827. Moved in 1827 from p. 341 Önnarp, Skärstad; left 1828 for p. 322 Siringe Norregård S.T."
     confidence: C
-    sources: [ra-skarstad-ai9-masstugan]
+    sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai9-place-index]
+  - type: Residence
+    text: "Arrived in Skärstad from Ölmstad in 1822 (A I/8 p. 36 Berghem). Later residences: Önnarp 1823; Hestra 1825; Önnarp 1826; Berghem Masstugan 1827; Siringe Norregård S.T. 1828."
+    confidence: C
+    sources: [ra-skarstad-ai8-berghem, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-hestra, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-masstugan, ra-skarstad-ai9-siringe]
   - type: Birth register (daughter)
     text: "Named as father, 'Torp. Johannes Petersson' (torpare, a crofter), in the Skärstad birth register entry for Maja Stina, born 18 Feb 1828 (C:4, p. 159, No. 9)."
     confidence: C
     sources: [ra-skarstad-c4-1828-maja-stina]
-  - type: Residence
-    text: Berghem Skattegård / Masstugan, Skärstad, Jönköping, Sweden, in 1827–1828.
-    confidence: C
-    sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina]
   - type: Negative check
     text: "Johannes born 1 May 1801 is confirmed absent from Skärstad C:3 around that date (C0023091, image 148) — he was not baptised in Skärstad."
     confidence: C
@@ -31,6 +37,12 @@ facts:
     text: "Ölmstad C:3 (C0023791), image 46 — negative check (C): no Johannes Petersson born 1 May 1801. The May 1801 Johannes entry (no. 8) was born 6 May to Måns Jansson and Britta Larsdotter at Råstorp Hult."
     confidence: C
     sources: [ra-olmstad-c3-1801-johannes-negative]
+  - type: Birth candidate
+    text: "Vireda C/4, image 40: no child is recorded as born 1 May 1801. The only strong candidate is a Johannes born 24 Apr 1801 and baptised 26 Apr in Vireda (P). Parents are not added. The one-week difference from the household-book date 1 May 1801 is unresolved."
+    confidence: P
+    sources: [ra-vireda-c4-1801-johannes]
+conflicts:
+  - "Displayed birth kept as 1 May 1801 (C from repeated Skärstad household-book entries, with birthplace Vireda). Vireda C/4 has no 1 May 1801 birth; a Johannes born 24 Apr 1801 is a probable (P) candidate only."
 open_questions:
-  - Find his birth parish (not Skärstad; not the May 1801 Ölmstad Johannes at Råstorp Hult) and parents; household book suggests a move from Ölmstad in 1827 (P).
-sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative, ra-olmstad-c3-1801-johannes-negative]
+  - Bridge the 1 May 1801 household-book date with the 24 Apr 1801 Vireda baptism candidate, and find his parents without treating that candidate as proven.
+sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai8-berghem, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-hestra, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-siringe, ra-skarstad-ai9-place-index, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative, ra-olmstad-c3-1801-johannes-negative, ra-vireda-c4-1801-johannes]

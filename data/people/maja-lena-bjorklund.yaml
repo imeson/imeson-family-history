@@ -5,14 +5,37 @@ sex: F
 living: false
 confidence: C
 birth:
-  date: 1810
+  date: 17 Aug 1810
+  place: Malmbäck, Jönköping, Sweden
   confidence: C
-  sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina]
+  sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina]
+parents:
+  father: lars-magnus-bjorklund
+  mother: maria-johansdotter-1784
+  confidence: C
+  sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp]
 spouses:
   - person: johannes-petersson-berghem
+    marriage:
+      date: 4 Nov 1827
+      place: Skärstad, Jönköping, Sweden
+      confidence: C
+      sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-siringe]
 facts:
+  - type: Baptism
+    text: "Malmbäck C/1, image 82, p. 142: daughter of drummer Lars Magnus Björklund and wife Maria Johansdotter, born 17 Aug 1810, baptised 19 Aug 1810, named Maja Lena."
+    confidence: C
+    sources: [ra-malmback-c1-1810-maja-lena]
   - type: Household
-    text: "Skärstad husförhörslängd A I/9 (1826–1830), p. 46, image 55: lived at Masstugan with husband Johannes Petersson and daughter Maja Stina (b. 18 Feb 1828). Wife listed as Maja Lena Björklund, born 1810 — resolves the earlier \"Maja Jonasdotter\" reading (C)."
+    text: "Skärstad A I/8, p. 13, Staffanstorp: daughter Maja Lena 1810 in the household of L. M. Björklund and Maria Johannesdotter; moved out to Önnarp. Remark first wrote Forserum, then Malmbäck."
+    confidence: C
+    sources: [ra-skarstad-ai8-staffanstorp]
+  - type: Residence
+    text: "Residences: Staffanstorp, Skärstad, with her parents; Önnarp, Skärstad, from 1825 (A I/8 p. 330 and A I/9 p. 341); Berghem Masstugan 1827–1828 after marriage; Siringe Norregård S.T. from 1828 (A I/9 p. 322)."
+    confidence: C
+    sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-masstugan, ra-skarstad-ai9-siringe]
+  - type: Household
+    text: "Skärstad husförhörslängd A I/9 (1826–1830), p. 46, image 55: lived at Masstugan with husband Johannes Petersson and daughter Maja Stina (b. 18 Feb 1828). Wife listed as Maja Lena Björklund, born 1810 in Malmbäck — resolves the earlier \"Maja Jonasdotter\" reading (C). Married 4 Nov 1827."
     confidence: C
     sources: [ra-skarstad-ai9-masstugan]
   - type: Birth register (daughter)
@@ -20,15 +43,15 @@ facts:
     confidence: C
     sources: [ra-skarstad-c4-1828-maja-stina]
   - type: Possible relative
-    text: "A godfather at the baptism was 'Dr. Carl Björklund i Staffanstorp', perhaps a brother. The entry states no relationship."
-    confidence: U
-    sources: [ra-skarstad-c4-1828-maja-stina]
+    text: "A godfather at the 1828 baptism was 'Dr. Carl Björklund i Staffanstorp'. He is probably her brother Carl Magnus Björklund, born 1805, still at Staffanstorp in 1826–1830 (P). The baptism entry itself states no relationship."
+    confidence: P
+    sources: [ra-skarstad-c4-1828-maja-stina, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
   - type: Negative check
     text: "Ölmstad C:3 (C0023791), images 69–72 — negative check (C): no Maja Lena / Maria Lena / Lena among 1810 births."
     confidence: C
     sources: [ra-olmstad-c3-1810-maja-lena-negative]
 conflicts:
   - "First name: an earlier reading of the 1828 birth register was 'Maja Jonasd.' (Jonasdotter); re-read as 'Maja Lena'. Skärstad A I/9 household book confirms Maja Lena Björklund (b. 1810) as Johannes Petersson's wife (C)."
-open_questions:
-  - Find her parents and exact birth date (not in Ölmstad 1810 births on C:3 images 69–72); check Carl Björklund of Staffanstorp as a possible brother.
-sources: [ra-skarstad-ai9-masstugan, ra-skarstad-c4-1828-maja-stina, ra-olmstad-c3-1810-maja-lena-negative]
+  - "Birthplace: household books give Malmbäck (C). On A I/8 p. 13 Forserum is written first and Malmbäck after it, apparently a correction. The Malmbäck baptism confirms 17 Aug 1810 (C)."
+notes: "Wife of Johannes Petersson. Born 17 Aug 1810 in Malmbäck, baptised 19 Aug. Parents Lars Magnus Björklund and Maria Johansdotter confirmed (C). Married 4 Nov 1827. Lived at Staffanstorp, Önnarp, Berghem Masstugan, and Siringe Norregård S.T."
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-staffanstorp, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-masstugan, ra-skarstad-ai9-siringe, ra-skarstad-c4-1828-maja-stina, ra-olmstad-c3-1810-maja-lena-negative]

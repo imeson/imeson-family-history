@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-erhardt-ploss
+name: Johann Erhardt Ploß
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Johann Ehrhardt Ploß
+  - Johann Erhardt Ploss
+spouses:
+  - person: catharina-ploss
+facts:
+  - type: Occupation
+    text: "Miller and carpenter (Müller und Zimmermann) in Neuberg (Podhradí), Bohemia, named as father of Eleonora / Eleonora Catharina Ploß on her Nov 1791 Asch marriage and on the 12 Mar 1795 Asch baptism of granddaughter Anna Catharina Ludwig."
+    confidence: C
+    sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig]
+  - type: Children (probable)
+    text: "Probable further children (P; text only, no person files): Anna Maria Ploß, married 16 Oct 1793, legitimate eldest daughter of master Johann Ehrhardt Ploß, miller and carpenter in Neuberg; and Johann Ehrhardt Ploß junior, married 23 Jun 1795, legitimate only son of the same miller and carpenter in Neuberg."
+    confidence: P
+    sources: [pf-podhradi-ev-10-1793-anna-maria-ploss, pf-podhradi-ev-10-1795-johann-ehrhardt-ploss]
+notes: "Confirmed father (C) of Eleonora (Ploß) Ludwig. Miller and carpenter in Neuberg. Wife Catharina (maiden name unknown) died before March 1795. Probable children Anna Maria and Johann Ehrhardt are named in text only."
+sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-podhradi-ev-10-1793-anna-maria-ploss, pf-podhradi-ev-10-1795-johann-ehrhardt-ploss]

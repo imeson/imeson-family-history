@@ -11,12 +11,12 @@ spouses:
   - person: eva-maria-hager
 facts:
   - type: Occupation
-    text: "Inhabitant and schoolteacher (Einwohner und Schullehrer / Schulmeister) in Sächsisch Breitenfeld, Saxony, named on the 15 Nov 1818 Asch Evangelical marriage of his second legitimate son Carl Friedrich Reiner and on the 5 Oct 1817 baptism of Christiana Sophia Ludwig/Reiner (godmother Christiana Sophia Reinerin, his eldest legitimate daughter)."
+    text: "Inhabitant and schoolteacher (Einwohner und Schullehrer / Schulmeister) in Sächsisch Breitenfeld, Saxony, named on the 20 Aug 1820 Asch Evangelical marriage of his second legitimate son Carl Friedrich Reiner and on the 5 Oct 1817 baptism of Christiana Sophia Ludwig/Reiner (godmother Christiana Sophia Reinerin, his eldest legitimate daughter)."
     confidence: C
     sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
   - type: Children
-    text: "Confirmed children (C) from Asch Evangelical registers: Carl Friedrich Reiner (2nd legitimate son; married Anna Katharina Margaretha Ludwig 15 Nov 1818); Christiana Sophia Reiner (eldest legitimate daughter; godmother to Sophia / Christiana Sophia Ludwigin on 12 Oct 1817 — named in the baptism only, no separate person page)."
+    text: "Confirmed children (C) from Asch Evangelical registers: Carl Friedrich Reiner (2nd legitimate son; married Anna Katharina Margaretha Ludwig 20 Aug 1820); Christiana Sophia Reiner (eldest legitimate daughter; godmother to Sophia / Christiana Sophia Ludwigin on 12 Oct 1817 — named in the baptism only, no separate person page)."
     confidence: C
     sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
-notes: "Confirmed father (C) of Carl Friedrich Reiner of Asch on the 15 Nov 1818 Asch Evangelical marriage (Aš-evangelická 10, p. 36, #32). Of Sächsisch Breitenfeld, Saxony."
+notes: "Confirmed father (C) of Carl Friedrich Reiner of Asch on the 20 Aug 1820 Asch Evangelical marriage (Aš-evangelická 10, p. 406, #32). Of Sächsisch Breitenfeld, Saxony."
 sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]

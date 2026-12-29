@@ -429,8 +429,8 @@ sources:
     url: https://www.familysearch.org/ark:/61903/1:1:MZQF-8SB
     type: familysearch
   - id: fs-MZSG-ZRS
-    title: "FamilySearch: Marriage index naming John McMahon's parents"
-    url: https://www.familysearch.org/ark:/61903/1:1:MZSG-ZRS
+    title: "FamilySearch: Michigan marriage index, John McMahon and May Dufrense, 1908 (repointed from a mis-cited 1920 census ARK)"
+    url: https://www.familysearch.org/ark:/61903/1:1:FCDJ-FJ7
     type: familysearch
   - id: fs-N38N-L5T
     title: "FamilySearch: Michigan marriage index, Raiche-Paquin 1901"
@@ -3468,7 +3468,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023368_00072
     type: record
   - id: ra-fryele-c3-1818-stina-cajsa
-    title: "Riksarkivet: Fryele kyrkoarkiv, Födelse- och dopböcker C/3 (1785–1849), C0021479, image 79, left page, top entry: Stina Cajsa, born 28 Jul 1818 at Mjöhult (P); father Håkan Jönsson (af sold… running into gutter — possible discharged soldier, P/U); mother Maja Catharina (no patronymic or mother's age visible, P)"
+    title: "Riksarkivet: Fryele kyrkoarkiv, Födelse- och dopböcker C/3 (1785–1849), C0021479, image 79, left page, top entry: Stina Cajsa, probably born 29 Jul 1818 and baptised 30 Jul 1818 (P for the birth day; C for the baptism day) at Mjöhult (P); father Håkan Jönsson; mother Maja Catharina (no patronymic on this entry)"
     url: https://sok.riksarkivet.se/bildvisning/C0021479_00079
     type: record
   - id: fs-tx-dc-katherine-mohr-1915
@@ -3480,7 +3480,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/1:1:K7D8-6M1
     type: familysearch
   - id: ra-skarstad-ai9-masstugan
-    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9 (1826–1830), C0023074, p. 46, image 55: Masstugan (soldier's croft under Berghem Skattegård) — Johannes Petersson (b. 1 May 1801) and wife Maja Lena Björklund (b. 1810) with daughter Maja Stina (b. 18 Feb 1828); moved in 1827 (probably from Ölmstad, moving-in no. 341, P), left 1828 (moving-out no. 322)"
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9 (1826–1830), C0023074, p. 46, image 55: Masstugan (soldier's croft under Berghem Skattegård) — Johannes Petersson (b. 1 May 1801, born in Vireda, arrived from Ölmstad 1822) and wife Maja Lena Björklund (b. 1810, born in Malmbäck) with daughter Maja Stina (b. 18 Feb 1828); married 4 Nov 1827; moved in 1827 from p. 341 Önnarp; left 1828 for p. 322"
     url: https://sok.riksarkivet.se/bildvisning/C0023074_00055
     type: record
   - id: ra-skarstad-c3-1801-negative
@@ -3660,7 +3660,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023367_00105
     type: record
   - id: ga-vault-wilkes-reviere-richard-estate
-    title: "Georgia Archives Virtual Vault: Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images) — Dicy/Dyey and Holland Reviere executors; Holland $383 (21 Dec 1818) and Harbert B. Reviere $380 (31 May 1819) proportionate shares; 9 Apr 1818 Dicy receipt $5.75 \"for attending on her Daughter Lucinda\" (P)"
+    title: "Georgia Archives Virtual Vault: Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images) — Dicy/Dyey and Holland Reviere executors; Holland $383 (21 Dec 1818) and Harbert B. Reviere $380 (31 May 1819) proportionate shares; 9 Apr 1818 receipt of Dr John L. Wingfield for $5.50 for attending on her Daughter Cordelia"
     url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32271/
     type: record
   - id: ndk-denkwurdigkeiten-1841-wunderlich
@@ -3702,15 +3702,15 @@ sources:
 
   # Pass 22 — Gen 7–8 Bohemia/Saxony/Westphalia ancestors, Boarp/TX confidence upgrades, primary citations
   - id: pf-asch-ev-10-1818-reiner-ludwig
-    title: "Porta fontium: Aš-evangelická 10, p. 36, #32 (15 Nov 1818): Carl Friedrich Reiner (age 28), 2nd legitimate son of inhabitant & schoolteacher Johann Georg Reiner of Sächsisch Breitenfeld and Eva Maria née Hager of Breitenfeld, master tailor & citizen of Asch (legally immigrated from Saxony), married Anna Katharina Margaretha Ludwig (age 29), youngest legitimate daughter of the late Bürger und Fleischhauer Paul Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg"
+    title: "Porta fontium: Aš-evangelická 10, p. 406, #32 (20 Aug 1820): Carl Friedrich Reiner (age 26), 2nd legitimate son of inhabitant & schoolteacher Johann Georg Reiner of Sächsisch Breitenfeld and Eva Maria née Hager of Breitenfeld, master tailor & citizen of Asch (legally immigrated from Saxony), married Anna Katharina Margaretha Ludwig (age 24), eldest legitimate daughter of the late Bürger und Fleischhauer Isaac Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg"
     url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_4020-o
     type: record
   - id: pf-asch-ev-10-1817-sophia-ludwig
-    title: "Porta fontium: Aš-evangelická 10, p. 117, #102: Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (illegitimate); mother Anna Katharina Margaretha Ludwig; godmother Christiana Sophia Reinerin, eldest legitimate daughter of schoolmaster Joh. Georg Reiner in Sächsisch Breitenfeld; late Paul Ambrosius Ludwig (weil.) and Eleonora née Ploß also in the parental chain"
+    title: "Porta fontium: Aš-evangelická 10, p. 119, #102: Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (marked Unehel.); mother Anna Katharina Margaretha Ludwig; father column blank; godmother Christiana Sophia Reinerin, eldest legitimate daughter of schoolmaster Joh. Georg Reiner in Sächsisch Breitenfeld; late Isaac Ambrosius Ludwig (weil.) and Eleonora née Ploß named as the mother's parents"
     url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_1210-n
     type: record
   - id: pf-asch-ev-09-1819-wunderlich-heinrich
-    title: "Porta fontium: Aš-evangelická 09, p. 623, #23 (5 May 1819): Erhard (Erhardt) Wunderlich (age 24), mason journeyman in Niederreuth, k.k. Landwehrmann, natural/illegitimate son (leiblicher Sohn) of Anna Katharina Wunderlich of Niederreuth, married Anna Katharina Heinrich (age 26), eldest legitimate daughter of inhabitant & mason journeyman Johann Simon Heinrich of Steinpöhl and Elisabeth née Ludwig of Lauterbach"
+    title: "Porta fontium: Aš-evangelická 09, p. 623, #23 (5 May 1819): Erhard (Erhardt) Wunderlich (age 24), mason journeyman in Niederreuth, k.k. Landwehrmann, leiblicher Sohn of Anna Katharina Wunderlich of Niederreuth (no father named; illegitimacy P), married Anna Katharina Heinrich (age 26), eldest legitimate daughter of inhabitant & mason journeyman Johann Simon Heinrich of Steinpöhl and Elisabeth née Ludwig of Lauterbach"
     url: https://www.portafontium.eu/iipimage/30060067/as-evangelicka-09_3090-o
     type: record
   - id: fs-tx-dc-charlotte-weiss-1920
@@ -3768,4 +3768,118 @@ sources:
   - id: michiganology-dickinson-dc-1930-1931-neg
     title: "Michiganology / Preservica: Dickinson County death certificates 1930–1931 — Pass 22 clean negative check of all 88 digitized certificates; no matching image for Patrick or Nora McMahon"
     url: https://michigan.access.preservica.com
+    type: index
+
+  # 2026-12 data update: Tarutino, Asch, Georgia, Skärstad, Fryele, McMahon
+  - id: fs-tarutino-1859-suko-uttecht
+    title: "FamilySearch image: Tarutino Evangelical Lutheran marriage register 1859, fol. 48, #47 — Samuel Sucko, Tarutino colonist and widower, age 22, married Wilhelmine Uttecht, legitimate unmarried daughter of Tarutino colonist Johann Uttecht, age 19; both born in Tarutino; married 27 Nov 1859"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS6K-3NK8
+    type: record
+  - id: pf-asch-ev-04-1791-ludwig-ploss
+    title: "Porta fontium: Aš-evangelická 04, p. 615, #62 (Nov 1791): Isaac Ambrosius Ludwig, citizen and butcher of Asch, legitimate son of master Johann Andreas Ludwig, citizen of Asch, married Eleonora Catharina Ploß, daughter of master Johann Erhardt Ploß, miller and carpenter in Neuberg"
+    url: https://www.portafontium.eu/iipimage/30060062/as-evangelicka-04_3110-o
+    type: record
+  - id: pf-asch-ev-06-1795-anna-catharina-ludwig
+    title: "Porta fontium: Aš-evangelická 06, p. 115, #29 (12 Mar 1795): Ludwig child born 12 Mar, baptised 13 Mar, in Asch; name corrected to Anna Catharina; father Isaac Ambrosius Ludwig, citizen and butcher; mother Eleonora née Ploß of Neuberg; maternal grandfather Johann Erhardt Ploß, miller and carpenter there; maternal grandmother the late Catharina of Wildenau (maiden name unresolved)"
+    url: https://www.portafontium.eu/iipimage/30060064/as-evangelicka-06_1170-n
+    type: record
+  - id: pf-asch-ev-04-1768-isaac-ludwig
+    title: "Porta fontium: Aš-evangelická 04, p. 45, #119 (18 Aug 1768): son named only Isaac, born and baptised 18 Aug 1768; father master Andreas Ludwig, citizen and tailor of Asch"
+    url: https://www.portafontium.eu/iipimage/30060062/as-evangelicka-04_0270-n
+    type: record
+  - id: pf-podhradi-ev-10-1793-anna-maria-ploss
+    title: "Porta fontium: Podhradí-evangelická 10, p. 14, #7 (16 Oct 1793): Anna Maria Ploß, legitimate eldest daughter of master Johann Ehrhardt Ploß, miller and carpenter in Neuberg, age 25"
+    url: https://www.portafontium.eu/iipimage/30067365/podhradi-evangelicka-10_0190-o
+    type: record
+  - id: pf-podhradi-ev-10-1795-johann-ehrhardt-ploss
+    title: "Porta fontium: Podhradí-evangelická 10, p. 16, #2 (23 Jun 1795): master Johann Ehrhardt Ploß, miller and carpenter in Neuberg, legitimate only son of master Johann Ehrhardt Ploß, miller and carpenter there, age 29"
+    url: https://www.portafontium.eu/iipimage/30067365/podhradi-evangelicka-10_0210-o
+    type: record
+  - id: pf-asch-ev-10-1820-marriage-index
+    title: "Porta fontium: Aš-evangelická 10 marriage index — Reiner, master Carl Friedrich, page 406"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_4290-s
+    type: record
+  - id: pf-asch-ev-10-1817-birth-index
+    title: "Porta fontium: Aš-evangelická 10 birth index — Ludwigin, Christiana Sophia, page 119"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_3540-r
+    type: record
+  - id: ga-vault-wilkes-reviere-richard-img10
+    title: "Georgia Archives Virtual Vault: Wilkes County Loose Estate File \"Reviere, Richard\", image 10 — 9 Apr 1818 receipt of John L. Wingfield for five dollars and fifty cents for attending on her Daughter Cordelia"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32255/
+    type: record
+  - id: ga-archives-rg257-wilkes-inventory
+    title: "Georgia Archives preliminary inventory, RG 257-2-2, Wilkes County miscellaneous unbound estate records — folder 723 Elizabeth Gresham; folder 724 George Gresham"
+    url: https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG257/257-02-002.htm
+    type: index
+  - id: ra-malmback-c1-1810-maja-lena
+    title: "Riksarkivet: Malmbäcks kyrkoarkiv, Födelse- och dopböcker C/1, C0022523, image 82, p. 142 — Maja Lena, born 17 Aug 1810, baptised 19 Aug; daughter of drummer Lars Magnus Björklund and wife Maria Johansdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0022523_00082
+    type: record
+  - id: ra-skarstad-ai8-staffanstorp
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/8 (1821–1825), C0023073, p. 13, image 22 — Staffanstorp: L. M. Björklund b. 1774, born in Forserum, arrived from Forserum 1814; wife Maria Johannesdotter b. 1784, born in Grenna; children including Carl Magnus 1805 and Maja Lena 1810"
+    url: https://sok.riksarkivet.se/bildvisning/C0023073_00022
+    type: record
+  - id: ra-skarstad-ai8-onnarp
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/8, C0023073, p. 330, image 336 — Önnarp: Johannes Petersson b. 1 May 1801, born in Vireda, arrived 1822 from Ölmstad; Maja Lena Björklund 1810, arrived 1825 from p. 13 Staffanstorp, born in Malmbäck"
+    url: https://sok.riksarkivet.se/bildvisning/C0023073_00336
+    type: record
+  - id: ra-skarstad-ai8-berghem
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/8, C0023073, p. 36, image 45 — Berghem: Johannes Petersson b. 1 May 1801, arrived 1822 from Ölmstad, born in Vireda"
+    url: https://sok.riksarkivet.se/bildvisning/C0023073_00045
+    type: record
+  - id: ra-skarstad-ai9-onnarp
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9, C0023074, p. 341, image 352 — Önnarp: Johannes Petersson b. 1 May 1801 and Maja Lena Björklund b. 1810; married 4 Nov 1827; remarks born in Vireda / Malmbäck"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00352
+    type: record
+  - id: ra-skarstad-ai9-hestra
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9, C0023074, p. 346, image 357 — Hestra: Johannes Petersson b. 1 May 1801, born in Vireda, arrived 1822 from Ölmstad"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00357
+    type: record
+  - id: ra-skarstad-ai9-siringe
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9, C0023074, p. 322, image 333 — Siringe Norregård S.T.: Johannes Petersson b. 1 May 1801 and wife Maja Lena Björklund 1810, arrived 1828 from Masstuga p. 46; married 4 Nov 1827"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00333
+    type: record
+  - id: ra-skarstad-ai9-staffanstorp
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9, C0023074, p. 14, image 23 — Staffanstorp: L. M. Björklund 1774 Forserum; wife Maria Johannesdotter 1784 Grenna; son Carl Magnus 1805"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00023
+    type: record
+  - id: ra-skarstad-ai9-place-index
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Husförhörslängder A I/9, C0023074, image 7 — place index: Önnarp p. 341; Siringe p. 318; Staffanstorp p. 14"
+    url: https://sok.riksarkivet.se/bildvisning/C0023074_00007
+    type: record
+  - id: ra-vireda-c4-1801-johannes
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/4, C0023508, image 40 — 1801 births: no 1 May entry; Johannes born 24 Apr 1801, baptised 26 Apr (P candidate for Johannes Petersson b. 1 May 1801 in Vireda)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00040
+    type: record
+  - id: ra-fryele-ai5-mjohult-1814
+    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/5, C0021461, p. 14, image 14 — Mjöhult: Håkan Jönsson b. 5 Jun 1791; wife Maja Catharina Gummesdotter b. 1797, from Tofteryd 1817 (P); daughter Stina Cajsa"
+    url: https://sok.riksarkivet.se/bildvisning/C0021461_00014
+    type: record
+  - id: ra-fryele-ai5-mjohult-1819
+    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/5 (1819–1823), C0021461, p. 254, image 134 — Mjöhult Norregård: Håkan Jönsson b. 5 Jun 1791 Mjöhult; first wife Maja Catharina Gummesdotter died August 1819; second wife Maja Catharina Johansdotter; daughter Stina Cajsa 1818 30/7 Mjöhult"
+    url: https://sok.riksarkivet.se/bildvisning/C0021461_00134
+    type: record
+  - id: fs-MZSG-Z5R
+    title: "FamilySearch: 1920 census, Breen Township, Dickinson Co., Michigan — Patrick McMahon, age 80, immigrated 1868, naturalized 1872"
+    url: https://www.familysearch.org/ark:/61903/1:1:MZSG-Z5R
+    type: census
+  - id: fs-img-1920-breen-mcmahon
+    title: "FamilySearch image: 1920 U.S. census, Breen Township, Dickinson Co., Michigan — Patrick McMahon household"
+    url: https://www.familysearch.org/ark:/61903/3:1:33S7-9RXR-WD
+    type: record
+  - id: fs-tree-9FWH-T53
+    title: "FamilySearch Family Tree: Patrick McMahon 9FWH-T53 — Shanagolden, Co. Limerick link (unsupported; U)"
+    url: https://www.familysearch.org/tree/person/details/9FWH-T53
+    type: tree
+  - id: fs-V4CW-LPF
+    title: "FamilySearch: Minnesota death index — Margaret Tellor, born 3 Nov 1884, died 9 Nov 1972, Hennepin Co., Minnesota (index)"
+    url: https://www.familysearch.org/ark:/61903/1:1:V4CW-LPF
+    type: index
+  - id: fs-69Z1-QXPZ
+    title: "FamilySearch: Find a Grave index — Margaret Tellor, buried Maple Hill, Hibbing (index)"
+    url: https://www.familysearch.org/ark:/61903/1:1:69Z1-QXPZ
+    type: index
+  - id: fs-MW1N-LGJ
+    title: "FamilySearch: 1920 census index — Hibbing, St. Louis Co., Minnesota, Martin Tellor household with Margaret Tellor (index)"
+    url: https://www.familysearch.org/ark:/61903/1:1:MW1N-LGJ
     type: index

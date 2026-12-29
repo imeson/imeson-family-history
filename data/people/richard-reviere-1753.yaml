@@ -78,11 +78,13 @@ facts:
     confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate
-  - type: Research note (possible daughter Lucinda)
-    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid $5.75 \"for attending on her Daughter Lucinda\" (P — possible unlisted daughter; needs second-reader check; no person file added)."
-    confidence: P
+  - type: Estate
+    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia was already named as a legatee in the January 1818 estate return; the earlier Lucinda reading is withdrawn."
+    confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate
+      - ga-vault-wilkes-reviere-richard-img10
+      - early-records-ga-wilkes-estates
   - type: Court
     text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822; Justices Johnson Welborn, John B. Lennard & James Render): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
     confidence: C
@@ -110,7 +112,6 @@ open_questions:
   - "Loose estate folders still unread at Georgia Archives RG 257-2-2: 1516 Reviere, Richard G.; 1517 Reviere, Wyatt (folder 1515 / Virtual Vault \"Reviere, Richard\" now cited)."
   - Whether he is the same Richard named as son and executor in John Riveer Sr.'s 1775 Lancaster Co., Virginia, will is unproven (U).
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U); Richard's 1818–1827 estate returns name Dicy, Holland, Harbert B., Cordelia, and John H., with no Milton.
-  - Second-reader check of the 9 Apr 1818 Lucinda receipt in the Virtual Vault estate file (P; no person file).
 notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C). Georgia Virtual Vault loose estate file confirms Dicy and Holland as executors and Holland/Harbert proportionate-share receipts (C)."
 sources:
   - lva-lancaster-reels
@@ -128,6 +129,7 @@ sources:
   - wolfe-riveer
   - ga-archives-wilkes-estates
   - ga-vault-wilkes-reviere-richard-estate
+  - ga-vault-wilkes-reviere-richard-img10
   - early-records-ga-wilkes-wills
   - early-records-ga-wilkes-estates
   - early-records-ga-wilkes-harris-1792
