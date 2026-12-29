@@ -3923,3 +3923,23 @@ sources:
     title: "Georgia Archives, drawer 241, box 71, Wilkes loose estate papers — Archilus Harris, 1792–94, transcription by Bob and Linda Ellis"
     url: "https://thegagenweb.com/gawilkes/Records/Estate_A-Harris.htm"
     type: record
+  - id: york-howden-guide
+    title: "Borthwick Institute, Guide to the Archive Collections, Howden and Howdenshire, How.PRT and How.MB"
+    url: "https://www.york.ac.uk/media/borthwick/documents/holdings/A%20Guide%20to%20the%20Archive%20Collections%20in%20the%20Borthwick%20Institute%20of%20Historical%20Research.pdf#page=147"
+    type: index
+  - id: york-howden-returns
+    title: "Borthwick Institute, Handlist of Parish Register Transcripts, Howden, marginal numbers 575–577"
+    url: "https://www.york.ac.uk/media/borthwick/documents/holdings/Handlist%20of%20Parish%20Register%20Transcripts.pdf#page=57"
+    type: index
+  - id: york-bond-films
+    title: "Borthwick Institute, Marriage Bonds, Key to Microfilms, Archbishop and Howdenshire sections"
+    url: "https://www.york.ac.uk/media/borthwick/documents/3.1.8.5mar.pdf#page=9"
+    type: index
+  - id: york-probate-films
+    title: "Borthwick Institute, Probate Records, Key to Microfilms, Howden"
+    url: "https://www.york.ac.uk/media/borthwick/documents/3.1.8.4prob.pdf#page=28"
+    type: index
+  - id: perth-immerson-location
+    title: "Perth Historical Society, Civilian settler ship lists, Richard Immerson, Drummond concession 1 lot 8, both listings"
+    url: "https://perthhs.org/documents/civilian-settler-shiplists-1816-1819-web.pdf#page=2"
+    type: index
