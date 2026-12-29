@@ -9,6 +9,10 @@ birth:
   place: Saint-Jouin, Rouen, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1709"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 6 Jan 1709
   place: Charlesbourg, Quebec

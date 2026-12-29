@@ -9,6 +9,10 @@ birth:
   place: Saint-Laurent, Paris, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1725"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 20 Jan 1725
   confidence: P

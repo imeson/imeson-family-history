@@ -9,6 +9,10 @@ birth:
   place: Saint-Étienne, Brie-Comte-Robert, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1680"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 10 Feb 1680
   place: Saint-Thomas (Montmagny), Quebec

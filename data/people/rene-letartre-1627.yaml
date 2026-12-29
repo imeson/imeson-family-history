@@ -8,6 +8,10 @@ birth:
   date: "1627"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1699"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 2 Sep 1699
   place: L’Ange-Gardien, Quebec

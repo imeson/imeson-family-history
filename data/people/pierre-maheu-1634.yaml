@@ -8,6 +8,10 @@ birth:
   date: "1634"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1717"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 13 May 1717
   place: Beauport, Quebec

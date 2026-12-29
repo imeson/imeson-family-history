@@ -4,6 +4,10 @@ name: Jean Guyon
 sex: M
 living: false
 confidence: P
+death:
+  date: "1663"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: May 1663
   place: Québec

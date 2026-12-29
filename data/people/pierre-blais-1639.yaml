@@ -9,6 +9,10 @@ birth:
   place: Diocese of Angoulême, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1700"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 18 Feb 1700
   place: Saint-Jean, Île d’Orléans

@@ -849,7 +849,11 @@ origins:
     - 'Alexanderhilf'
     - 'Waterloo'
   labels:
-    fr: { label: French origin (Waldensian/Huguenot), region: French (Waldensian/Huguenot) }
+    fr:
+      label: French origin (Waldensian/Huguenot)
+      region: French (Waldensian/Huguenot)
+      # Used only when the person or an ancestor has one of these places; other French lines get "French origin".
+      only_from: [Abriès, Queyras, Dauphiné, Les Meyriès, Schönenberg, Dürrmenz]
 
 # Migrations map: page description and zoom buttons.
 map:

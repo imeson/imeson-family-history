@@ -8,6 +8,10 @@ birth:
   date: about 1620
   confidence: P
   sources: [tanguay-v1, dcb-desportes]
+death:
+  date: 24 Jun 1675
+  confidence: P
+  sources: [dcb-desportes]
 parents:
   father: pierre-desportes
   mother: francoise-langlois

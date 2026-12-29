@@ -9,6 +9,10 @@ birth:
   place: Saint-Germain-l’Auxerrois, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1688"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 12 Jan 1688
   place: Sainte-Famille, Île d’Orléans

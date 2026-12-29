@@ -4,6 +4,10 @@ name: Marie (Rose) Turcot
 sex: F
 living: false
 confidence: P
+death:
+  date: "1711"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 20 Jun 1711
   place: Charlesbourg, Quebec

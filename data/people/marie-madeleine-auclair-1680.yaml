@@ -9,6 +9,10 @@ birth:
   place: Québec
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1711"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 9 Jun 1711
   confidence: P

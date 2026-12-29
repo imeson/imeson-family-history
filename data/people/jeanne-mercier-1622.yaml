@@ -8,6 +8,10 @@ birth:
   date: "1622"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1687"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 14 Dec 1687
   place: Sainte-Anne-de-Beaupré, Quebec

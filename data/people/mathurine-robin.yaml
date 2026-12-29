@@ -4,6 +4,10 @@ name: Mathurine (Robin) Guyon
 sex: F
 living: false
 confidence: P
+death:
+  date: "1662"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 17 Apr 1662
   confidence: P

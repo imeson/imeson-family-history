@@ -9,6 +9,10 @@ birth:
   place: Bois-Guillaume, Rouen, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1686"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 31 Aug 1686
   place: Québec

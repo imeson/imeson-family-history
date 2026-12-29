@@ -8,6 +8,10 @@ birth:
   date: "1626"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1694"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 23 Feb 1694
   confidence: P

@@ -8,6 +8,10 @@ birth:
   date: "1647"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1711"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 22 Apr 1711
   place: Sainte-Foy, Quebec

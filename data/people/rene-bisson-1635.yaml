@@ -9,6 +9,10 @@ birth:
   place: Diocese of Poitiers, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1708"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 21 Mar 1708
   confidence: P

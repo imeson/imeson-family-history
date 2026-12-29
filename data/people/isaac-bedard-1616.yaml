@@ -9,6 +9,10 @@ birth:
   place: Paris, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1689"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 15 Jan 1689
   place: Charlesbourg, Quebec

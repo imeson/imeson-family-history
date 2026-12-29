@@ -4,6 +4,10 @@ name: Anne (Cloutier) Drouin
 sex: F
 living: false
 confidence: P
+death:
+  date: "1648"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 3 Feb 1648
   confidence: P

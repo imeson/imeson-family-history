@@ -9,6 +9,10 @@ birth:
   place: Fécamp, Normandy, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1683"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 7 Aug 1683
   place: Québec

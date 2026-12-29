@@ -9,6 +9,10 @@ birth:
   place: Beuzeville, Normandy, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1708"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 22 Dec 1708
   place: Sainte-Anne-de-Beaupré, Quebec

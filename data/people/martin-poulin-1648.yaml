@@ -9,6 +9,10 @@ birth:
   place: Québec
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1710"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 16 Jan 1710
   place: Sainte-Anne-de-Beaupré, Quebec

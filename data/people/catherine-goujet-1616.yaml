@@ -9,6 +9,10 @@ birth:
   place: Thury, Normandy, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1679"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 9 Apr 1679
   confidence: P

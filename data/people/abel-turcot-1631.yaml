@@ -9,6 +9,10 @@ birth:
   place: Mouilleron, Poitou, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1687"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 17 Sep 1687
   place: Sainte-Famille, Île d’Orléans

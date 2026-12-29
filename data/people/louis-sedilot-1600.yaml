@@ -9,6 +9,10 @@ birth:
   place: Montreuil, Picardy, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1672"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 25 Jan 1672
   place: Québec

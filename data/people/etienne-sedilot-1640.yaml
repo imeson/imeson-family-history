@@ -8,6 +8,10 @@ birth:
   date: 9 Sep 1640
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1688"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 10 Nov 1688
   confidence: P

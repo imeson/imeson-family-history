@@ -9,6 +9,10 @@ birth:
   place: Notre-Dame de Cogne, La Rochelle, France
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1710"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 21 Nov 1710
   place: Charlesbourg, Quebec

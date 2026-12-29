@@ -8,6 +8,10 @@ birth:
   date: "1630"
   confidence: P
   sources: [tanguay-v1]
+death:
+  date: "1708"
+  confidence: P
+  sources: [tanguay-v1]
 burial:
   date: 20 Apr 1708
   place: L’Ancienne-Lorette, Quebec
