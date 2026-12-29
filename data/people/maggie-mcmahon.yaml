@@ -1,6 +1,6 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: maggie-mcmahon
-name: Maggie (Margueritte) (McMahon) Tellor
+name: Margaret "Maggie" (McMahon) Tellor
 sex: F
 living: false
 confidence: C
@@ -54,7 +54,7 @@ facts:
     confidence: P
     sources:
       - fs-69Z1-QXPZ
-notes: "Daughter of Patrick McMahon and Nora Mulvahill. Married name Tellor; spouse Martin Tellor named in text only (no person file). Birth refined to 3 Nov 1884, death 9 Nov 1972 in Hennepin Co., Minnesota, and burial at Maple Hill, Hibbing, from index records (P). Lived in Hibbing in 1920 (P)."
+notes: "Daughter of Patrick McMahon and Nora Mulvahill. Married name Tellor; spouse Martin Tellor. Birth 3 Nov 1884, death 9 Nov 1972 in Hennepin Co., Minnesota, and burial at Maple Hill, Hibbing, from index records (P). Lived in Hibbing in 1920 (P)."
 sources:
   - fs-MLP1-C55
   - fs-MSMV-L1Y

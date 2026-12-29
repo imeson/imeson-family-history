@@ -79,7 +79,7 @@ facts:
     sources:
       - ga-vault-wilkes-reviere-richard-estate
   - type: Estate
-    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia was already named as a legatee in the January 1818 estate return; the earlier Lucinda reading is withdrawn."
+    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia was already named as a legatee in the January 1818 estate return."
     confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate

@@ -16,7 +16,7 @@ spouses:
   - person: maria-johansdotter-1784
 facts:
   - type: Occupation
-    text: "Drummer (trumslagare / trumslagare abbreviated), named on the 17 Aug 1810 Malmbäck baptism of daughter Maja Lena and in the Skärstad household books at Staffanstorp."
+    text: "Drummer (trumslagare), named on the 17 Aug 1810 Malmbäck baptism of daughter Maja Lena and in the Skärstad household books at Staffanstorp."
     confidence: C
     sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
   - type: Residence
@@ -24,7 +24,7 @@ facts:
     confidence: C
     sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
   - type: Children
-    text: "Other children listed in the Staffanstorp household books (text only, no person files): Carl Magnus b. 1805; Anna Stina b. 1807; Elisabeth b. 1813; Johannes b. 2 Jul 1816; Isac b. 11 Aug 1819; twins Fredric and Hedvig b. 15 Jun 1822; later Brita Sophia b. 14 Nov 1826 and Anders Gustaf b. 19 Aug 1829."
+    text: "Other children listed in the Staffanstorp household books: Carl Magnus b. 1805; Anna Stina b. 1807; Elisabeth b. 1813; Johannes b. 2 Jul 1816; Isac b. 11 Aug 1819; twins Fredric and Hedvig b. 15 Jun 1822; later Brita Sophia b. 14 Nov 1826 and Anders Gustaf b. 19 Aug 1829."
     confidence: C
     sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
 notes: "Confirmed father (C) of Maja Lena Björklund. Drummer. Born 1774 in Forserum per the household books. Family moved from Forserum to Staffanstorp, Skärstad, in 1814. Also written L. M. Björklund."

@@ -7,7 +7,6 @@ confidence: C
 also_known_as:
   - Isaac Ambrosius Ludwig (Fleischhauer)
   - Isaak Ambrosius Ludwig
-  - Paul Ambrosius Ludwig
 birth:
   date: 18 Aug 1768
   place: Asch, Bohemia
@@ -37,7 +36,5 @@ facts:
     text: "Master butcher and citizen (Bürger und Fleischhauer) of Asch, Bohemia, named on the Nov 1791 marriage, the 12 Mar 1795 baptism of daughter Anna Catharina, the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin, and the 20 Aug 1820 marriage of eldest legitimate daughter Anna Katharina Margaretha Ludwig. Already deceased (weil.) by 5 Oct 1817."
     confidence: C
     sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]
-conflicts:
-  - "Earlier files used the forename Paul. The 1791 marriage, 1795 baptism, 1817 baptism, and 1820 marriage all read Isaac / Isaak Ambrosius Ludwig (C). The id paul-ambrosius-ludwig is kept for link stability."
-notes: "Confirmed father (C) of Anna Katharina Margaretha Ludwig. Name corrected from Paul to Isaac Ambrosius Ludwig. Married Eleonora Catharina Ploß in November 1791 in Asch (C; probably 8 Nov, P). Probable birth 18 Aug 1768 (P) from a baptism that names only Isaac, son of tailor Andreas Ludwig. Deceased by 5 Oct 1817. Later marginal birth and death dates on the marriage entry are unverified and are not used."
+notes: "Confirmed father (C) of Anna Katharina Margaretha Ludwig. Married Eleonora Catharina Ploß in November 1791 in Asch (C; probably 8 Nov, P). Probable birth 18 Aug 1768 (P) from a baptism that names only Isaac, son of tailor Andreas Ludwig. Deceased by 5 Oct 1817."
 sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]

@@ -25,16 +25,16 @@ facts:
     confidence: P
     sources: [ra-fryele-c3-1818-stina-cajsa]
   - type: Household
-    text: "Fryele A I/5 p. 14: wife Maja Catharina Gummesdotter, born 1797. The patronymic is written Gummesdotter (C), correcting an earlier Jönsdotter reading. She came from Tofteryd in 1817 (P)."
+    text: "Fryele A I/5 p. 14: wife Maja Catharina Gummesdotter, born 1797. She came from Tofteryd in 1817 (P)."
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1814]
   - type: Death
-    text: "Fryele A I/5, 1819–1823, p. 254: the earlier household row is struck through; remark that Maja Catharina Gummesdotter died in August 1819 (C). The day is not used."
+    text: "Fryele A I/5, 1819–1823, p. 254: Maja Catharina Gummesdotter died in August 1819 (C)."
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1819]
   - type: Residence
     text: Associated with Mjöhult, Fryele, Jönköping, Sweden, when daughter Stina Cajsa was born in July 1818.
     confidence: P
     sources: [ra-fryele-c3-1818-stina-cajsa]
-notes: "Probable mother (P) of Stina Cajsa Håkansdotter of Fryele. Name corrected to Maja Catharina Gummesdotter. Born 1797; died August 1819. Came from Tofteryd in 1817 (P). File id maja-catharina-mjohult is kept for link stability."
+notes: "Probable mother (P) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819. Came from Tofteryd in 1817 (P)."
 sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]

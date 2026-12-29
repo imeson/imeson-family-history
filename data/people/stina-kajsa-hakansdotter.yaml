@@ -32,7 +32,7 @@ spouses:
       sources: [fs-LX77-2PS]
 facts:
   - type: Birth register
-    text: "Fryele C/3 (1785–1849), C0021479, image 79, left page, top entry: child Stina Cajsa at Mjöhult (P); father Håkan Jönsson; mother Maja Catharina (no patronymic on this entry). The birth day probably reads 29 Jul 1818 (P), baptised 30 Jul 1818 (C). An earlier reading of 28 Jul is not confirmed by this re-read."
+    text: "Fryele C/3 (1785–1849), C0021479, image 79, left page, top entry: child Stina Cajsa at Mjöhult (P); father Håkan Jönsson; mother Maja Catharina (no patronymic on this entry). The birth day probably reads 29 Jul 1818 (P), baptised 30 Jul 1818 (C)."
     confidence: C
     sources: [ra-fryele-c3-1818-stina-cajsa]
   - type: Household

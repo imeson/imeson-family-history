@@ -70,8 +70,6 @@ facts:
     confidence: C
     sources:
       - michiganology-dickinson-dc-1930-1931-neg
-conflicts:
-  - "Immigration year: 1920 census gives 1868 and naturalization 1872; earlier census years differ and are not used to replace the 1920 reading."
 open_questions:
   - Irish county of origin (County Kerry remains a U Find a Grave / obituary lead; the Shanagolden, Co. Limerick tree link is unsupported), and marriage.
 sources:
