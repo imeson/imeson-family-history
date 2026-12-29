@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharina-ploss
+name: Catharina (maiden name unknown) Ploß
+sex: F
+living: false
+confidence: C
+death:
+  date: before Mar 1795
+  confidence: C
+  sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
+spouses:
+  - person: johann-erhardt-ploss
+facts:
+  - type: Baptism register (granddaughter)
+    text: "Named as maternal grandmother — the late Catharina — on the 12 Mar 1795 Asch Evangelical baptism of Anna Catharina Ludwig, daughter of Isaac Ambrosius Ludwig and Eleonora née Ploß of Neuberg (Aš-evangelická 06, p. 115, #29). Already deceased (weil.) by that date. Maiden surname on the entry is unresolved and is not published."
+    confidence: C
+    sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
+  - type: Origin
+    text: "Probably from Wildenau (P), as written after her given name on the 1795 baptism."
+    confidence: P
+    sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
+notes: "Confirmed mother (C) of Eleonora (Ploß) Ludwig. Maiden name unknown. Died before March 1795. Probably from Wildenau (P)."
+sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
+open_questions:
+  - Recover her maiden surname from a Neuberg or Asch marriage or burial; the 1795 baptism reading is unresolved.

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-andreas-ludwig
+name: Johann Andreas Ludwig
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Andreas Ludwig
+facts:
+  - type: Marriage register (son)
+    text: "Named as father — master Johann Andreas Ludwig, citizen of Asch — on the Nov 1791 Asch Evangelical marriage of son Isaac Ambrosius Ludwig to Eleonora Catharina Ploß (Aš-evangelická 04, p. 615, #62). His trade is written in a form read as tailor (Schneider); that trade is probable (P) on this entry."
+    confidence: C
+    sources: [pf-asch-ev-04-1791-ludwig-ploss]
+  - type: Occupation
+    text: "Citizen of Asch. Probably a tailor (P): the 1791 marriage writes the trade as a Schneider form, and the 18 Aug 1768 Asch baptism of a son named only Isaac names master Andreas Ludwig, citizen and tailor of Asch."
+    confidence: P
+    sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig]
+notes: "Confirmed father (C) of Isaac Ambrosius Ludwig on the Nov 1791 Asch marriage. Citizen of Asch; probably a tailor (P)."
+sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig]

@@ -10,32 +10,37 @@ also_known_as:
   - Catharina née Ludwig
   - Katharina Ludwig
   - Anna Katharina Margaretha Ludwig
+  - Anna Catharina Ludwig
 birth:
-  date: about 1789
+  date: 12 Mar 1795
   place: Asch, Bohemia
-  confidence: C
-  sources: [pf-asch-ev-10-1818-reiner-ludwig]
+  confidence: P
+  sources: [pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig]
 parents:
   father: paul-ambrosius-ludwig
   mother: eleonora-ploss
   confidence: C
-  sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
+  sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-06-1795-anna-catharina-ludwig]
 spouses:
   - person: karl-reiner
     marriage:
-      date: 15 Nov 1818
+      date: 20 Aug 1820
       place: Asch, Bohemia (Evangelical / Protestant)
       confidence: C
       sources: [pf-asch-ev-10-1818-reiner-ludwig]
 facts:
+  - type: Baptism (probable)
+    text: "Aš-evangelická 06, p. 115, #29: a Ludwig daughter born 12 Mar 1795 and baptised 13 Mar in Asch; the name was corrected to Anna Catharina. Father Isaac Ambrosius Ludwig, citizen and butcher; mother Eleonora née Ploß of Neuberg. Identity with the 1820 bride is probable (P): the parents match, but the baptismal name has no Margaretha and the later marriage age disagrees by about a year."
+    confidence: P
+    sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
   - type: Marriage
-    text: "Aš-evangelická 10, p. 36, #32 (15 Nov 1818): Anna Katharina Margaretha Ludwig, age 29 (implies birth about 1789), youngest legitimate daughter of the late Bürger und Fleischhauer Paul Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg (Podhradí), married Carl Friedrich Reiner."
+    text: "Aš-evangelická 10, p. 406, #32 (20 Aug 1820): Anna Katharina Margaretha Ludwig, age 24 (implies birth about 1796), eldest legitimate daughter of the late Bürger und Fleischhauer Isaac Ambrosius Ludwig of Asch and Eleonora née Ploß of Neuberg (Podhradí), married Carl Friedrich Reiner. Marriage index lists page 406."
     confidence: C
-    sources: [pf-asch-ev-10-1818-reiner-ludwig]
+    sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1820-marriage-index]
   - type: Baptism register (daughter)
-    text: "Named as mother of illegitimate daughter Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (Aš-evangelická 10, p. 117, #102) — 13 months before her 15 Nov 1818 wedding to Carl Friedrich Reiner."
+    text: "Named as mother of daughter Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (Aš-evangelická 10, p. 119, #102). The entry is marked Unehel. and the father column is blank. The later 1820 marriage and 1844 marriage of Sophia support Carl Friedrich Reiner as father. The baptism is about 2 years 10 months before the 20 Aug 1820 wedding."
     confidence: C
-    sources: [pf-asch-ev-10-1817-sophia-ludwig]
+    sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1817-birth-index]
   - type: Marriage register (daughter)
     text: "Named as mother — Katharina née Ludwig of Asch — in the 1844 Asch Evangelical marriage of eldest daughter Sophia Reiner to Johann Wunderlich (Aš-evangelická 28, folio 30, entry 9). Confirms the Ludwig surname (C)."
     confidence: C
@@ -44,5 +49,7 @@ facts:
     text: "Named as maternal grandmother — Catharina née Ludwig of Asch — on the 1848 Asch Evangelical baptism of Anna Katharina Wunderlich (Aš-evangelická 14, folio 381, entry 66)."
     confidence: C
     sources: [pf-asch-ev-14-1848-anna-katharina]
-notes: "Confirmed (C) as Anna Katharina Margaretha Ludwig on her 15 Nov 1818 Asch Evangelical marriage; mother of Sophia (Reiner) Wunderlich (C). Spelling Anna Katharina Margaretha (1818) / Katharina (1844) / Catharina (1848). Birth about 1789 from age 29 at marriage (C)."
-sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]
+conflicts:
+  - "Birth kept as 12 Mar 1795 (P) from the Asch baptism that names the same parents. The 20 Aug 1820 marriage gives age 24, which implies birth about 1796. The baptismal name was corrected to Anna Catharina; later records use Anna Katharina Margaretha."
+notes: "Confirmed (C) as Anna Katharina Margaretha Ludwig on her 20 Aug 1820 Asch Evangelical marriage; mother of Sophia (Reiner) Wunderlich (C). Displayed birth 12 Mar 1795 (P). Spelling Anna Katharina Margaretha (1820) / Katharina (1844) / Catharina (1848). Eldest daughter of Isaac Ambrosius Ludwig and Eleonora née Ploß."
+sources: [pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1820-marriage-index, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1817-birth-index, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina]

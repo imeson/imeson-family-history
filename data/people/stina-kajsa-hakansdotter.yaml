@@ -32,9 +32,13 @@ spouses:
       sources: [fs-LX77-2PS]
 facts:
   - type: Birth register
-    text: "Fryele C/3 (1785–1849), C0021479, image 79, left page, top entry: child Stina Cajsa, born 28 Jul 1818 (C); place Mjöhult (P); father Håkan Jönsson (\"af sold…\" into gutter — possible discharged soldier, P/U); mother Maja Catharina (no patronymic or mother's age visible, P)."
+    text: "Fryele C/3 (1785–1849), C0021479, image 79, left page, top entry: child Stina Cajsa at Mjöhult (P); father Håkan Jönsson; mother Maja Catharina (no patronymic on this entry). The birth day probably reads 29 Jul 1818 (P), baptised 30 Jul 1818 (C)."
     confidence: C
     sources: [ra-fryele-c3-1818-stina-cajsa]
+  - type: Household
+    text: "Fryele A I/5, 1819–1823, p. 254: daughter Stina Cajsa, 1818 30/7, Mjöhult — the household book gives the baptism day, not a separate birth day."
+    confidence: C
+    sources: [ra-fryele-ai5-mjohult-1819]
   - type: Residence
     text: "Household at Boarp, Tofteryd parish, Jönköping County, Småland, Sweden, with husband Håkan Johansson (A I/18 p. 36; A I/20 p. 38; also named on Gustaf's 1851 birth, C I/4 image 83)."
     confidence: C
@@ -52,12 +56,14 @@ facts:
     confidence: C
     sources: [ra-tofteryd-c4-gustaf-1851]
   - type: Death
-    text: "Tofteryd C I/5 (1861–1874), Död- och begravningsbok 1863, p. 167, entry no. 21, image 88: \"Håkansdr Stina Caisa, H. Eg:s Hustr. Boarp\" (farm owner's wife); died 29 Sep 1863, buried 11 Oct 1863, married (Gift), age 45 years, 2 months, 1 day (calculates back to 28 Jul 1818, supporting the displayed birth date over A I/18's 28 Nov 1818), cause of death Lungsot (tuberculosis), household folio 55."
+    text: "Tofteryd C I/5 (1861–1874), Död- och begravningsbok 1863, p. 167, entry no. 21, image 88: \"Håkansdr Stina Caisa, H. Eg:s Hustr. Boarp\" (farm owner's wife); died 29 Sep 1863, buried 11 Oct 1863, married (Gift), age 45 years, 2 months, 1 day (calculates back to 28 Jul 1818), cause of death Lungsot (tuberculosis), household folio 55."
     confidence: C
     sources: [ra-tofteryd-ci5-death-stina-1863]
 conflicts:
-  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M and now confirmed C by Fryele C/3 image 79). Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Exact age at death on Tofteryd C I/5 (45y 2m 1d on 29 Sep 1863) calculates directly to 28 Jul 1818, matching Fryele C/3 and supporting the displayed date over A I/18's 28 Nov 1818. Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819."
+  - "Birth date kept as 28 Jul 1818 (displayed; FamilySearch tree LX77-L4M and the age at death on Tofteryd C I/5). Fryele C/3 image 79 probably reads born 29 Jul 1818 and baptised 30 Jul 1818 (P for the birth day); it does not confirm 28 Jul. The 1819–1823 Fryele household book gives 30 Jul 1818. Tofteryd A I/18 p. 36 gives 28 Nov 1818 (month/year C; day P). Exact age at death on Tofteryd C I/5 (45y 2m 1d on 29 Sep 1863) calculates to 28 Jul 1818. Age 32 on Gustaf's 6 Nov 1851 birth record supports birth about 1818–1819."
   - "Birthplace: FamilySearch tree had Tofteryd; A I/18 gives Fryeled/Fryele (C). Place kept as Fryele (parish). Fryele C/3 places the birth at Mjöhult (P) within Fryele."
   - "Death date kept as 20 Sep 1863 (displayed; FamilySearch tree LX77-L4M, standing date-conflict rule). Primary Tofteryd death book C I/5 proves she died 29 Sep 1863 (buried 11 Oct 1863). The tree's \"20 Sep\" was likely misread from 29 or from entry no. 18's 20 Sep burial date on the same page."
-notes: "Mother of Gustaf Hackerson. Birth 28 Jul 1818 confirmed (C) on Fryele C/3; parents Håkan Jönsson and Maja Catharina are Probable (P) from the same entry. Also confirmed on Tofteryd C I/4 (1851 birth), A I/18–A I/20 Boarp household, and C I/5 death book (died 29 Sep 1863 of lungsot). Displayed death date kept as 20 Sep 1863 per standing date-conflict rule. Younger children Justina and Alfred appear in A I/20 only — not separate person pages."
-sources: [ra-fryele-c3-1818-stina-cajsa, ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]
+open_questions:
+  - Trace her from Fryele to Tofteryd.
+notes: "Mother of Gustaf Hackerson. Displayed birth kept as 28 Jul 1818. Fryele C/3 probably reads 29 Jul / baptised 30 Jul 1818; the 1819–23 household book gives 30 Jul. Parents Håkan Jönsson and Maja Catharina Gummesdotter are Probable (P). Also confirmed on Tofteryd C I/4 (1851 birth), A I/18–A I/20 Boarp household, and C I/5 death book (died 29 Sep 1863 of lungsot). Displayed death date kept as 20 Sep 1863 per standing date-conflict rule. Younger children Justina and Alfred appear in A I/20 only — not separate person pages."
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-tofteryd-ai18-boarp, ra-tofteryd-ai20-boarp, ra-tofteryd-c4-gustaf-1851, ra-tofteryd-ci5-death-stina-1863, fs-Q292-4XB8, fs-LX77-L4M, fs-LX77-2PS]

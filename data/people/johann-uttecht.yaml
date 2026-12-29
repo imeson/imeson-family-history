@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-uttecht
+name: Johann Uttecht
+sex: M
+living: false
+confidence: C
+facts:
+  - type: Occupation
+    text: "Tarutino colonist (Tarutiner Kolonist), named as father of Wilhelmine Uttecht on her 27 Nov 1859 Tarutino marriage to Samuel Sucko (main register fol. 48, #47)."
+    confidence: C
+    sources: [fs-tarutino-1859-suko-uttecht]
+  - type: Baptism register (daughter)
+    text: "Named as father — Johann Uttecht — on the 1840 Tarutino birth/baptism of Wilhelmine Uttecht, born 10 Aug 1840. The same entry names the mother as Louisa geb. Erdmann (P)."
+    confidence: C
+    sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
+notes: "Confirmed father (C) of Wilhelmine (Uttecht) Suko. Tarutino colonist. Mother of Wilhelmine, Louisa Erdmann, is a probable (P) lead."
+sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]

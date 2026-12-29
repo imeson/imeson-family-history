@@ -6,18 +6,27 @@ living: false
 confidence: P
 also_known_as:
   - Hakan Jonsson
+birth:
+  date: 5 Jun 1791
+  place: Mjöhult, Fryele, Jönköping, Sweden
+  confidence: C
+  sources: [ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
 spouses:
   - person: maja-catharina-mjohult
 facts:
   - type: Birth register (daughter)
-    text: "Named as father — \"Håkan Jönsson\" (followed by \"af sold…\" running into the gutter — possible discharged soldier, P/U) — in the Fryele birth/baptism entry for Stina Cajsa, born 28 Jul 1818 at Mjöhult (C/3, C0021479, image 79, left page, top entry)."
+    text: "Named as father — \"Håkan Jönsson\" — in the Fryele birth/baptism entry for Stina Cajsa at Mjöhult (C/3, C0021479, image 79, left page, top entry). The register probably reads born 29 Jul 1818 and baptised 30 Jul 1818 (P for the birth day)."
     confidence: P
     sources: [ra-fryele-c3-1818-stina-cajsa]
   - type: Residence
-    text: Associated with Mjöhult, Fryele, Jönköping, Sweden, when daughter Stina Cajsa was born in July 1818 (place P from the register reading).
-    confidence: P
-    sources: [ra-fryele-c3-1818-stina-cajsa]
-notes: "Probable father (P) of Stina Cajsa Håkansdotter (b. 28 Jul 1818) of Fryele. Named with mother Maja Catharina on the Fryele C/3 entry; the \"af sold…\" note is incomplete in the gutter."
+    text: "Household at Mjöhult, Fryele, Jönköping, Sweden. Born 5 Jun 1791; the 1819–1823 book gives birthplace Mjöhult."
+    confidence: C
+    sources: [ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
+  - type: Household
+    text: "Fryele A I/5 p. 14: Håkan Jönsson, born 5 Jun 1791, with wife Maja Catharina Gummesdotter, born 1797, and daughter Stina Cajsa. By the 1819–1823 book (p. 254) he had a second wife, Maja Catharina Johansdotter, born 1798. First wife Maja Catharina Gummesdotter died August 1819."
+    confidence: C
+    sources: [ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
+notes: "Probable father (P) of Stina Cajsa Håkansdotter of Fryele. Born 5 Jun 1791 at Mjöhult, Fryele. First wife Maja Catharina Gummesdotter; by 1819–23 a second wife, Maja Catharina Johansdotter."
 open_questions:
-  - Clarify the truncated "af sold…" note (discharged soldier?) and find his birth and parents in Fryele household books.
-sources: [ra-fryele-c3-1818-stina-cajsa]
+  - Find his parents in Fryele household books.
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]

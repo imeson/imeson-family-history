@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-johansdotter-1784
+name: Maria Johansdotter
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Maria Johannesdotter
+  - Maria Johansdotter (Björklund)
+birth:
+  date: 1784
+  place: Gränna, Jönköping, Sweden
+  confidence: C
+  sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+spouses:
+  - person: lars-magnus-bjorklund
+facts:
+  - type: Baptism register (daughter)
+    text: "Named as mother — wife Maria Johansdotter — on the 17 Aug 1810 Malmbäck baptism of daughter Maja Lena, baptised 19 Aug 1810."
+    confidence: C
+    sources: [ra-malmback-c1-1810-maja-lena]
+  - type: Residence
+    text: "Listed as wife of L. M. Björklund at Staffanstorp, Skärstad, born 1784 in Grenna (Gränna). The family had moved from Forserum to Staffanstorp in 1814."
+    confidence: C
+    sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+  - type: Children
+    text: "Other children listed with her in the Staffanstorp household books: Carl Magnus b. 1805; Anna Stina b. 1807; Elisabeth b. 1813; Johannes b. 2 Jul 1816; Isac b. 11 Aug 1819; twins Fredric and Hedvig b. 15 Jun 1822; later Brita Sophia b. 14 Nov 1826 and Anders Gustaf b. 19 Aug 1829."
+    confidence: C
+    sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+notes: "Confirmed mother (C) of Maja Lena Björklund. Also written Maria Johannesdotter. Born 1784 in Gränna (household books write Grenna)."
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]

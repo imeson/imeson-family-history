@@ -28,23 +28,27 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: P
       sources: [drefs-bess-185m, wikitree-sucko-2]
-    note: "Earlier marriage (new Roloff–Suko link); a second Samuel is possible."
+    note: "Earlier marriage (new Roloff–Suko link); a second Samuel is possible. The 1859 main register calls Samuel a widower, which supports an earlier marriage."
   - person: wilhelmine-uttecht
     marriage:
       date: 27 Nov 1859
       place: Tarutino, Bessarabia
       confidence: C
-      sources: [drefs-bess-185m, o3-bess185m]
+      sources: [fs-tarutino-1859-suko-uttecht, drefs-bess-185m, o3-bess185m]
 facts:
   - type: Birth record (index)
     text: "Odessa3 Bessarabia births 183x: 'Sucko, Samuel 5 Jul 1836 Tarutino Joachim Brunsch, Friederike'; baptised 11 Jul; film 1882646/2 p148 #217 (P)."
     confidence: P
     sources: [o3-bes183xb]
+  - type: Marriage
+    text: "Tarutino main marriage register 1859, fol. 48, #47: Samuel Sucko, Tarutino colonist and widower, age 22, born in Tarutino, married Wilhelmine Uttecht, legitimate unmarried daughter of Tarutino colonist Johann Uttecht, age 19, also born in Tarutino, on 27 Nov 1859."
+    confidence: C
+    sources: [fs-tarutino-1859-suko-uttecht]
   - type: Marriage (index)
-    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47 (P / C with Drefs)."
+    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47 (P / C with Drefs and the main register)."
     confidence: P
     sources: [o3-bess185m]
 conflicts:
   - "1990 printouts give birth 1835 and Justina dates 1837-1870; chart/site prefer 1836 and 1840-1871."
-notes: "Drefs Bessarabian marriage index confirms Samuel Sucko × Wilhelmine Uttecht, 27 Nov 1859, Tarutino (C). An earlier 1855 marriage to Julianne Roloff appears in the same files (P)."
-sources: [drefs-bess-185m, o3-bess185m, o3-bes183xb, wikitree-sucko-2, fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]
+notes: "Tarutino main marriage register confirms Samuel Sucko × Wilhelmine Uttecht, 27 Nov 1859, both born in Tarutino; Samuel age 22 and a widower, Wilhelmine age 19 (C). An earlier 1855 marriage to Julianne Roloff appears in the same index files (P) and is consistent with the widower label."
+sources: [fs-tarutino-1859-suko-uttecht, drefs-bess-185m, o3-bess185m, o3-bes183xb, wikitree-sucko-2, fag-141418056, suko-roloff-1990-printouts, bonnie-roloff-ancestor-chart]

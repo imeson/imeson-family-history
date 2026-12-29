@@ -38,33 +38,46 @@ facts:
     confidence: C
     sources:
       - fs-MSMV-L1Y
+  - type: Census
+    text: "1920 Breen Township, Dickinson Co., Michigan: Patrick McMahon, age 80, immigrated 1868, naturalized 1872, farmer; Nora in the same household."
+    confidence: C
+    sources:
+      - fs-MZSG-Z5R
+      - fs-img-1920-breen-mcmahon
   - type: Residence
     text: "Pennsylvania stopover before Michigan: son James P. McMahon reported born Pennsylvania and aged 73 in the 1950 Breen Township household of brother John M. McMahon — Patrick & Nora lived in Pennsylvania ca. 1876–1877 before settling in Norway/Hardwood, Michigan (C)."
     confidence: C
     sources:
       - census1950-breen-mcmahon
   - type: Research note (PRONI Will Calendar negative)
-    text: "Pass 21: full paged PRONI Will Calendar searches returned no matching estate for Patrick McMahon (C for the negative search)."
+    text: "Full paged PRONI Will Calendar searches returned no matching estate for Patrick McMahon (C for the negative search)."
     confidence: C
     sources:
       - proni-will-calendar-search
   - type: Research note (County Kerry lead)
-    text: "Pass 22 U lead: Find a Grave memorial 125528496 quotes the Iron Mountain News obituary as \"County Caray, Ireland\" — likely a misreading of County Kerry, which Nora's memorial 125528520 also lists; names daughter Mrs. Martin Tellor/Tellro (Maggie). Unverified until a primary death record or the newspaper image is read (U)."
+    text: "Find a Grave memorial 125528496 quotes the Iron Mountain News obituary as \"County Caray, Ireland\" — likely a misreading of County Kerry, which Nora's memorial 125528520 also lists; names daughter Mrs. Martin Tellor/Tellro (Maggie). Unverified until a primary death record or the newspaper image is read (U)."
     confidence: U
     sources:
       - fag-125528496-patrick-mcmahon
       - fag-125528520-nora-mcmahon
+  - type: Research note (FamilySearch tree)
+    text: "A FamilySearch tree (9FWH-T53) links this Patrick to Shanagolden, Co. Limerick, with a baptism 9 Mar 1842 and parents Michael McMahon and Margaret McGrath. That link is unsupported by the records cited here (U)."
+    confidence: U
+    sources:
+      - fs-tree-9FWH-T53
   - type: Research note (Michiganology death-certificate negative)
-    text: "Pass 22: clean negative check of all 88 digitized 1930–1931 Dickinson County death certificates on Michiganology — no matching certificate image located for Patrick McMahon (C for the negative search)."
+    text: "Clean negative check of all 88 digitized 1930–1931 Dickinson County death certificates on Michiganology — no matching certificate image located for Patrick McMahon (C for the negative search)."
     confidence: C
     sources:
       - michiganology-dickinson-dc-1930-1931-neg
 open_questions:
-  - Irish county of origin (County Kerry remains a U Find a Grave / obituary lead), immigration and marriage.
+  - Irish county of origin (County Kerry remains a U Find a Grave / obituary lead; the Shanagolden, Co. Limerick tree link is unsupported), and marriage.
 sources:
   - census1950-breen-mcmahon
   - proni-will-calendar-search
   - fag-125528496-patrick-mcmahon
   - fag-125528520-nora-mcmahon
   - michiganology-dickinson-dc-1930-1931-neg
-
+  - fs-MZSG-Z5R
+  - fs-img-1920-breen-mcmahon
+  - fs-tree-9FWH-T53

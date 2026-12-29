@@ -42,11 +42,12 @@ facts:
     confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate
-  - type: Research note (possible daughter Lucinda)
-    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid $5.75 \"for attending on her Daughter Lucinda\" (P — possible unlisted daughter; needs second-reader check; no person file added)."
-    confidence: P
+  - type: Estate
+    text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia Reviere was already a known legatee of Richard."
+    confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate
+      - ga-vault-wilkes-reviere-richard-img10
   - type: Court
     text: "Wilkes Co. Court of Ordinary minutes, p. 66 (term beginning Monday, 4 Nov 1822): Holland Revier (written \"Revin\"), executor of Richard Revier deceased, petitioned for leave to sell the 270 acres in Wilkes County left to Richard's widow during her natural life \"who is dead.\" FamilySearch Film 163538, DGS 007701191, image 367 of 600."
     confidence: C
@@ -86,7 +87,7 @@ conflicts:
   - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dycy Gresham who married Dennis Paschal in 1820 need re-checking."
   - "Dycy Gresham married Dennis Paschal on 7 Sep 1820 under the surname Gresham (original register spelling Dycy, not Dyey); identity unknown (U)."
 open_questions:
-  - "Read the Wilkes estate papers of George Gresham Sr. (administrators William Oneal, John Gresham and Samuel Paschall; sale 22 Feb 1817) for a share paid to Dicey or to the Reviere heirs (Georgia Archives RG 257-2-2, folder 723)."
+  - "Read the Wilkes estate papers of George Gresham Sr. (administrators William Oneal, John Gresham and Samuel Paschall; sale 22 Feb 1817) for a share paid to Dicey or to the Reviere heirs (Georgia Archives RG 257-2-2, folder 724)."
   - Identify the Dicy Reviere who married James Thompson in 1819 and the Dycy Gresham who married Dennis Paschal in 1820 (original register images now cited; identity still unresolved).
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
 notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C). Original Wilkes Marriage Book images confirm the 1819 Thompson–Reviere and 1820 Paschal–Gresham entries (C for the images). Georgia Virtual Vault loose estate file confirms her as co-executor with Holland (C)."
@@ -95,6 +96,8 @@ sources:
   - wilkes-original-papers-fm
   - ga-archives-wilkes-estates
   - ga-vault-wilkes-reviere-richard-estate
+  - ga-vault-wilkes-reviere-richard-img10
+  - ga-archives-rg257-wilkes-inventory
   - early-records-ga-wilkes-wills
   - fs-LCTP-88Z
   - early-records-ga-wilkes-estates

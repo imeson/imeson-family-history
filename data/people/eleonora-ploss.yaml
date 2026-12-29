@@ -5,15 +5,35 @@ sex: F
 living: false
 confidence: C
 also_known_as:
+  - Eleonora Catharina Ploß
+  - Eleonora Catharina (Ploß) Ludwig
   - Eleonora née Ploß
   - Eleonora Ploßin
   - Eleonora Ploss
+parents:
+  father: johann-erhardt-ploss
+  mother: catharina-ploss
+  confidence: C
+  sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig]
 spouses:
   - person: paul-ambrosius-ludwig
+    marriage:
+      date: Nov 1791
+      place: Asch, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-04-1791-ludwig-ploss]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 04, p. 615, #62: Eleonora Catharina Ploß, daughter of master Johann Erhardt Ploß, miller and carpenter in Neuberg, married Isaac Ambrosius Ludwig, citizen and butcher of Asch, in November 1791 (C). The day is probably 8 Nov (P). The 1791 entry supplies the second given name Catharina."
+    confidence: C
+    sources: [pf-asch-ev-04-1791-ludwig-ploss]
+  - type: Baptism register (daughter)
+    text: "Named as mother — Eleonora née Ploß of Neuberg — on the 12 Mar 1795 Asch baptism of daughter Anna Catharina Ludwig (Aš-evangelická 06, p. 115, #29). The same entry names her father Johann Erhardt Ploß, miller and carpenter in Neuberg, and her late mother Catharina."
+    confidence: C
+    sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
   - type: Marriage register (daughter)
-    text: "Named as mother — Eleonora née Ploß (Ploßin) of Neuberg (Podhradí), Bohemia — in the 15 Nov 1818 Asch Evangelical marriage of youngest legitimate daughter Anna Katharina Margaretha Ludwig to Carl Friedrich Reiner, and on the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin (Aš-evangelická 10)."
+    text: "Named as mother — Eleonora née Ploß (Ploßin) of Neuberg (Podhradí), Bohemia — in the 20 Aug 1820 Asch Evangelical marriage of eldest legitimate daughter Anna Katharina Margaretha Ludwig to Carl Friedrich Reiner, and on the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin (Aš-evangelická 10)."
     confidence: C
     sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
-notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig on the 1817 Asch baptism and 1818 Asch marriage registers. Of Neuberg (Podhradí), Bohemia."
-sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
+notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig. Also named Eleonora Catharina Ploß on the Nov 1791 marriage. Of Neuberg (Podhradí), Bohemia. Parents Johann Erhardt Ploß and Catharina (maiden name unknown) confirmed (C). Married Isaac Ambrosius Ludwig in November 1791 in Asch (C; probably 8 Nov, P)."
+sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]

@@ -1,18 +1,63 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: maggie-mcmahon
-name: Maggie (Margueritte) McMahon
+name: Margaret "Maggie" (McMahon) Tellor
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Maggie McMahon
+  - Margueritte McMahon
+  - Margaret Tellor
+  - Mrs. Martin Tellor
 birth:
-  date: about 1884
+  date: 3 Nov 1884
   place: Michigan
-  confidence: C
+  confidence: P
   sources:
+    - fs-V4CW-LPF
     - fs-MSMV-L1Y
+death:
+  date: 9 Nov 1972
+  place: Hennepin Co., Minnesota
+  confidence: P
+  sources:
+    - fs-V4CW-LPF
+burial:
+  place: Maple Hill, Hibbing, Minnesota
+  confidence: P
+  sources:
+    - fs-69Z1-QXPZ
 parents:
   father: patrick-mcmahon
   mother: nora-mulvahill
   confidence: C
+spouses:
+  - name: Martin Tellor
+facts:
+  - type: Census
+    text: "1900 Stambaugh, Iron Co.: Maggie, age 16, in the household of Patrick and Nora McMahon."
+    confidence: C
+    sources:
+      - fs-MSMV-L1Y
+  - type: Census
+    text: "1920 Hibbing, St. Louis Co., Minnesota: Margaret in the household of Martin Tellor (index)."
+    confidence: P
+    sources:
+      - fs-MW1N-LGJ
+  - type: Death (index)
+    text: "Minnesota death index: Margaret Tellor, born 3 Nov 1884, died 9 Nov 1972 in Hennepin Co., Minnesota; mother Mulvahill (index only)."
+    confidence: P
+    sources:
+      - fs-V4CW-LPF
+  - type: Burial (index)
+    text: "Find a Grave index: buried at Maple Hill, Hibbing (index only)."
+    confidence: P
+    sources:
+      - fs-69Z1-QXPZ
+notes: "Daughter of Patrick McMahon and Nora Mulvahill. Married name Tellor; spouse Martin Tellor. Birth 3 Nov 1884, death 9 Nov 1972 in Hennepin Co., Minnesota, and burial at Maple Hill, Hibbing, from index records (P). Lived in Hibbing in 1920 (P)."
 sources:
   - fs-MLP1-C55
+  - fs-MSMV-L1Y
+  - fs-V4CW-LPF
+  - fs-69Z1-QXPZ
+  - fs-MW1N-LGJ

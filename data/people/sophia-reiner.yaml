@@ -28,11 +28,11 @@ spouses:
       sources: [pf-asch-ev-28-1844-wunderlich-reiner]
 facts:
   - type: Baptism
-    text: "Aš-evangelická 10, p. 117, #102: Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (Evangelical); recorded as illegitimate daughter of Anna Katharina Margaretha Ludwig (later wife of Carl Friedrich Reiner). Godmother: Christiana Sophia Reinerin, eldest legitimate daughter of schoolmaster Johann Georg Reiner of Sächsisch Breitenfeld (future paternal aunt). Baptism is 13 months before her parents' 15 Nov 1818 wedding (C)."
+    text: "Aš-evangelická 10, p. 119, #102: Christiana Sophia Ludwigin, born 5 Oct 1817, baptised 12 Oct 1817 in Asch (Evangelical); marked Unehel.; mother Anna Katharina Margaretha Ludwig (later wife of Carl Friedrich Reiner). The father column is blank. Godmother: Christiana Sophia Reinerin, eldest legitimate daughter of schoolmaster Johann Georg Reiner of Sächsisch Breitenfeld (future paternal aunt). Birth index lists page 119. Baptism is about 2 years 10 months before the parents' 20 Aug 1820 wedding (C). Paternity of Carl Friedrich Reiner rests on the later marriage records."
     confidence: C
-    sources: [pf-asch-ev-10-1817-sophia-ludwig]
+    sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1817-birth-index]
   - type: Parents' marriage
-    text: "Parents Carl Friedrich Reiner and Anna Katharina Margaretha Ludwig married 15 Nov 1818 in Asch (Aš-evangelická 10, p. 36, #32) (C)."
+    text: "Parents Carl Friedrich Reiner and Anna Katharina Margaretha Ludwig married 20 Aug 1820 in Asch (Aš-evangelická 10, p. 406, #32) (C)."
     confidence: C
     sources: [pf-asch-ev-10-1818-reiner-ludwig]
   - type: Marriage
@@ -47,5 +47,5 @@ facts:
     text: "Named as mother — \"Sophia née Reiner\" of Asch, Bohemia — on the 1915 Texas death certificate of Anna Katharine / Katherine Mohr (state file 71352). Bridge from the Asch bride to the Texas mother remains P."
     confidence: P
     sources: [fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
-notes: "Confirmed (C) baptism as Christiana Sophia Ludwigin, born 5 Oct 1817 in Asch; later Sophia Reiner, daughter of Carl Friedrich Reiner and Anna Katharina Margaretha née Ludwig; married Johann Wunderlich 18 Feb 1844. Probable mother (P) of Texas Anna Katharine / Katherine (Wunderlich) Mohr via matching 26 Jun 1848 Asch birth and parents on her 1915 Texas death certificate. Displayed birth updated from the former \"about 1817–1818\" estimate to the confirmed baptism date (no conflicting exact displayed date)."
-sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]
+notes: "Confirmed (C) baptism as Christiana Sophia Ludwigin, born 5 Oct 1817 in Asch; later Sophia Reiner, daughter of Carl Friedrich Reiner and Anna Katharina Margaretha née Ludwig; married Johann Wunderlich 18 Feb 1844. The 1817 father column is blank; the father link is kept from later records. Probable mother (P) of Texas Anna Katharine / Katherine (Wunderlich) Mohr via matching 26 Jun 1848 Asch birth and parents on her 1915 Texas death certificate. Displayed birth updated from the former \"about 1817–1818\" estimate to the confirmed baptism date (no conflicting exact displayed date)."
+sources: [pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1817-birth-index, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-28-1844-wunderlich-reiner, pf-asch-ev-14-1848-anna-katharina, pf-asch-ev-14-1848-index, fs-tx-dc-katherine-mohr-1915, fs-tx-dc-katherine-mohr-1915-index]

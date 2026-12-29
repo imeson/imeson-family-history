@@ -11,28 +11,37 @@ birth:
   sources:
     - fs-tarutino-1840-wilhelmine-uttecht
     - fs-tarutino-1840-wilhelmine-uttecht-index
+parents:
+  father: johann-uttecht
+  confidence: C
+  sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht]
 spouses:
   - person: samuel-suko-1836
     marriage:
       date: 27 Nov 1859
       place: Tarutino, Bessarabia
       confidence: C
-      sources: [drefs-bess-185m, o3-bess185m]
+      sources: [fs-tarutino-1859-suko-uttecht, drefs-bess-185m, o3-bess185m]
 facts:
   - type: Baptism
-    text: "Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39: Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louisa geb. Erdmann (C for this Tarutino birth record). FamilySearch record ark:/61903/1:1:Q242-6ML2. Johann Uttecht and Louisa Erdmann are cited leads only — no Gen 6 person files yet."
+    text: "Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39: Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louisa geb. Erdmann (C for this Tarutino birth record). FamilySearch record ark:/61903/1:1:Q242-6ML2. Mother Louisa Erdmann remains a probable (P) lead."
     confidence: C
     sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
+  - type: Marriage
+    text: "Tarutino main marriage register 1859, fol. 48, #47: Wilhelmine Uttecht, legitimate unmarried daughter of Tarutino colonist Johann Uttecht, age 19, born in Tarutino, married Samuel Sucko, Tarutino colonist and widower, age 22, also born in Tarutino, on 27 Nov 1859."
+    confidence: C
+    sources: [fs-tarutino-1859-suko-uttecht]
   - type: Marriage (index)
-    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47. Index/compiled (P) until the unindexed 1859 marriage on film 1884093 is manually browsed; link of this Tarutino-born Wilhelmine to Samuel Suko therefore remains P."
+    text: "Odessa3 Bessarabia marriages 185x: Samuel Suko × Wilhelmine Uttecht, 27 Nov 1859; film 1884093/2 p87 #47. The main register now confirms the same marriage (C)."
     confidence: P
     sources: [o3-bess185m]
 conflicts:
   - "Ferdinand's 1940 WA death certificate names mother Justina Utecht; the 1859 Bessarabian marriage lists Wilhelmine Uttecht. Likely two given names (Wilhelmine Justina) or informant variation — keep both forms."
-notes: "Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both. 1840 Tarutino birth/baptism is confirmed (C); identity bridge to Samuel Suko's 1859 bride remains P pending the film browse. Parents Johann Uttecht and Louisa Erdmann are cited leads only — not yet separate person pages."
+notes: "Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both. 1840 Tarutino birth/baptism is confirmed (C). The 1859 Tarutino main register names her as the bride of Samuel Sucko, age 19, born in Tarutino (C). Father Johann Uttecht is confirmed (C). Mother Louisa Erdmann remains a probable (P) lead."
 sources:
   - fs-tarutino-1840-wilhelmine-uttecht
   - fs-tarutino-1840-wilhelmine-uttecht-index
+  - fs-tarutino-1859-suko-uttecht
   - fag-141418056
   - wa-death-ferdinand-suko
   - o3-bess185m
