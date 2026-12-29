@@ -24,8 +24,11 @@ death:
 parents:
   father: richard-reviere-1753
   mother: dicey-gresham
-  confidence: U
+  confidence: P
   sources:
+    - ga-lottery-1821-monroe
+    - early-records-ga-wilkes-lottery-1819
+    - geni-richard-riveer
     - fs-LZ5L-7CB
     - fs-LHSZ-5NX
 spouses:
@@ -74,6 +77,20 @@ facts:
     confidence: C
     sources:
       - cherokee-lottery-17-1
+  - type: Parentage (circumstantial)
+    text: "Richard Reviere's orphans, registered in Wilkes Co., won lot 240 in the 11th District of Monroe in the 1821 land lottery. That lot fell in Upson Co. when it was created in 1824, and Milton was living in Upson by 1830. The 1819 Wilkes lottery list also gives 'Reviere, Richard, orphs. of', so Richard left children under age that his published estate returns do not name. Milton, about 12 in 1821, fits. This raises the link to probable. No record found names him as Richard's son."
+    confidence: P
+    sources:
+      - ga-lottery-1821-monroe
+      - early-records-ga-wilkes-lottery-1819
+      - fs-XHGB-VDC
+  - type: Possible brothers
+    text: "Two other Riviere men lived in Upson Co.: Francis (about 1807-1881 in compiled trees), who married Jane Cosby and named a son John Milton (born 1834), and Thomas W. (died 1859), whose estate Francis helped administer. Compiled trees make all three sons of Richard and Dicey. Hickerson Cosby of Wilkes, Richard's associate in the 1790s, had a granddaughter Jane born about 1807, though nothing found proves she is Francis's wife. No record found states that the three men were brothers."
+    confidence: U
+    sources:
+      - geni-richard-riveer
+      - upson-pilot-riviere-1859
+      - cosby-andalusia-2011
   - type: Origin (circumstantial)
     text: "The families around Richard Reviere in Wilkes overlap with those around Milton's in-laws. Richard's neighbor on Rocky Creek in 1789 was George Gresham, and Herbert B. Reviere married Mary Gresham in 1822. A Thomas Gresham was surety for the 1807 estate of William Paschal Sr., from which Andrew Elliott, Milton's father-in-law, hired slaves. Milton, about 10 in 1816, would also fit the children 'some under age' in Richard's will. This makes the tree's claim more plausible, but no record names Milton as Richard's son."
     confidence: U
@@ -114,11 +131,17 @@ open_questions:
   - "Resolved (P): the 1860 Upson 'C M Riviere' household is that of Caroline M. (Andrews) Riviere, widow of Thomas W. Riviere, not Milton's family. Milton's death is now known: 6 Nov 1891, Muscogee Co., Georgia, testate (C)."
   - "Milton was alive and acting as executor in Upson Co. in 1862-1864."
   - "Best places to look for proof of his parents: the loose Wilkes estate papers of Richard Reviere (Georgia Archives RG 257-2-2, folder 1515) and of Richard G. and H. B. Reviere (folders 1516 and 1513). A receipt or division naming Milton would settle it."
-  - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is tree-only (U).
+  - "Trace the title to lot 240, 11th District (originally Monroe, then Pike, now Upson Co.), won by Richard Reviere's orphans in 1821. A grant, guardian's sale or deed signed by the heirs could name every child, Milton included. Look in the Georgia Archives grant books, Pike and Upson deed books, and the Wilkes guardian returns of 1819-1830."
+  - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is probable (P) on circumstantial evidence and compiled trees. Dicey as his mother depends on her being Richard's wife when Milton was born.
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
   - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household and the son named in his 1891 will, pending a record tying that son to Tyler)."
 sources:
+  - ga-lottery-1821-monroe
+  - early-records-ga-wilkes-lottery-1819
+  - geni-richard-riveer
+  - upson-pilot-riviere-1859
+  - cosby-andalusia-2011
   - cherokee-lottery-17-1
   - combs-wilkes-deed-1789
   - ga-archives-wilkes-estates
@@ -143,4 +166,4 @@ origin:
   flag: fr
   confidence: U
   label: French origin (Huguenot, via colonial Virginia c.1700)
-  reason: Deeper Lancaster Co., Virginia, Revere/Riveer Huguenot claim is U only; his own parents are tree-only (U).
+  reason: Deeper Lancaster Co., Virginia, Revere/Riveer Huguenot claim is U only; his own parents are probable (P), on circumstantial evidence.

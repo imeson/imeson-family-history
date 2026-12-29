@@ -3923,3 +3923,27 @@ sources:
     title: "Georgia Archives, drawer 241, box 71, Wilkes loose estate papers — Archilus Harris, 1792–94, transcription by Bob and Linda Ellis"
     url: "https://thegagenweb.com/gawilkes/Records/Estate_A-Harris.htm"
     type: record
+  - id: early-records-ga-wilkes-lottery-1819
+    title: "Davidson, Early Records of Georgia, vol. 1, Wilkes Co., land lottery of 1819, p. 330: Dicey Reviere, widow of Richard; orphans of Richard Reviere. Ancestry user transcription, read as a search extract"
+    url: "https://www.ancestry.com/community/viewusercontent.aspx?type=story&uid=00a9756f-0001-0000-0000-000000000000"
+    type: index
+  - id: ga-lottery-1821-monroe
+    title: "1821 Georgia land lottery, Monroe Co. drawers Q-Z, Monroe Co. GAGenWeb: Riviere, Richard (Orph), Wilkes, Willis's, lot 240, 11th District. Read as a search extract"
+    url: "https://sites.rootsweb.com/~gamonroe/land/1821qz.htm"
+    type: index
+  - id: ga-archives-lottery-1820-rules
+    title: "Georgia Archives, 1820 Land Lottery: who could draw, and how many draws"
+    url: "https://georgiaarchives.org/research/1820_land_lottery"
+    type: record
+  - id: geni-richard-riveer
+    title: "Geni: Richard Riveer (d. 1816 Wilkes Co., Georgia), children listed as Holland, Herbert B., Francis, Milton and Thomas W. Read as a search extract"
+    url: "https://www.geni.com/people/Richard-Riveer/6000000023907260695"
+    type: tree
+  - id: upson-pilot-riviere-1859
+    title: "Upson Pilot (Thomaston, Georgia), 26 Nov 1859, p. 3: estate notices of Thomas W. Riviere, by William C. Andrews and Francis Riviere. Read as a search extract"
+    url: "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034395/1859-11-26/ed-1/seq-3/ocr/"
+    type: newspaper
+  - id: cosby-andalusia-2011
+    title: "Andalusia Star-News, 16 Jul 2011: Cosby ancestors settled in Virginia, Georgia"
+    url: "https://andalusiastarnews.com/2011/07/16/cosby-ancestors-settled-in-virginia-georgia"
+    type: newspaper
