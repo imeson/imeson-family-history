@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-turcot-1688
+name: Jean Turcot
+sex: M
+living: false
+confidence: P
+birth:
+  place: Diocese of Luçon, Poitou, France
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: antoine-turcot
+  mother: jeanne-mandin
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-rose-turcot
+    marriage:
+      date: 12 Jan 1688
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Turcot, p. 576."
+sources: [tanguay-v1]

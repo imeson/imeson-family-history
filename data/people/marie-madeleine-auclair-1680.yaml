@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-auclair-1680
+name: Marie-Madeleine (Auclair) Bédard
+sex: F
+living: false
+confidence: P
+birth:
+  date: Oct 1680
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1711"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 9 Jun 1711
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: pierre-auclair-1679
+  mother: marie-madeleine-sedilot-1665
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Auclair; Bédard, p. 36. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

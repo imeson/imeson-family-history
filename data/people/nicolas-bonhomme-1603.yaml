@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nicolas-bonhomme-1603
+name: Nicolas Bonhomme dit Beaupré
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1603"
+  place: Fécamp, Normandy, France
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1683"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 7 Aug 1683
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: nicolas-bonhomme-fecamp
+  mother: marie-gayon
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: catherine-goujet-1616
+    marriage:
+      date: "1640"
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Bonhomme. Tanguay cites a marriage contract, not a church entry. He dates it 2 Sep 1640 here but 2 Sep 1637 in a footnote on Jean Nicolet, so only the year 1640 is shown."
+sources: [tanguay-v1]

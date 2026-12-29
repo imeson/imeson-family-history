@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-maheu-1666
+name: Charles Maheu
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1666"
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: pierre-maheu-1634
+  mother: jeanne-drouin-1647
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-charlotte-garnier-1667
+    marriage:
+      date: 26 Apr 1688
+      place: L’Ange-Gardien, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Maheu."
+sources: [tanguay-v1]

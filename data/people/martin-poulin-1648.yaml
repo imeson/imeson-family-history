@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martin-poulin-1648
+name: Martin Poulin
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 Oct 1648
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1710"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 16 Jan 1710
+  place: Sainte-Anne-de-Beaupré, Quebec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: claude-poulin-1615
+  mother: jeanne-mercier-1622
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: jeanne-barette-1668
+    marriage:
+      date: 21 Jan 1688
+      place: Sainte-Anne-de-Beaupré, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Poulain. Day-and-month birth dates in Tanguay are usually baptism dates."
+sources: [tanguay-v1]

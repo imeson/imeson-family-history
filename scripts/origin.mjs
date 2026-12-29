@@ -244,6 +244,12 @@ export function computeOrigins(people, originsDoc) {
       result = makeShow('fr', conf, 'born in the Waldensian refugee colony at Dürrmenz/Schönenberg to two Dauphiné/Waldensian parents', false);
     } else if (ownRegion === 'colony') {
       result = { status: 'colony', reason: 'born in a Waldensian refugee colony in Württemberg (Schönenberg/Dürrmenz); German vs Waldensian-French origin is ambiguous' };
+    } else if (ownRegion === 'ca-qc' && (fShow || mShow) && [fShow, mShow].every((o) => !o || o.flag === 'fr' || o.flag === 'ca-qc')
+      && [fShow, mShow].some((o) => o?.flag === 'fr')) {
+      // Born in Quebec to settlers from France: French-Canadian, not a mixed line.
+      result = makeShow('ca-qc', weaker(p.confidence || 'U', ev.conf), 'born in Quebec to a family from France', false);
+    } else if (!inOrigin && fShow && mShow && fShow.flag !== mShow.flag && [fShow, mShow].every((o) => o.flag === 'fr' || o.flag === 'ca-qc')) {
+      result = makeShow('ca-qc', weaker(weaker(weaker(fShow.confidence, mShow.confidence), parentLink), p.confidence || 'U'), 'one French-Canadian parent, one of French origin', false);
     } else if (fShow && mShow) {
       if (fShow.flag !== mShow.flag) {
         result = { status: 'mixed', reason: `parents point to different origins (${fShow.flag} + ${mShow.flag})` };
@@ -334,9 +340,29 @@ export function computeOrigins(people, originsDoc) {
     return pretty;
   }
 
+  // A family label can be limited with `only_from` to people whose own places, or an
+  // ancestor's, match (so a Waldensian label never lands on other French lines).
+  const inLabelScope = (flag, id, seen = new Set()) => {
+    const only = rules.labels[flag]?.only_from;
+    if (!only?.length) return true;
+    const p = people.get(id);
+    if (!p || seen.has(id)) return false;
+    seen.add(id);
+    const test = re(only.join('|'));
+    if ([p.birth?.place, p.death?.place, p.burial?.place].some((x) => typeof x === 'string' && test.test(x))) return true;
+    return [p.parents?.father, p.parents?.mother].some((x) => x && inLabelScope(flag, x, seen));
+  };
+  const generic = (r, id) => {
+    const l = r?.status === 'show' && rules.labels[r.flag];
+    if (!l || r.label !== l.label || inLabelScope(r.flag, id)) return r;
+    const label = FLAG_META[r.flag]?.label || r.label;
+    const reason = l.region ? String(r.reason).split(l.region).join(REGION_NAME[r.flag] || r.flag) : r.reason;
+    return { ...r, label, reason, title: titleFor(label, r.confidence) };
+  };
+
   const out = new Map();
   for (const id of people.keys()) {
-    const r = raw(id);
+    const r = generic(raw(id), id);
     // Living people: never show a flag .
     if (r?.status === 'show' && people.get(id).living) {
       out.set(id, { ...r, status: 'living-hidden', show: false });

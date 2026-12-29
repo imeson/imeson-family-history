@@ -12,6 +12,16 @@ death:
   date: 25 Aug 1728
   confidence: P
   sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+parents:
+  father: geoffroy-rotteau
+  mother: catherine-carsillac
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) calls Barbe the daughter of Geoffroy Rotteau and Catherine Carsillac of Saint-Martin, Paris, in Pierre Moisan’s entry."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne]
+sources: [nosorigines-ped-raiche, nosorigines-moisan-etienne, tanguay-v1]

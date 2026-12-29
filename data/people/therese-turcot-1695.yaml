@@ -5,13 +5,23 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1695"
+  date: 25 Mar 1695
   confidence: P
-  sources: [nosorigines-ped-raiche]
+  sources: [nosorigines-ped-raiche, tanguay-v1]
 death:
   date: "1715"
   confidence: P
   sources: [nosorigines-ped-raiche]
+parents:
+  father: jean-turcot-1688
+  mother: marie-rose-turcot
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Marie-Thérèse, baptized 25 Mar 1695, married 24 Apr 1713 to Charles Valin, under Jean Turcot and Marie Rose (p. 576)."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche]
+sources: [nosorigines-ped-raiche, tanguay-v1]

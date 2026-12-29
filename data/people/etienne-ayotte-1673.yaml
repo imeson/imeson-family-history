@@ -5,15 +5,25 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1673"
+  date: 27 Feb 1673
   confidence: P
-  sources: [nosorigines-ped-thibodeau]
+  sources: [nosorigines-ped-thibodeau, tanguay-v1]
 death:
   date: "1758"
   confidence: P
   sources: [nosorigines-ped-thibodeau]
+parents:
+  father: jean-hayot
+  mother: louise-pelletier-hayot
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: anne-felicite-bonhomme-1673
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists Étienne, baptized 27 Feb 1673, married 20 Jan 1702 to Anne-Félicité Bonhomme, under Jean Hayot and Louise Pelletier. Ayotte is a later spelling of Hayot."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-thibodeau]
+sources: [nosorigines-ped-thibodeau, tanguay-v1]

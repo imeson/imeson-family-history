@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mathurine-robin
+name: Mathurine (Robin) Guyon
+sex: F
+living: false
+confidence: P
+death:
+  date: "1662"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 17 Apr 1662
+  confidence: P
+  sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Guyon, p. 294."
+sources: [tanguay-v1]

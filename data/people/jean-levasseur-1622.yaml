@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-levasseur-1622
+name: Jean Levasseur dit Lavigne
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1622"
+  place: Bois-Guillaume, Rouen, France
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1686"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 31 Aug 1686
+  place: Québec
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: noel-levasseur
+  mother: genevieve-ganche
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marguerite-richard-1630
+    marriage:
+      date: about 1648
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Levasseur."
+sources: [tanguay-v1]

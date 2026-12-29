@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-hayot
+name: Jean Hayot
+sex: M
+living: false
+confidence: P
+parents:
+  father: thomas-hayot
+  mother: jeanne-boucher-hayot
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: louise-pelletier-hayot
+    marriage:
+      date: 17 Nov 1653
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Hayot."
+sources: [tanguay-v1]

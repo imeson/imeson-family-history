@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-garneau-1676
+name: Jean Garneau
+sex: M
+living: false
+confidence: P
+birth:
+  date: Oct 1676
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: louis-garneau-1641
+  mother: marie-mazoue
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: louise-huot
+    marriage:
+      date: 8 Apr 1698
+      place: L’Ange-Gardien, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Garnaud."
+sources: [tanguay-v1]

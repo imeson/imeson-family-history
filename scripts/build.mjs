@@ -222,15 +222,16 @@ const rootFirst = people.get(ROOTID).name.split(' ')[0];
 const W = 190, H = 84, GAP = 14, FAMGAP = 30, ROWH = 150, FANG = 3, FANLIFT = 450;
 function layout(withSiblings, rowh) {
   let nextK = 0;
-  function block(id, side) {
+  // g counts along this branch: a repeated ancestor can sit in two different generations.
+  function block(id, side, g = 0) {
     const nodes = [], links = [];
-    const g = gen.get(id), p = people.get(id);
+    const p = people.get(id);
     const f = p.parents?.father, m = p.parents?.mother;
     let x = 0;
     const parents = [f, m].filter(Boolean);
     let parentKeys = [];
     if (parents.length) {
-      const bs = parents.map((pid, i) => block(pid, parents.length === 2 ? (i === 0 ? 'L' : 'R') : side));
+      const bs = parents.map((pid, i) => block(pid, parents.length === 2 ? (i === 0 ? 'L' : 'R') : side, g + 1));
       let merged = bs[0];
       if (bs[1]) merged = pack(bs[0], bs[1], FAMGAP);
       nodes.push(...merged.nodes); links.push(...merged.links);

@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-morel-1654
+name: Guillaume Morel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1654"
+  place: Saint-Laurent, Paris, France
+  confidence: P
+  sources: [tanguay-v1]
+death:
+  date: "1725"
+  confidence: P
+  sources: [tanguay-v1]
+burial:
+  date: 20 Jan 1725
+  confidence: P
+  sources: [tanguay-v1]
+parents:
+  father: guillaume-morel-paris
+  mother: jeanne-mathieu
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-barette-morel
+    marriage:
+      date: 24 Jul 1690
+      place: Sainte-Anne-de-Beaupré, Quebec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Tanguay, vol. 1, under Morel. His first wife was Catherine Pelletier. The son Jean in this tree is from the second marriage."
+sources: [tanguay-v1]
