@@ -6,7 +6,7 @@
   var branchColor = {}; D.branches.forEach(function (b) { branchColor[b.key] = b.color; });
   var params = new URLSearchParams(location.search);
   var mode = localStorage.getItem('fh-mode') || 'compact';
-  var regionEls = [], T = { x: 0, y: 0, k: 1 }, bounds = null, cards = {}, highlighted = null;
+  var regionEls = [], T = { x: 0, y: 0, k: 1 }, bounds = null, cards = {}, highlighted = null, highlightedK = null;
   var MINK = 0.02, MAXK = 2.5;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -25,23 +25,23 @@
     L.nodes.forEach(function (n) { minX = Math.min(minX, n.x - W / 2); maxX = Math.max(maxX, n.x + W / 2); minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y + H + (D.people[n.id].tr ? 44 : 0)); });
     var labelX = minX - 260;
     bounds = { x0: labelX, x1: maxX, y0: minY, y1: maxY };
-    var pos = {}; L.nodes.forEach(function (n) { pos[n.id] = n; });
+    var pos = {}; L.nodes.forEach(function (n) { pos[n.k] = n; });
     var svg = '<svg class="edges" style="left:' + labelX + 'px;top:' + (minY - 40) + 'px" width="' + (maxX - labelX + 40) + '" height="' + (maxY - minY + 80) + '" viewBox="' + labelX + ' ' + (minY - 40) + ' ' + (maxX - labelX + 40) + ' ' + (maxY - minY + 80) + '">';
     var gens = {}; L.nodes.forEach(function (n) { gens[n.g] = n.y; });
     Object.keys(gens).forEach(function (g) { var y = gens[g]; svg += '<line class="rowline" x1="' + labelX + '" x2="' + maxX + '" y1="' + (y + H / 2) + '" y2="' + (y + H / 2) + '"/>'; });
     var drawnChild = {};
-    L.links.forEach(function (l) { if (l.kind === 'sibgroup') drawnChild[l.to] = 1; });
+    L.links.forEach(function (l) { if (l.kind === 'sibgroup') drawnChild[l.tk] = 1; });
     L.links.forEach(function (l) {
       if (l.kind === 'couple') {
-        var a = pos[l.a], b = pos[l.b]; if (!a || !b) return;
+        var a = pos[l.ak], b = pos[l.bk]; if (!a || !b) return;
         var x1 = Math.min(a.x, b.x) + W / 2, x2 = Math.max(a.x, b.x) - W / 2, y = a.y + H / 2;
         svg += '<path class="couple" d="M' + x1 + ' ' + y + 'H' + x2 + '"/>';
       } else if (l.kind === 'parent' || l.kind === 'sibgroup') {
-        if (l.kind === 'parent' && drawnChild[l.to]) return;
-        var ps = (l.from || []).map(function (id) { return pos[id]; }).filter(Boolean); if (!ps.length) return;
+        if (l.kind === 'parent' && drawnChild[l.tk]) return;
+        var ps = (l.fk || []).map(function (k) { return pos[k]; }).filter(Boolean); if (!ps.length) return;
         var mx = ps.reduce(function (s, p) { return s + p.x; }, 0) / ps.length;
         var py = ps.length === 2 ? ps[0].y + H / 2 : ps[0].y + H;
-        var members = (l.kind === 'sibgroup' ? l.members : [l.to]).map(function (id) { return pos[id]; }).filter(Boolean);
+        var members = (l.kind === 'sibgroup' ? l.mk : [l.tk]).map(function (k) { return pos[k]; }).filter(Boolean);
         var cy = members[0].y, bus = cy - 28;
         if (l.curve) { var c = members[0], h = (cy - py) * 0.55; svg += '<path class="pc fan" d="M' + mx + ' ' + py + 'C' + mx + ' ' + (py + h) + ' ' + c.x + ' ' + (cy - h) + ' ' + c.x + ' ' + cy + '"/>'; return; }
         var xs = members.map(function (m) { return m.x; }).concat([mx]);
@@ -64,7 +64,7 @@
         flag = '<img class="origin-flag" src="/flags/' + esc(p.f) + '.svg" width="18" height="12" alt="' + esc(p.ft || 'Historical origin') + '" title="' + esc(p.ft || 'Historical origin') + '" loading="lazy" decoding="async">';
       }
       var photo = (showPhotos && p.ph) ? '<img class="card-photo" src="/' + esc(p.ph) + '" alt="" loading="lazy" decoding="async">' : '';
-      html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + (p.f ? ' has-flag' : '') + (showPhotos && p.ph ? ' has-photo' : '') + '" data-id="' + esc(n.id) + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
+      html += '<a class="card k-' + n.kind + (n.half ? ' half' : '') + (p.v ? ' living' : '') + (p.f ? ' has-flag' : '') + (showPhotos && p.ph ? ' has-photo' : '') + '" data-id="' + esc(n.id) + '" data-k="' + n.k + '" href="/people/' + esc(n.id) + '/" style="left:' + (n.x - W / 2) + 'px;top:' + n.y + 'px;--bc:' + col + '">'
         + photo
         + flag
         + '<span class="conf conf-' + esc(p.c) + '" title="' + ({ C: 'Confirmed', P: 'Probable', U: 'Unproven' }[p.c]) + '">' + esc(p.c) + '</span>'
@@ -72,7 +72,12 @@
       if (p.tr) html += '<a class="treelink" href="' + esc(p.tr) + '" style="left:' + (n.x - W / 2) + 'px;top:' + (n.y + H + 8) + 'px">' + esc(p.tl || 'Open tree') + ' &rarr;</a>';
     });
     world.innerHTML = html;
-    Array.prototype.forEach.call(world.querySelectorAll('.card'), function (el) { cards[el.dataset.id] = el; });
+    Array.prototype.forEach.call(world.querySelectorAll('.card'), function (el) { cards[el.dataset.k] = el; });
+    if (highlightedK != null && cards[highlightedK]) cards[highlightedK].classList.add('hl');
+    else if (highlighted) {
+      var hn = L.nodes.filter(function (m) { return m.id === highlighted; })[0];
+      if (hn && cards[hn.k]) { highlightedK = hn.k; cards[hn.k].classList.add('hl'); }
+    }
     var fs = labelPx();
     regionEls = Array.prototype.slice.call(world.querySelectorAll('.region')).map(function (el) { el._w = +el.dataset.w; el._need = el.textContent.length * fs * 0.62 + fs * 1.4; return el; });
     world.style.setProperty('--lf', fs + 'px');
@@ -98,8 +103,8 @@
     var ek = k * ts;
     var cx = pad.l + (r.width - pad.l - pad.r) / 2, cy = pad.t + (r.height - pad.t - pad.b) / 2;
     go({ k: k, x: cx - n.x * ek, y: cy - (n.y + H / 2) * ek }, animate);
-    if (highlighted && cards[highlighted]) cards[highlighted].classList.remove('hl');
-    highlighted = id; if (cards[id]) cards[id].classList.add('hl');
+    if (highlightedK != null && cards[highlightedK]) cards[highlightedK].classList.remove('hl');
+    highlighted = id; highlightedK = n.k; if (cards[n.k]) cards[n.k].classList.add('hl');
     return true;
   }
   var anim = null;
