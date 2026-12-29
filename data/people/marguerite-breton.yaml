@@ -3,4 +3,20 @@ name: Marguerite (Breton) Patenaude
 sex: F
 living: false
 confidence: P
-sources: [gfan-2061]
+parents:
+  father: antoine-breton
+  mother: sainte-pollin
+  confidence: P
+  sources: [fichier-origine-240599, laborde-breton-8316, nosorigines-3787]
+facts:
+  - type: Baptism
+    text: On 22 July 1631 Marguerite was baptized at Saint-Nicolas-des-Champs, Paris. The Laborde extract names Antoine Breton and Sainte Pollin. Fichier Origine links this child to the Québec bride.
+    confidence: P
+    sources: [laborde-breton-8316, fichier-origine-240599]
+  - type: Marriage contract
+    text: Guillaume Audouart recorded the couple’s contract in Québec on 25 October 1651, five days before the wedding.
+    confidence: P
+    sources: [fichier-origine-240599, nosorigines-3787]
+open_questions:
+  - Check the marriage contract for the parents’ residence and any family witnesses. Search Paris notarial records for the bookseller and both spellings of Sainte’s surname.
+sources: [gfan-2061, fichier-origine-240599, laborde-breton-8316, nosorigines-3787]

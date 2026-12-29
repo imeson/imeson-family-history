@@ -55,10 +55,15 @@ facts:
     sources:
       - wilkes-inferior-court-1811-1817
   - type: Residence
-    text: "Already in Wilkes Co., Georgia, by November 1792: named as an appraiser of Archelaus Harris's estate (Grace Gillam Davidson, Early Records of Georgia, Vol. 2)."
+    text: "On 27 November 1792, George Grisham, Solloman Thornton and Richd. Rivere qualified as appraisers for the Harris estate in Wilkes County. The warrant calls him Richard Revear. The Ellis transcription supplies the exact date and spellings behind the published abstract."
     confidence: P
     sources:
       - early-records-ga-wilkes-harris-1792
+      - wilkes-harris-ellis
+  - type: Estate account
+    text: "In the Harris account sworn by Hickerson Cosby on 16 April 1794, the estate paid Richard Reveer for a coffin and listed a note from Richd. Revear for 2,000 pounds of tobacco plus interest. These entries may refer to the appraiser. The accounting date does not date the note or establish Richard’s presence in 1794."
+    confidence: P
+    sources: [wilkes-harris-ellis]
   - type: Residence
     text: "The Wilkes County lottery registration of 13 June 1803 lists Richard Revier alongside separate entries for John, John R. and Wyatt Revier. The alphabetical list gives no relationships."
     confidence: P
@@ -107,6 +112,7 @@ conflicts:
   - "Birth: about 1753 (FamilySearch tree) vs about 1767 or 1771 (other online trees). The later dates suit a 1796 marriage and children under age in 1816. But if he is the Richard who held land in Wilkes by April 1789, he was probably an adult then, born no later than about 1768, which argues against 1771."
   - "Widow's death: Dicey's displayed death remains about 1826 (FamilySearch tree, U), but the 4 Nov 1822 Court of Ordinary minute proves Richard's widow (life tenant of 270 acres) was already dead by that date (C)."
 open_questions:
+  - Check the Harris loose papers (Georgia Archives, drawer 241, box 71) for the original tobacco note or a signed receipt. Compare any autograph with Lancaster and Wilkes originals, excluding clerk copies.
   - "The 1805 Georgia land lottery indexes list Richard Revier as a winner and a grantee. Check the full entry for residence, lot, district and grant date before assigning land to this Richard. Follow any later deed by his heirs for a possible link to Milton."
   - "Two of John Riveer's other sons have Wilkes Co. ties and are candidates for this Richard's father: John Jr. (married Mary Lawson 1771; compiled trees put a son's birth in Wilkes in 1792) and Wyatt (deed 1789; estate 1810–1811). John Jr. is now unlikely: a son of a 1771 marriage would be 18 at most in April 1789, when Richard already held land in Wilkes. That makes Richard more likely one of John Jr. and Wyatt's own generation, perhaps a brother or cousin. Wyatt's published partition names only widow Leannah, a Charlton daughter, and minor son William—no Richard—so Wyatt as father is weakened. Neither link is proved."
   - "Loose estate folders still unread at Georgia Archives RG 257-2-2: 1516 Reviere, Richard G.; 1517 Reviere, Wyatt (folder 1515 / Virtual Vault \"Reviere, Richard\" now cited)."
@@ -114,6 +120,7 @@ open_questions:
   - Parent link from J. Milton "Wilton" Riviere is tree-only (U); Richard's 1818–1827 estate returns name Dicy, Holland, Harbert B., Cordelia, and John H., with no Milton.
 notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C). Georgia Virtual Vault loose estate file confirms Dicy and Holland as executors and Holland/Harbert proportionate-share receipts (C)."
 sources:
+  - wilkes-harris-ellis
   - lva-lancaster-reels
   - brent-margaret-112
   - wilkes-lottery-1803

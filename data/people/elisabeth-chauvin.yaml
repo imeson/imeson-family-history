@@ -3,4 +3,12 @@ name: Élisabeth (Chauvin) Plante
 sex: F
 living: false
 confidence: P
-sources: [gfan-217, gfan-111]
+also_known_as:
+  - Isabelle Chauvin
+notes: Fichier Origine gives Isabelle Chauvin as the mother of Jean Plante. The existing family compilation uses Élisabeth.
+facts:
+  - type: Burial
+    text: Fichier Origine reports the burial of Jean Plante’s mother on 14 February 1646 at Saint-Pierre de Laleu, now part of La Rochelle, France.
+    confidence: P
+    sources: [fichier-origine-243332]
+sources: [gfan-217, gfan-111, fichier-origine-243332]

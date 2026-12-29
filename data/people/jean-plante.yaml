@@ -9,10 +9,20 @@ spouses:
           date: 1 Sep 1650
           place: Québec
           confidence: P
-          sources: [gfan-217]
+          sources: [gfan-217, fichier-origine-243332]
 parents:
   father: nicolas-plante
   mother: elisabeth-chauvin
   confidence: P
-  sources: [gfan-217, gfan-111]
-sources: [gfan-2047, gfan-217]
+  sources: [gfan-217, gfan-111, fichier-origine-243332]
+facts:
+  - type: Origin
+    text: Fichier Origine identifies the husband of Françoise Boucher as a native of Saint-Pierre de Laleu, now La Rochelle, France. It lists burials there for his parents and brothers Pierre and Jacques.
+    confidence: P
+    sources: [fichier-origine-243332]
+death:
+  date: 29 Mar 1706
+  place: Château-Richer, Québec
+  confidence: P
+  sources: [fichier-origine-243332]
+sources: [gfan-2047, gfan-217, gfan-111, fichier-origine-243332]

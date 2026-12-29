@@ -3,6 +3,18 @@ name: Nicolas Patenaude
 sex: M
 living: false
 confidence: P
+also_known_as:
+  - Nicolas Patenostre
+parents:
+  father: nicolas-patenostre
+  mother: adrienne-simon
+  confidence: P
+  sources: [nosorigines-3787, gq-1478]
 spouses:
-      - person: marguerite-breton
-sources: [gfan-2061]
+  - person: marguerite-breton
+    marriage:
+      date: 30 Oct 1651
+      place: Notre-Dame de Québec, Québec
+      confidence: P
+      sources: [fichier-origine-240599, nosorigines-3787, gq-1478]
+sources: [gfan-2061, fichier-origine-240599, nosorigines-3787, gq-1478]

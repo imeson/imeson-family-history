@@ -1,0 +1,13 @@
+id: antoine-breton
+name: Antoine Breton
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: sainte-pollin
+facts:
+  - type: Occupation
+    text: The Paris baptism extract for his daughter Marguerite calls Antoine a bookseller (libraire) and places the family on rue Guérin-Boisseau in 1631.
+    confidence: P
+    sources: [laborde-breton-8316, fichier-origine-240599]
+sources: [fichier-origine-240599, laborde-breton-8316, nosorigines-3787]

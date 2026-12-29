@@ -5,4 +5,9 @@ living: false
 confidence: P
 spouses:
       - person: elisabeth-chauvin
-sources: [gfan-217, gfan-111]
+facts:
+  - type: Burial
+    text: Fichier Origine reports the burial of Jean Plante’s father on 21 May 1647 at Saint-Pierre de Laleu, now part of La Rochelle, France.
+    confidence: P
+    sources: [fichier-origine-243332]
+sources: [gfan-217, gfan-111, fichier-origine-243332]
