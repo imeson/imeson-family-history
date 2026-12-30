@@ -43,6 +43,16 @@ facts:
     sources:
       - ga-vault-wilkes-reviere-richard-estate
   - type: Estate
+    text: "George Gresham Sr. executor's return, sworn 1 Sept 1817, includes the line \"for Spirits pr Dycy Revere 1.12½\" (C as written)."
+    confidence: C
+    sources:
+      - fs-img-wilkes-returns-gresham-1817
+  - type: Estate
+    text: "Wilkes Co. Record of returns of estates, Book 3, p. 37: Dycy Revere, executrix of Richard Reviere, signed the 1819 estate return by her mark. The return was sworn 6 Sept 1819 and recorded 16 Sept 1819."
+    confidence: C
+    sources:
+      - fs-img-wilkes-returns-reviere-1819
+  - type: Estate
     text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia Reviere was already a known legatee of Richard."
     confidence: C
     sources:
@@ -97,6 +107,8 @@ sources:
   - ga-archives-wilkes-estates
   - ga-vault-wilkes-reviere-richard-estate
   - ga-vault-wilkes-reviere-richard-img10
+  - fs-img-wilkes-returns-gresham-1817
+  - fs-img-wilkes-returns-reviere-1819
   - ga-archives-rg257-wilkes-inventory
   - early-records-ga-wilkes-wills
   - fs-LCTP-88Z

@@ -13,6 +13,7 @@ birth:
     - fs-tarutino-1840-wilhelmine-uttecht-index
 parents:
   father: johann-uttecht
+  mother: louise-erdmann
   confidence: C
   sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht]
 spouses:
@@ -24,7 +25,7 @@ spouses:
       sources: [fs-tarutino-1859-suko-uttecht, drefs-bess-185m, o3-bess185m]
 facts:
   - type: Baptism
-    text: "Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39: Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louisa geb. Erdmann (C for this Tarutino birth record). FamilySearch record ark:/61903/1:1:Q242-6ML2. Mother Louisa Erdmann remains a probable (P) lead."
+    text: "Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39: Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louise geb. Erdmann (C for this Tarutino birth record). FamilySearch record ark:/61903/1:1:Q242-6ML2."
     confidence: C
     sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
   - type: Marriage
@@ -37,7 +38,7 @@ facts:
     sources: [o3-bess185m]
 conflicts:
   - "Ferdinand's 1940 WA death certificate names mother Justina Utecht; the 1859 Bessarabian marriage lists Wilhelmine Uttecht. Likely two given names (Wilhelmine Justina) or informant variation — keep both forms."
-notes: "Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both. 1840 Tarutino birth/baptism is confirmed (C). The 1859 Tarutino main register names her as the bride of Samuel Sucko, age 19, born in Tarutino (C). Father Johann Uttecht is confirmed (C). Mother Louisa Erdmann remains a probable (P) lead."
+notes: "Named as Ferdinand Suko's mother in his Find a Grave biography and as Justina Utecht on his Washington death certificate (cn 72). Display name keeps Wilhelmine Justina to reflect both. 1840 Tarutino birth/baptism is confirmed (C). The 1859 Tarutino main register names her as the bride of Samuel Sucko, age 19, born in Tarutino (C). Father Johann Uttecht is confirmed (C). Mother Louise (Louisa) Erdmann is confirmed (C) on the 1840 baptism."
 sources:
   - fs-tarutino-1840-wilhelmine-uttecht
   - fs-tarutino-1840-wilhelmine-uttecht-index

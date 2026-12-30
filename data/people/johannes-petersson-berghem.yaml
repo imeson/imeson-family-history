@@ -9,6 +9,11 @@ birth:
   place: Vireda, Jönköping, Sweden
   confidence: C
   sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai8-berghem, ra-skarstad-ai9-onnarp]
+parents:
+  father: peter-pehrsson-1774
+  mother: stina-andersdotter
+  confidence: P
+  sources: [ra-vireda-c4-1801-johannes, ra-vireda-ai2-masebo]
 spouses:
   - person: maja-lena-bjorklund
     marriage:
@@ -37,12 +42,12 @@ facts:
     text: "Ölmstad C:3 (C0023791), image 46 — negative check (C): no Johannes Petersson born 1 May 1801. The May 1801 Johannes entry (no. 8) was born 6 May to Måns Jansson and Britta Larsdotter at Råstorp Hult."
     confidence: C
     sources: [ra-olmstad-c3-1801-johannes-negative]
-  - type: Birth candidate
-    text: "Vireda C/4: no 1 May 1801 birth was found in the 1801 entries. A Johannes born 24 Apr 1801 and baptised 26 Apr is a probable (P) candidate; the entry names crofter Peter Pehrsson and Stina Andersdotter as parents. The one-week difference from the household-book date 1 May 1801 is unresolved."
-    confidence: P
-    sources: [ra-vireda-c4-1801-johannes]
+  - type: Baptism
+    text: "Vireda C/4, p. 33: crofter Peter Pehrsson and wife Stina Andersdotter of Måsebo on Kapphult land had a son Johannes, born 24 Apr 1801 and baptised 26 Apr. Witnesses: Sven Jansson (Blackarp), Fredric Pehrsson (Våhla), Catharina Larsdotter (Blackarp), Sara Jönsdotter (Östanå). The Vireda household book A I/2 also gives Johannes born 24 Apr 1801 at Måsebo."
+    confidence: C
+    sources: [ra-vireda-c4-1801-johannes, ra-vireda-ai2-masebo]
 conflicts:
-  - "Displayed birth kept as 1 May 1801 (C from repeated Skärstad household-book entries, with birthplace Vireda). Vireda C/4 has no 1 May 1801 birth; a Johannes born 24 Apr 1801 is a probable (P) candidate only."
+  - "Displayed birth kept as 1 May 1801 (C from repeated Skärstad household-book entries, with birthplace Vireda). Both contemporary Vireda records — the C/4 baptism and the A I/2 Måsebo household — give birth 24 Apr 1801 and baptism 26 Apr 1801 (C for those readings). The one-week difference is unresolved; displayed date is not switched."
 open_questions:
-  - Bridge the 1 May 1801 household-book date with the 24 Apr 1801 Vireda baptism candidate, and find his parents without treating that candidate as proven.
-sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai8-berghem, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-hestra, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-siringe, ra-skarstad-ai9-place-index, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative, ra-olmstad-c3-1801-johannes-negative, ra-vireda-c4-1801-johannes]
+  - Bridge the 1 May 1801 Skärstad household-book date with the 24 Apr 1801 Vireda birth and 26 Apr baptism, and confirm that the Måsebo Johannes is the same man as this Skärstad Johannes.
+sources: [ra-skarstad-ai9-masstugan, ra-skarstad-ai8-berghem, ra-skarstad-ai8-onnarp, ra-skarstad-ai9-hestra, ra-skarstad-ai9-onnarp, ra-skarstad-ai9-siringe, ra-skarstad-ai9-place-index, ra-skarstad-c4-1828-maja-stina, ra-skarstad-c3-1801-negative, ra-olmstad-c3-1801-johannes-negative, ra-vireda-c4-1801-johannes, ra-vireda-ai2-masebo]

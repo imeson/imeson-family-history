@@ -34,6 +34,11 @@ spouses:
         - fs-FCDJ-FJ3
 facts:
   - type: Census
+    text: "1920 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 75, sheet 7A: John McMahon, age 35, born Michigan, with wife Mamie (31) and children Helen (11), Ralph (10), Harold (8), Patrick (6), George (4), Orelia (2) and Veronica (5/12), all born Michigan."
+    confidence: C
+    sources:
+      - fs-img-1920-breen-mcmahon
+  - type: Census
     text: "1930: Patrick (87) and Nora (84), both b. Ireland, live in John's household; daughter Irella 12."
     confidence: C
     sources:
@@ -51,3 +56,4 @@ facts:
 notes: 12 children per the obituaries of his children.
 sources:
   - census1950-breen-mcmahon
+  - fs-img-1920-breen-mcmahon

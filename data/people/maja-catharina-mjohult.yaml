@@ -8,15 +8,16 @@ also_known_as:
   - Maja Katarina
   - Maja Catharina
   - Maja Catrina Gummesdotter
+  - Maja Catharina Gudmundsdotter (1819 death register)
 birth:
   date: 1797
   confidence: C
   sources: [ra-fryele-ai5-mjohult-1814]
 death:
   date: Aug 1819
-  place: Fryele, Jönköping, Sweden
+  place: Mjöhult Norregård, Fryele, Jönköping, Sweden
   confidence: C
-  sources: [ra-fryele-ai5-mjohult-1819]
+  sources: [ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina]
 spouses:
   - person: hakan-jonsson-mjohult
 facts:
@@ -29,12 +30,18 @@ facts:
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1814]
   - type: Death
-    text: "Fryele A I/5, 1819–1823, p. 254: Maja Catharina Gummesdotter died in August 1819 (C)."
+    text: "Fryele A I/5, 1819–1823, p. 254: Maja Catharina Gummesdotter died in August 1819 (C). The same household note reads \"Död d. 4. aug. 1819\" (day 4 probable, P)."
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1819]
+  - type: Death register
+    text: "Fryele C/3, image 169, Döde 1819: wife Maja Cath. of Mjöhult Norregård, cause lungsot, aged 22 years 4 months. The patronymic is written Gudmundsdotter (C as written; same name as Gummesdotter, P). The day on this entry is obscured."
+    confidence: C
+    sources: [ra-fryele-c3-1819-maja-catharina]
   - type: Residence
     text: Associated with Mjöhult, Fryele, Jönköping, Sweden, when daughter Stina Cajsa was born in July 1818.
     confidence: P
     sources: [ra-fryele-c3-1818-stina-cajsa]
-notes: "Probable mother (P) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819. Came from Tofteryd in 1817 (P)."
-sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
+conflicts:
+  - "Displayed death kept as Aug 1819 (C). The household book also gives 4 Aug 1819 (P). Death place is Mjöhult Norregård, Fryele."
+notes: "Probable mother (P) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819 at Mjöhult Norregård, Fryele. Came from Tofteryd in 1817 (P). Death register writes the patronymic Gudmundsdotter."
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina]

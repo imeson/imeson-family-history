@@ -3750,7 +3750,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023367_00100
     type: record
   - id: fs-tarutino-1840-wilhelmine-uttecht
-    title: "FamilySearch image: Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39 — Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louisa geb. Erdmann (ark:/61903/1:1:Q242-6ML2)"
+    title: "FamilySearch image: Evangelical Lutheran birth/baptism, Colonie Tarutino, Bessarabia, entry #39 — Wilhelmine Uttecht, born 10 Aug 1840, baptised 18 Aug 1840; parents Johann Uttecht and Louise geb. Erdmann (ark:/61903/1:1:Q242-6ML2)"
     url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6DC9-WMG
     type: record
   - id: fs-tarutino-1840-wilhelmine-uttecht-index
@@ -3784,7 +3784,7 @@ sources:
     url: https://www.portafontium.eu/iipimage/30060064/as-evangelicka-06_1170-n
     type: record
   - id: pf-asch-ev-04-1768-isaac-ludwig
-    title: "Porta fontium: Aš-evangelická 04, p. 45, #119 (18 Aug 1768): son named only Isaac, born and baptised 18 Aug 1768; father master Andreas Ludwig, citizen and tailor of Asch"
+    title: "Porta fontium: Aš-evangelická 04, p. 45, #119 (18 Aug 1768): son named only Isaac, born and baptised 18 Aug 1768; father master Andreas Ludwig, citizen and tailor of Asch; mother Gertraud"
     url: https://www.portafontium.eu/iipimage/30060062/as-evangelicka-04_0270-n
     type: record
   - id: pf-podhradi-ev-10-1793-anna-maria-ploss
@@ -3848,7 +3848,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023074_00007
     type: record
   - id: ra-vireda-c4-1801-johannes
-    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/4, C0023508, image 40 — 1801 births: no 1 May entry; Johannes born 24 Apr 1801, baptised 26 Apr, son of crofter Peter Pehrsson and Stina Andersdotter (P candidate for Johannes Petersson b. 1 May 1801 in Vireda)"
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/4, C0023508, image 40, p. 33 — Johannes, born 24 Apr 1801, baptised 26 Apr; son of crofter Peter Pehrsson and wife Stina Andersdotter of Måsebo on Kapphult land"
     url: https://sok.riksarkivet.se/bildvisning/C0023508_00040
     type: record
   - id: ra-fryele-ai5-mjohult-1814
@@ -3856,7 +3856,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0021461_00014
     type: record
   - id: ra-fryele-ai5-mjohult-1819
-    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/5 (1819–1823), C0021461, p. 254, image 134 — Mjöhult Norregård: Håkan Jönsson b. 5 Jun 1791 Mjöhult; first wife Maja Catharina Gummesdotter died August 1819; second wife Maja Catharina Johansdotter; daughter Stina Cajsa 1818 30/7 Mjöhult"
+    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/5 (1819–1823), C0021461, p. 254, image 134 — Mjöhult Norregård: Håkan Jönsson b. 5 Jun 1791 Mjöhult; first wife Maja Catharina Gummesdotter died August 1819 (note: Död d. 4. aug. 1819); second wife Maja Catharina Johansdotter; daughter Stina Cajsa 1818 30/7 Mjöhult"
     url: https://sok.riksarkivet.se/bildvisning/C0021461_00134
     type: record
   - id: fs-MZSG-Z5R
@@ -3864,7 +3864,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/1:1:MZSG-Z5R
     type: census
   - id: fs-img-1920-breen-mcmahon
-    title: "FamilySearch image: 1920 U.S. census, Breen Township, Dickinson Co., Michigan — Patrick McMahon household"
+    title: "FamilySearch image: 1920 U.S. census, Breen Township, Dickinson Co., Michigan, ED 75, sheet 7A — Patrick McMahon household and John and Mamie McMahon household"
     url: https://www.familysearch.org/ark:/61903/3:1:33S7-9RXR-WD
     type: record
   - id: fs-tree-9FWH-T53
@@ -3943,3 +3943,41 @@ sources:
     title: "Perth Historical Society, Civilian settler ship lists, Richard Immerson, Drummond concession 1 lot 8, both listings"
     url: "https://perthhs.org/documents/civilian-settler-shiplists-1816-1819-web.pdf#page=2"
     type: index
+
+  # 2026-12 pass 25: Asch, Tarutino, Vireda, Fryele, McMahon 1920, Wilkes returns
+  - id: pf-asch-ev-03-1764-ludwig-merz
+    title: "Porta fontium: Aš-evangelická 03, p. 291, #44 (14 Oct 1764): master Andreas Ludwig, tailor of Asch, married Gertraudt Merzin, also of Asch"
+    url: https://www.portafontium.eu/iipimage/30060061/as-evangelicka-03_1520-o
+    type: record
+  - id: pf-asch-ev-10-1818-gertraud-ludwig
+    title: "Porta fontium: Aš-evangelická 10, p. 485, #99 (Dec 1818): Gertraud Margareth Ludwig, widow of the late master Joh. Andreas Ludwig, citizen and tailor of Asch, died 7 Dec 1818, buried 9 Dec, aged 74 years 2 months 6 days, pneumonia"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_4810-z
+    type: record
+  - id: pf-asch-ev-10-1815-isaac-ludwig
+    title: "Porta fontium: Aš-evangelická 10, p. 463, #56 (May 1815): master Isaac Ambrosius Ludwig, citizen and butcher of Asch, died 28 May 1815, buried 30 May, pulmonary consumption"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_4590-z
+    type: record
+  - id: pf-asch-ev-10-1815-death-index
+    title: "Porta fontium: Aš-evangelická 10 death index, letter L — Ludwig, master Isaac Ambros., page 463"
+    url: https://www.portafontium.eu/iipimage/30060068/as-evangelicka-10_5450-t
+    type: record
+  - id: pf-asch-ev-31-1842-eleonora-ludwig
+    title: "Porta fontium: Aš-evangelická 31, p. 20, #87 (June 1842): Ludwig widow, written Eva Magdalena, of the late master Isaac Ludwig, citizen and butcher of Asch, died 1 June 1842, buried 3 June, aged 71 years 5 months 24 days, exhaustion"
+    url: https://www.portafontium.eu/iipimage/30060089/as-evangelicka-31_0220-z
+    type: record
+  - id: ra-vireda-ai2-masebo
+    title: "Riksarkivet: Vireda kyrkoarkiv, Husförhörslängder A I/2, C0023487, image 33 — croft Måsebo: crofter Peter Pehrsson b. 1774 Vireda, died April 1801; wife Stina Andersdotter; son Johannes b. 24 Apr 1801 Vireda"
+    url: https://sok.riksarkivet.se/bildvisning/C0023487_00033
+    type: record
+  - id: ra-fryele-c3-1819-maja-catharina
+    title: "Riksarkivet: Fryele kyrkoarkiv, Död- och begravningsböcker C/3, C0021479, image 169 — Döde 1819: wife Maja Cath. of Mjöhult Norregård, lungsot, aged 22 years 4 months; patronymic written Gudmundsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021479_00169
+    type: record
+  - id: fs-img-wilkes-returns-reviere-1819
+    title: "FamilySearch image: Wilkes Co., Georgia, Record of returns of estates, Book 3, p. 37 — Richard Reviere estate return, sworn 6 Sept 1819, recorded 16 Sept 1819, executors Dycy Revere and Holland Revere"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-T9SF-Z?i=41&cc=1999178
+    type: record
+  - id: fs-img-wilkes-returns-gresham-1817
+    title: "FamilySearch image: Wilkes Co., Georgia, Record of returns of estates — George Gresham Sr. executor's return, sworn 1 Sept 1817, including a spirits payment for Dycy Revere"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-TFSH?i=148&cc=1999178
+    type: record

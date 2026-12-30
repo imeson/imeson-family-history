@@ -6,14 +6,34 @@ living: false
 confidence: C
 also_known_as:
   - Andreas Ludwig
+death:
+  date: before 7 Dec 1818
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+spouses:
+  - person: gertraud-margareth-merz
+    marriage:
+      date: 14 Oct 1764
+      place: Asch, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-03-1764-ludwig-merz]
 facts:
+  - type: Marriage
+    text: "Aš-evangelická 03, p. 291, #44 (14 Oct 1764): master Andreas Ludwig, tailor of Asch, married Gertraudt Merzin, also of Asch. This entry confirms his trade as tailor (C)."
+    confidence: C
+    sources: [pf-asch-ev-03-1764-ludwig-merz]
   - type: Marriage register (son)
-    text: "Named as father — master Johann Andreas Ludwig, citizen of Asch — on the Nov 1791 Asch Evangelical marriage of son Isaac Ambrosius Ludwig to Eleonora Catharina Ploß (Aš-evangelická 04, p. 615, #62). His trade is written in a form read as tailor (Schneider); that trade is probable (P) on this entry."
+    text: "Named as father — master Johann Andreas Ludwig, citizen of Asch — on the Nov 1791 Asch Evangelical marriage of son Isaac Ambrosius Ludwig to Eleonora Catharina Ploß (Aš-evangelická 04, p. 615, #62)."
     confidence: C
     sources: [pf-asch-ev-04-1791-ludwig-ploss]
   - type: Occupation
-    text: "Citizen of Asch. Probably a tailor (P): the 1791 marriage writes the trade as a Schneider form, and the 18 Aug 1768 Asch baptism of a son named only Isaac names master Andreas Ludwig, citizen and tailor of Asch."
-    confidence: P
-    sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig]
-notes: "Confirmed father (C) of Isaac Ambrosius Ludwig on the Nov 1791 Asch marriage. Citizen of Asch; probably a tailor (P)."
-sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig]
+    text: "Citizen and tailor (Bürger und Schneider) of Asch. Named as master Andreas Ludwig, tailor, on the 14 Oct 1764 marriage, and as master Andreas Ludwig, citizen and tailor, on the 18 Aug 1768 baptism of a son named Isaac."
+    confidence: C
+    sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-04-1791-ludwig-ploss]
+  - type: Death
+    text: "Already deceased by 7 Dec 1818, when his widow Gertraud Margareth was buried as widow of the late master Joh. Andreas Ludwig, citizen and tailor of Asch."
+    confidence: C
+    sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+notes: "Confirmed father (C) of Isaac Ambrosius Ludwig. Citizen and tailor of Asch (C). Married Gertraud Margareth Merz on 14 Oct 1764 in Asch (C). Died before 7 Dec 1818 (C). Later pencil notes on the marriage giving a birth day and a 31 Dec 1807 death are unverified (U) and are not used as displayed dates."
+sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-10-1818-gertraud-ludwig]

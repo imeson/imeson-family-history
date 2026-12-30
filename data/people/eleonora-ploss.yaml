@@ -10,6 +10,17 @@ also_known_as:
   - Eleonora née Ploß
   - Eleonora Ploßin
   - Eleonora Ploss
+  - Eva Magdalena Ludwig (1842 death entry)
+birth:
+  date: 8 Dec 1770
+  place: Neuberg (Podhradí), Bohemia
+  confidence: P
+  sources: [pf-asch-ev-31-1842-eleonora-ludwig, pf-asch-ev-04-1791-ludwig-ploss]
+death:
+  date: 1 Jun 1842
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-31-1842-eleonora-ludwig]
 parents:
   father: johann-erhardt-ploss
   mother: catharina-ploss
@@ -35,5 +46,15 @@ facts:
     text: "Named as mother — Eleonora née Ploß (Ploßin) of Neuberg (Podhradí), Bohemia — in the 20 Aug 1820 Asch Evangelical marriage of eldest legitimate daughter Anna Katharina Margaretha Ludwig to Carl Friedrich Reiner, and on the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin (Aš-evangelická 10)."
     confidence: C
     sources: [pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
-notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig. Also named Eleonora Catharina Ploß on the Nov 1791 marriage. Of Neuberg (Podhradí), Bohemia. Parents Johann Erhardt Ploß and Catharina (maiden name unknown) confirmed (C). Married Isaac Ambrosius Ludwig in November 1791 in Asch (C; probably 8 Nov, P)."
-sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig]
+  - type: Death
+    text: "Aš-evangelická 31, p. 20, #87: died 1 June 1842 in Asch, buried 3 June, aged 71 years 5 months 24 days; widow of the late master Isaac Ludwig, citizen and butcher of Asch; cause Entkräftung (exhaustion). The clerk wrote the given names Eva Magdalena."
+    confidence: C
+    sources: [pf-asch-ev-31-1842-eleonora-ludwig]
+  - type: Birth (age at death)
+    text: "Age 71 years 5 months 24 days on 1 June 1842 computes exactly to 8 Dec 1770, matching a later annotation on the 1791 marriage. Baptism not found: Neuberg registers start in 1784, and Asch vol. 04 Nov 1770–Jan 1771 was searched without a matching entry. Birth date is probable (P)."
+    confidence: P
+    sources: [pf-asch-ev-31-1842-eleonora-ludwig, pf-asch-ev-04-1791-ludwig-ploss]
+conflicts:
+  - "The 1842 Asch death entry writes her given names as Eva Magdalena rather than Eleonora Catharina. Death date, burial, widowhood, and identity as Isaac Ludwig's widow are confirmed (C); the clerk's given-name form is noted as written."
+notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig. Also named Eleonora Catharina Ploß on the Nov 1791 marriage. Of Neuberg (Podhradí), Bohemia. Parents Johann Erhardt Ploß and Catharina (maiden name unknown) confirmed (C). Married Isaac Ambrosius Ludwig in November 1791 in Asch (C; probably 8 Nov, P). Birth 8 Dec 1770 (P). Died 1 June 1842 in Asch, buried 3 June (C); the death clerk wrote Eva Magdalena."
+sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-31-1842-eleonora-ludwig]

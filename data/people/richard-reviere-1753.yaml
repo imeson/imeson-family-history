@@ -79,6 +79,11 @@ facts:
     sources:
       - early-records-ga-wilkes-estates
   - type: Estate
+    text: "Wilkes Co. Record of returns of estates, Book 3, p. 37: Richard Reviere estate return sworn 6 Sept 1819 and recorded 16 Sept 1819 by executors Dycy Revere (her mark) and Holland Revere. Paid Holland Revere $381.00 and Harbert B. Revere $381.00, plus small fees; total $767.75. Holland and Harbert B. were probably heirs (P)."
+    confidence: C
+    sources:
+      - fs-img-wilkes-returns-reviere-1819
+  - type: Estate
     text: "Georgia Archives Virtual Vault, Wilkes County Loose Estate File \"Reviere, Richard\" (RG 257-2-2, 25 images): Dicy/Dyey Reviere and Holland Reviere served as executors (C). Holland receipted $383 on 21 Dec 1818 and Harbert B. Reviere receipted $380 on 31 May 1819, each as a proportionate share under the will (C)."
     confidence: C
     sources:
@@ -139,6 +144,7 @@ sources:
   - ga-vault-wilkes-reviere-richard-img10
   - early-records-ga-wilkes-wills
   - early-records-ga-wilkes-estates
+  - fs-img-wilkes-returns-reviere-1819
   - early-records-ga-wilkes-harris-1792
   - early-records-ga-wilkes-wyatt
   - fs-img-wilkes-reviere-1822-minutes

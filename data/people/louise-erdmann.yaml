@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louise-erdmann
+name: Louise (Erdmann) Uttecht
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Louise Erdmann
+  - Louisa Erdmann
+  - Louise geb. Erdmann
+spouses:
+  - person: johann-uttecht
+facts:
+  - type: Baptism register (daughter)
+    text: "Named as mother — Johann Uttecht, colonist, and his wife Louise geb. Erdmann, both Evangelical Lutheran — on the 1840 Tarutino birth/baptism of Wilhelmine Uttecht, born 10 Aug 1840. The given name on this entry is written Louise."
+    confidence: C
+    sources: [fs-tarutino-1840-wilhelmine-uttecht]
+conflicts:
+  - "Given name on the 1840 Tarutino baptism is written Louise (C). A 1838 marriage index conflicts (Anna / Johanna Louisa); that marriage image has not been re-read, so the index variants remain an unread conflict."
+notes: "Confirmed mother (C) of Wilhelmine (Uttecht) Suko. Named Louise geb. Erdmann on Wilhelmine's 1840 Tarutino baptism. Wife of Johann Uttecht."
+sources: [fs-tarutino-1840-wilhelmine-uttecht]
