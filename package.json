@@ -11,7 +11,7 @@
     "check:chronology": "node scripts/check-chronology.mjs",
     "serve": "node scripts/serve.mjs",
     "prepare-maps": "node scripts/prepare-maps.mjs",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "yaml": "^2.9.1"
