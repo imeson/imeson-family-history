@@ -25,13 +25,10 @@ const BOUGH = i => 99 + 149 * i, LIMB = i => (BOUGH(2 * i) + BOUGH(2 * i + 1)) /
 
 export function createTheme(site) {
   function head({ title, desc = '', extraHead = '', lockZoom = false }) {
-    // Apply large-text class before paint to avoid a flash of unscaled type.
-    const largeTextBoot = '<script>(function(){try{if(localStorage.getItem("fh-large-text")==="1")document.documentElement.classList.add("large-text")}catch(e){}})()<\/script>';
     return '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1' + (lockZoom ? ',maximum-scale=1,user-scalable=no' : '') + ',viewport-fit=cover">'
       + '<title>' + esc(title) + '</title><meta name="description" content="' + esc(desc) + '">' + (site.noindex ? '<meta name="robots" content="noindex">' : '')
       + '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
       + '<link rel="preload" href="' + A + 'fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>'
-      + largeTextBoot
       + '<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="' + A + 'album.css">'
       + '<script src="' + A + 'album.js" defer></script>' + extraHead;
   }
@@ -41,7 +38,6 @@ export function createTheme(site) {
     const [input, list] = treeSearch ? ['q', 'results'] : ['site-q', 'site-results'];
     return '<header class="top"><a class="brand" href="/">' + esc(site.title) + '</a>'
       + '<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Contents</button>'
-      + '<button type="button" class="text-size-btn" id="text-size-btn" aria-pressed="false" title="Larger text" aria-label="Larger text">A+</button>'
       + '<div class="searchbox"><input id="' + input + '" type="search" placeholder="' + (treeSearch ? 'Find someone on the tree' : 'Name, place or year') + '" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="' + list + '" aria-label="' + (treeSearch ? 'Find someone on the tree' : 'Search the family by name, place or year') + '">'
       + '<ul id="' + list + '" role="listbox" aria-label="Search results" hidden></ul></div>'
       + '<nav id="site-nav" aria-label="Site">' + site.nav.map(n => '<a href="' + esc(n.href) + '"' + (n.href === current ? ' aria-current="page"' : '') + '>' + esc(n.label) + '</a>').join('') + '</nav></header>';
