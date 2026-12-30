@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-bross-1757
+name: Johann Peter Broß
+sex: M
+living: false
+confidence: P
+birth:
+  date: 18 Jan 1757
+  place: Edelweiler, Württemberg
+  confidence: P
+  sources: [schwarzwald-emigrants]
+death:
+  date: "1820"
+  confidence: P
+  sources: [egf-bross-ancestors]
+spouses:
+  - person: anna-maria-keller-1755
+facts:
+  - type: Occupation
+    text: "Farmer (Bauer) at Edelweiler in his children's baptisms, 1780-1792."
+    confidence: P
+    sources: [wittenberg-pfalzgrafenweiler]
+  - type: Emigration
+    text: "Left Edelweiler for Prussian Poland in 1799 with a household of six."
+    confidence: P
+    sources: [schwarzwald-emigrants]
+notes: "Father in six Edelweiler baptisms extracted from the Pfalzgrafenweiler register."
+sources: [wittenberg-pfalzgrafenweiler, schwarzwald-emigrants, egf-bross-ancestors]

@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-hartmann-1758
+name: Anna (Hartmann) Finkbeiner
+sex: F
+living: false
+confidence: P
+birth:
+  date: 17 Feb 1758
+  place: Untermusbach, Württemberg
+  confidence: P
+  sources: [schwarzwald-emigrants]
+notes: "From published compilations; not checked against the church registers."
+sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors]

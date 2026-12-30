@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-finkbeiner-1727
+name: Johannes Finkbeiner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1727"
+  place: Heselbach, Württemberg
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+death:
+  date: "1798"
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+parents:
+  father: johann-adam-finkbeiner-1691
+  mother: eva-frey-1697
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+spouses:
+  - person: agnes-lutz-1728
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [egf-finkbeiner-ancestors]

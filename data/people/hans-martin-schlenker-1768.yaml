@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-martin-schlenker-1768
+name: Hans Martin Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Jan 1768
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-hm-schlenker, wittenberg-immigrants, schwarzwald-emigrants]
+death:
+  date: 15 Dec 1846
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [zimbelmann-hm-schlenker, wittenberg-immigrants]
+parents:
+  father: kaspar-schlenker-1723
+  mother: anna-maria-klaiber-1735
+  confidence: P
+  sources: [zimbelmann-hm-schlenker, zimbelmann-kaspar-schlenker]
+spouses:
+  - person: anna-maria-kohler
+    marriage:
+      date: 13 Nov 1792
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [zimbelmann-hm-schlenker, wittenberg-vorfahren]
+facts:
+  - type: Emigration
+    text: "Left Schwenningen for Grömbach in Prussian Poland in 1800 with a household of six. Came to Wittenberg, Bessarabia, in 1815 from Lentschütz, Poland, and had farm 31."
+    confidence: P
+    sources: [schwarzwald-emigrants, wittenberg-immigrants]
+notes: "His grandfather Erhard Schlenker is named independently by the Wittenberg village history. From published compilations; not checked against the church registers."
+sources: [zimbelmann-hm-schlenker, zimbelmann-kaspar-schlenker, wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren, hanak-schlenker-kohler]

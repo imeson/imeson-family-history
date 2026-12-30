@@ -1,0 +1,31 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erhard-schlenker-1604
+name: Erhard Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1604"
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker]
+death:
+  date: 17 Feb 1677
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker]
+spouses:
+  - person: maria-lohrer
+    marriage:
+      date: "1628"
+      confidence: P
+      sources: [schifferdecker-schlenker]
+facts:
+  - type: Property
+    text: "Built a house in Schwenningen in 1650 and handed his property to his sons Christian and Hans in 1668."
+    confidence: P
+    sources: [schifferdecker-schlenker]
+open_questions:
+  - "Schifferdecker suggests Hans Schlenker (born about 1570) as his father but marks it uncertain. Not added."
+notes: "From published compilations; not checked against the church registers."
+sources: [schifferdecker-schlenker]

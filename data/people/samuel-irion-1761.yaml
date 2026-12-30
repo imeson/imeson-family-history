@@ -14,6 +14,11 @@ death:
   place: Wittenberg, Bessarabia
   confidence: P
   sources: [zimbelmann-irion-1792, wittenberg-immigrants]
+parents:
+  father: jakob-friedrich-irion-1723
+  mother: maria-katharina-rath
+  confidence: P
+  sources: [zimbelmann-samuel-irion, egf-irion-ancestors, wittenberg-vorfahren]
 spouses:
   - person: maria-elisabeth-neipp
 facts:
@@ -24,7 +29,5 @@ facts:
 conflicts:
   - "Birth: 26 Jun 1761 (Zimbelmann) vs 28 Jun 1761 (both Wittenberg lists)."
   - "Marriage: 13 Nov 1787 (Wittenberg immigrant list) vs 13 Nov 1791 (Zimbelmann)."
-open_questions:
-  - "Two compiled trees give his parents as Jakob Friedrich Irion (born 1723) and Maria (Katharina) Rath, but one has her born in 1715, which would make her 46 at his birth. Not added."
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-irion-1792, wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren]
+sources: [zimbelmann-samuel-irion, egf-irion-ancestors, zimbelmann-irion-1792, wittenberg-immigrants, schwarzwald-emigrants, wittenberg-vorfahren]

@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-lehmann-1665
+name: Maria (Lehmann) Steiger
+sex: F
+living: false
+confidence: P
+birth:
+  date: 10 Dec 1665
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-steiger]
+death:
+  date: "1740"
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-steiger]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-steiger]

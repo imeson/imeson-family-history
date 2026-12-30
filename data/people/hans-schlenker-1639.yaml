@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-schlenker-1639
+name: Hans Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1639
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker]
+death:
+  date: 18 Mar 1709
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker]
+parents:
+  father: erhard-schlenker-1604
+  mother: maria-lohrer
+  confidence: P
+  sources: [schifferdecker-schlenker]
+spouses:
+  - person: ottilia-braun
+facts:
+  - type: Occupation
+    text: "Shoemaker in Schwenningen. He built a house there in 1709."
+    confidence: P
+    sources: [schifferdecker-schlenker]
+  - type: Marriage inventory
+    text: "A Schwenningen property inventory recorded 5 Mar 1666 names Hans Schlenker, son of Erhard, and his wife Ottilia, daughter of Caspar Braun, as quoted by Schifferdecker."
+    confidence: P
+    sources: [schifferdecker-schlenker, schifferdecker-braun]
+notes: "Schifferdecker cites the Schwenningen inventory books and local land records. From published compilations; not checked against the church registers."
+sources: [schifferdecker-schlenker, schifferdecker-braun]

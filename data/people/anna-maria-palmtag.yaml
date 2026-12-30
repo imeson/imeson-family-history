@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-palmtag
+name: Anna Maria (Palmtag) Lauffer
+sex: F
+living: false
+confidence: P
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [schifferdecker-lauffer]

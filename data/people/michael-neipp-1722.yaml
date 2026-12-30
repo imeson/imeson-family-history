@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michael-neipp-1722
+name: Michael Neipp
+sex: M
+living: false
+confidence: P
+birth:
+  date: 20 Aug 1722
+  place: Tuningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-neipp]
+death:
+  date: 12 Jun 1794
+  confidence: P
+  sources: [zimbelmann-neipp]
+spouses:
+  - person: anna-hanssmann
+    marriage:
+      date: 2 Feb 1749
+      place: Tuningen, Württemberg
+      confidence: P
+      sources: [zimbelmann-neipp]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-neipp]

@@ -1,0 +1,37 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-irion-1628
+name: Christian Irion
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Aug 1628
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion]
+death:
+  date: 17 Oct 1668
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion, malo-irion]
+parents:
+  father: johannes-irion-1592
+  mother: agnes-bentzing
+  confidence: P
+  sources: [malo-irion, wittenberg-vorfahren]
+spouses:
+  - person: anna-maria-grumm
+    marriage:
+      date: 21 Nov 1651
+      place: Tuttlingen, Württemberg
+      confidence: P
+      sources: [zimbelmann-christian-irion]
+facts:
+  - type: Occupation
+    text: "The Wittenberg village history lists him in a line of five surgeons (Chirurgen), father to son."
+    confidence: P
+    sources: [wittenberg-vorfahren]
+conflicts:
+  - "Birth: 24 Aug 1628 (Zimbelmann) vs 1624 (Wittenberg village history) vs 1620 (Malo, Eine große Familie)."
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-christian-irion, malo-irion, wittenberg-vorfahren]

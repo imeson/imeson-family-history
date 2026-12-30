@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kaspar-braun-1617
+name: Kaspar Braun
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1617"
+  confidence: P
+  sources: [schifferdecker-braun]
+death:
+  date: 2 Sep 1682
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [schifferdecker-braun]
+facts:
+  - type: Occupation
+    text: "Keeper of the Sun inn (Sonnenwirt), citizen and judge in Tuttlingen."
+    confidence: P
+    sources: [schifferdecker-braun]
+conflicts:
+  - "Home: Tuttlingen (Schifferdecker's Braun page) vs Tuningen (the same author's Schlenker page)."
+notes: "Named as Ottilia's father in a 1666 property inventory. From published compilations; not checked against the church registers."
+sources: [schifferdecker-braun, schifferdecker-schlenker]

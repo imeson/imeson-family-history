@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-ranger
+name: Anna (Ranger) Hackenjoos
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1666"
+  place: Unterkirnach, Baden
+  confidence: P
+  sources: [zimbelmann-christoph-hackenjoos]
+death:
+  date: 4 Feb 1724
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors]
+conflicts:
+  - "Birthplace: Unterkirnach (Zimbelmann) vs Tennenbronn (Eine große Familie)."
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors]

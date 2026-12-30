@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-hils
+name: Maria (Hils) Hackenjoos
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1647"
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [egf-hackenjoos-ancestors]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [egf-hackenjoos-ancestors]

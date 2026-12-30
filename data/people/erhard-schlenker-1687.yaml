@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erhard-schlenker-1687
+name: Erhard Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: 15 Apr 1687
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker, zimbelmann-kaspar-schlenker]
+death:
+  date: 13 Oct 1755
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-schlenker, zimbelmann-kaspar-schlenker]
+parents:
+  father: hans-schlenker-1639
+  mother: ottilia-braun
+  confidence: P
+  sources: [schifferdecker-schlenker]
+spouses:
+  - person: maria-lauffer-1690
+    marriage:
+      date: 14 Feb 1708
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [schifferdecker-schlenker, wittenberg-vorfahren]
+conflicts:
+  - "Marriage: 14 Feb 1708 (Schifferdecker) vs 24 Feb 1708 (Zimbelmann)."
+notes: "From published compilations; not checked against the church registers."
+sources: [schifferdecker-schlenker, zimbelmann-kaspar-schlenker, wittenberg-vorfahren]

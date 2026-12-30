@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: agnes-bentzing
+name: Agnes (Bentzing) Irion
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1598"
+  confidence: P
+  sources: [malo-irion]
+death:
+  date: "1630"
+  confidence: P
+  sources: [malo-irion]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [malo-irion]
