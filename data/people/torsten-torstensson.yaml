@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: torsten-torstensson
+name: Torsten Torstensson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1714
+  confidence: P
+  sources: [fs-lommaryd-bur-1787-torsten]
+death:
+  date: Jan 1787
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-lommaryd-bur-1787-torsten]
+spouses:
+  - person: marit-johansdotter-lommaryd
+    marriage:
+      date: 26 Dec 1745
+      place: Lommaryd, Jönköping, Sweden
+      confidence: P
+      sources: [fs-lommaryd-marr-1745]
+open_questions:
+  - "A Torsten, son of a Torsten, was baptised in Bälaryd in March 1713. The year and name fit, but nothing found ties that child to this man (U)."
+notes: "Father of Catrina Torstensdotter, named on her 1757 baptism. His marriage and burial are matched to him by name, parish and date (P). All entries were read in the index, not the register."
+sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, fs-lommaryd-bur-1787-torsten]

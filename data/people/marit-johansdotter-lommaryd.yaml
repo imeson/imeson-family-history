@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marit-johansdotter-lommaryd
+name: Marit Johansdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Maria Johansdotter
+spouses:
+  - person: torsten-torstensson
+facts:
+  - type: Granddaughter
+    text: "Catrina and Jan Danielsson named a daughter Marit in 1784, which fits her name."
+    confidence: P
+    sources: [ra-lommaryd-ai6-wnoby]
+conflicts:
+  - "Marit on the 1757 baptism, Maria on the 1745 marriage. Treated as one woman (P)."
+notes: "Mother of Catrina Torstensdotter, named on her 1757 baptism in Lommaryd."
+sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, ra-lommaryd-ai6-wnoby]

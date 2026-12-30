@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kierstin-pehrsdotter-lommaryd
+name: Kierstin Pehrsdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Carin Pehrsdotter (possibly the same woman)
+spouses:
+  - person: daniel-hansson-lommaryd
+facts:
+  - type: Marriage (probable)
+    text: "A Daniel Hansson married Carin Persdotter in Lommaryd on 7 Nov 1740."
+    confidence: P
+    sources: [fs-lommaryd-marr-1740]
+conflicts:
+  - "The index calls Daniel Hansson's wife Carin or Karin in 1740-1743 and 1754-1758, but Kierstin at the baptisms of 1747 and 1750. This is probably one wife recorded under two names, but two couples are possible. The register images would settle it."
+notes: "Mother named on the 1750 baptism of the twins Johan and Carl in Lommaryd."
+sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740]

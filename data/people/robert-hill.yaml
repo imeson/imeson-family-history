@@ -14,9 +14,10 @@ birth:
 death:
   date: 25 Jul 1962
   place: Tyler, Smith Co., Texas
-  confidence: P
+  confidence: C
   sources:
     - fag-35949254
+    - fs-tx-death-robert-hill-1962
 burial:
   place: Rose Hill Cemetery, Tyler, Smith Co., Texas
   confidence: P
@@ -41,17 +42,24 @@ facts:
     confidence: P
     sources: [confessional-robert-hill-2019]
   - type: Birth record (possible)
-    text: "A County Down civil-registration index lists Sarah Sales of Bangor as mother of a Robert born 9 Apr 1866. The day and month, the mother's name and the district all fit Robert Hill, but the year is two years early and the entry gives neither the child's surname nor a father. The same index usually says 'wife of' for married mothers and does not here, so this child may have been registered as Robert Sales with no father named."
+    text: "A County Down civil-registration index lists Sarah Sales of Bangor as mother of a Robert born 9 Apr 1866. The day and month, the mother's name and the district all fit Robert Hill, but the year is two years early and the entry gives neither the child's surname nor a father. A second index, Ireland Births and Baptisms, gives his full name as Robert Sales, mother Sarah Sales, and shows no father."
     confidence: U
-    sources: [rosdavies-sailes]
+    sources: [rosdavies-sailes, fs-robert-sales-1866]
+  - type: Death certificate
+    text: "The index to his Texas death certificate gives birth on 9 Apr 1868 in Belfast, death on 25 Jul 1962 in Tyler, father John Hill and mother Sarah Sailes."
+    confidence: C
+    sources: [fs-tx-death-robert-hill-1962]
 conflicts:
+  - "Birth year: 1868 in the 1898 directory, the death certificate and Find a Grave, against 1866 if he is the Robert Sales registered at Bangor. No other Robert born 9 Apr to a Sarah was found in the Co. Down index for 1866-1869."
   - "Arrival: at age 16, about 1884 (2019 article) vs an 1870 US census record attached on Find a Grave. If the article is right, the 1870 record is another Robert Hill."
 open_questions:
-  - "Find the civil birth record of Robert, 9 Apr 1866, Bangor, under Sales, Sailes and Hill, and look for the same day in 1868. Before 1900 the irishgenealogy.ie index shows only the child's name, year and district; the Northern Ireland register office search (GRONI) also takes the mother's maiden name."
+  - "Order the full civil birth entry of Robert Sales, 9 Apr 1866, Bangor, from the Northern Ireland register office (GRONI). It would show whether a father was named and where Sarah lived."
   - A Belfast baptism record naming John Hill and Sarah Sailes; his arrival year (Find a Grave lists an 1870 US census record for him, which would mean he came as a small child).
 sources:
   - confessional-robert-hill-2019
   - rosdavies-sailes
+  - fs-robert-sales-1866
+  - fs-tx-death-robert-hill-1962
   - fag-35949254
   - fpc-tyler
   - marie-gibson-obit
@@ -60,3 +68,4 @@ parents:
   father: john-hill-belfast
   mother: sarah-sailes
   confidence: P
+  sources: [fs-tx-death-robert-hill-1962, fag-35949254]
