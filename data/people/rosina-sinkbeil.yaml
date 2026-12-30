@@ -23,8 +23,18 @@ parents:
 spouses:
   - person: andreas-pfeifle
 conflicts:
-  - "Birth: 25 Dec 1832 at \"Königshetz, Prussia\" (Zimbelmann) vs 31 Dec 1834 in Russian Poland (weist.net)."
+  - "Birth: 25 Dec 1832 at \"Königshetz\" (Zimbelmann, Friedrich Ernst) vs 1 Jan 1832 in Russian Poland (her obituary, whose age of 96 years, 1 month and 6 days agrees) vs 30 or 31 Dec 1834 (family book, citing the 1900 census)."
 open_questions:
-  - "A 44-page excerpt of \"The History of Andreas Pfeifle and Rosina Sinkbeil\" is on the Pfeifle Family site (pfeifle.omeka.net, item 21). It has not been read yet and may name her parents and birthplace."
+  - "Which part of Russian Poland the Sinkbeils came from. Friedrich Ernst’s village book has \"Königshetz (?)/Poland\"."
+facts:
+  - type: "Obituary"
+    text: "Her 1928 obituary, translated in the Pfeifle family book (pp. 43-44), calls her the fourth child of Johann Sinkbeil and Friederika née Ziemann, born in Russian Poland. She died at noon on 7 Feb 1928 at her son Konrad’s house and was buried on 10 Feb, leaving 51 grandchildren, 171 great-grandchildren and 15 great-great-grandchildren."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
+  - type: "Emigration"
+    text: "The family sailed from Bremen on the Werra and reached New York on 22 Nov 1884. Their daughter Rosina, 8, was on the departure list but died on the way. They wintered with Andreas’s brother Peter near Scotland, Dakota Territory, and settled in Detmold Township in spring 1885 (Pfeifle family book, pp. 23-24)."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
 sources:
   - bsgr-fr-185x
+  - pfeifle-sinkbeil-book

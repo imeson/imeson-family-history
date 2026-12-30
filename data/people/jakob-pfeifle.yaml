@@ -33,6 +33,16 @@ conflicts:
   - "Death: 24 Mar 1874 (Zimbelmann) vs 27 Mar 1874 (weist.net and the Pfeiffle descendants list)."
   - "Marriage: 23 Apr 1834 in the Rohrbach church index. The descendants list gives 24 Jan 1834 and weist.net gives 1833 at Güldendorf; the church index wins."
 open_questions:
-  - "A photocopied history of Johann Peter and Jakob Pfeifle, and Jakob’s family Bible, are on the Pfeifle Family site (pfeifle.omeka.net, items 20 and 44). Read both for dates and parents."
+  - "Jakob’s family Bible survives (pfeifle.omeka.net, item 44). The photo there shows only a printed page; its owners could check it for handwritten family entries."
+facts:
+  - type: "Baptism"
+    text: "Baptised 31 Jul 1809 at Egenhausen; godparents Jakob Volz and Rosina Stickel. The seventh of eleven children (Pfeifle family book, p. 7)."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
+  - type: "Residence"
+    text: "Came to Russia at age 10 in 1819 and grew up at Güldendorf near Odessa. One of the 87 founding householders of Friedenstal, at farm no. 54 in the lower village (Pfeifle family book, pp. 8-9)."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
 sources:
   - bsgr-fr-185x
+  - pfeifle-sinkbeil-book

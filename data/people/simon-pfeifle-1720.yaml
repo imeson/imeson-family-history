@@ -25,4 +25,9 @@ spouses:
       place: "Hochdorf near Göttelfingen, Württemberg"
       confidence: P
       sources: [zim-f66970]
-sources: [zim-f66970, weist-f87, pfeiffle-hans-1654-descendants]
+facts:
+  - type: "Research evidence"
+    text: "The Pfeifle family book says this line was taken from the Hochdorf church and cemetery records by a professional researcher working for Herbert Geigle. The records themselves have not been seen."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
+sources: [zim-f66970, weist-f87, pfeiffle-hans-1654-descendants, pfeifle-sinkbeil-book]

@@ -16,14 +16,24 @@ death:
   confidence: P
   sources:
     - zim-f94280
+parents:
+  father: jacob-renz
+  confidence: P
 spouses:
   - person: jakob-pfeifle
 facts:
-  - type: "Census"
-    text: "1900 census, Detmold Township, McPherson Co., South Dakota (8 Jun 1900): living with her son-in-law Jacob Hermann’s family; 13 children, 4 living; came to the U.S. in 1884. Read in a compiled list, not on the census image."
+  - type: "Burial"
+    text: "Joachim Family Cemetery, Detmold Township, northeast of Eureka, South Dakota; died between 1900 and 1905 (Pfeifle family book, p. 20)."
     confidence: P
-    sources: [pfeiffle-hans-1654-descendants]
+    sources: [pfeifle-sinkbeil-book]
+  - type: "Census"
+    text: "1900 census, Detmold Township, McPherson Co., South Dakota (8 Jun 1900): living with her son-in-law Jacob Humann and daughter Christina; 13 children, 4 living; came to the U.S. in 1884. Read from the transcription in the Pfeifle family book; another compiled list prints the son-in-law’s name as Hermann."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book, pfeiffle-hans-1654-descendants]
+conflicts:
+  - "Birth: 29 Sep 1816 (Zimbelmann, and the Friedenstal village book by Friedrich Ernst) vs 29 Oct 1815 (Pfeifle family book), both at Nikolajew or Nikolajewka."
 open_questions:
-  - "Her parents. Conrad Renz (m. 1837 Güldendorf) and Johann Jacob Renz (m. 1835 Rohrbach) are in the same church index and may be relatives."
+  - "Her mother, and proof of her father Jacob. Conrad Renz (m. 1837 Güldendorf) and Johann Jacob Renz (m. 1835 Rohrbach) are in the same church index and may be relatives."
 sources:
   - bsgr-fr-185x
+  - pfeifle-sinkbeil-book

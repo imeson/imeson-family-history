@@ -1100,6 +1100,14 @@ sources:
     title: "Diane Duncan: Ancestors of Alexander Dodds"
     url: http://diane-duncan.com/wp-content/uploads/2018/12/1578.html
     type: compiled-tree
+  - id: pfeifle-sinkbeil-book
+    title: "Ella (Pfeifle) Nielsen and Pearl (Graff) Rott, The History of Andreas Pfeifle & Rosina Sinkbeil (44-page excerpt)"
+    url: https://pfeifle.omeka.net/items/show/21
+    type: book
+  - id: pfeifle-short-history
+    title: "History of Jakob Pfeifle (one-page typescript with research by Herbert Geigle; notes by Lydia Pfeifle Galusha)"
+    url: https://pfeifle.omeka.net/items/show/20
+    type: book
   - id: zim-hoeffle
     title: "Zimbelmann tree: Johann Karl Friedrich Höffle"
     url: https://uwe-zimbelmann.de/getperson.php?personID=I248273&tree=tree1

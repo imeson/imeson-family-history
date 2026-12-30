@@ -28,7 +28,8 @@ spouses:
       confidence: P
       sources: [weist-f73]
 conflicts:
-  - "Birth: 15 Dec 1834 at Güldendorf (Zimbelmann) vs 20 Nov 1834 at Friedenstal (weist.net)."
+  - "Birth: 15 Dec 1834 at Güldendorf (Zimbelmann) vs 20 Dec 1834 at Güldendorf (Friedrich Ernst) vs 20 Nov 1834 at Güldendorf (Pfeifle family book) or Friedenstal (weist.net)."
 sources:
   - weist-f73
   - bsgr-fr-185x
+  - pfeifle-sinkbeil-book

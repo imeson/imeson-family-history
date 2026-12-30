@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nikolaus-keller
+name: "Nikolaus Keller"
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - "Lexus (Nickolaus) Keller"
+notes: "Named as father of Maria Keller in the Pfeifle family book, which prints his name as \"Lexus (Nickolaus)\"."
+sources: [pfeifle-sinkbeil-book]
