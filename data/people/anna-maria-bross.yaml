@@ -4,6 +4,21 @@ name: Anna Maria (Bross) Finkbeiner
 sex: F
 living: false
 confidence: C
+birth:
+  date: 7 Aug 1789
+  place: Edelweiler, Württemberg
+  confidence: P
+  sources: [wittenberg-pfalzgrafenweiler, wittenberg-immigrants]
+death:
+  date: "1823"
+  place: Wittenberg, Bessarabia
+  confidence: U
+  sources: [wittenberg-immigrants]
+parents:
+  father: peter-bross-1757
+  mother: anna-maria-keller-1755
+  confidence: C
+  sources: [wittenberg-pfalzgrafenweiler, wittenberg-immigrants, egf-bross-ancestors]
 spouses:
   - person: conradt-finkbeiner
 facts:
@@ -15,5 +30,11 @@ facts:
     text: "Odessa3 early Bessarabian births: mother of Johannes Finkbeiner, b. 29 Jan 1822, father Conradt Finkbeiner; film 1766619-6 p37 (P)."
     confidence: P
     sources: [o3-bess-early-births]
+  - type: Baptism register extract
+    text: "The Pfalzgrafenweiler register, as extracted on Wittenberg-Bessarabien.de, has two daughters named Anna Maria to Peter Broß and Anna Maria Keller of Edelweiler, baptized 14 Oct 1784 and 7 Aug 1789. Reusing the name usually means the first had died."
+    confidence: P
+    sources: [wittenberg-pfalzgrafenweiler]
+conflicts:
+  - "Birth and death: 7 Aug 1789 and 1823 (Wittenberg immigrant list) vs Dec 1784 and 2 Apr 1860 (Eine große Familie). Both name the same parents."
 notes: "Named as mother of Johannes Finkbeiner (b. 29 Jan 1822) on the Wittenberg parish baptism image (C)."
-sources: [o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+sources: [wittenberg-pfalzgrafenweiler, wittenberg-immigrants, egf-bross-ancestors, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

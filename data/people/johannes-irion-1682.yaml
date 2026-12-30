@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-irion-1682
+name: Johannes Irion
+sex: M
+living: false
+confidence: P
+birth:
+  date: 4 Feb 1682
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-johannes-irion]
+death:
+  date: 4 May 1755
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-johannes-irion, egf-irion-ancestors]
+parents:
+  father: christian-irion-1656
+  mother: margaretha-fischer-1661
+  confidence: P
+  sources: [zimbelmann-johannes-irion, egf-irion-ancestors, wittenberg-vorfahren]
+spouses:
+  - person: johanna-sophia-camprecht
+facts:
+  - type: Occupation
+    text: "The Wittenberg village history lists him in a line of five surgeons (Chirurgen), father to son."
+    confidence: P
+    sources: [wittenberg-vorfahren]
+conflicts:
+  - "Birthplace: Tuttlingen (Zimbelmann) vs Trossingen (Eine große Familie)."
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-johannes-irion, egf-irion-ancestors, wittenberg-vorfahren]

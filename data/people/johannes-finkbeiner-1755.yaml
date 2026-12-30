@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-finkbeiner-1755
+name: Johannes Finkbeiner
+sex: M
+living: false
+confidence: P
+birth:
+  date: 27 Jun 1755
+  place: Heselbach, Württemberg
+  confidence: P
+  sources: [schwarzwald-emigrants]
+parents:
+  father: johannes-finkbeiner-1727
+  mother: agnes-lutz-1728
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+spouses:
+  - person: anna-hartmann-1758
+facts:
+  - type: Emigration
+    text: "Left for Brzeznica in Prussian Poland in 1803 with a household of seven."
+    confidence: P
+    sources: [schwarzwald-emigrants]
+notes: "From published compilations; not checked against the church registers."
+sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors]

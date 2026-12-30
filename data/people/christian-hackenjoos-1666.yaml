@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-hackenjoos-1666
+name: Christian Hackenjoos
+sex: M
+living: false
+confidence: P
+birth:
+  date: 22 Oct 1666
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-christoph-hackenjoos]
+death:
+  date: 9 Sep 1717
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-christoph-hackenjoos]
+parents:
+  father: christoph-hackenjoos-1645
+  mother: maria-hils
+  confidence: P
+  sources: [egf-hackenjoos-ancestors]
+spouses:
+  - person: anna-ranger
+    marriage:
+      date: 25 Jun 1695
+      place: Tennenbronn, Baden
+      confidence: P
+      sources: [zimbelmann-christoph-hackenjoos]
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors]

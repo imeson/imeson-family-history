@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-lauffer-1664
+name: Christian Lauffer
+sex: M
+living: false
+confidence: P
+birth:
+  date: 30 Mar 1664
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-lauffer]
+death:
+  date: 17 Mar 1744
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-lauffer]
+spouses:
+  - person: anna-maria-palmtag
+    marriage:
+      date: 2 Oct 1683
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [schifferdecker-lauffer]
+facts:
+  - type: Occupation
+    text: "Shoemaker in Schwenningen."
+    confidence: P
+    sources: [schifferdecker-lauffer]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [schifferdecker-lauffer]

@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabeth-schopp-1700
+name: Elisabeth (Schopp) Klaiber
+sex: F
+living: false
+confidence: P
+birth:
+  date: 12 Jul 1700
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+death:
+  date: 8 Feb 1767
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-klaiber]

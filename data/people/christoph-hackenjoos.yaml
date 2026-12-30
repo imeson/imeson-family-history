@@ -14,6 +14,11 @@ death:
   place: Tennenbronn, Baden
   confidence: P
   sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+parents:
+  father: christian-hackenjoos-1666
+  mother: anna-ranger
+  confidence: P
+  sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors]
 spouses:
   - person: margaretha-steiger
     marriage:
@@ -24,4 +29,4 @@ spouses:
 conflicts:
   - "Birth: 16 Dec 1701 (Zimbelmann) vs 1697 (Eine große Familie)."
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-hackenjoos, egf-flaig-ancestors]
+sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors, zimbelmann-hackenjoos, egf-flaig-ancestors]

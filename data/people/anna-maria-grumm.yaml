@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-grumm
+name: Anna Maria (Grumm) Irion
+sex: F
+living: false
+confidence: P
+birth:
+  date: 25 Sep 1628
+  place: Tuningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion]
+death:
+  date: 30 Dec 1666
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion]
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-christian-irion, malo-irion]

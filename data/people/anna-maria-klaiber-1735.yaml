@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-klaiber-1735
+name: Anna Maria (Klaiber) Schlenker
+sex: F
+living: false
+confidence: P
+birth:
+  date: 4 Dec 1735
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+death:
+  date: 12 Jul 1787
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+parents:
+  father: johannes-klaiber-1694
+  mother: elisabeth-schopp-1700
+  confidence: P
+  sources: [zimbelmann-klaiber]
+notes: "Kaspar Schlenker's second wife. From published compilations; not checked against the church registers."
+sources: [zimbelmann-klaiber, zimbelmann-kaspar-schlenker, schifferdecker-schlenker]

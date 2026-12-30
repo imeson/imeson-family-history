@@ -6,6 +6,11 @@ living: false
 confidence: C
 also_known_as:
   - Konrad Finkbeiner
+parents:
+  father: johannes-finkbeiner-1755
+  mother: anna-hartmann-1758
+  confidence: U
+  sources: [egf-finkbeiner-ancestors]
 spouses:
   - person: anna-maria-bross
 facts:
@@ -19,5 +24,5 @@ facts:
     sources: [o3-bess-early-births]
 notes: "Named as father of Johannes Finkbeiner (b. 29 Jan 1822) on the Wittenberg parish baptism image (C)."
 conflicts:
-- Wittenberg household 451 gives 2 Nov 1792 in Heselbach. Eine große Familie gives 9 Jan 1792 in Baiersbronn. Both list Anna Maria Bross and a death on 6 Aug 1831. Check both baptisms before adding parents.
-sources: [egf-finkbeiner-35974, wittenberg-immigrants, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+- Wittenberg household 451 gives 2 Nov 1792 in Heselbach. Eine große Familie gives 9 Jan 1792 in Baiersbronn. Both list Anna Maria Bross and a death on 6 Aug 1831. His parents come from the second source only and stay unverified until a baptism is read. The couple did live in Heselbach and leave for Poland in 1803.
+sources: [egf-finkbeiner-35974, egf-finkbeiner-ancestors, schwarzwald-emigrants, wittenberg-immigrants, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

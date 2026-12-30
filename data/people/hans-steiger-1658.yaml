@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-steiger-1658
+name: Hans Steiger
+sex: M
+living: false
+confidence: P
+birth:
+  date: 20 Oct 1658
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-steiger]
+death:
+  date: 31 Mar 1714
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [zimbelmann-steiger]
+spouses:
+  - person: maria-lehmann-1665
+    marriage:
+      date: 19 May 1696
+      place: Tennenbronn, Baden
+      confidence: P
+      sources: [zimbelmann-steiger]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-steiger]

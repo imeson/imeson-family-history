@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-lauffer-1690
+name: Maria (Lauffer) Schlenker
+sex: F
+living: false
+confidence: P
+birth:
+  date: 18 Nov 1690
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-lauffer, zimbelmann-kaspar-schlenker]
+parents:
+  father: christian-lauffer-1664
+  mother: anna-maria-palmtag
+  confidence: P
+  sources: [schifferdecker-lauffer]
+open_questions:
+  - "The Wittenberg village history calls her a great-great-great-granddaughter of Jacob Lauffer, born about 1530 in Schwenningen. The generations between are not named there."
+notes: "From published compilations; not checked against the church registers."
+sources: [schifferdecker-lauffer, zimbelmann-kaspar-schlenker, wittenberg-vorfahren]

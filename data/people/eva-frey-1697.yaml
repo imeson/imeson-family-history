@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eva-frey-1697
+name: Eva (Frey) Finkbeiner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1697"
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+death:
+  date: "1758"
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [egf-finkbeiner-ancestors]

@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ottilia-braun
+name: Ottilia (Braun) Schlenker
+sex: F
+living: false
+confidence: P
+death:
+  date: 31 Mar 1724
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [schifferdecker-braun]
+parents:
+  father: kaspar-braun-1617
+  confidence: P
+  sources: [schifferdecker-braun]
+notes: "From published compilations; not checked against the church registers."
+sources: [schifferdecker-braun, schifferdecker-schlenker]

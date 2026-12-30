@@ -16,9 +16,12 @@ death:
   place: Wilhelmshorst, Poland
   confidence: P
   sources: [zimbelmann-irion-1792]
+parents:
+  father: michael-neipp-1722
+  mother: anna-hanssmann
+  confidence: P
+  sources: [zimbelmann-neipp]
 conflicts:
   - "Surname: Neipp (Zimbelmann) vs Neupold (Wittenberg lists) vs Neopoldin (Eine große Familie)."
-open_questions:
-  - "Zimbelmann names her parents as Michael Neipp and Anna Hanssmann, without dates on the page read."
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-irion-1792, schwarzwald-emigrants, wittenberg-immigrants]
+sources: [zimbelmann-neipp, zimbelmann-irion-1792, schwarzwald-emigrants, wittenberg-immigrants]

@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-klaiber-1694
+name: Johannes Klaiber
+sex: M
+living: false
+confidence: P
+birth:
+  date: 12 May 1694
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+death:
+  date: 26 Feb 1772
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-klaiber]
+spouses:
+  - person: elisabeth-schopp-1700
+    marriage:
+      date: 29 Jan 1726
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [zimbelmann-klaiber]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-klaiber]

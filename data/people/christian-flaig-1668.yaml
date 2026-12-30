@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-flaig-1668
+name: Christian Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: 13 Jan 1668
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-christian-flaig]
+death:
+  date: 1 Apr 1744
+  place: Mönchweiler, Baden
+  confidence: P
+  sources: [zimbelmann-christian-flaig]
+spouses:
+  - person: margaretha-burgbacher
+    marriage:
+      date: 4 Jul 1700
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [zimbelmann-christian-flaig]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-christian-flaig]

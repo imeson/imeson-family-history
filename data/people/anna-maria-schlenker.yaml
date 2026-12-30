@@ -14,6 +14,11 @@ death:
   place: Neu-Elft, Bessarabia
   confidence: P
   sources: [zimbelmann-irion, egf-friederike-irion]
+parents:
+  father: hans-martin-schlenker-1768
+  mother: anna-maria-kohler
+  confidence: P
+  sources: [wittenberg-immigrants, zimbelmann-hm-schlenker, hanak-schlenker-kohler]
 spouses:
   - person: friedrich-irion
 facts:
@@ -36,8 +41,8 @@ facts:
 conflicts:
   - "The 1876 widow’s indexed birthplace is Tübingen. Confirm her identity before relying on that death entry for the woman born in Schwenningen."
   - "Death: 16 Dec 1876, Neu-Elft (both compiled trees) vs 1875, Wittenberg (Wittenberg immigrant list)."
-  - "Parents: Hans Martin Schlenker and Anna Maria Kohler (Zimbelmann) vs Paulus Schlenker and Maria Hülfinger (Eine große Familie). Neither couple is added."
+  - "Parents: Hans Martin Schlenker and Anna Maria Kohler (Zimbelmann) vs Paulus Schlenker and Maria Hülfinger (Eine große Familie). Three sources against one favor Hans Martin. Zimbelmann makes the two men half-brothers, both sons of Kaspar Schlenker, so the line above them is the same either way."
 open_questions:
-  - "The Schwenningen baptism of 16 Feb 1798 would settle her parents."
+  - "The Schwenningen baptism of 16 Feb 1798 would confirm her parents."
 notes: "Named as mother of Friederike Irion on the Wittenberg parish baptism image (C)."
-sources: [zimbelmann-irion, wittenberg-immigrants, egf-friederike-irion, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]
+sources: [zimbelmann-hm-schlenker, hanak-schlenker-kohler, zimbelmann-irion, wittenberg-immigrants, egf-friederike-irion, o3-bess-early-births, fs-img-wittenberg-bapt-1766619]

@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-lohrer
+name: Maria (Lohrer) Schlenker
+sex: F
+living: false
+confidence: P
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [schifferdecker-schlenker]

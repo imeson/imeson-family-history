@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-hanssmann
+name: Anna (Hanssmann) Neipp
+sex: F
+living: false
+confidence: P
+birth:
+  date: 7 Dec 1720
+  place: Tuningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-neipp]
+death:
+  date: 23 Jul 1772
+  confidence: P
+  sources: [zimbelmann-neipp]
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [zimbelmann-neipp]

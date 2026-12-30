@@ -4033,3 +4033,93 @@ sources:
     title: "FamilySearch image: Wilkes Co., Georgia, Record of returns of estates — George Gresham Sr. executor's return, sworn 1 Sept 1817, including a spirits payment for Dycy Revere"
     url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-TFSH?i=148&cc=1999178
     type: record
+
+  # Katie's Württemberg and Black Forest lines (30 Dec 2026)
+  - id: zimbelmann-hm-schlenker
+    title: "Zimbelmann database: Hans Martin Schlenker (1768-1846)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I122408&tree=tree1
+    type: compiled
+  - id: zimbelmann-kohler
+    title: "Zimbelmann database: Anna Maria Kohler"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I146489&tree=tree1
+    type: compiled
+  - id: zimbelmann-kaspar-schlenker
+    title: "Zimbelmann database: Kaspar Schlenker (1723-1795)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I122407&tree=tree1
+    type: compiled
+  - id: zimbelmann-klaiber
+    title: "Zimbelmann database: Anna Maria Klaiber (1735-1787)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I146488&tree=tree1
+    type: compiled
+  - id: zimbelmann-samuel-irion
+    title: "Zimbelmann database: Samuel Irion (1761-1836)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I231158&tree=tree1
+    type: compiled
+  - id: zimbelmann-jf-irion
+    title: "Zimbelmann database: Jacob Friedrich Irion (1723-1783)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I231178&tree=tree1
+    type: compiled
+  - id: zimbelmann-johannes-irion
+    title: "Zimbelmann database: Johannes Irion (1682-1755)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I231183&tree=tree1
+    type: compiled
+  - id: zimbelmann-christian-irion
+    title: "Zimbelmann database: Christian Irion (1656-1728)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I231198&tree=tree1
+    type: compiled
+  - id: zimbelmann-neipp
+    title: "Zimbelmann database: Maria Elisabeth Neipp (1757-1813)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I231159&tree=tree1
+    type: compiled
+  - id: zimbelmann-christoph-hackenjoos
+    title: "Zimbelmann database: Christoph Hackenjoos (1701-1769)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I258877&tree=tree1
+    type: compiled
+  - id: zimbelmann-steiger
+    title: "Zimbelmann database: Margaretha Steiger (1700-1764)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I258878&tree=tree1
+    type: compiled
+  - id: zimbelmann-christian-flaig
+    title: "Zimbelmann database: Christian Flaig (1702-1755)"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I258738&tree=tree1
+    type: compiled
+  - id: egf-irion-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Samuel Irion"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=25890&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-bross-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Anna Maria Bross"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=35571&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-finkbeiner-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Conrad Finkbeiner"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=35974&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: egf-hackenjoos-ancestors
+    title: "Eine große Familie (von Goetze): ancestors of Christoph Hackenjoos"
+    url: https://www.einegrossefamilie.de/egf/abfrage.pl?aktion=vorfahren_tabelle_rekursiv&person_id=33532&anzahl_generationen=4&sprache=de
+    type: compiled
+  - id: schifferdecker-schlenker
+    title: "Schifferdecker family research: Schlenker of Schwenningen; cites local inventory books and land records"
+    url: https://privat.genealogy.net/schifferdecker/schlenker.htm
+    type: compiled
+  - id: schifferdecker-lauffer
+    title: "Schifferdecker family research: Lauffer of Schwenningen"
+    url: https://privat.genealogy.net/schifferdecker/lauffer2.htm
+    type: compiled
+  - id: schifferdecker-braun
+    title: "Schifferdecker family research: Braun of Tuttlingen; quotes a 1666 Schwenningen inventory"
+    url: https://privat.genealogy.net/schifferdecker/braun.htm
+    type: compiled
+  - id: malo-irion
+    title: "Genealogie Online, Family tree Malo: Christian Irion (1620-1668)"
+    url: https://www.genealogieonline.nl/de/family-tree-malo/I7377.php
+    type: compiled
+  - id: wittenberg-trossingen
+    title: "Wittenberg-Bessarabien.de: extracts from the Trossingen baptism register"
+    url: https://www.wittenberg-bessarabien.de/aus-w%C3%BCrtt-taufb%C3%BCchern/trossingen/
+    type: index
+  - id: wittenberg-pfalzgrafenweiler
+    title: "Wittenberg-Bessarabien.de: extracts from the Pfalzgrafenweiler baptism register"
+    url: https://www.wittenberg-bessarabien.de/aus-w%C3%BCrtt-taufb%C3%BCchern/pfalzgrafenweiler/
+    type: index

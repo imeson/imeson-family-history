@@ -1,0 +1,38 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-irion-1656
+name: Christian Irion
+sex: M
+living: false
+confidence: P
+birth:
+  date: 28 Jul 1656
+  place: Talheim, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion]
+death:
+  date: 1 Oct 1728
+  place: Tuttlingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-christian-irion]
+parents:
+  father: christian-irion-1628
+  mother: anna-maria-grumm
+  confidence: P
+  sources: [zimbelmann-christian-irion, malo-irion, wittenberg-vorfahren]
+spouses:
+  - person: margaretha-fischer-1661
+    marriage:
+      date: 4 Nov 1679
+      place: Tuttlingen, Württemberg
+      confidence: P
+      sources: [zimbelmann-christian-irion]
+facts:
+  - type: Occupation
+    text: "The Wittenberg village history lists him in a line of five surgeons (Chirurgen), father to son."
+    confidence: P
+    sources: [wittenberg-vorfahren]
+conflicts:
+  - "Birthplace: Talheim (Zimbelmann) vs Tuttlingen (Malo) vs Trossingen (Eine große Familie)."
+  - "Death: 1 Oct 1728 (Zimbelmann) vs 1711 (Eine große Familie, Malo)."
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-christian-irion, egf-irion-ancestors, malo-irion, wittenberg-vorfahren]

@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-adam-finkbeiner-1691
+name: Johann Adam Finkbeiner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1691"
+  place: Heselbach, Württemberg
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+death:
+  date: "1753"
+  place: Calw, Württemberg
+  confidence: P
+  sources: [egf-finkbeiner-ancestors]
+spouses:
+  - person: eva-frey-1697
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [egf-finkbeiner-ancestors]

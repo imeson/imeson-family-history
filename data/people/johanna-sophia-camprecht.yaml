@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johanna-sophia-camprecht
+name: Johanna Sophia (Camprecht) Irion
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Johanna Sophia Comprecht
+birth:
+  date: 28 Oct 1684
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-jf-irion]
+death:
+  date: 12 Feb 1768
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-jf-irion, egf-irion-ancestors]
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-jf-irion, egf-irion-ancestors]

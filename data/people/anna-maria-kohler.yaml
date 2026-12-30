@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-kohler
+name: Anna Maria (Kohler) Schlenker
+sex: F
+living: false
+confidence: P
+birth:
+  date: 10 Jan 1761
+  place: Talheim, Württemberg
+  confidence: P
+  sources: [schwarzwald-emigrants, wittenberg-vorfahren]
+conflicts:
+  - "Birth: 10 Jan 1761 (Black Forest emigrant list; the village history also gives 1761) vs about 1772 (Zimbelmann)."
+open_questions:
+  - "Zimbelmann names her father as Martin Kohler, born 1746, who is too young to be the father of a woman born in 1761. Not added."
+notes: "From published compilations; not checked against the church registers."
+sources: [schwarzwald-emigrants, wittenberg-vorfahren, zimbelmann-kohler, hanak-schlenker-kohler]

@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christoph-hackenjoos-1645
+name: Christoph Hackenjoos
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1645"
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [egf-hackenjoos-ancestors]
+death:
+  date: "1683"
+  place: Tennenbronn, Baden
+  confidence: P
+  sources: [egf-hackenjoos-ancestors]
+spouses:
+  - person: maria-hils
+notes: "From published compilations; not checked against the church registers. One source only."
+sources: [egf-hackenjoos-ancestors]

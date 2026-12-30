@@ -1,0 +1,41 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kaspar-schlenker-1723
+name: Kaspar Schlenker
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Caspar Schlenker
+birth:
+  date: 29 Jul 1723
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-kaspar-schlenker, schifferdecker-schlenker]
+death:
+  date: 13 Mar 1795
+  place: Schwenningen, Württemberg
+  confidence: P
+  sources: [zimbelmann-kaspar-schlenker, schifferdecker-schlenker]
+parents:
+  father: erhard-schlenker-1687
+  mother: maria-lauffer-1690
+  confidence: P
+  sources: [zimbelmann-kaspar-schlenker, schifferdecker-schlenker]
+spouses:
+  - person: anna-maria-klaiber-1735
+    marriage:
+      date: 9 Sep 1758
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [zimbelmann-kaspar-schlenker]
+facts:
+  - type: Occupation
+    text: "Shoemaker."
+    confidence: P
+    sources: [zimbelmann-kaspar-schlenker]
+  - type: First marriage
+    text: "Married first Christina Quattländer, 15 Oct 1748. She died in 1758. Their son Paulus also emigrated to Poland in 1800."
+    confidence: P
+    sources: [zimbelmann-kaspar-schlenker, schifferdecker-schlenker, schwarzwald-emigrants]
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-kaspar-schlenker, schifferdecker-schlenker]

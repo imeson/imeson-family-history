@@ -1,0 +1,41 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-friedrich-irion-1723
+name: Jakob Friedrich Irion
+sex: M
+living: false
+confidence: P
+birth:
+  date: 18 Aug 1723
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-jf-irion, wittenberg-vorfahren]
+death:
+  date: "1783"
+  place: Trossingen, Württemberg
+  confidence: P
+  sources: [zimbelmann-jf-irion]
+parents:
+  father: johannes-irion-1682
+  mother: johanna-sophia-camprecht
+  confidence: P
+  sources: [zimbelmann-jf-irion, egf-irion-ancestors, wittenberg-vorfahren]
+spouses:
+  - person: maria-katharina-rath
+    marriage:
+      date: 5 Feb 1760
+      place: Trossingen, Württemberg
+      confidence: P
+      sources: [zimbelmann-jf-irion]
+facts:
+  - type: Occupation
+    text: "The Wittenberg village history lists him in a line of five surgeons (Chirurgen), father to son."
+    confidence: P
+    sources: [wittenberg-vorfahren]
+  - type: First marriage
+    text: "Married first Johanna Heßler, 7 Oct 1749. She died 2 Mar 1759."
+    confidence: P
+    sources: [zimbelmann-jf-irion]
+conflicts:
+  - "Death: 1783 (Zimbelmann) vs 1823 (Eine große Familie), which would make him 100."
+notes: "From published compilations; not checked against the church registers."
+sources: [zimbelmann-jf-irion, egf-irion-ancestors, wittenberg-vorfahren]
