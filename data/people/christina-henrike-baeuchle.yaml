@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-henrike-baeuchle
+name: "Christina Henrike (Bäuchle) Höffle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "7 May 1788"
+  place: "Zaisersweiher, Württemberg"
+  confidence: P
+  sources: [zim-baeuchle]
+death:
+  date: "after 1858"
+  place: "Waterloo, near Odessa"
+  confidence: P
+  sources: [zim-baeuchle]
+parents:
+  father: philipp-heinrich-baeuchle
+  mother: margaretha-katharina-hermann
+  confidence: P
+spouses:
+  - person: johann-karl-friedrich-hoeffle
+    marriage:
+      date: "23 Nov 1814"
+      place: "Zaisersweiher, Württemberg"
+      confidence: P
+      sources: [zim-baeuchle, zim-hoeffle]
+conflicts:
+  - "Zimbelmann lists four children for this couple (Karl August, Dorothea, Berta, Henriette) and not Friederike. Friederike fits by place and date: born 21 Oct 1815 at Zaisersweiher, eleven months after the wedding there."
+open_questions:
+  - "The Zaisersweiher baptism of 21 Oct 1815 would name Friederike’s parents and settle this link."
+sources: [zim-baeuchle, zim-hoeffle]

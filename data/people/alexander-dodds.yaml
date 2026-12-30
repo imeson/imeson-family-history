@@ -32,5 +32,6 @@ facts:
     sources: [fag-169145617]
 conflicts:
   - "Birth: Channelkirk 15 May 1781 (Alexander Dods / Elizabeth White) fits age 62 in 1843, but a Norham 11 Nov 1789 candidate (John Dodds / Margaret Pearson) and a 'birth 1789 at Coldstream' claim also exist. Unresolved; Channelkirk is the better age fit but not proven."
+  - "For the Channelkirk candidate, the mother is Elizabeth White in earlier notes and Elizabeth Whitehead (born 1758) in the Diane Duncan pedigree, which names the father Alexander Dodds (about 1755-1792) without quoting a source."
 notes: "Berwickshire emigrant who brought his family from Coldstream to Bathurst Township in 1831. Gravestone age and the 1842 census 'married male over 60' support a birth about 1781."
-sources: [rw145n, fag-169145617]
+sources: [rw145n, fag-169145617, duncan-dodds-1578]

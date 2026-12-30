@@ -19,7 +19,16 @@ death:
     - zim-f96221
 spouses:
   - person: stief-vaatz
+    marriage:
+      date: "1819"
+      place: Neuplatendorf, Prussian Saxony (banns)
+      confidence: P
+      sources: [neuplatendorf-kb-index]
 facts:
+  - type: "Marriage banns (index)"
+    text: "Neuplatendorf church book, 1819 banns: \"Fried Christian (T)atz\" and Marie Catharine Stief. The transcriber was unsure of the first letter of his surname. The same index has a baptism of Friedr Andreas Ernst \"(T/V)atz\" in 1820, which fits his son Friedrich, born 20 Feb 1820 at Neuplatendorf."
+    confidence: P
+    sources: [neuplatendorf-kb-index]
   - type: Emigration
     text: From Neuplatendorf/Merseburg (Prussia) to Odessa, 1835 (Stumpp). Sons August, Friedrich Andreas, Friedrich Karl (b. 30 Nov 1844), Karl August (b. 29 Sep 1851).
     confidence: P
@@ -28,4 +37,6 @@ facts:
 conflicts:
   - Death 15 Jan 1853 (Zimbelmann) vs 17 Feb 1853 (Rohrbach death index).
   - "A son born 1851 to a wife born 1796 is unlikely: perhaps two wives or two Friedrichs."
+open_questions:
+  - "Read the 1819 banns in the Neuplatendorf church book. They should give his age and both fathers."
 sources: []

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: agatha-burger
+name: "Agatha (Burger) Resch"
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - "Agathe Bourgrine"
+birth:
+  date: "about 1718"
+  confidence: U
+  sources: [wikitree-resche-5]
+spouses:
+  - person: mathias-resch
+notes: "NosOrigines writes her name as Agathe Bourgrine, a French clerk’s version of Burgerin, the old feminine form of Burger."
+sources: [nosorigines-resche, wikitree-resche-5]

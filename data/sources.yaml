@@ -1056,6 +1056,50 @@ sources:
     title: "Zimbelmann tree: Vaatz and Stief"
     url: https://uwe-zimbelmann.de/familygroup.php?familyID=F96221&tree=tree1
     type: compiled-tree
+  - id: pfeiffle-hans-1654-descendants
+    title: "Descendants of Hans Pfeiffle, born before 1654, of Göttelfingen (compiled list, 1 Dec 2025)"
+    url: https://img1.wsimg.com/blobby/go/fc2c557c-39b8-4be1-824d-f736276c5e53/downloads/5db4df43-8f0e-4f89-bf8b-a3fadb9762e0/Pfeiffle%20Hans%201654%20in%20Dec%201,%202025.pdf?ver=1775953853116
+    type: compiled-tree
+  - id: bauer-caspar-1678-descendants
+    title: "Descendants of Caspar Bauer, born before 1678 (compiled list, 4 Apr 2025)"
+    url: https://img1.wsimg.com/blobby/go/fc2c557c-39b8-4be1-824d-f736276c5e53/downloads/d5cd3137-1012-42ed-9492-821be09b5745/Bauer%20Caspar%201678%20in%20April%204,%202025.pdf?ver=1754227911872
+    type: compiled-tree
+  - id: weist-f87
+    title: "weist.net family sheet: Johann Peter Pfeifle and Anna Marie Pfeifflin"
+    url: https://www.weist.net/family/f87.html
+    type: compiled-tree
+  - id: zim-f65877
+    title: "Zimbelmann tree: Johann Peter Pfeifle and Anna Marie Pfeifle"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F65877&tree=tree1
+    type: compiled-tree
+  - id: zim-f66970
+    title: "Zimbelmann tree: Simon Pfeifle and Barbara Kübler"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F66970&tree=tree1
+    type: compiled-tree
+  - id: zim-f66972
+    title: "Zimbelmann tree: Simon Pfeifle Sr. and Katharina Pfaffe"
+    url: https://uwe-zimbelmann.de/familygroup.php?familyID=F66972&tree=tree1
+    type: compiled-tree
+  - id: zim-baeuchle
+    title: "Zimbelmann tree: Christina Henrike Bäuchle"
+    url: https://uwe-zimbelmann.de/getperson.php?personID=I248274&tree=tree1
+    type: compiled-tree
+  - id: bsgr-rohrbach-marr-183x
+    title: "BSGR: Rohrbach marriages 183x"
+    url: https://www.blackseagr.org/pdfs/st-petes/rohrbach-183x-marriages.pdf
+    type: church-index
+  - id: bsgr-gueldendorf-deaths-185x
+    title: "BSGR: Güldendorf deaths 185x"
+    url: https://www.blackseagr.org/pdfs/st-petes/gueldendorf-deaths-185x.pdf
+    type: church-index
+  - id: neuplatendorf-kb-index
+    title: "Name index to the Neuplatendorf church book, 1808-1847 (Ahnenforschung.net, transcribed by Anaiwa, 2019)"
+    url: https://forum.ahnenforschung.net/forum/thread/151442-namensregister-des-kb-von-neuplatendorf-1808-1847/
+    type: church-index
+  - id: duncan-dodds-1578
+    title: "Diane Duncan: Ancestors of Alexander Dodds"
+    url: http://diane-duncan.com/wp-content/uploads/2018/12/1578.html
+    type: compiled-tree
   - id: zim-hoeffle
     title: "Zimbelmann tree: Johann Karl Friedrich Höffle"
     url: https://uwe-zimbelmann.de/getperson.php?personID=I248273&tree=tree1

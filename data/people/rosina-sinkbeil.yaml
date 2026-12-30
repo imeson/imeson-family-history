@@ -16,7 +16,15 @@ death:
   confidence: P
   sources:
     - zim-f13924
+parents:
+  father: johann-sinkbeil
+  mother: friederike-ziemann
+  confidence: P
 spouses:
   - person: andreas-pfeifle
+conflicts:
+  - "Birth: 25 Dec 1832 at \"Königshetz, Prussia\" (Zimbelmann) vs 31 Dec 1834 in Russian Poland (weist.net)."
+open_questions:
+  - "A 44-page excerpt of \"The History of Andreas Pfeifle and Rosina Sinkbeil\" is on the Pfeifle Family site (pfeifle.omeka.net, item 21). It has not been read yet and may name her parents and birthplace."
 sources:
   - bsgr-fr-185x

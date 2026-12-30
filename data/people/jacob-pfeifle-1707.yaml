@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-pfeifle-1707
+name: "Jacob Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "31 Jul 1707"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+death:
+  date: "6 Jun 1784"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+parents:
+  father: hans-pfeifle-1674
+  mother: maria-keller-1676
+  confidence: P
+spouses:
+  - person: elisabetha-eichhorn-1707
+    marriage:
+      date: "24 Jun 1733"
+      place: "Göttelfingen, Württemberg"
+      confidence: P
+      sources: [pfeiffle-hans-1654-descendants]
+sources: [pfeiffle-hans-1654-descendants]

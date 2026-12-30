@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-pfeifle-1774
+name: "Anna Maria (Pfeifle) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "2 Feb 1774"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+death:
+  date: "1 Feb 1854"
+  place: "Friedenstal, Bessarabia"
+  confidence: P
+  sources: [weist-f87, zim-f65877]
+parents:
+  father: adam-pfeifle-1748
+  mother: elisabetha-bauer-1751
+  confidence: P
+spouses:
+  - person: johann-peter-pfeifle-1772
+conflicts:
+  - "Birthplace: Göttelfingen (descendants lists) vs Hochdorf (weist.net, Zimbelmann). The two villages are neighbours."
+notes: "Pfeifle was both her maiden and her married name. By the compiled trees she and her husband both descend from Hans Pfeifle (born 1674) and Maria Keller."
+sources: [weist-f87, zim-f65877, pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]

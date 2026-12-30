@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: philipp-heinrich-baeuchle
+name: "Philipp Heinrich Bäuchle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1750"
+  confidence: P
+  sources: [zim-baeuchle]
+death:
+  date: "Apr 1818"
+  place: "Zaisersweiher, Württemberg"
+  confidence: P
+  sources: [zim-baeuchle]
+spouses:
+  - person: margaretha-katharina-hermann
+    marriage:
+      date: "about 1772"
+      confidence: U
+      sources: [zim-baeuchle]
+sources: [zim-baeuchle]

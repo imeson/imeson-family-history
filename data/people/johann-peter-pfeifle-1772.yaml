@@ -1,0 +1,43 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-peter-pfeifle-1772
+name: "Johann Peter Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "25 Jun 1772"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [weist-f87, pfeiffle-hans-1654-descendants]
+death:
+  date: "18 Sep 1846"
+  place: "Friedenstal, Bessarabia"
+  confidence: P
+  sources: [weist-f87, zim-f65877]
+parents:
+  father: simon-pfeifle-1720
+  mother: barbara-kuebler
+  confidence: P
+spouses:
+  - person: anna-maria-pfeifle-1774
+    marriage:
+      date: "19 Apr 1796"
+      place: "Hochdorf near Göttelfingen, Württemberg"
+      confidence: P
+      sources: [weist-f87, zim-f65877, pfeiffle-hans-1654-descendants]
+facts:
+  - type: "Occupation"
+    text: "Weaver at Göttelfingen."
+    confidence: P
+    sources: [pfeiffle-hans-1654-descendants]
+  - type: "Emigration"
+    text: "Left Württemberg for Russia in 1819 after living at Egenhausen. The compiled account names the last place as Krendelshof."
+    confidence: P
+    sources: [pfeiffle-hans-1654-descendants]
+conflicts:
+  - "Birth: 25 Jun 1772 (weist.net and the Pfeiffle descendants list) vs 15 Jun 1772 (Zimbelmann)."
+  - "Death: 18 Sep 1846 at Friedenstal (weist.net, Zimbelmann) vs 14 Apr 1854 at Güldendorf (Pfeiffle descendants list). The 1854 date belongs to his son of the same name: the Güldendorf death index gives that man an age of 54 years, 6 months and 7 days, which means a birth on 7 Oct 1799."
+open_questions:
+  - "His own 1846 Friedenstal death entry; the online index has no entries for that year."
+notes: "Brought the Pfeifle family from the Black Forest to Bessarabia."
+sources: [weist-f87, zim-f65877, pfeiffle-hans-1654-descendants, bsgr-gueldendorf-deaths-185x]

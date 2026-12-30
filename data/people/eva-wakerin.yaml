@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: eva-wakerin
+name: "Eva (Wakerin) Kübler"
+sex: F
+living: false
+confidence: P
+spouses:
+  - person: hans-georg-kuebler
+notes: "Named as mother of Barbara Kübler in one compiled tree. The ending -in is the old feminine form, so the family name may be Waker or Wacker."
+sources: [zim-f66970]

@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adam-pfeifle-1748
+name: "Adam Pfeifle"
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - "Peter Adam Pfeifle"
+birth:
+  date: "7 Mar 1748"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+death:
+  date: "13 May 1827"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+parents:
+  father: jacob-pfeifle-1707
+  mother: elisabetha-eichhorn-1707
+  confidence: P
+spouses:
+  - person: elisabetha-bauer-1751
+    marriage:
+      date: "10 Jan 1773"
+      place: "Göttelfingen, Württemberg"
+      confidence: P
+      sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+facts:
+  - type: "Occupation"
+    text: "Farmer at Göttelfingen."
+    confidence: P
+    sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+notes: "The compiled list writes the birth year as 1747/48."
+sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants, zim-f65877]

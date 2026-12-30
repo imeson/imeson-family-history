@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-zifflen
+name: "Anna (Zifflen) Bauer"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "4 Mar 1714"
+  place: "Igelsberg, Württemberg"
+  confidence: P
+  sources: [bauer-caspar-1678-descendants]
+death:
+  date: "7 Aug 1781"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [bauer-caspar-1678-descendants]
+spouses:
+  - person: johann-georg-bauer-1698
+notes: "The compiled list writes the birth year as 1713/14."
+sources: [bauer-caspar-1678-descendants]

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabetha-eichhorn-1707
+name: "Elisabetha (Eichhorn) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1707"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+death:
+  date: "Mar 1772"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+parents:
+  father: johann-eichhorn
+  mother: sabina-calmbach
+  confidence: P
+spouses:
+  - person: jacob-pfeifle-1707
+sources: [pfeiffle-hans-1654-descendants]

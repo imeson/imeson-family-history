@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: magdalena-pfeifle
+name: "Magdalena Pfeifle (maiden name unknown)"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "before 1656"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+spouses:
+  - person: hans-pfeifle-before-1654
+sources: [pfeiffle-hans-1654-descendants]

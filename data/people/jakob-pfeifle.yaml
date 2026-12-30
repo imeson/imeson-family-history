@@ -16,13 +16,23 @@ death:
   confidence: P
   sources:
     - zim-f94280
+parents:
+  father: johann-peter-pfeifle-1772
+  mother: anna-maria-pfeifle-1774
+  confidence: P
 spouses:
   - person: dorothea-renz
     marriage:
       date: 23 Apr 1834
       place: Rohrbach
-      confidence: P
+      confidence: C
       sources:
+        - bsgr-rohrbach-marr-183x
         - zim-f94280
+conflicts:
+  - "Death: 24 Mar 1874 (Zimbelmann) vs 27 Mar 1874 (weist.net and the Pfeiffle descendants list)."
+  - "Marriage: 23 Apr 1834 in the Rohrbach church index. The descendants list gives 24 Jan 1834 and weist.net gives 1833 at Güldendorf; the church index wins."
+open_questions:
+  - "A photocopied history of Johann Peter and Jakob Pfeifle, and Jakob’s family Bible, are on the Pfeifle Family site (pfeifle.omeka.net, items 20 and 44). Read both for dates and parents."
 sources:
   - bsgr-fr-185x

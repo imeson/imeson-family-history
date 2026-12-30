@@ -18,5 +18,12 @@ death:
     - zim-f94280
 spouses:
   - person: jakob-pfeifle
+facts:
+  - type: "Census"
+    text: "1900 census, Detmold Township, McPherson Co., South Dakota (8 Jun 1900): living with her son-in-law Jacob Hermann’s family; 13 children, 4 living; came to the U.S. in 1884. Read in a compiled list, not on the census image."
+    confidence: P
+    sources: [pfeiffle-hans-1654-descendants]
+open_questions:
+  - "Her parents. Conrad Renz (m. 1837 Güldendorf) and Johann Jacob Renz (m. 1835 Rohrbach) are in the same church index and may be relatives."
 sources:
   - bsgr-fr-185x

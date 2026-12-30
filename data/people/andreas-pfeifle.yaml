@@ -22,6 +22,13 @@ parents:
   confidence: P
 spouses:
   - person: rosina-sinkbeil
+    marriage:
+      date: 28 Jul 1854
+      place: Friedenstal, Bessarabia
+      confidence: P
+      sources: [weist-f73]
+conflicts:
+  - "Birth: 15 Dec 1834 at Güldendorf (Zimbelmann) vs 20 Nov 1834 at Friedenstal (weist.net)."
 sources:
   - weist-f73
   - bsgr-fr-185x
