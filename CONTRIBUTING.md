@@ -213,8 +213,9 @@ The site is plain static files in `dist/`, served by a Cloudflare Worker with st
 2. Settings:
    * Project/Worker name: `imeson-family-history` (must match `name` in `wrangler.jsonc`)
    * Production branch: `main`
-   * Build command: `npm run build`
+   * Build command: leave blank (`wrangler.jsonc` runs `npm run build` before each deploy and preview)
    * Deploy command: `npx wrangler deploy`
+   * Non-production branch deploy command: `npx wrangler preview`
    * Root directory: `/` (leave blank)
    * Environment variable (optional): `NODE_VERSION=22`
 3. After the first deploy, open the Worker → **Settings → Domains & Routes → Add → Custom

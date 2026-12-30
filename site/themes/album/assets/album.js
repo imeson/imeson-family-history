@@ -1,26 +1,8 @@
-// Menu button on small screens, large-text toggle, print helpers, and the search box.
+// Menu button on small screens, print helpers, and the search box.
 (function () {
   var btn = document.querySelector('.menu-btn'), nav = document.getElementById('site-nav');
   document.documentElement.classList.add('js');
   if (btn) btn.addEventListener('click', function () { btn.setAttribute('aria-expanded', String(nav.classList.toggle('open'))); });
-
-  var textBtn = document.getElementById('text-size-btn');
-  function syncTextSize() {
-    var on = document.documentElement.classList.contains('large-text');
-    if (textBtn) {
-      textBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      textBtn.title = on ? 'Default text size' : 'Larger text';
-      textBtn.setAttribute('aria-label', on ? 'Default text size' : 'Larger text');
-    }
-  }
-  syncTextSize();
-  if (textBtn) {
-    textBtn.addEventListener('click', function () {
-      var on = document.documentElement.classList.toggle('large-text');
-      try { localStorage.setItem('fh-large-text', on ? '1' : '0'); } catch (e) {}
-      syncTextSize();
-    });
-  }
 
   document.addEventListener('click', function (e) {
     var printBtn = e.target.closest('[data-print]');

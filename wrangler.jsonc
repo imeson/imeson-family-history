@@ -1,9 +1,12 @@
 {
   // Cloudflare Worker that serves the built static site (no server code).
-  // Build first with "npm run build"; the output goes to ./dist.
+  // Wrangler runs the "build" command below before every deploy and preview; the output goes to ./dist.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "imeson-family-history",
   "compatibility_date": "2026-12-09",
+  "build": { "command": "npm run build" },
+  // Required by "wrangler preview", which Cloudflare runs on pull request branches. It can stay empty.
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",

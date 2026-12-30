@@ -120,7 +120,7 @@ export function topHubBooklets(people, placesApi, config, limit = 12) {
 export function bookletsIndexHtml({ config, sides, hubs, peopleCount }) {
   let h = '<main class="booklets list">';
   h += '<h1>Keepsake booklets</h1>';
-  h += '<p class="lede">Print-ready keepsakes for a family side, a place that shaped the tree, or one ancestor. Use <b>Print / Save PDF</b> (and the A+ larger-text toggle) just as on person pages. Living relatives appear as names and years only.</p>';
+  h += '<p class="lede">Print-ready keepsakes for a family side, a place that shaped the tree, or one ancestor. Use <b>Print / Save PDF</b> just as on person pages. Living relatives appear as names and years only.</p>';
   h += printBar().replace('All booklets', 'Insights').replace('/booklets/', '/insights/');
 
   h += '<section><h2>Family sides</h2><ul class="booklet-index">';
