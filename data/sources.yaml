@@ -4123,3 +4123,83 @@ sources:
     title: "Wittenberg-Bessarabien.de: extracts from the Pfalzgrafenweiler baptism register"
     url: https://www.wittenberg-bessarabien.de/aus-w%C3%BCrtt-taufb%C3%BCchern/pfalzgrafenweiler/
     type: index
+  - id: early-records-ga-wilkes-lottery-1819
+    title: "Davidson, Early Records of Georgia, vol. 1, Wilkes Co., land lottery of 1819, p. 330: Dicey Reviere, widow of Richard; orphans of Richard Reviere. Ancestry user transcription, read as a search extract"
+    url: "https://www.ancestry.com/community/viewusercontent.aspx?type=story&uid=00a9756f-0001-0000-0000-000000000000"
+    type: index
+  - id: ga-lottery-1821-monroe
+    title: "1821 Georgia land lottery, Monroe Co. drawers Q-Z, Monroe Co. GAGenWeb: Riviere, Richard (Orph), Wilkes, Willis's, lot 240, 11th District. Read as a search extract"
+    url: "https://sites.rootsweb.com/~gamonroe/land/1821qz.htm"
+    type: index
+  - id: ga-archives-lottery-1820-rules
+    title: "Georgia Archives, 1820 Land Lottery: who could draw, and how many draws"
+    url: "https://georgiaarchives.org/research/1820_land_lottery"
+    type: record
+  - id: geni-richard-riveer
+    title: "Geni: Richard Riveer (d. 1816 Wilkes Co., Georgia), children listed as Holland, Herbert B., Francis, Milton and Thomas W. Read as a search extract"
+    url: "https://www.geni.com/people/Richard-Riveer/6000000023907260695"
+    type: tree
+  - id: upson-pilot-riviere-1859
+    title: "Upson Pilot (Thomaston, Georgia), 26 Nov 1859, p. 3: estate notices of Thomas W. Riviere, by William C. Andrews and Francis Riviere. Read as a search extract"
+    url: "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85034395/1859-11-26/ed-1/seq-3/ocr/"
+    type: newspaper
+  - id: cosby-andalusia-2011
+    title: "Andalusia Star-News, 16 Jul 2011: Cosby ancestors settled in Virginia, Georgia"
+    url: "https://andalusiastarnews.com/2011/07/16/cosby-ancestors-settled-in-virginia-georgia"
+    type: newspaper
+  - id: fs-img-upson-deed-reviere-1831
+    title: "FamilySearch: Upson Co., Georgia, Deed Book B, p. 95 (film 008564044, image 55): Milton Reviere to Francis Reviere, 3 Jan 1831, his interest in lot 240, 11th District. Visually verified on FamilySearch 30 Dec 2026 (C)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-3S6P-7
+    type: record
+  - id: fs-img-upson-deed-riviere-1833
+    title: "FamilySearch: Upson Co., Georgia, Deed Book B, p. 453 (film 008564044, image 235): Thomas W. Riveire of Columbia Co. to Francis Riveire, 7 Dec 1833, his interest in lot 240, 11th District. Visually verified on FamilySearch 30 Dec 2026 (C)"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-3S87-H
+    type: record
+  - id: fs-img-upson-deed-king-1835
+    title: "FamilySearch: Upson Co., Georgia, deed of 14 Mar 1835, Angus M. D. King to Milton Riviere, north half of lot 189, 16th District. Read 30 Dec 2026"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-3SDR-8
+    type: record
+  - id: fs-lommaryd-bapt-1757-catharina
+    title: "FamilySearch, Sweden Baptisms index: Catharina, born 8 and baptised 9 Oct 1757, Lommaryd"
+    url: https://www.familysearch.org/ark:/61903/1:1:FK8L-LD6
+    type: index
+  - id: fs-lommaryd-bapt-1750-johan
+    title: "FamilySearch, Sweden Baptisms index: Johan, twin of Carl, born 23 and baptised 24 Jun 1750, Lommaryd"
+    url: https://www.familysearch.org/ark:/61903/1:1:FK8L-VVV
+    type: index
+  - id: fs-lommaryd-marr-1775
+    title: "FamilySearch, Sweden Marriages index: Johan Danielsson and Catharina Torstensdotter, 29 Oct 1775, Lommaryd"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKV9-P83
+    type: index
+  - id: fs-vireda-bur-1813-catharina
+    title: "FamilySearch, Sweden Burials index: Catharina Torstensdotter, died 8 and buried 17 Oct 1813, Vireda"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKRG-2MK
+    type: index
+  - id: fs-lommaryd-marr-1745
+    title: "FamilySearch, Sweden Marriages index: Torsten Torstensson and Maria Johansdotter, 26 Dec 1745, Lommaryd"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKV9-22N
+    type: index
+  - id: fs-lommaryd-bur-1787-torsten
+    title: "FamilySearch, Sweden Burials index: Torsten Torstensson, Lommaryd, 7 Jan 1787"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKR5-HY9
+    type: index
+  - id: fs-lommaryd-marr-1740
+    title: "FamilySearch, Sweden Marriages index: Daniel Hansson and Carin Persdotter, 7 Nov 1740, Lommaryd"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKV9-24G
+    type: index
+  - id: fs-lommaryd-bur-1770-daniel
+    title: "FamilySearch, Sweden Burials index: Daniel Hansson, Lommaryd, 25 Apr 1770"
+    url: https://www.familysearch.org/ark:/61903/1:1:FKR5-7PB
+    type: index
+  - id: fs-vireda-bapt-1774-peter
+    title: "FamilySearch, Sweden Baptisms index: Peter, born 21 and baptised 23 Oct 1774, Vireda, son of Pehr Il. and Sara Pehrsdotter"
+    url: https://www.familysearch.org/ark:/61903/1:1:FK82-DGH
+    type: index
+  - id: fs-robert-sales-1866
+    title: "FamilySearch, Ireland Births and Baptisms index: Robert Sales, born 9 Apr 1866, Bangor, Co. Down, mother Sarah Sales"
+    url: https://www.familysearch.org/ark:/61903/1:1:F5XR-XD9
+    type: index
+  - id: fs-tx-death-robert-hill-1962
+    title: "FamilySearch, Texas Deaths 1890-1977: Robert O. Hill, died 25 Jul 1962, Tyler; parents John Hill and Sarah Sailes"
+    url: https://www.familysearch.org/ark:/61903/1:1:KSB8-3Q2
+    type: index

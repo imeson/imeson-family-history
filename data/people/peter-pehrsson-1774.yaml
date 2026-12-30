@@ -29,7 +29,11 @@ facts:
     text: "Named as father — crofter Peter Pehrsson — on the Vireda C/4 baptism of Johannes, born 24 Apr 1801 and baptised 26 Apr, of Måsebo on Kapphult land, with wife Stina Andersdotter."
     confidence: C
     sources: [ra-vireda-c4-1801-johannes]
+  - type: Baptism (possible)
+    text: "One Vireda baptism of 1774 in the index fits: Peter, born 21 Oct and baptised 23 Oct, son of Pehr Il. (second name abbreviated) and Sara Pehrsdotter. The household book gives only the year, so the match is not proved and the parents are not added to the tree."
+    confidence: U
+    sources: [fs-vireda-bapt-1774-peter]
 conflicts:
   - "Death month and year April 1801 (C). The household-book day looks like 20 or 29 and is unverified (U); displayed death is Apr 1801."
 notes: "Crofter of Måsebo, Vireda. Born 1774 in Vireda; died April 1801. Father of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson (displayed birth 1 May 1801, Vireda) is probable (P)."
-sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes]
+sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes, fs-vireda-bapt-1774-peter]

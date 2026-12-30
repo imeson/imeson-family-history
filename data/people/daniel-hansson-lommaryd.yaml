@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-hansson-lommaryd
+name: Daniel Hansson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1720
+  confidence: P
+  sources: [fs-lommaryd-bur-1770-daniel]
+death:
+  date: Apr 1770
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-lommaryd-bur-1770-daniel]
+spouses:
+  - person: kierstin-pehrsdotter-lommaryd
+open_questions:
+  - "A Daniel, son of Hans Persson, was born 22 Jul 1719 in Lommaryd. He may be this man, but nothing found proves it (U)."
+notes: "Probable father of Jan Danielsson. Jan named a son Daniel in 1778, which fits. All entries were read in the index, not the register."
+sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bur-1770-daniel, ra-lommaryd-ai6-wnoby]
