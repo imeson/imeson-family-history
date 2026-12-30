@@ -9,5 +9,7 @@ birth:
   place: Tennenbronn, Baden
   confidence: P
   sources: [egf-hackenjoos-ancestors]
+spouses:
+  - person: christoph-hackenjoos-1645
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [egf-hackenjoos-ancestors]

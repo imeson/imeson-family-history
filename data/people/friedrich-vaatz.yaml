@@ -13,7 +13,7 @@ birth:
 death:
   date: 15 Jan or 17 Feb 1853
   place: Waterloo, near Odessa
-  confidence: C
+  confidence: P
   sources:
     - o3-rohr185d
     - zim-f96221
@@ -39,4 +39,8 @@ conflicts:
   - "A son born 1851 to a wife born 1796 is unlikely: perhaps two wives or two Friedrichs."
 open_questions:
   - "Read the 1819 banns in the Neuplatendorf church book. They should give his age and both fathers."
-sources: []
+sources:
+  - stumpp
+  - o3-rohr185d
+  - zim-f96221
+  - neuplatendorf-kb-index

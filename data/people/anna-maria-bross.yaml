@@ -17,7 +17,7 @@ death:
 parents:
   father: peter-bross-1757
   mother: anna-maria-keller-1755
-  confidence: C
+  confidence: P
   sources: [wittenberg-pfalzgrafenweiler, wittenberg-immigrants, egf-bross-ancestors]
 spouses:
   - person: conradt-finkbeiner

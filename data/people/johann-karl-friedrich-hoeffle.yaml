@@ -21,5 +21,12 @@ parents:
   father: johann-balthas-hoeffle
   mother: katharina-dorothea-fink
   confidence: P
+  sources:
+    - zim-hoeffle
+    - eb-book
+spouses:
+  - person: christina-henrike-baeuchle
 notes: From the Illingen/Zaisersweiher area. Named as Friederike's father in the family book and Zimbelmann; uncertain.
-sources: []
+sources:
+  - zim-hoeffle
+  - eb-book

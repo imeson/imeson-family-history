@@ -9,6 +9,8 @@ birth:
   place: Hochdorf, Württemberg
   confidence: P
   sources: [schwarzwald-emigrants]
+spouses:
+  - person: peter-bross-1757
 facts:
   - type: Named on baptisms
     text: "Mother in six Edelweiler baptisms, 1780-1792, extracted from the Pfalzgrafenweiler register."

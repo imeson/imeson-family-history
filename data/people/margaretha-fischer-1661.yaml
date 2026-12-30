@@ -14,5 +14,7 @@ death:
   place: Trossingen, Württemberg
   confidence: P
   sources: [zimbelmann-christian-irion]
+spouses:
+  - person: christian-irion-1656
 notes: "From published compilations; not checked against the church registers."
 sources: [zimbelmann-christian-irion, egf-irion-ancestors]

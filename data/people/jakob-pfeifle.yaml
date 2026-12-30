@@ -20,12 +20,15 @@ parents:
   father: johann-peter-pfeifle-1772
   mother: anna-maria-pfeifle-1774
   confidence: P
+  sources:
+    - bsgr-fr-185x
+    - pfeifle-sinkbeil-book
 spouses:
   - person: dorothea-renz
     marriage:
       date: 23 Apr 1834
       place: Rohrbach
-      confidence: C
+      confidence: P
       sources:
         - bsgr-rohrbach-marr-183x
         - zim-f94280

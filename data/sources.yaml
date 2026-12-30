@@ -4203,3 +4203,29 @@ sources:
     title: "FamilySearch, Texas Deaths 1890-1977: Robert O. Hill, died 25 Jul 1962, Tyler; parents John Hill and Sarah Sailes"
     url: https://www.familysearch.org/ark:/61903/1:1:KSB8-3Q2
     type: index
+
+  # Pass 26 — Riksarkivet Swedish church books (Vireda / Lommaryd)
+  - id: ra-vireda-c4-1801-peter
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker (och dödbok) C/4 (1796–1851), p. 310, image 299: crofter Pehr Pehrsson of Måsebo on Kapphult land died 20 Apr 1801 of håll och styng, buried 26 Apr, aged 26 years and 6 months less one day"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00299
+    type: record
+  - id: ra-vireda-c2-1774-peter
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/2 (1729–1791), p. 45, image 44: Peter, born 21 Oct and baptised 23 Oct 1774, son of Pehr P:s and wife Sara P:s dotter of Våhla"
+    url: https://sok.riksarkivet.se/bildvisning/C0023506_00044
+    type: record
+  - id: ra-vireda-c4-1813-catrina
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker (och dödbok) C/4 (1796–1851), p. 323, image 312: widow Catharina Torstensdotter from Bräknebo died 8 Oct 1813 of wattusot, buried 17 Oct, aged 56"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00312
+    type: record
+  - id: ra-vireda-ai2-p45-catrina
+    title: "Riksarkivet: Vireda kyrkoarkiv, Husförhörslängder A I/2 (1800–1803), p. 45, image 34: widow Catharina Torstensdotter with children Annika, Stina, Johannes and Sven"
+    url: https://sok.riksarkivet.se/bildvisning/C0023487_00034
+    type: record
+  - id: ra-lommaryd-f1-1787-torsten
+    title: "Riksarkivet: Lommaryd kyrkoarkiv, Död- och begravningsböcker F/1 (1735–1824), p. 235, image 125: sockman Torsten Torstensson of Hullaryd died 7 Jan 1787 of wattusot, aged 73 years 9 months 16 days"
+    url: https://sok.riksarkivet.se/bildvisning/C0022494_00125
+    type: record
+  - id: ra-lommaryd-f1-1770-daniel
+    title: "Riksarkivet: Lommaryd kyrkoarkiv, Död- och begravningsböcker F/1 (1735–1824), p. 202, image 109: Daniel Hansson of W. Noby died 24 Apr 1770 of bröstsjuka, aged 50 years 8 months"
+    url: https://sok.riksarkivet.se/bildvisning/C0022494_00109
+    type: record

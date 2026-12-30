@@ -14,6 +14,8 @@ parents:
   mother: anna-maria-palmtag
   confidence: P
   sources: [schifferdecker-lauffer]
+spouses:
+  - person: erhard-schlenker-1687
 open_questions:
   - "The Wittenberg village history calls her a great-great-great-granddaughter of Jacob Lauffer, born about 1530 in Schwenningen. The generations between are not named there."
 notes: "From published compilations; not checked against the church registers."

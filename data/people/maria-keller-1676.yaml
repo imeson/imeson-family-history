@@ -17,6 +17,7 @@ death:
 parents:
   father: nikolaus-keller
   confidence: P
+  sources: [pfeiffle-hans-1654-descendants, zim-f66972, pfeifle-sinkbeil-book]
 spouses:
   - person: hans-pfeifle-1674
 notes: "The compiled list writes the death as 1735/36."

@@ -17,6 +17,7 @@ parents:
   father: hans-pfeifle-before-1654
   mother: magdalena-pfeifle
   confidence: P
+  sources: [pfeiffle-hans-1654-descendants, zim-f66972, pfeifle-sinkbeil-book]
 spouses:
   - person: maria-keller-1676
     marriage:

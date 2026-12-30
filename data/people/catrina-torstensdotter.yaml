@@ -14,13 +14,18 @@ birth:
   sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, fs-lommaryd-bapt-1757-catharina]
 death:
   date: 8 Oct 1813
+  place: Bräknebo, Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c4-1813-catrina, fs-vireda-bur-1813-catharina]
+burial:
+  date: 17 Oct 1813
   place: Vireda, Jönköping, Sweden
-  confidence: P
-  sources: [fs-vireda-bur-1813-catharina]
+  confidence: C
+  sources: [ra-vireda-c4-1813-catrina, fs-vireda-bur-1813-catharina]
 parents:
   father: torsten-torstensson
   mother: marit-johansdotter-lommaryd
-  confidence: C
+  confidence: P
   sources: [fs-lommaryd-bapt-1757-catharina]
 spouses:
   - person: jan-danielsson
@@ -32,12 +37,16 @@ spouses:
 facts:
   - type: Baptism
     text: "Baptised 9 Oct 1757 in Lommaryd, daughter of Torsten Torstensson and Marit Johansdotter. The birth date, 8 Oct 1757, is the one given in both household books."
-    confidence: C
+    confidence: P
     sources: [fs-lommaryd-bapt-1757-catharina]
   - type: Burial
-    text: "Catharina Torstensdotter, born 1757, died 8 Oct 1813 and was buried 17 Oct 1813 in Vireda, the parish Catrina moved to in 1803."
-    confidence: P
-    sources: [fs-vireda-bur-1813-catharina]
+    text: "Vireda C/4, p. 323 (C0023508_00312): widow Catharina Torstensdotter from Bräknebo died 8 Oct 1813 of wattusot, buried 17 Oct, aged 56."
+    confidence: C
+    sources: [ra-vireda-c4-1813-catrina, fs-vireda-bur-1813-catharina]
+  - type: Residence
+    text: "Vireda A I/2, p. 45 (C0023487_00034): widow Catharina Torstensdotter arrived in Vireda with her children Annika, Stina, Johannes and Sven, matching her 6 Nov 1803 departure from Lommaryd."
+    confidence: C
+    sources: [ra-vireda-ai2-p45-catrina, ra-lommaryd-ai7-wnoby]
   - type: Household
     text: "Lommaryd A I/6 (1795–1801), Wästra Noby Nedbyn (C0022468_00041): Hustru Cathrina Torstensdotter, b. 8 Oct 1757 in Lommaryd, married 1775 (C)."
     confidence: C
@@ -51,4 +60,4 @@ facts:
     confidence: C
     sources: [ra-lommaryd-c4-img240-sven]
 notes: "Confirmed (C) widow of Jan Danielsson (d. 12 Feb 1799) and mother of the Lommaryd Sven Jaensson b. 17 Apr 1797 who moved with her to Vireda on 6 Nov 1803. Link to Katie's Ölmstad Sven Jaensson remains P pending the Vireda → Ängaskog bridge."
-sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1775, fs-vireda-bur-1813-catharina, ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven, ra-lommaryd-f1-1799-jan]
+sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1775, fs-vireda-bur-1813-catharina, ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven, ra-lommaryd-f1-1799-jan, ra-vireda-c4-1813-catrina, ra-vireda-ai2-p45-catrina]
