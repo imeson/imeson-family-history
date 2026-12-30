@@ -1,0 +1,42 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gertraud-margareth-merz
+name: Gertraud Margareth (Merz) Ludwig
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Gertraud Margareth Merz
+  - Gertraudt Merzin
+  - Gertraud
+  - Gertraud Margareth Ludwig
+birth:
+  date: about Oct 1744
+  confidence: P
+  sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+death:
+  date: 7 Dec 1818
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+spouses:
+  - person: johann-andreas-ludwig
+    marriage:
+      date: 14 Oct 1764
+      place: Asch, Bohemia (Evangelical / Protestant)
+      confidence: C
+      sources: [pf-asch-ev-03-1764-ludwig-merz]
+facts:
+  - type: Marriage
+    text: "Aš-evangelická 03, p. 291, #44 (14 Oct 1764): master Andreas Ludwig, tailor of Asch, married his pregnant bride Gertraudt Merzin, also of Asch."
+    confidence: C
+    sources: [pf-asch-ev-03-1764-ludwig-merz]
+  - type: Baptism register (son)
+    text: "Named as mother — Gertraud — on the 18 Aug 1768 Asch baptism of a son named Isaac, father master Andreas Ludwig, citizen and tailor of Asch. Identity of that Isaac with Isaac Ambrosius Ludwig is probable (P) on the baptism alone; the 1764 marriage to Andreas and her later widowhood support the mother link (C)."
+    confidence: C
+    sources: [pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-03-1764-ludwig-merz]
+  - type: Death
+    text: "Aš-evangelická 10, p. 485, #99: died 7 Dec 1818 in Asch, buried 9 Dec, aged 74 years 2 months 6 days; widow of the late master Joh. Andreas Ludwig, citizen and tailor of Asch; cause Lungenentzündung (pneumonia). Age at death implies birth about Oct 1744 (P)."
+    confidence: C
+    sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+notes: "Confirmed wife (C) of Johann Andreas Ludwig and mother (C) of Isaac Ambrosius Ludwig. Married 14 Oct 1764 in Asch. Died 7 Dec 1818 in Asch as his widow. Birth about Oct 1744 (P) from age at death. Later pencil notes on the marriage giving other birth and death days are unverified (U) and are not used as displayed dates."
+sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-10-1818-gertraud-ludwig]

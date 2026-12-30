@@ -4,12 +4,25 @@ name: Ralph McMahon
 sex: M
 living: false
 confidence: C
+birth:
+  date: about 1909-1910
+  place: Michigan
+  confidence: P
+  sources:
+    - fs-img-1920-breen-mcmahon
 parents:
   father: john-mcmahon
   mother: mary-dufrisne
   confidence: C
+facts:
+  - type: Census
+    text: "1920 U.S. Census, Breen Township, Dickinson Co., Michigan, ED 75, sheet 7A: Ralph, son, age 10, born Michigan, in the household of John and Mamie McMahon."
+    confidence: C
+    sources:
+      - fs-img-1920-breen-mcmahon
 sources:
   - gbuff-ruthie
   - gbuff-george
   - nora-obit
   - verne-obit
+  - fs-img-1920-breen-mcmahon

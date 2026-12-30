@@ -12,10 +12,16 @@ birth:
   place: Asch, Bohemia
   confidence: P
   sources: [pf-asch-ev-04-1768-isaac-ludwig]
+death:
+  date: 28 May 1815
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-10-1815-isaac-ludwig, pf-asch-ev-10-1815-death-index]
 parents:
   father: johann-andreas-ludwig
+  mother: gertraud-margareth-merz
   confidence: C
-  sources: [pf-asch-ev-04-1791-ludwig-ploss]
+  sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-03-1764-ludwig-merz]
 spouses:
   - person: eleonora-ploss
     marriage:
@@ -29,12 +35,16 @@ facts:
     confidence: C
     sources: [pf-asch-ev-04-1791-ludwig-ploss]
   - type: Baptism (probable)
-    text: "Aš-evangelická 04, p. 45, #119: a son named only Isaac, born and baptised 18 Aug 1768 in Asch; father master Andreas Ludwig, citizen and tailor of Asch. Identity with this Isaac Ambrosius Ludwig is probable (P): same father and trade, and the date matches a later annotation, but the baptism gives neither Ambrosius nor Johann."
+    text: "Aš-evangelická 04, p. 45, #119: a son named only Isaac, born and baptised 18 Aug 1768 in Asch; father master Andreas Ludwig, citizen and tailor of Asch; mother Gertraud. Identity with this Isaac Ambrosius Ludwig is probable (P): same father and trade, and the date matches a later annotation, but the baptism gives neither Ambrosius nor Johann."
     confidence: P
     sources: [pf-asch-ev-04-1768-isaac-ludwig]
   - type: Occupation
-    text: "Master butcher and citizen (Bürger und Fleischhauer) of Asch, Bohemia, named on the Nov 1791 marriage, the 12 Mar 1795 baptism of daughter Anna Catharina, the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin, and the 20 Aug 1820 marriage of eldest legitimate daughter Anna Katharina Margaretha Ludwig. Already deceased (weil.) by 5 Oct 1817."
+    text: "Master butcher and citizen (Bürger und Fleischhauer) of Asch, Bohemia, named on the Nov 1791 marriage, the 12 Mar 1795 baptism of daughter Anna Catharina, the 5 Oct 1817 baptism of granddaughter Christiana Sophia Ludwigin, the 20 Aug 1820 marriage of eldest legitimate daughter Anna Katharina Margaretha Ludwig, and his 28 May 1815 death entry."
     confidence: C
-    sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]
-notes: "Confirmed father (C) of Anna Katharina Margaretha Ludwig. Married Eleonora Catharina Ploß in November 1791 in Asch (C; probably 8 Nov, P). Probable birth 18 Aug 1768 (P) from a baptism that names only Isaac, son of tailor Andreas Ludwig. Deceased by 5 Oct 1817."
-sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig]
+    sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1815-isaac-ludwig]
+  - type: Death
+    text: "Aš-evangelická 10, p. 463, #56: master Isaac Ambrosius Ludwig, citizen and butcher of Asch, died 28 May 1815, buried 30 May; cause Lungenschwindsucht (pulmonary consumption). Death index lists page 463."
+    confidence: C
+    sources: [pf-asch-ev-10-1815-isaac-ludwig, pf-asch-ev-10-1815-death-index]
+notes: "Confirmed father (C) of Anna Katharina Margaretha Ludwig. Married Eleonora Catharina Ploß in November 1791 in Asch (C; probably 8 Nov, P). Probable birth 18 Aug 1768 (P) from a baptism that names only Isaac, son of tailor Andreas Ludwig and Gertraud. Mother Gertraud Margareth Merz is confirmed (C). Died 28 May 1815 in Asch, buried 30 May (C)."
+sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1815-isaac-ludwig, pf-asch-ev-10-1815-death-index]

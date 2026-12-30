@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: peter-pehrsson-1774
+name: Peter Pehrsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 1774
+  place: Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-ai2-masebo]
+death:
+  date: Apr 1801
+  place: Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-ai2-masebo]
+spouses:
+  - person: stina-andersdotter
+facts:
+  - type: Occupation
+    text: "Crofter (torpare) at Måsebo on Kapphult land, Vireda."
+    confidence: C
+    sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes]
+  - type: Household
+    text: "Vireda A I/2, image 33, croft Måsebo: crofter Peter Pehrsson, born 1774 in Vireda; died 1801 in April. Wife Stina Andersdotter; son Johannes, born 24 Apr 1801 in Vireda."
+    confidence: C
+    sources: [ra-vireda-ai2-masebo]
+  - type: Birth register (son)
+    text: "Named as father — crofter Peter Pehrsson — on the Vireda C/4 baptism of Johannes, born 24 Apr 1801 and baptised 26 Apr, of Måsebo on Kapphult land, with wife Stina Andersdotter."
+    confidence: C
+    sources: [ra-vireda-c4-1801-johannes]
+conflicts:
+  - "Death month and year April 1801 (C). The household-book day looks like 20 or 29 and is unverified (U); displayed death is Apr 1801."
+notes: "Crofter of Måsebo, Vireda. Born 1774 in Vireda; died April 1801. Father of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson (displayed birth 1 May 1801, Vireda) is probable (P)."
+sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes]
