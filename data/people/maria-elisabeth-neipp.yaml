@@ -21,6 +21,8 @@ parents:
   mother: anna-hanssmann
   confidence: P
   sources: [zimbelmann-neipp]
+spouses:
+  - person: samuel-irion-1761
 conflicts:
   - "Surname: Neipp (Zimbelmann) vs Neupold (Wittenberg lists) vs Neopoldin (Eine große Familie)."
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."

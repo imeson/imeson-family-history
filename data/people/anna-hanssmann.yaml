@@ -13,5 +13,7 @@ death:
   date: 23 Jul 1772
   confidence: P
   sources: [zimbelmann-neipp]
+spouses:
+  - person: michael-neipp-1722
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [zimbelmann-neipp]

@@ -9,10 +9,10 @@ birth:
   confidence: P
   sources: [fs-lommaryd-bur-1787-torsten]
 death:
-  date: Jan 1787
-  place: Lommaryd, Jönköping, Sweden
-  confidence: P
-  sources: [fs-lommaryd-bur-1787-torsten]
+  date: 7 Jan 1787
+  place: Hullaryd, Lommaryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-lommaryd-f1-1787-torsten, fs-lommaryd-bur-1787-torsten]
 spouses:
   - person: marit-johansdotter-lommaryd
     marriage:
@@ -20,7 +20,14 @@ spouses:
       place: Lommaryd, Jönköping, Sweden
       confidence: P
       sources: [fs-lommaryd-marr-1745]
+facts:
+  - type: Death register
+    text: "Lommaryd F/1, p. 235 (C0022494_00125): sockman Torsten Torstensson of Hullaryd died 7 Jan 1787 of wattusot, aged 73 years 9 months 16 days."
+    confidence: C
+    sources: [ra-lommaryd-f1-1787-torsten]
+conflicts:
+  - "Displayed birth remains about 1714. The 7 Jan 1787 death age, 73 years 9 months 16 days, implies a birth about 22 Mar 1713."
 open_questions:
   - "A Torsten, son of a Torsten, was baptised in Bälaryd in March 1713. The year and name fit, but nothing found ties that child to this man (U)."
-notes: "Father of Catrina Torstensdotter, named on her 1757 baptism. His marriage and burial are matched to him by name, parish and date (P). All entries were read in the index, not the register."
-sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, fs-lommaryd-bur-1787-torsten]
+notes: "Father of Catrina Torstensdotter, named on her 1757 baptism. Death 7 Jan 1787 at Hullaryd is confirmed from the Lommaryd burial register (C). Marriage remains matched by name, parish and date (P)."
+sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, fs-lommaryd-bur-1787-torsten, ra-lommaryd-f1-1787-torsten]

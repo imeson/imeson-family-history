@@ -12,5 +12,7 @@ death:
   date: "1630"
   confidence: P
   sources: [malo-irion]
+spouses:
+  - person: johannes-irion-1592
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [malo-irion]

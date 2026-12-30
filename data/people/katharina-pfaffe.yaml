@@ -11,6 +11,7 @@ birth:
 parents:
   father: andreas-pfaffe
   confidence: P
+  sources: [zim-f66972, pfeifle-sinkbeil-book]
 spouses:
   - person: simon-pfeifle-1698
 conflicts:

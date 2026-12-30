@@ -14,5 +14,7 @@ death:
   place: Tennenbronn, Baden
   confidence: P
   sources: [zimbelmann-steiger]
+spouses:
+  - person: hans-steiger-1658
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [zimbelmann-steiger]

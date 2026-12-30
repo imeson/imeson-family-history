@@ -17,7 +17,7 @@ birth:
 death:
   date: "1816"
   place: Wilkes Co., Georgia
-  confidence: C
+  confidence: P
   sources:
     - early-records-ga-wilkes-wills
 parents:
@@ -70,12 +70,12 @@ facts:
     sources: [wilkes-lottery-1803]
   - type: Will
     text: "Will abstract (Early Records of Georgia, vol. 2): REVIER, RICHARD. To wife Dysa all property for life or widowhood, final division to all my children, some under age. Wife Dysa, son Holland and friend Jones Kendrick, executors. Signed 1 May 1816; probated 5 Nov 1816. Witnesses included John R. Reviere. His relationship to Richard is unknown."
-    confidence: C
+    confidence: P
     sources:
       - early-records-ga-wilkes-wills
   - type: Estate
     text: "Estate returns (Early Records of Georgia, vol. 2, p. 283): Dysa and Holland Reviere, executors. Jan. 1818: paid John H. Reviere for making Richard's coffin and a coffin for Cordelia Reviere, one of the legatees; paid Harbert Reviere for a colt. Sept. 1819: paid Holland and Harbert B. Reviere $381.00 each, 'my proportionate share'. Receipt to Jas. Thompson in right of his wife Dicy Reviere, admx, tax for 1819. Return of Holland recorded 1827, paid Jas. Thomson a slave Sealy. Named legatees/payees in the abstract: Dicy, Holland, Harbert B., Cordelia, and John H. Milton is not named, so the returns alone do not link J. Milton \"Wilton\" Riviere to this Richard."
-    confidence: C
+    confidence: P
     sources:
       - early-records-ga-wilkes-estates
   - type: Estate

@@ -117,7 +117,7 @@ facts:
       - early-records-ga-wilkes-wills
   - type: Census
     text: "1850 Pike Co., Georgia, household 718: Wilton Reviere, 44, born Georgia, with Elisabeth 40 and children including Richard A., age 1."
-    confidence: C
+    confidence: P
     sources:
       - fs-MZYC-65N
   - type: Census

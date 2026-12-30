@@ -17,6 +17,7 @@ death:
 parents:
   father: caspar-bauer
   confidence: P
+  sources: [bauer-caspar-1678-descendants]
 spouses:
   - person: anna-zifflen
     marriage:

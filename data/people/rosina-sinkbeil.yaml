@@ -3,7 +3,7 @@ id: rosina-sinkbeil
 name: Rosina (Sinkbeil/Zinkbeil) Pfeifle
 sex: F
 living: false
-confidence: C
+confidence: P
 birth:
   date: 25 Dec 1832
   place: '"Königshetz, Prussia"'
@@ -20,6 +20,9 @@ parents:
   father: johann-sinkbeil
   mother: friederike-ziemann
   confidence: P
+  sources:
+    - bsgr-fr-185x
+    - pfeifle-sinkbeil-book
 spouses:
   - person: andreas-pfeifle
 conflicts:

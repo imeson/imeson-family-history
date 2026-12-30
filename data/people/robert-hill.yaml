@@ -7,14 +7,14 @@ confidence: C
 birth:
   date: 9 Apr 1868
   place: Belfast, Ireland
-  confidence: C
+  confidence: P
   sources:
     - fag-35949254
     - ministerial-directory-1898
 death:
   date: 25 Jul 1962
   place: Tyler, Smith Co., Texas
-  confidence: C
+  confidence: P
   sources:
     - fag-35949254
     - fs-tx-death-robert-hill-1962
@@ -47,7 +47,7 @@ facts:
     sources: [rosdavies-sailes, fs-robert-sales-1866]
   - type: Death certificate
     text: "The index to his Texas death certificate gives birth on 9 Apr 1868 in Belfast, death on 25 Jul 1962 in Tyler, father John Hill and mother Sarah Sailes."
-    confidence: C
+    confidence: P
     sources: [fs-tx-death-robert-hill-1962]
 conflicts:
   - "Birth year: 1868 in the 1898 directory, the death certificate and Find a Grave, against 1866 if he is the Robert Sales registered at Bangor. No other Robert born 9 Apr to a Sarah was found in the Co. Down index for 1866-1869."

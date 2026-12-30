@@ -20,6 +20,10 @@ parents:
   father: jakob-pfeifle
   mother: dorothea-renz
   confidence: P
+  sources:
+    - weist-f73
+    - bsgr-fr-185x
+    - pfeifle-sinkbeil-book
 spouses:
   - person: rosina-sinkbeil
     marriage:

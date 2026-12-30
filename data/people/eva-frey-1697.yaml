@@ -12,5 +12,7 @@ death:
   date: "1758"
   confidence: P
   sources: [egf-finkbeiner-ancestors]
+spouses:
+  - person: johann-adam-finkbeiner-1691
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [egf-finkbeiner-ancestors]

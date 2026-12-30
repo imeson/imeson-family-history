@@ -11,6 +11,8 @@ birth:
   sources: [schwarzwald-emigrants, wittenberg-vorfahren]
 conflicts:
   - "Birth: 10 Jan 1761 (Black Forest emigrant list; the village history also gives 1761) vs about 1772 (Zimbelmann)."
+spouses:
+  - person: hans-martin-schlenker-1768
 open_questions:
   - "Zimbelmann names her father as Martin Kohler, born 1746, who is too young to be the father of a woman born in 1761. Not added."
 notes: "From published compilations; not checked against the church registers."

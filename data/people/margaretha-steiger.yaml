@@ -19,5 +19,7 @@ parents:
   mother: maria-lehmann-1665
   confidence: P
   sources: [zimbelmann-steiger]
+spouses:
+  - person: christoph-hackenjoos
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
 sources: [zimbelmann-steiger, zimbelmann-hackenjoos, egf-flaig-ancestors]

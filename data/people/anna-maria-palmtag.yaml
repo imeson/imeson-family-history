@@ -4,5 +4,7 @@ name: Anna Maria (Palmtag) Lauffer
 sex: F
 living: false
 confidence: P
+spouses:
+  - person: christian-lauffer-1664
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [schifferdecker-lauffer]

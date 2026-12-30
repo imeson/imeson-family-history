@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pehr-pehrsson-vahla
+name: Pehr Pehrsson
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: sara-pehrsdotter-vahla
+facts:
+  - type: Residence
+    text: "Of Våhla, Vireda, Jönköping, Sweden, in Oct 1774, when son Peter was born."
+    confidence: C
+    sources: [ra-vireda-c2-1774-peter]
+notes: "Named as Pehr P:s on the 1774 Vireda baptism of son Peter. Existence and the father link are confirmed (C). The full patronymic Pehrsson, expanded from P:s, is probable (P)."
+sources: [ra-vireda-c2-1774-peter]

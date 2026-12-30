@@ -13,6 +13,7 @@ parents:
   father: hans-pfeifle-1674
   mother: maria-keller-1676
   confidence: P
+  sources: [zim-f66972, pfeifle-sinkbeil-book]
 spouses:
   - person: katharina-pfaffe
     marriage:

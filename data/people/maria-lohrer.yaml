@@ -4,5 +4,7 @@ name: Maria (Lohrer) Schlenker
 sex: F
 living: false
 confidence: P
+spouses:
+  - person: erhard-schlenker-1604
 notes: "From published compilations; not checked against the church registers. One source only."
 sources: [schifferdecker-schlenker]

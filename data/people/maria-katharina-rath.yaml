@@ -13,6 +13,8 @@ death:
   date: 8 May 1772
   confidence: P
   sources: [zimbelmann-jf-irion]
+spouses:
+  - person: jakob-friedrich-irion-1723
 conflicts:
   - "Birth and death: 1721 and 8 May 1772 (Zimbelmann) vs 1715 and 1785 (Eine große Familie)."
 notes: "From published compilations; not checked against the church registers."

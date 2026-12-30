@@ -16,6 +16,11 @@ parents:
   father: johann-karl-friedrich-hoeffle
   mother: christina-henrike-baeuchle
   confidence: P
+  sources:
+    - o3-rohr183b
+    - fs-VTSW-MV4
+    - webgo-andreas-bellon
+    - eb-scattered
 spouses:
   - person: andreas-bellon
 facts:

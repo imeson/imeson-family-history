@@ -14,6 +14,8 @@ death:
   place: Tennenbronn, Baden
   confidence: P
   sources: [zimbelmann-christoph-hackenjoos, egf-hackenjoos-ancestors]
+spouses:
+  - person: christian-hackenjoos-1666
 conflicts:
   - "Birthplace: Unterkirnach (Zimbelmann) vs Tennenbronn (Eine große Familie)."
 notes: "From published compilations; not checked against the church registers."

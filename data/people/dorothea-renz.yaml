@@ -19,6 +19,9 @@ death:
 parents:
   father: jacob-renz
   confidence: P
+  sources:
+    - bsgr-fr-185x
+    - pfeifle-sinkbeil-book
 spouses:
   - person: jakob-pfeifle
 facts:
