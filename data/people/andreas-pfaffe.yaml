@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-pfaffe
+name: "Andreas Pfaffe"
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - "Enderies Pfaffe"
+notes: "Named as father of Katharina Pfaffe in the Pfeifle family book. It prints \"Enderies\", read here as the dialect form of Andreas."
+sources: [pfeifle-sinkbeil-book]

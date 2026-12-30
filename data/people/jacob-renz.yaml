@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-renz
+name: "Jacob Renz"
+sex: M
+living: false
+confidence: P
+open_questions:
+  - "His wife, origin and the 1816 household; the Güldendorf and Rohrbach Renz families are the place to look."
+notes: "Named as father of Dorothea (Renz) Pfeifle in the Pfeifle family book. An older one-page family history was less sure: \"either Friedrich Jakob or Jakob\". Dorothea was born at Nikolajew in South Russia, so he was there by 1816."
+sources: [pfeifle-sinkbeil-book, pfeifle-short-history]

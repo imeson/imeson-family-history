@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-keller-1676
+name: "Maria (Keller) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "30 Jun 1676"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+death:
+  date: "18 Jan 1736"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+parents:
+  father: nikolaus-keller
+  confidence: P
+spouses:
+  - person: hans-pfeifle-1674
+notes: "The compiled list writes the death as 1735/36."
+sources: [pfeiffle-hans-1654-descendants, zim-f66972, pfeifle-sinkbeil-book]

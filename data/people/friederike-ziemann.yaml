@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friederike-ziemann
+name: "Friederike (Ziemann) Sinkbeil"
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - "Frederika Zieman"
+spouses:
+  - person: johann-sinkbeil
+notes: "Named as mother of Rosina Sinkbeil in her 1928 obituary (translated in the Pfeifle family book) and on the weist.net family sheet. The book says both parents were born in Germany."
+sources: [weist-f73, pfeifle-sinkbeil-book]

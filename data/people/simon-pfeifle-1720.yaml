@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simon-pfeifle-1720
+name: "Simon Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "9 Aug 1720"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [zim-f66970]
+death:
+  date: "25 Dec 1779"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [zim-f66970]
+parents:
+  father: simon-pfeifle-1698
+  mother: katharina-pfaffe
+  confidence: P
+spouses:
+  - person: barbara-kuebler
+    marriage:
+      date: "21 Sep 1756"
+      place: "Hochdorf near Göttelfingen, Württemberg"
+      confidence: P
+      sources: [zim-f66970]
+facts:
+  - type: "Research evidence"
+    text: "The Pfeifle family book says this line was taken from the Hochdorf church and cemetery records by a professional researcher working for Herbert Geigle. The records themselves have not been seen."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
+sources: [zim-f66970, weist-f87, pfeiffle-hans-1654-descendants, pfeifle-sinkbeil-book]

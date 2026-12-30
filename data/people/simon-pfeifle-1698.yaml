@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simon-pfeifle-1698
+name: "Simon Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "25 Oct 1698"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [zim-f66972]
+parents:
+  father: hans-pfeifle-1674
+  mother: maria-keller-1676
+  confidence: P
+spouses:
+  - person: katharina-pfaffe
+    marriage:
+      date: "about 1719"
+      place: "Hochdorf near Göttelfingen, Württemberg"
+      confidence: P
+      sources: [zim-f66972]
+facts:
+  - type: "Research evidence"
+    text: "The Pfeifle family book says this line was taken from the Hochdorf church and cemetery records by a professional researcher working for Herbert Geigle. The records themselves have not been seen."
+    confidence: P
+    sources: [pfeifle-sinkbeil-book]
+sources: [zim-f66972, pfeifle-sinkbeil-book]

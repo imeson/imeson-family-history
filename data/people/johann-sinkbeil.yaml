@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-sinkbeil
+name: "Johann Sinkbeil"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: friederike-ziemann
+notes: "Named as father of Rosina Sinkbeil in her 1928 obituary (translated in the Pfeifle family book) and on the weist.net family sheet. The book says both parents were born in Germany."
+sources: [weist-f73, pfeifle-sinkbeil-book]

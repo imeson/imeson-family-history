@@ -14,6 +14,7 @@ birth:
     - webgo-andreas-bellon
 parents:
   father: johann-karl-friedrich-hoeffle
+  mother: christina-henrike-baeuchle
   confidence: P
 spouses:
   - person: andreas-bellon
@@ -31,6 +32,8 @@ facts:
 conflicts:
   - "Earlier site notes used \"about 1808\" from the family book summary. Rzadkowski gives 21 Oct 1815 at Zaisersweiher, which also fits Johann Karl Friedrich Höffle's 1814 marriage and explains why Zimbelmann's child list seemed to lack an 1808 Friederike. Prefer 1815 (P) until a baptism is seen."
 notes: "Mother of Jakob (1834) and others with Andreas before their church marriage of 17 Oct 1846 at Rohrbach."
+open_questions:
+  - "Her parents are matched by place and date, not by a record that names them. The Zaisersweiher baptism of 21 Oct 1815 would settle it."
 sources:
   - o3-rohr183b
   - fs-VTSW-MV4

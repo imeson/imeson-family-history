@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabetha-bauer-1751
+name: "Elisabetha (Bauer) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "5 Jun 1751"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+death:
+  date: "29 Dec 1822"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants]
+parents:
+  father: johann-georg-bauer-1698
+  mother: anna-zifflen
+  confidence: P
+spouses:
+  - person: adam-pfeifle-1748
+sources: [pfeiffle-hans-1654-descendants, bauer-caspar-1678-descendants, zim-f65877, pfeifle-sinkbeil-book]

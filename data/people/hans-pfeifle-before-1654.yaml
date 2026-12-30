@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-pfeifle-before-1654
+name: "Hans Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "before 1654"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+spouses:
+  - person: magdalena-pfeifle
+notes: "The earliest Pfeifle in the compiled list; his birth year is that compiler’s estimate."
+sources: [pfeiffle-hans-1654-descendants, pfeifle-sinkbeil-book]

@@ -1,0 +1,36 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-bauer-1698
+name: "Johann Georg Bauer"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "2 Dec 1698"
+  place: "Kropfmühle near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [bauer-caspar-1678-descendants]
+death:
+  date: "14 Oct 1776"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [bauer-caspar-1678-descendants]
+parents:
+  father: caspar-bauer
+  confidence: P
+spouses:
+  - person: anna-zifflen
+    marriage:
+      date: "2 May 1737"
+      place: "Göttelfingen, Württemberg"
+      confidence: P
+      sources: [bauer-caspar-1678-descendants]
+facts:
+  - type: "Occupation"
+    text: "Farmer at Göttelfingen."
+    confidence: P
+    sources: [bauer-caspar-1678-descendants]
+  - type: "First marriage"
+    text: "Married Maria Rauschenberger of Spielberg on 24 Jul 1725; she died 27 Oct 1736."
+    confidence: P
+    sources: [bauer-caspar-1678-descendants]
+sources: [bauer-caspar-1678-descendants]

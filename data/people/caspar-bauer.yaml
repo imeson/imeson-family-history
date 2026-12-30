@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: caspar-bauer
+name: "Caspar Bauer"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "before 1678"
+  confidence: P
+  sources: [bauer-caspar-1678-descendants]
+notes: "The earliest Bauer in the compiled list; his birth year is that compiler’s estimate."
+sources: [bauer-caspar-1678-descendants]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: barbara-kuebler
+name: "Barbara (Kübler) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1730"
+  place: "Oberweiler, Württemberg"
+  confidence: P
+  sources: [zim-f66970]
+death:
+  date: "2 Apr 1814"
+  place: "Hochdorf near Göttelfingen, Württemberg"
+  confidence: P
+  sources: [zim-f66970]
+parents:
+  father: hans-georg-kuebler
+  mother: eva-wakerin
+  confidence: P
+spouses:
+  - person: simon-pfeifle-1720
+sources: [zim-f66970, weist-f87, pfeiffle-hans-1654-descendants, pfeifle-sinkbeil-book]

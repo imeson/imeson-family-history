@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-pfeifle-1674
+name: "Hans Pfeifle"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "8 Sep 1674"
+  place: "Göttelfingen, Württemberg"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+death:
+  date: "22 Feb 1747"
+  confidence: P
+  sources: [pfeiffle-hans-1654-descendants]
+parents:
+  father: hans-pfeifle-before-1654
+  mother: magdalena-pfeifle
+  confidence: P
+spouses:
+  - person: maria-keller-1676
+    marriage:
+      date: "5 Feb 1695"
+      place: "Hochdorf near Göttelfingen, Württemberg"
+      confidence: P
+      sources: [pfeiffle-hans-1654-descendants]
+notes: "The compiled list writes the marriage as 1694/95 and the death as 1746/47. Both Johann Peter Pfeifle (born 1772) and his wife Anna Maria descend from him."
+sources: [pfeiffle-hans-1654-descendants, zim-f66972, pfeifle-sinkbeil-book]

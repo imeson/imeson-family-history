@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-pfaffe
+name: "Katharina (Pfaffe) Pfeifle"
+sex: F
+living: false
+confidence: P
+birth:
+  place: "Göttelfingen, Württemberg"
+  confidence: U
+  sources: [zim-f66972]
+parents:
+  father: andreas-pfaffe
+  confidence: P
+spouses:
+  - person: simon-pfeifle-1698
+conflicts:
+  - "Birth date left out: the compiled tree gives 25 Oct 1698, exactly the same day as her husband, which looks like a copying slip."
+sources: [zim-f66972, pfeifle-sinkbeil-book]

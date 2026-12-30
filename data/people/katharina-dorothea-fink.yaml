@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-dorothea-fink
+name: "Katharina Dorothea (Fink) Höffle"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "7 Jan 1762"
+  place: "Illingen, Württemberg"
+  confidence: P
+  sources: [zim-hoeffle]
+death:
+  date: "16 Mar 1827"
+  place: "Illingen, Württemberg"
+  confidence: P
+  sources: [zim-hoeffle]
+spouses:
+  - person: johann-balthas-hoeffle
+sources: [zim-hoeffle]

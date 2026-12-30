@@ -22,6 +22,10 @@ burial:
   place: L'Ancienne-Lorette, Quebec
   confidence: P
   sources: [nosorigines-resche]
+parents:
+  father: mathias-resch
+  mother: agatha-burger
+  confidence: P
 spouses:
   - person: madeleine-voyer
     marriage:

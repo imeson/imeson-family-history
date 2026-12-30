@@ -6,6 +6,7 @@ living: false
 confidence: P
 also_known_as:
   - Maria or Katharina (Stief) Vaatz
+  - Marie Catharine Stief (1819 banns)
 birth:
   date: 4 May 1796 (Zimbelmann)
   confidence: U
@@ -14,6 +15,10 @@ birth:
 spouses:
   - person: friedrich-vaatz
 facts:
+  - type: "Marriage banns (index)"
+    text: "Neuplatendorf church book, 1819 banns: Marie Catharine Stief and \"Fried Christian (T)atz\". This is the closest record to her wedding found so far and may explain why later lists call her Maria, Katharina or Martha Katharine. Several other Stief families are in the same index from 1808 on."
+    confidence: P
+    sources: [neuplatendorf-kb-index]
   - type: Ancestor note (index)
     text: "Odessa3 Koblenz EWZ ancestor card (Kloest): 'Friedrich Christian Vaatz, wife Martha Katharine Stief'. The note sits on another descendant's card and does not name Karolina; treated as a probable given-name identification for Karolina's mother (P)."
     confidence: P
