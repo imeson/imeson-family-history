@@ -8,6 +8,21 @@ also_known_as:
   - Karin Biörnsd.
   - Karin Biörnsdr.
   - H. Karin Biörnsdr. i Berg. Hallagd.
+birth:
+  date: 25 May 1713
+  place: Siggarp, Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L8RK-KSW]
+death:
+  date: 13 Mar 1786
+  place: Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L8RK-KSW]
+parents:
+  father: bjorn-persson-siggarp
+  mother: kerstin-nilsdotter-raby
+  confidence: P
+  sources: [fs-L8RK-KSW]
 spouses:
   - person: hakan-persson
 facts:
@@ -20,4 +35,4 @@ facts:
     confidence: C
     sources: [ra-skarstad-c2-1751-karin-godparent]
 notes: "Confirmed mother (C) of Kerstin Håkansdotter. Patronymic Björnsdotter confirmed (C) by two independent Skärstad C:2 entries (1749 baptism and 1751 godparent)."
-sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent]
+sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent, fs-L8RK-KSW]

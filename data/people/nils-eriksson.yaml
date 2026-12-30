@@ -4,6 +4,20 @@ name: Nils Eriksson
 sex: M
 living: false
 confidence: C
+birth:
+  date: 16 Aug 1707
+  confidence: P
+  sources: [fs-KL1Z-8YX]
+death:
+  date: 14 Nov 1770
+  place: Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-KL1Z-8YX]
+parents:
+  father: erik-larsson-skarstad
+  mother: ingeborg-nilsdotter-skarstad
+  confidence: U
+  sources: [fs-KL1Z-8YX]
 spouses:
   - person: maria-persdotter
 facts:
@@ -12,4 +26,4 @@ facts:
     confidence: C
     sources: [ra-skarstad-c2-1746-erik]
 notes: "Confirmed father (C) of Erik Nilsson of Skärstad / Ölmstad Stomgård."
-sources: [ra-skarstad-c2-1746-erik]
+sources: [ra-skarstad-c2-1746-erik, fs-KL1Z-8YX]

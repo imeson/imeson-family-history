@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margarethe-charlotte-brunsewicker
+name: Margarethe Charlotte (Brunsewicker) Lösche
+sex: F
+living: false
+confidence: P
+birth:
+  date: 6 Jun 1784
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-GMZQ-3CT]
+death:
+  date: 13 Dec 1839
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-GMZQ-3CT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GMZQ-3CT]

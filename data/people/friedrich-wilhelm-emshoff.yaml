@@ -9,6 +9,16 @@ birth:
   place: Wehdem no. 132, Westphalia, Germany
   confidence: P
   sources: [niermann-stemwede-names]
+death:
+  date: 20 Jul 1867
+  place: New Wehdem, Austin Co., Texas
+  confidence: P
+  sources: [fs-L6R4-5Y8]
+parents:
+  father: johann-friedrich-schroeder-emshoff
+  mother: marie-elisabeth-emshoff
+  confidence: P
+  sources: [fs-L6R4-5Y8]
 spouses:
   - person: maria-charlotte-loesche
 facts:
@@ -16,5 +26,7 @@ facts:
     text: "Emigrated in 1858 with his wife and children from farm 132 in Wehdem. The German-Texan Heritage Society extract says they sailed to Texas on the Weser."
     confidence: P
     sources: [niermann-stemwede-names, gths-emshoff-1996]
+conflicts:
+  - "Birth: 6 Jun 1811 on Niermann's list (kept) vs 18 Jun 1811 in the FamilySearch tree."
 notes: "Father of Henrietta Bosse. The Niermann list gives birth and emigration but no family links; the link comes from the heritage society extract."
-sources: [niermann-stemwede-names, gths-emshoff-1996]
+sources: [niermann-stemwede-names, gths-emshoff-1996, fs-L6R4-5Y8]

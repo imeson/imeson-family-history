@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-carlsson-sjostorp
+name: Johannes Carlsson
+sex: M
+living: false
+confidence: U
+birth:
+  date: 12 Jun 1705
+  confidence: U
+  sources: [fs-GF39-63M]
+death:
+  date: 26 Feb 1764
+  place: Sjöstorp, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GF39-63M]
+spouses:
+  - person: greta-larsdotter-1719
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GF39-63M]

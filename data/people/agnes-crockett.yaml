@@ -84,6 +84,10 @@ facts:
     confidence: U
     sources:
       - french-armstrong-crockett-1928
+  - type: Compiled tree (parents, unproven)
+    text: "The FamilySearch tree gives her dates as 1774-1842 and her parents as Robert Crockett Jr. (1739-1801) and Jennet McCullough (1743-1801). No record supporting this was seen, so the parents are not added to the tree (U)."
+    confidence: U
+    sources: [fs-24MR-1CB]
 open_questions:
   - Birth, death and parents not yet found in records checked for this tree.
   - Whether Agnes and Sarah Crockett Goodgame were sisters.
@@ -96,6 +100,7 @@ conflicts:
   - "Sarah's birthplace: Virginia (gravestone; 1850 census as reported on the forum) vs Georgia (Goodspeed 1890)."
   - "Sarah's relationship to Davy Crockett: sister (1893 memorandum; Boddie, Historical Southern Families vol. IV) vs second cousin (Goodspeed 1890). The sister claim is contradicted by the Bible record of Davy's siblings."
 sources:
+  - fs-24MR-1CB
   - etfr-mccullers-472
   - gandrud-bibb-marr
   - gcom-mccullers-44

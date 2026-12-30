@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: friedrich-wilhelm-bosse-1801
+name: Friedrich Wilhelm Bosse
+sex: M
+living: false
+confidence: P
+birth:
+  date: 23 Dec 1801
+  place: Oppendorf, Westphalia
+  confidence: P
+  sources: [fs-MKK3-22C]
+death:
+  date: 25 Feb 1856
+  place: Oppendorf, Westphalia
+  confidence: P
+  sources: [fs-MKK3-22C]
+parents:
+  father: johann-christoph-bosse
+  mother: catharine-margarethe-meyer
+  confidence: P
+  sources: [fs-MKK3-22C]
+spouses:
+  - person: margarethe-elisabeth-heidmann
+    marriage:
+      date: 21 Dec 1832
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-MKK3-22C]
+notes: "Of Oppendorf no. 57. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MKK3-22C]

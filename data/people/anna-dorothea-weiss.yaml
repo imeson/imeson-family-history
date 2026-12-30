@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-dorothea-weiss
+name: Anna Dorothea (Weiß) Hartmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1802"
+  confidence: P
+  sources: [fs-LJ1D-QMT]
+death:
+  date: "1878"
+  confidence: P
+  sources: [fs-LJ1D-QMT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LJ1D-QMT]

@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-friedrich-erdmann
+name: Johann Friedrich Erdmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: 24 Jun 1788
+  place: Popow, Prussia
+  confidence: P
+  sources: [fs-LZVR-C6N]
+death:
+  date: 22 Feb 1871
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LZVR-C6N]
+parents:
+  father: christian-erdmann
+  mother: anna-katharina-dalke
+  confidence: P
+  sources: [fs-LZVR-C6N]
+spouses:
+  - person: anna-christina-gelhorn
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZVR-C6N]

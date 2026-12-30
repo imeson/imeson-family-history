@@ -72,11 +72,16 @@ facts:
     confidence: P
     sources:
       - fs-img-bibb-marr-index-551
+  - type: Compiled tree (parents, unproven)
+    text: "The FamilySearch tree names his parents as John McCullers Jr. (1747-1822) and Ann Sanders (1759-1800), married 19 Sep 1771 in Johnston Co., North Carolina. No record supporting this was seen, so the parents are not added to the tree (U)."
+    confidence: U
+    sources: [fs-9VQ9-3PF]
 open_questions:
   - Confirm the 1870 Smith County census image first-hand.
   - Parents and origin unknown. Forum researchers could not separate the Bibb Co. William from other Georgia Williams; they describe one Georgia McCullers group as from North Carolina and another as from Ireland (Alexander McCullers's pension, as reported on the forum), neither tied to him (U).
 notes: Probable father of Caroline C. (McCullers) Beaird, per Gandrud's Bibb County marriage note and the East Texas Family Records query.
 sources:
+  - fs-9VQ9-3PF
   - etfr-mccullers-472
   - gandrud-bibb-marr
   - gcom-mccullers-44

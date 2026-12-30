@@ -19,6 +19,8 @@ death:
 parents:
   father: andreas-struemske
   confidence: P
+conflicts:
+  - "Father: Andreas Strümske in the compiled tree (kept) vs Johann Andreas Schwinke (1778-1853) with Anna Strimske in the FamilySearch tree. If that is right, Samuel carried his mother's surname. Unresolved."
 notes: From a compiled online tree that cites the Kulm family book; Odessa3 names him with Christine Radach as parents of Louise (1832) and Justine (1835) (P).
 spouses:
   - person: anna-christina-radach
@@ -28,6 +30,7 @@ facts:
     confidence: P
     sources: [drefs-kulm-births-misc]
 sources:
+  - fs-2H2J-MJ4
   - brp-i15448
   - o3-bess-early-births
   - o3-bes183xb

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kierstin-danielsdotter-lommaryd
+name: Kierstin Danielsdotter
+sex: F
+living: false
+confidence: U
+birth:
+  date: about 1691
+  confidence: U
+  sources: [fs-GN4C-PWC, fs-lommaryd-bur-1751-kierstin]
+death:
+  date: Mar 1751
+  place: Lommaryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GN4C-PWC, fs-lommaryd-bur-1751-kierstin]
+conflicts:
+  - "Birth: 1691 in the burial index, 1699 in the tree. They may be two different women."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GN4C-PWC, fs-lommaryd-bur-1751-kierstin]

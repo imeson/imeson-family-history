@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-michael-kicherer
+name: Johann Michael Kicherer
+sex: M
+living: false
+confidence: P
+birth:
+  date: 11 Feb 1737
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-K8CT-895]
+death:
+  date: 15 May 1815
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-K8CT-895]
+spouses:
+  - person: christina-huber
+    marriage:
+      date: 14 Nov 1758
+      place: Oberlenningen, Württemberg
+      confidence: P
+      sources: [fs-K8CT-895]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K8CT-895]

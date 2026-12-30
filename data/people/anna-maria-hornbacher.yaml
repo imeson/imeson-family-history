@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-hornbacher
+name: Anna Maria (Hornbacher) Seeger
+sex: F
+living: false
+confidence: P
+birth:
+  date: 2 Mar 1745
+  place: Herzogsweiler, Württemberg
+  confidence: P
+  sources: [fs-LH8W-CYH]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LH8W-CYH]

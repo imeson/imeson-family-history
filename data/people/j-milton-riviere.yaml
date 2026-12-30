@@ -98,7 +98,7 @@ facts:
       - early-records-ga-wilkes-lottery-1819
       - fs-XHGB-VDC
   - type: Probable brothers
-    text: "Two other Riviere men lived in Upson Co.: Francis (about 1807-1881 in compiled trees), who married Jane Cosby and named a son John Milton (born 1834), and Thomas W. (died 1859), whose estate Francis helped administer. Compiled trees make all three sons of Richard and Dicey. Hickerson Cosby of Wilkes, Richard's associate in the 1790s, had a granddaughter Jane born about 1807, though nothing found proves she is Francis's wife. The 1831 and 1833 deeds show all three with an interest in the lot won by Richard's orphans, which makes them very probably brothers. No record found states it outright."
+    text: "Two other Riviere men lived in Upson Co.: Francis (about 1807-1881 in compiled trees), who married Jane Cosby and named a son John Milton (born 1834), and Thomas W. (died 1859), whose estate Francis helped administer. Compiled trees make all three sons of Richard and Dicey. Hickerson Cosby of Wilkes, Richard's associate in the 1790s, had a granddaughter Jane born about 1807, though nothing found proves she is Francis's wife. The 1831 and 1833 deeds show all three with an interest in the lot won by Richard's orphans, which makes them very probably brothers. Wilkes guardian bonds of 1827 prove Francis and Thomas were sons of Richard; no record found states it for Milton."
     confidence: P
     sources:
       - fs-img-upson-deed-reviere-1831
@@ -137,6 +137,10 @@ facts:
       - fs-img-muscogee-reviere-will-1891
       - fs-img-muscogee-reviere-will-1891-copy
       - fs-img-muscogee-reviere-probate-1891
+  - type: Parentage (guardian bonds)
+    text: "Wilkes Co. guardian bonds of 1 Jan 1827 name Thomas and Francis as orphans of Richard Revier. In 1831 and 1833 Milton and Thomas W. each sold Francis their interest in lot 240, the lot Richard's orphans had won. So two of the three co-owners are proven sons of Richard, and the third, Milton, is very likely their brother. It stays probable because no record found names Milton himself as Richard's child."
+    confidence: P
+    sources: [fs-img-wilkes-guardian-thomas-revier-1827, fs-img-wilkes-guardian-francis-revier-1827, fs-img-upson-deed-reviere-1831, fs-img-upson-deed-riviere-1833]
 conflicts:
   - "Upson Co. Marriage Book A index has an entry 'Rivier J & Ebi Beaird - 232' (reading U); not matched to Milton and Elizabeth, and no Georgia marriage record for this couple was found (FamilySearch, Dec 2026)."
   - "Will (images 134-135) calls his wife 'E. C. Riviere'; the site names her Elizabeth Melinda (Elliott) Riviere. E. C. does not match Melinda. No rename or merge."
@@ -152,6 +156,8 @@ open_questions:
   - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
 notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household and the son named in his 1891 will, pending a record tying that son to Tyler)."
 sources:
+  - fs-img-wilkes-guardian-francis-revier-1827
+  - fs-img-wilkes-guardian-thomas-revier-1827
   - fs-img-upson-deed-reviere-1831
   - fs-img-upson-deed-riviere-1833
   - fs-img-upson-deed-king-1835

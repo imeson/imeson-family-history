@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-friedrich-schroeder-emshoff
+name: Johann Friedrich Schröder-Emshoff
+sex: M
+living: false
+confidence: P
+birth:
+  date: 6 May 1779
+  place: Oppendorf, Westphalia
+  confidence: P
+  sources: [fs-LTCK-8BC]
+death:
+  date: 22 Mar 1829
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-LTCK-8BC]
+spouses:
+  - person: marie-elisabeth-emshoff
+    marriage:
+      date: 23 Sep 1801
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-LTCK-8BC]
+notes: "Born Schröder; the double name suggests he took his wife's farm name on marriage, a common custom in Westphalia. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LTCK-8BC]

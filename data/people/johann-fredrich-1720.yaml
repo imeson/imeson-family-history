@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-fredrich-1720
+name: Johann Fredrich
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1720
+  confidence: P
+  sources: [fs-GMBK-D57]
+death:
+  date: 17 Jun 1763
+  confidence: P
+  sources: [fs-GMBK-D57]
+spouses:
+  - person: anna-maria-wanner
+    marriage:
+      date: 20 Feb 1750
+      confidence: P
+      sources: [fs-GMBK-D57]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GMBK-D57]

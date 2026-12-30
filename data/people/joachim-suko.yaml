@@ -17,7 +17,9 @@ death:
   sources: [wikitree-sucko-2, bonnie-roloff-ancestor-chart]
 parents:
   father: yakum-suko
+  mother: maria-dorothea-rebnitz
   confidence: U
+  sources: [fs-LC38-V7R, wikitree-sucko-2]
 spouses:
   - person: friedricka-brunsch
     marriage:
@@ -27,7 +29,7 @@ spouses:
       sources: [o3-bess-early-marriage, odessa3-bess-suko, wikitree-sucko-2, bonnie-roloff-ancestor-chart]
 conflicts:
   - "Birth year: family scans 1809 vs WikiTree/Flegel secondary 1808—prefer 1808 as P."
-  - "Father Yakum b. 1791 on the chart is chronologically implausible (about age 17 at Joachim's birth) and is flagged Unverified/probably wrong; WikiTree names Joachim Sucko × Maria Dorothea Rominger instead."
+  - "The family chart's father, Yakum born 1791, is now read as Joachim Sucko, born about 1755, whom both FamilySearch and WikiTree name. Still Unverified."
 notes: "Samuel's father. Secondary sources (WikiTree citing Drefs/Flegel) give b. 8 Aug 1808, m. Wilhelmine Friederike Brunsch 23 Feb 1831 Tarutino, d. 12 Dec 1849 (P)."
 facts:
   - type: Marriage (index)
@@ -42,6 +44,7 @@ facts:
     sources:
       - odessa3-hopf-emigrants
 sources:
+  - fs-LC38-V7R
   - wikitree-sucko-2
   - bonnie-roloff-ancestor-chart
   - o3-bess-early-marriage

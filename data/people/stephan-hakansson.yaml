@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: stephan-hakansson
+name: Stephan Håkansson
+sex: M
+living: false
+confidence: U
+birth:
+  date: 12 Sep 1709
+  place: Axlarp, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GF3D-KSJ]
+death:
+  date: 14 May 1782
+  place: Sjöstorp, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GF3D-KSJ]
+spouses:
+  - person: sara-jonsdotter-1707
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GF3D-KSJ]

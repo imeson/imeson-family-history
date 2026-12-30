@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hermann-henrich-dreyer
+name: Hermann Henrich Dreyer
+sex: M
+living: false
+confidence: P
+birth:
+  date: 21 Aug 1762
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-LZP6-X8K]
+death:
+  date: 14 Jun 1846
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-LZP6-X8K]
+parents:
+  father: johann-hermann-dreyer
+  mother: catharine-margarethe-schmidt
+  confidence: P
+  sources: [fs-LZP6-X8K]
+spouses:
+  - person: margarethe-wilhelmine-heggemeyer
+    marriage:
+      date: 8 Jul 1803
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-LZP6-X8K]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZP6-X8K]

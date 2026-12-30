@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sven-persson-1651
+name: Sven Persson
+sex: M
+living: false
+confidence: U
+birth:
+  date: about 1651
+  confidence: U
+  sources: [fs-GM3T-6Z6]
+spouses:
+  - person: karin-persdotter-1645
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GM3T-6Z6]

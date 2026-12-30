@@ -11,6 +11,16 @@ birth:
   place: Ölmstad, Jönköping County, Sweden
   confidence: C
   sources: [ra-olmstad-ai6-hofvaskog]
+death:
+  date: 30 Mar 1810
+  place: Höfvaskog, Ölmstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-LZL4-DL8]
+parents:
+  father: jons-andersson-seglarp
+  mother: ingrid-persdotter-seglarp
+  confidence: P
+  sources: [fs-LZL4-DL8]
 spouses:
   - person: brita-jonsdotter-hofvaskog
 facts:
@@ -22,5 +32,11 @@ facts:
     text: "Ölmstad C:2, image 175 (C0023790_00175): father of Ingrid, born 3 Apr baptised 7 Apr 1771 at Höfvaskogs Soldatetorp (C for that baptism; P as father of Ingrid Carlsdotter b. 13 Jan 1771)."
     confidence: C
     sources: [ra-olmstad-c2-1771-ingrid]
+  - type: Compiled tree
+    text: "The FamilySearch tree calls him Carl Wetterholm in later life, cites the Öggestorp church book of 1727-1778, p. 8, for his baptism on 16 Feb 1729, and has him marry Brita on 28 Jun 1752 in Ölmstad."
+    confidence: P
+    sources: [fs-LZL4-DL8]
+conflicts:
+  - "Birthplace: Ölmstad as displayed vs Seglarp in Öggestorp per the page cited in the FamilySearch tree. The birth date, 11 Feb 1729, is the same."
 notes: "Probable father (P) of Ingrid Carlsdotter (b. 13 Jan 1771 per husförhör). The only Ingrid Carlsdotter born in Ölmstad in 1771 is this Ingrid at Höfvaskogs Soldatetorp; pending Höfvaskog backstuga check in A I/7."
-sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid]
+sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid, fs-LZL4-DL8]

@@ -16,8 +16,11 @@ death:
   confidence: P
   sources:
     - brp-i15449
+open_questions:
+  - "The FamilySearch tree names her parents as Johann Gottlieb Radach (1775-1839) and Helena Eleonora Grapentin (1768-1831), but dates their marriage to 1814, 19 years after her birth. Not used here (U)."
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records. Odessa3 names Christine Radach with Samuel Strümske as parents of Louise (1832) and Justine (1835) (P).
 sources:
+  - fs-2H2J-MLM
   - brp-i15449
   - o3-bess-early-births
   - o3-bes183xb

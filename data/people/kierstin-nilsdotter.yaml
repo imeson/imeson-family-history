@@ -11,6 +11,11 @@ birth:
   place: Ljungarum, Jönköping County, Sweden
   confidence: C
   sources: [ra-olmstad-ai7-norregard-ljunggren]
+parents:
+  father: nils-persson-ekeberg
+  mother: anna-nilsdotter-ekeberg
+  confidence: U
+  sources: [fs-GXTF-NDM]
 spouses:
   - person: lars-ljunggren
 facts:
@@ -26,5 +31,7 @@ facts:
     text: "Ölmstad A I/7, Ölmstad Norregård (C0023773_00179): Kierstin Nilsdotter born 1716/1718 in Ljungarum, arrived 1781 from Skärstad; in 1796 moved back to Skärstad with newlyweds Petter Ljunggren & Ingrid Carlsdotter and daughter Catarina Ljunggren (b. 1758, Bankeryd) (C)."
     confidence: C
     sources: [ra-olmstad-ai7-norregard-ljunggren]
+conflicts:
+  - "The FamilySearch tree gives 29 Nov 1718 as her birth date."
 notes: "Confirmed mother (C) of blacksmith Peter Larsson / Petter Ljunggren of Ölmstad; also of Sven (1754) and Catarina (1758)."
-sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren]
+sources: [ra-rogberga-c2-1757-petter, ra-rogberga-c2-1754-sven, ra-olmstad-ai7-norregard-ljunggren, fs-GXTF-NDM]

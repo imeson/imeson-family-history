@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-kerner-1769
+name: Jakob Kerner
+sex: M
+living: false
+confidence: U
+spouses:
+  - person: sara-margaretha-bauer
+conflicts:
+  - "The tree gives 29 Sep 1769 to 3 Nov 1850, which cannot be right for the father of a son born in 1777. The dates are left out."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LB95-DQ6]

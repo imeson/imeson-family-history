@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-bjorkellund
+name: Carl Björkellund
+sex: M
+living: false
+confidence: U
+birth:
+  date: "1746"
+  confidence: U
+  sources: [fs-LZL4-JHV]
+death:
+  date: 16 Nov 1790
+  confidence: U
+  sources: [fs-LZL4-JHV]
+parents:
+  father: stephan-hakansson
+  mother: sara-jonsdotter-1707
+  confidence: U
+  sources: [fs-LZL4-JHV]
+spouses:
+  - person: annica-andersdotter
+conflicts:
+  - "His tree father is Stephan Håkansson, so Björkellund would be a taken surname, such as a soldier's name."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-LZL4-JHV]

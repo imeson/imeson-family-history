@@ -3,8 +3,30 @@ id: christof-mohr
 name: Christof Mohr
 sex: M
 living: false
-confidence: U
+confidence: P
+also_known_as:
+  - Johann Christoph Carl Mohr
+birth:
+  date: 17 Sep 1823
+  place: Selbitz, Upper Franconia, Bavaria
+  confidence: P
+  sources: [fs-GS1Z-BQS]
+death:
+  date: 20 Feb 1893
+  place: Berlin, Washington Co., Texas
+  confidence: P
+  sources: [fs-GS1Z-BQS]
+parents:
+  father: johann-adam-mohr
+  mother: johanna-henriette-grimm
+  confidence: P
+  sources: [fs-GS1Z-BQS]
 spouses:
   - person: henrietta-schloegel
-notes: "Family originally from Silbiz, Bavaria (typed spelling, unverified). Parents or grandparents of Henry Mohr per the typed history."
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+facts:
+  - type: Baptism (cited in tree)
+    text: "The FamilySearch tree attaches a baptism record for Johann Christoph Carl Mohr, 20 Sep 1823, Selbitz, and a Texas death record for C. Mohr. It lists Henry Mohr (1847-1920), husband of Katherine Wunderlich, among his children. The attached record was seen as a title, not opened."
+    confidence: P
+    sources: [fs-GS1Z-BQS]
+notes: "The \"Silbiz\" of the typed family history is Selbitz, near Hof (P). He came to Texas and died at Berlin, Washington Co."
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, fs-GS1Z-BQS]

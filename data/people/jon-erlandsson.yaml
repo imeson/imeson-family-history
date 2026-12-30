@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jon-erlandsson
+name: Jon Erlandsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: 25 Sep 1694
+  place: Udderyd, Ölmstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-29CN-J8C]
+death:
+  date: 25 Jan 1761
+  place: Ölmstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-29CN-J8C]
+parents:
+  father: erland-jonsson
+  mother: kirstin-jonsdotter-udderyd
+  confidence: P
+  sources: [fs-29CN-J8C]
+spouses:
+  - person: margareta-michaelsdotter
+    marriage:
+      date: 24 Nov 1717
+      place: Ölmstad, Jönköping, Sweden
+      confidence: P
+      sources: [fs-29CN-J8C]
+notes: "The tree cites p. 105 of the Ölmstad church book of 1666-1735 for his birth. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-29CN-J8C]

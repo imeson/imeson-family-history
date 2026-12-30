@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-huber
+name: Christina (Huber) Kicherer
+sex: F
+living: false
+confidence: P
+birth:
+  date: 27 Nov 1740
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-KC6P-VGV]
+death:
+  date: 8 Apr 1787
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-KC6P-VGV]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KC6P-VGV]

@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jon-zachariasson
+name: Jon Zachariasson
+sex: M
+living: false
+confidence: U
+birth:
+  date: 17 Apr 1701
+  place: Malmbäck, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GX9F-ZDJ]
+death:
+  date: 23 Apr 1775
+  place: Hult, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GX9F-ZDJ]
+spouses:
+  - person: karin-johansdotter-1729
+    marriage:
+      date: 29 May 1748
+      place: Lekeryd, Jönköping, Sweden
+      confidence: U
+      sources: [fs-GX9F-ZDJ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GX9F-ZDJ]

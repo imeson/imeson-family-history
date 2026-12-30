@@ -4,10 +4,26 @@ name: Gottlieb Fredrich
 sex: M
 living: false
 confidence: P
+birth:
+  date: 22 Sep 1793
+  place: Grójec, Poland
+  confidence: P
+  sources: [fs-L2BM-ZYS]
+death:
+  date: 24 Jun 1851
+  place: Wittenberg, Bessarabia
+  confidence: P
+  sources: [fs-L2BM-ZYS]
+parents:
+  father: jakob-fredrich-1752
+  mother: dorothea-louise-schreck
+  confidence: P
+  sources: [fs-L2BM-ZYS]
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records. Odessa3 shows children with Eva Banko at Kulm 1829–1838, consistent with this couple; Justina's 1840 birth was not found (P).
 spouses:
   - person: eva-christina-banko
 sources:
+  - fs-L2BM-ZYS
   - brp-i26854
   - o3-bess-early-births
   - o3-bes183xb

@@ -6,6 +6,12 @@ living: false
 confidence: U
 also_known_as:
   - Henreatta Schlogel
+  - Johanna Henrietta Schlegel
+birth:
+  date: 20 Feb 1823
+  place: Selbitz, Upper Franconia, Bavaria
+  confidence: U
+  sources: [fs-LVFK-DNG]
 spouses:
   - person: christof-mohr
-sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart]
+sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, fs-LVFK-DNG]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ragnhild-knutsdotter
+name: Ragnhild Knutsdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Rangel Knutsdotter
+birth:
+  date: "1681"
+  confidence: P
+  sources: [fs-KPS5-J2R, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1735-ragnhild]
+death:
+  date: 23 Jun 1735
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-KPS5-J2R, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1735-ragnhild]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KPS5-J2R, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1735-ragnhild]

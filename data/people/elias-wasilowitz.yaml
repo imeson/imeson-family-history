@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elias-wasilowitz
+name: Elias Wasilowitz
+sex: M
+living: false
+confidence: U
+death:
+  date: 11 Apr 1756
+  confidence: U
+  sources: [fs-PM3L-NJF]
+spouses:
+  - person: anna-nilsdotter-wasilowitz
+open_questions:
+  - "The surname looks eastern European. Where he came from is not known."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-PM3L-NJF]

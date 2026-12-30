@@ -4,6 +4,16 @@ name: Christian Krueger
 sex: M
 living: false
 confidence: U
+birth:
+  date: 19 May 1798
+  place: Lennewitz, Westprignitz, Brandenburg
+  confidence: P
+  sources: [fs-K4XV-T16]
+parents:
+  father: johann-george-kroeger
+  mother: dorothea-elisabeth-hussfeldt
+  confidence: P
+  sources: [fs-K4XV-T16]
 spouses:
   - person: anna-marie-krueger
 facts:
@@ -15,13 +25,17 @@ facts:
     text: Dead by 29 Aug 1863 (Anna Marie sold land as widow); grave never found (booklet).
     confidence: U
     sources: [krueger-land-sheet, cj-krueger-booklet]
+  - type: Origin
+    text: "The FamilySearch tree names him Joachim Christian Krüger, born 19 May 1798 in Lennewitz, Westprignitz, Brandenburg, married there on 3 Mar 1823, died 1863 at Berlin, Washington Co., Texas. Its attached sources include Brandenburg church book duplicates of 1830-1837 for his children. It has his wife born 15 Oct 1799, the date on her Texas gravestone, though a tree date can be copied from a stone."
+    confidence: P
+    sources: [fs-K4XV-T16, fs-K4RN-P28]
 notes: "The C.J. Krueger Family booklet opens the Texas Krueger story with Christian and Anna Marie crossing on the Gaston in 1860—four children, a new life on Cole Creek Branch, and a father whose grave the family never found. Corrected: the ship sailed from Bremen (not Hamburg) on 13 Oct 1860. Land notes show him deceased by August 1863. Passenger names still unchecked."
 images:
   - file: photos/krueger-cabin-cover.jpg
     caption: "Uncaptioned log cabin on the cover of The C.J. Krueger Family booklet (Irene Krueger Buck). Possibly the Krueger cabin where Hilda stayed with her grandmother—unconfirmed."
     source: cj-krueger-booklet
     portrait: true
-sources: [cj-krueger-booklet, mohr-family-history-typed, krueger-land-sheet, bremen-gaston-1860, gths-gaston-1991]
+sources: [cj-krueger-booklet, mohr-family-history-typed, krueger-land-sheet, bremen-gaston-1860, gths-gaston-1991, fs-K4XV-T16, fs-K4RN-P28]
 origin:
   flag: de
   confidence: P

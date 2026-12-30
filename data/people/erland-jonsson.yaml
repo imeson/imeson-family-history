@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erland-jonsson
+name: Erland Jönsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1667
+  confidence: P
+  sources: [fs-ML86-GRP]
+death:
+  date: 11 Mar 1739
+  place: Ölmstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-ML86-GRP]
+spouses:
+  - person: kirstin-jonsdotter-udderyd
+    marriage:
+      date: 19 Jan 1692
+      place: Ölmstad, Jönköping, Sweden
+      confidence: P
+      sources: [fs-ML86-GRP]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-ML86-GRP]

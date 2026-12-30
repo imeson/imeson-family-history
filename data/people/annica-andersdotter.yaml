@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: annica-andersdotter
+name: Annica Andersdotter
+sex: F
+living: false
+confidence: U
+birth:
+  date: "1746"
+  confidence: U
+  sources: [fs-LZL4-J8C]
+death:
+  date: 23 Jun 1801
+  confidence: U
+  sources: [fs-LZL4-J8C]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-LZL4-J8C]

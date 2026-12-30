@@ -1,0 +1,32 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christoph-kerner
+name: Christoph Kerner
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 Sep 1777
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-L5VT-VTT]
+death:
+  date: 9 Jun 1849
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-L5VT-VTT]
+parents:
+  father: jakob-kerner-1769
+  mother: sara-margaretha-bauer
+  confidence: U
+  sources: [fs-L5VT-VTT]
+spouses:
+  - person: margaretha-kicherer
+    marriage:
+      date: 15 Feb 1803
+      place: Oberlenningen, Württemberg
+      confidence: P
+      sources: [fs-L5VT-VTT]
+conflicts:
+  - "His tree father, Jakob, is shown born 29 Sep 1769, only eight years before him, so that Jakob is the wrong man or carries the wrong dates."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5VT-VTT]

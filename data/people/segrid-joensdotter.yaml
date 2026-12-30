@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: segrid-joensdotter
+name: Segrid Joensdotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Segrid Johansdotter
+birth:
+  date: 14 Feb 1690
+  place: Knivlösa, Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L48B-585, fs-lommaryd-bapt-1690-segrid]
+death:
+  date: 1 Mar 1747
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L48B-585, fs-lommaryd-bapt-1690-segrid]
+parents:
+  father: joen-mansson-knivlosa
+  confidence: P
+  sources: [fs-lommaryd-bapt-1690-segrid]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L48B-585, fs-lommaryd-bapt-1690-segrid]

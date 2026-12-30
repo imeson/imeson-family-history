@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-dorothea-rebnitz
+name: Maria Dorothea (Rebnitz) Sucko
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Maria Dorothea Rominger (WikiTree)
+birth:
+  date: about 1763
+  place: Mecklenburg
+  confidence: U
+  sources: [fs-KZ1G-WKS]
+death:
+  date: 13 Nov 1843
+  place: Tarutino, Bessarabia
+  confidence: U
+  sources: [fs-KZ1G-WKS]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-KZ1G-WKS]

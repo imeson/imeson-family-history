@@ -46,10 +46,14 @@ facts:
     sources:
       - genforum-hood-5189
       - athens-hood-notice-1863
+  - type: Compiled tree (parents, unproven)
+    text: "The FamilySearch tree, like WikiTree, names his parents as Robert Hood (1746-1793) and Elizabeth Ann Stewart (1753-1832). It also gives him a wife Kesia Lane, married 3 Feb 1809 in Greene Co., Tennessee, while Isabella was living, so it may mix two John Hoods. No record supporting this was seen, so the parents are not added to the tree (U)."
+    confidence: U
+    sources: [fs-L8MJ-ZQJ]
 conflicts:
   - "Death place: McMinn Co., Tennessee (1863 Athens Post obituary, as quoted on Genforum, P) vs Cass Co., Georgia (WikiTree)."
   - "Birthplace: son Arthur's 1880 census gives his father born Virginia (P, weak); John Bain's own 1850/1860 census entries say Tennessee; WikiTree says Washington District, North Carolina; Mobile Bay Magazine says North Carolinian."
 open_questions:
   - Parents given on WikiTree as Robert Hood and Elizabeth Stewart (U).
 notes: "Father of Joseph Churchill Strong Hood per WikiTree Hood-5328 and descendant posts. J. C. S. Hood and his brother Samuel Miller Hood later ran the Athens, Tennessee, Gazette, so printing ran in the family. The 1804 marriage rests on the FamilySearch \"Tennessee, County Marriages\" index as cited by WikiTree (image not seen). Probable son Arthur Hood (judge, Cuthbert, GA) reported father born Virginia in 1880."
-sources: [aas-hood-alabama, knox-hood-printer-1809, athens-hood-notice-1863, wikitree-hood-5328, genforum-hood-1539, genforum-hood-5189, fs-M8G5-S21]
+sources: [aas-hood-alabama, knox-hood-printer-1809, athens-hood-notice-1863, wikitree-hood-5328, genforum-hood-1539, genforum-hood-5189, fs-M8G5-S21, fs-L8MJ-ZQJ]

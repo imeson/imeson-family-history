@@ -4,8 +4,28 @@ name: Johann Uttecht
 sex: M
 living: false
 confidence: C
+birth:
+  date: "1817"
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LCQS-N29]
+death:
+  date: 16 Dec 1875
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LCQS-N29]
+parents:
+  father: johann-uttecht-1790
+  mother: anna-elisabetha-roepke
+  confidence: P
+  sources: [fs-LCQS-N29]
 spouses:
   - person: louise-erdmann
+    marriage:
+      date: 16 Nov 1838
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [fs-LCQS-N29]
 facts:
   - type: Occupation
     text: "Tarutino colonist (Tarutiner Kolonist), named as father of Wilhelmine Uttecht on her 27 Nov 1859 Tarutino marriage to Samuel Sucko (main register fol. 48, #47)."
@@ -16,4 +36,4 @@ facts:
     confidence: C
     sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
 notes: "Confirmed father (C) of Wilhelmine (Uttecht) Suko. Tarutino colonist. Wife Louise (Louisa) Erdmann is confirmed (C) on Wilhelmine's 1840 baptism."
-sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
+sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index, fs-LCQS-N29]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: erik-larsson-skarstad
+name: Erik Larsson
+sex: M
+living: false
+confidence: U
+birth:
+  date: about 1675
+  confidence: U
+  sources: [fs-L7NR-BMY]
+death:
+  date: 30 Mar 1736
+  place: Skärstad, Jönköping, Sweden
+  confidence: U
+  sources: [fs-L7NR-BMY]
+spouses:
+  - person: ingeborg-nilsdotter-skarstad
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-L7NR-BMY]

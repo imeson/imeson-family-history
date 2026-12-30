@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: greta-larsdotter-1719
+name: Greta Larsdotter
+sex: F
+living: false
+confidence: U
+birth:
+  date: 6 Sep 1719
+  place: Järsnäs, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GF39-C52]
+death:
+  date: 30 Apr 1786
+  confidence: U
+  sources: [fs-GF39-C52]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GF39-C52]

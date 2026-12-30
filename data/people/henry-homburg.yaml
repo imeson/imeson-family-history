@@ -6,12 +6,29 @@ living: false
 confidence: C
 also_known_as:
   - Henry Hombarg
+  - Johann Heinrich Homburg
 birth:
-  place: Westphalia, Germany
-  confidence: C
-  sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index]
+  date: 24 Aug 1798
+  place: Wehdem, Westphalia, Germany
+  confidence: P
+  sources: [niermann-stemwede-names, fs-LZ5W-7B5]
+death:
+  date: "1867"
+  place: Brenham, Washington Co., Texas
+  confidence: P
+  sources: [fs-LZ5W-7B5]
+parents:
+  father: adam-homburg
+  mother: anne-marie-elizabeth-metz
+  confidence: U
+  sources: [fs-LZ5W-7B5]
 spouses:
   - person: williamine-homburg
+    marriage:
+      date: 25 May 1831
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-LZ5W-7B5]
 facts:
   - type: Death certificate (daughter)
     text: "Named as father — Henry Homburg, born Westphalia (Westphalen) — on the 1920 Texas death certificate of Charlotte Weiss (state file 12290, registered no. 603). Mother's maiden name on that certificate: \"Dont Know\" (Germany). Informant Hy Wehmeyer (C)."
@@ -21,5 +38,9 @@ facts:
     text: "Maydell Mohr's ancestor chart pencil addition names Henry Homburg(?) of Wehdem with wife Williamine — kept as a U family-chart lead for the Wehdem village and for Williamine; the 1920 death certificate confirms Henry of Westphalia as Charlotte's father (C) but does not name the mother."
     confidence: U
     sources: [maydell-mohr-ancestor-chart]
-notes: "Confirmed father (C) of Charlotte (Homburg) Weiss on her 1920 Texas death certificate; birthplace Westphalia, Germany (C). Williamine remains a U family-chart spouse identification only."
-sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index, maydell-mohr-ancestor-chart]
+  - type: Identity
+    text: "Niermann's list has Johann Heinrich Homburg, born 24 Aug 1798 in Wehdem, leaving in 1866 with Henriette Homburg born Dreyer (1806). The FamilySearch tree gives the couple as Johann Heinrich Homburg and Wilhelmine Henriette Dreier, with a daughter Charlotte Louisa, born 1 Oct 1831, who married J. F. Weiss, and a daughter Marie Henriette who married a Wehmeyer. Hy Wehmeyer was the informant on Charlotte's 1920 death certificate. His wife's full name also explains the Williamine on the family chart."
+    confidence: P
+    sources: [fs-LZ5W-7B5, fs-LZ5W-7BF, fs-L62X-F8V, niermann-stemwede-names]
+notes: "Confirmed father (C) of Charlotte (Homburg) Weiss on her 1920 Texas death certificate; birthplace Westphalia, Germany (C). He is very probably the Johann Heinrich Homburg of Wehdem on Niermann's emigrant list, whose wife was Wilhelmine Henriette Dreyer."
+sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index, maydell-mohr-ancestor-chart, fs-LZ5W-7B5, fs-LZ5W-7BF, fs-L62X-F8V, niermann-stemwede-names]

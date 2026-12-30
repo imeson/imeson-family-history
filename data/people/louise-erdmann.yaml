@@ -8,6 +8,21 @@ also_known_as:
   - Louise Erdmann
   - Louisa Erdmann
   - Louise geb. Erdmann
+birth:
+  date: 16 Sep 1820
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LCQS-JC7]
+death:
+  date: 1 Dec 1889
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LCQS-JC7]
+parents:
+  father: johann-friedrich-erdmann
+  mother: anna-christina-gelhorn
+  confidence: P
+  sources: [fs-LCQS-JC7]
 spouses:
   - person: johann-uttecht
 facts:
@@ -18,4 +33,4 @@ facts:
 conflicts:
   - "Given name on the 1840 Tarutino baptism is written Louise (C). A 1838 marriage index conflicts (Anna / Johanna Louisa); that marriage image has not been re-read, so the index variants remain an unread conflict."
 notes: "Confirmed mother (C) of Wilhelmine (Uttecht) Suko. Named Louise geb. Erdmann on Wilhelmine's 1840 Tarutino baptism. Wife of Johann Uttecht."
-sources: [fs-tarutino-1840-wilhelmine-uttecht]
+sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-LCQS-JC7]

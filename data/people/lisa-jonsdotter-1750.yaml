@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lisa-jonsdotter-1750
+name: Lisa Jonsdotter
+sex: F
+living: false
+confidence: U
+birth:
+  date: 14 Sep 1750
+  place: Sjöstorp, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LZL4-JX9]
+death:
+  date: 13 Sep 1808
+  place: Hult, Forserum, Jönköping, Sweden
+  confidence: U
+  sources: [fs-LZL4-JX9]
+parents:
+  father: johannes-carlsson-sjostorp
+  mother: greta-larsdotter-1719
+  confidence: U
+  sources: [fs-LZL4-JX9]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-LZL4-JX9]

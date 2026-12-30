@@ -6,6 +6,21 @@ living: false
 confidence: P
 also_known_as:
   - Carin Pehrsdotter (possibly the same woman)
+birth:
+  date: 13 Feb 1716
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-lommaryd-bapt-1716-karin, fs-2WMV-HQS]
+death:
+  date: 17 May 1779
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-2WMV-HQS]
+parents:
+  father: per-svensson-lommaryd
+  mother: segrid-joensdotter
+  confidence: P
+  sources: [fs-lommaryd-bapt-1716-karin, fs-2WMV-HQS]
 spouses:
   - person: daniel-hansson-lommaryd
 facts:
@@ -13,7 +28,11 @@ facts:
     text: "A Daniel Hansson married Carin Persdotter in Lommaryd on 7 Nov 1740."
     confidence: P
     sources: [fs-lommaryd-marr-1740]
+  - type: One wife or two
+    text: "The FamilySearch tree, with 12 sources attached, treats Carin (1740-1743, 1754-1758) and Kierstin (1747, 1750) as one wife, Karin Persdotter. That supports the reading here but is a compiled opinion."
+    confidence: P
+    sources: [fs-2WMV-HQS]
 conflicts:
   - "The index calls Daniel Hansson's wife Carin or Karin in 1740-1743 and 1754-1758, but Kierstin at the baptisms of 1747 and 1750. This is probably one wife recorded under two names, but two couples are possible. The register images would settle it."
 notes: "Mother named on the 1750 baptism of the twins Johan and Carl in Lommaryd."
-sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740]
+sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bapt-1716-karin, fs-2WMV-HQS]

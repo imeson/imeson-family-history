@@ -92,6 +92,14 @@ facts:
     sources:
       - combs-wilkes-deed-1789
       - early-records-ga-wilkes-harris-1792
+  - type: Widow (land lottery register)
+    text: "The Wilkes lottery register for Captain Anderson Bates's District lists 'Dicey Riviere' as widow of Richard Riviere, next to the orphans of Richard Riviere and Herbert B. Riviere. Manuscript image viewed; it confirms her given name and marriage, not her maiden name."
+    confidence: C
+    sources: [fs-img-wilkes-lottery-dicey-riviere]
+  - type: Gresham tie
+    text: "Kaufman Gresham became guardian of her son Thomas on 1 Jan 1827. Courts often chose a relative, so this adds to the case that she was a Gresham, but the bond states no relationship."
+    confidence: P
+    sources: [fs-img-wilkes-guardian-thomas-revier-1827]
 conflicts:
   - "Death date kept as about 1826 (displayed; FamilySearch tree LCTP-88Z, U). The primary Wilkes Court of Ordinary minute of 4 Nov 1822 proves Richard's widow was already dead by that date, contradicting the unsourced \"about 1826\" estimate. Standing date-conflict rule leaves the displayed date unchanged. The minute still does not resolve whether the \"Dicy Reviere\" who married James Thompson on 21 Nov 1819 was the widow or a daughter."
   - "If the Dicy Reviere who married James Thompson on 21 Nov 1819 was the widow Dysa, her death 'about 1826' (FamilySearch tree, U) and any identification with the Dycy Gresham who married Dennis Paschal in 1820 need re-checking."
@@ -102,6 +110,8 @@ open_questions:
   - Maiden name Gresham and the 1796 Wilkes marriage rest on FamilySearch tree LCTP-88Z (U). Gresham line not extended.
 notes: "The Dysa of Richard Revier's 1816 will; FamilySearch tree LCTP-88Z identifies her as Dicey Gresham (U for the surname and marriage). By 4 Nov 1822 the Court of Ordinary recorded that Richard's widow (life-estate holder of 270 acres) was dead (C). Original Wilkes Marriage Book images confirm the 1819 Thompson–Reviere and 1820 Paschal–Gresham entries (C for the images). Georgia Virtual Vault loose estate file confirms her as co-executor with Holland (C)."
 sources:
+  - fs-img-wilkes-guardian-thomas-revier-1827
+  - fs-img-wilkes-lottery-dicey-riviere
   - combs-wilkes-deed-1789
   - wilkes-original-papers-fm
   - ga-archives-wilkes-estates

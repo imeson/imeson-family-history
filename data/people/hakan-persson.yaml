@@ -4,6 +4,20 @@ name: Håkan Persson
 sex: M
 living: false
 confidence: C
+birth:
+  date: 12 Feb 1702
+  place: Berghem, Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-LVXT-QNH]
+death:
+  date: "1758"
+  confidence: P
+  sources: [fs-LVXT-QNH]
+parents:
+  father: per-hakansson-berghem
+  mother: kirstin-nilsdotter-berghem
+  confidence: P
+  sources: [fs-LVXT-QNH]
 spouses:
   - person: karin-berghem
 facts:
@@ -15,5 +29,9 @@ facts:
     text: "Skärstad C:2, p. 71 (C0023090_00043): daughter's 5 June 1775 marriage entry places the bride at Berghem Hallagård."
     confidence: C
     sources: [ra-skarstad-c2-1775-erik-kerstin]
+  - type: Compiled tree
+    text: "The FamilySearch tree cites Skärstad C:1, p. 107, for his baptism on 16 Feb 1702 and C:2, p. 7, for his marriage to Karin on 17 Oct 1736."
+    confidence: P
+    sources: [fs-LVXT-QNH]
 notes: "Confirmed father (C) of Kerstin Håkansdotter of Berghem Hallagård, Skärstad; wife Karin Björnsdotter (C)."
-sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent, ra-skarstad-c2-1775-erik-kerstin]
+sources: [ra-skarstad-c2-1749-kerstin, ra-skarstad-c2-1751-karin-godparent, ra-skarstad-c2-1775-erik-kerstin, fs-LVXT-QNH]

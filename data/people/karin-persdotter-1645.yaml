@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: karin-persdotter-1645
+name: Karin Persdotter
+sex: F
+living: false
+confidence: U
+birth:
+  date: about 1645
+  confidence: U
+  sources: [fs-GM3T-DHW, fs-lommaryd-bur-1711-karin]
+death:
+  date: 12 Nov 1711
+  place: Lommaryd, Jönköping, Sweden
+  confidence: U
+  sources: [fs-GM3T-DHW, fs-lommaryd-bur-1711-karin]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree), with little or no evidence attached. Treat as a lead."
+sources: [fs-GM3T-DHW, fs-lommaryd-bur-1711-karin]

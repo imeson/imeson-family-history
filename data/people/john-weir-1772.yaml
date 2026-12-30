@@ -44,6 +44,10 @@ facts:
     sources:
       - genforum-hood-2793
       - gcom-weir-317
+  - type: Compiled tree (parents, unproven)
+    text: "The FamilySearch tree names his parents as Samuel Weir (1749-1802) and Mary Margaret Thompson (1756-1781), but marries them on 2 Nov 1779, seven years after his birth. No record supporting this was seen, so the parents are not added to the tree (U)."
+    confidence: U
+    sources: [fs-26L7-P9L]
 conflicts:
   - "Marriage date: 3 Jun 1797 (Blount Co. marriage list; WikiTree) vs 3 Jun 1792 (descendant post)."
   - "Death 1850 Cape Girardeau, Missouri (WikiTree) vs 1851 Jackson Co., North Carolina (descendant forum). Marriage 1797 (WikiTree) vs 1792 (forum)."
@@ -52,6 +56,7 @@ open_questions:
   - "Hugh Weir’s will was filed in Rockbridge County, Virginia, on 3 August 1779. It names sons Samuel and George. Can Samuel’s estate identify John? The filing date also appears as Hugh’s supposed Irish death date in a tree. The abstract gives no proof of an Irish death."
 notes: "Father of Mary \"Polly\" (Weir) Hood Olinger per WikiTree Weir-945 and descendant posts. Weak: compiled trees only."
 sources:
+  - fs-26L7-P9L
   - tarrant-henderson-weir
   - fs-2SXQ-BXP
   - rockbridge-weir-wills

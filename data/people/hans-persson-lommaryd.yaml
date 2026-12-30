@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-persson-lommaryd
+name: Hans Persson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1686
+  confidence: P
+  sources: [fs-GN4C-J73]
+death:
+  date: 7 Apr 1740
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-GN4C-J73]
+spouses:
+  - person: kierstin-danielsdotter-lommaryd
+notes: "Father of the Daniel born 22 Jul 1719 in Lommaryd, whose age fits Daniel Hansson of Västra Noby. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GN4C-J73]

@@ -1,10 +1,28 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: williamine-homburg
-name: Williamine Homburg
+name: Wilhelmine Henriette (Dreyer) Homburg
+also_known_as:
+  - Williamine Homburg
+  - Wilhelmine Henriette Dreier
 sex: F
 living: false
-confidence: U
+confidence: P
+birth:
+  date: 30 Jul 1806
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-LZ5W-7BF]
+death:
+  date: 10 Sep 1880
+  place: Washington Co., Texas
+  confidence: P
+  sources: [fs-LZ5W-7BF]
+parents:
+  father: hermann-henrich-dreyer
+  mother: margarethe-wilhelmine-heggemeyer
+  confidence: P
+  sources: [fs-LZ5W-7BF]
 spouses:
   - person: henry-homburg
-notes: "Pencil addition on Maydell Mohr's chart."
-sources: [maydell-mohr-ancestor-chart]
+notes: "The Williamine pencilled on Maydell Mohr's chart. See Henry Homburg for how she was identified (P)."
+sources: [maydell-mohr-ancestor-chart, fs-LZ5W-7BF, niermann-stemwede-names]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharine-margarethe-schmidt
+name: Catharine Margarethe (Schmidt) Dreyer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1720"
+  confidence: P
+  sources: [fs-LKVD-XF8]
+death:
+  date: "1788"
+  confidence: P
+  sources: [fs-LKVD-XF8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LKVD-XF8]
