@@ -13,6 +13,10 @@ death:
   place: Västra Noby, Lommaryd, Jönköping, Sweden
   confidence: C
   sources: [ra-lommaryd-f1-1770-daniel, fs-lommaryd-bur-1770-daniel]
+parents:
+  father: hans-persson-lommaryd
+  confidence: P
+  sources: [fs-KZB4-ZND]
 spouses:
   - person: kierstin-pehrsdotter-lommaryd
 facts:
@@ -23,6 +27,6 @@ facts:
 conflicts:
   - "Displayed birth remains about 1720. The 24 Apr 1770 death age, 50 years 8 months, implies a birth about Aug 1719."
 open_questions:
-  - "A Daniel, son of Hans Persson, was born 22 Jul 1719 in Lommaryd. He may be this man, but nothing found proves it (U)."
+  - "The link to Hans Persson rests on the 22 Jul 1719 birth fitting the age at death and on a compiled tree. An estate or household record naming both would settle it."
 notes: "Probable father of Jan Danielsson. Jan named a son Daniel in 1778, which fits. Death 24 Apr 1770 at W. Noby (Västra Noby) is confirmed from the Lommaryd burial register (C)."
-sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bur-1770-daniel, ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1770-daniel]
+sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bur-1770-daniel, ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1770-daniel, fs-KZB4-ZND]

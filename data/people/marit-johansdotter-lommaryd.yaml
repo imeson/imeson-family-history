@@ -6,6 +6,16 @@ living: false
 confidence: P
 also_known_as:
   - Maria Johansdotter
+birth:
+  date: 8 Jul 1722
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-lommaryd-bapt-1722-marit, fs-L46Y-FHK]
+parents:
+  father: johan-persson-barkang
+  mother: ragnhild-knutsdotter
+  confidence: P
+  sources: [fs-lommaryd-bapt-1722-marit, fs-L46Y-FHK]
 spouses:
   - person: torsten-torstensson
 facts:
@@ -16,4 +26,4 @@ facts:
 conflicts:
   - "Marit on the 1757 baptism, Maria on the 1745 marriage. Treated as one woman (P)."
 notes: "Mother of Catrina Torstensdotter, named on her 1757 baptism in Lommaryd."
-sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, ra-lommaryd-ai6-wnoby]
+sources: [fs-lommaryd-bapt-1757-catharina, fs-lommaryd-marr-1745, ra-lommaryd-ai6-wnoby, fs-lommaryd-bapt-1722-marit, fs-L46Y-FHK]

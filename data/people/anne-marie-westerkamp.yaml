@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-marie-westerkamp
+name: Anne Marie Wilhelmine (Westerkamp) Heitmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: 25 Apr 1778
+  place: Oppenwehe, Westphalia
+  confidence: P
+  sources: [fs-L6LY-KBP]
+death:
+  date: 10 Jan 1823
+  confidence: P
+  sources: [fs-L6LY-KBP]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L6LY-KBP]

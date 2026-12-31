@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-agnes-eckel
+name: Maria Agnes (Eckel) Schreck
+sex: F
+living: false
+confidence: P
+birth:
+  date: 12 Jun 1721
+  place: Königsbach an der Weinstraße, Palatinate
+  confidence: P
+  sources: [fs-KLVP-NSL]
+death:
+  date: 29 May 1771
+  confidence: P
+  sources: [fs-KLVP-NSL]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KLVP-NSL]

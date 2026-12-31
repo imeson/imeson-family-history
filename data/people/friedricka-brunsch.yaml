@@ -16,6 +16,11 @@ death:
   date: 15 May 1896
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: samuel-brunsch
+  mother: eva-rosine-seeger
+  confidence: P
+  sources: [fs-LC38-VWZ]
 spouses:
   - person: joachim-suko
     marriage:
@@ -28,4 +33,4 @@ facts:
     text: "Odessa3 early Bessarabian marriages: 'Suko, Joachim 23 Feb 1831 Brunsch, Friederika Tarutino'; film 1766564-2 p8 (P)."
     confidence: P
     sources: [o3-bess-early-marriage]
-sources: [bonnie-roloff-ancestor-chart, o3-bess-early-marriage]
+sources: [bonnie-roloff-ancestor-chart, o3-bess-early-marriage, fs-LC38-VWZ]

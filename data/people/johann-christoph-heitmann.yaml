@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-christoph-heitmann
+name: Johann Christoph Heitmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: 18 Nov 1775
+  place: Oppenwehe, Westphalia
+  confidence: P
+  sources: [fs-L6LY-2D4]
+death:
+  date: 9 Jan 1841
+  place: Oppenwehe, Westphalia
+  confidence: P
+  sources: [fs-L6LY-2D4]
+spouses:
+  - person: anne-marie-westerkamp
+    marriage:
+      date: 6 Dec 1797
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-L6LY-2D4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L6LY-2D4]

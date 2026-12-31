@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: per-svensson-lommaryd
+name: Per Svensson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1675
+  confidence: P
+  sources: [fs-L48B-P2B, fs-lommaryd-marr-1708-per]
+death:
+  date: 15 Mar 1752
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L48B-P2B, fs-lommaryd-marr-1708-per]
+spouses:
+  - person: segrid-joensdotter
+    marriage:
+      date: 21 Oct 1708
+      place: Lommaryd, Jönköping, Sweden
+      confidence: P
+      sources: [fs-L48B-P2B, fs-lommaryd-marr-1708-per]
+conflicts:
+  - "Marriage date: 21 Oct 1708 in the index, 25 Oct 1708 in the tree."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L48B-P2B, fs-lommaryd-marr-1708-per]

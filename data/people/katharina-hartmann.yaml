@@ -13,6 +13,16 @@ death:
   date: about 1909
   confidence: U
   sources: [suko-roloff-1990-printouts]
+parents:
+  father: johann-georg-hartmann-1786
+  mother: anna-dorothea-weiss
+  confidence: P
+  sources: [fs-MQ75-S8C]
 spouses:
   - person: johannes-finkbeiner
-sources: [bonnie-roloff-ancestor-chart]
+facts:
+  - type: Compiled tree
+    text: "The FamilySearch tree has Catharina Hartmann born 10 Apr 1824 in Beresina, Bessarabia, and married there in 1842 to Johannes Finkbeiner, born 1822. This fits the family chart."
+    confidence: P
+    sources: [fs-MQ75-S8C]
+sources: [bonnie-roloff-ancestor-chart, fs-MQ75-S8C]

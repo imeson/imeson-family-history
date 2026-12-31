@@ -9,6 +9,16 @@ birth:
   place: Ölmstad, Jönköping County, Sweden
   confidence: C
   sources: [ra-olmstad-ai6-hofvaskog]
+death:
+  date: 27 Apr 1790
+  place: Ölmstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-LZL4-6LM]
+parents:
+  father: jon-erlandsson
+  mother: margareta-michaelsdotter
+  confidence: P
+  sources: [fs-LZL4-6LM]
 spouses:
   - person: carl-jonsson-soldat
 facts:
@@ -20,5 +30,9 @@ facts:
     text: "Ölmstad C:2, image 175 (C0023790_00175): mother of Ingrid, born 3 Apr baptised 7 Apr 1771 at Höfvaskogs Soldatetorp (C for that baptism; P as mother of Ingrid Carlsdotter b. 13 Jan 1771)."
     confidence: C
     sources: [ra-olmstad-c2-1771-ingrid]
+  - type: Compiled tree
+    text: "The FamilySearch tree cites Ölmstad church book 1666-1735, p. 390, for her birth at Udderyd on 27 Dec 1724, and gives a first marriage to Pär Johansson on 23 May 1748."
+    confidence: P
+    sources: [fs-LZL4-6LM]
 notes: "Probable mother (P) of Ingrid Carlsdotter (b. 13 Jan 1771 per husförhör). Pending Höfvaskog backstuga check in A I/7."
-sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid]
+sources: [ra-olmstad-ai6-hofvaskog, ra-olmstad-c2-1771-ingrid, fs-LZL4-6LM]

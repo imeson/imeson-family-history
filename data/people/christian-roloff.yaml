@@ -20,7 +20,9 @@ death:
 parents:
   father: johann-roloff
   confidence: U
-notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms the death date (P). The oldest Roloff found.
+conflicts:
+  - "Marriage: 24 Nov 1813 (compiled tree) vs 21 Nov 1813 (FamilySearch tree)."
+notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms the death date (P).
 spouses:
   - person: wilhelmine-selcho
 facts:
@@ -37,7 +39,8 @@ facts:
     confidence: P
     sources: [o3-bes187xd]
 open_questions:
-  - "The compiled tree says Christian may have been Johann Roloff's son but gives no proof, so that link is marked U."
+  - "The compiled tree says Christian may have been Johann Roloff's son but gives no proof, so that link is marked U. The FamilySearch tree agrees and attaches 11 sources to Johann, which were not opened."
 sources:
+  - fs-MGWZ-847
   - brp-i26852
   - o3-bes187xd

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dorothea-louise-schreck
+name: Dorothea Louise (Schreck) Fredrich
+sex: F
+living: false
+confidence: P
+birth:
+  date: 7 Jan 1752
+  place: Königsbach an der Weinstraße, Palatinate
+  confidence: P
+  sources: [fs-9KQC-1WL]
+death:
+  date: "1818"
+  confidence: P
+  sources: [fs-9KQC-1WL]
+parents:
+  father: nicolaus-schreck
+  mother: maria-agnes-eckel
+  confidence: P
+  sources: [fs-9KQC-1WL]
+notes: "The tree cites the Catholic parish of St. Johannes, Königsbach, for her baptism. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9KQC-1WL]

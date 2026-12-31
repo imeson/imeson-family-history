@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-elisabetha-roepke
+name: Anna Elisabetha (Roepke) Uttecht
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1797"
+  place: Prussia
+  confidence: P
+  sources: [fs-K2XT-J1J]
+death:
+  date: 7 Aug 1869
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-K2XT-J1J]
+notes: "The tree also cites a gravestone listing under the surname Banek, so she may have married again. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K2XT-J1J]

@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-elisabeth-werner
+name: Maria Elisabeth (Werner) Banko
+sex: F
+living: false
+confidence: P
+birth:
+  date: 11 Dec 1769
+  place: Loosen, Konitz, West Prussia
+  confidence: P
+  sources: [fs-LRR6-VBK]
+death:
+  date: 7 Mar 1839
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LRR6-VBK]
+notes: "The tree quotes her Tarutino death entry: aged 70, born in Loosen, district of Konitz, Prussia. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LRR6-VBK]

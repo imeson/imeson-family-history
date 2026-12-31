@@ -4,10 +4,26 @@ name: Eva Christina (Banko) Fredrich
 sex: F
 living: false
 confidence: P
+birth:
+  date: 14 Jul 1799
+  place: Jägersdorf, East Prussia
+  confidence: P
+  sources: [fs-K2H3-BV6]
+death:
+  date: about 1860
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources: [fs-K2H3-BV6]
+parents:
+  father: johann-wilhelm-banko
+  mother: maria-elisabeth-werner
+  confidence: P
+  sources: [fs-K2H3-BV6]
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records. Odessa3 shows children with Gottlieb Fredrich at Kulm 1829–1838 (P).
 spouses:
   - person: gottlieb-fredrich
 sources:
+  - fs-K2H3-BV6
   - brp-i26855
   - o3-bess-early-births
   - o3-bes183xb

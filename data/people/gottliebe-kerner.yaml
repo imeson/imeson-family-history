@@ -1,6 +1,8 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: gottliebe-kerner
-name: Gottliebe Kerner
+name: Gottliebe (Schwarz) Kerner
+also_known_as:
+  - Johanna Gottliebe Schwarz
 sex: F
 living: false
 confidence: C
@@ -12,6 +14,11 @@ death:
   date: 7 Feb 1890
   confidence: C
   sources: [txgenweb-krueger-cem, cj-krueger-booklet]
+parents:
+  father: matthaeus-schwarz-1775
+  mother: anna-maria-dreher
+  confidence: P
+  sources: [fs-LCR8-Q4R]
 spouses:
   - person: jacob-kerner
 facts:
@@ -23,14 +30,19 @@ facts:
     text: "Galveston Historical Foundation family-name index for the Christian Krueger party on the Gaston, 16 Dec 1860 (ID 16498), lists no Kerner, Karner, or Jaissle family row."
     confidence: C
     sources: [ghf-gaston-1860-krueger-no-kerner]
+  - type: Maiden name
+    text: "The FamilySearch tree, with 22 sources attached, names her Johanna Gottliebe Schwarz and has her marry Jakob Kerner in Oberlenningen on 3 Mar 1835."
+    confidence: P
+    sources: [fs-LCR8-Q4R]
 conflicts:
   - "Chart once read 5 Feb 1817; Krueger Cemetery transcription confirms 6 Feb 1817."
   - "Iris 1867 passenger list age 52 implies birth about 1815; displayed stone birth 6 Feb 1817 kept (standing date-conflict rule / cemetery C)."
+  - "Birth year: 1817 on the gravestone (kept), about 1815 from the 1867 manifest, 1803 in the FamilySearch tree. All agree on 6 Feb where a day is given. A mother born in 1803 would have been 51 when Carl was born in 1854, so the later years fit better."
 notes: "Stone dates Confirmed at Krueger Cemetery. Iris 1867 passenger list is the primary Galveston arrival evidence (C/P)."
-sources: [fs-iris-galveston-1867-kerner, ghf-gaston-1860-krueger-no-kerner, txgenweb-krueger-cem, cj-krueger-booklet, gths-gaston-1991]
+sources: [fs-iris-galveston-1867-kerner, ghf-gaston-1860-krueger-no-kerner, txgenweb-krueger-cem, cj-krueger-booklet, gths-gaston-1991, fs-LCR8-Q4R]
 origin:
   flag: de
   confidence: P
-  reason: "Strong circumstantial: born 1809/1817 abroad and died in Washington Co., Texas; Iris 1867 manifest lists origin only as Germany; their daughter Friedericke came from Bremen in 1860 with the Krueger family (GTHS 1991 member query). The family also recalls a Jaissle connection, a Württemberg surname (U)."
+  reason: "Married in Oberlenningen, Württemberg, per a FamilySearch tree; the Iris 1867 manifest lists origin only as Germany. The Jaissle connection the family recalls is still unproven (U)."
 open_questions:
-  - Birthplace in Germany (Iris 1867 lists only "Germany"). The Jaissle tradition hints at Württemberg (U).
+  - "Her baptism in Oberlenningen should settle the birth year, 1803 or about 1815-1817."

@@ -8,7 +8,16 @@ birth:
   place: Gränna, Jönköping, Sweden
   confidence: P
   sources: [ra-granna-c7-img102-lars]
+death:
+  date: 20 Dec 1810
+  confidence: U
+  sources: [fs-GK4Y-6B3]
 spouses:
   - person: sven-modig
+facts:
+  - type: Compiled tree
+    text: "Born 24 Jul 1756 in the FamilySearch tree."
+    confidence: U
+    sources: [fs-GK4Y-6B3]
 notes: "Confirmed mother (C) of Lars Mörk from Lars's 1788 Gränna birth entry (wife of artilleryman Sven Modig)."
-sources: [ra-granna-c7-img102-lars]
+sources: [ra-granna-c7-img102-lars, fs-GK4Y-6B3]

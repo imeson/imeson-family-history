@@ -44,10 +44,14 @@ facts:
     text: "Father Henry Homburg of Westphalia is confirmed (C) on the 1920 death certificate. Mother Williamine remains U from Maydell Mohr's chart only — the death certificate gives mother's maiden name as \"Dont Know\"."
     confidence: U
     sources: [fs-tx-dc-charlotte-weiss-1920, maydell-mohr-ancestor-chart]
+  - type: Compiled tree
+    text: "The FamilySearch tree has her as Charlotte Louisa Homburg, born 1 Oct 1831, daughter of Johann Heinrich Homburg and Wilhelmine Henriette Dreier of Wehdem, and matches her to the 'Loise Hamburg' who married in 1858."
+    confidence: P
+    sources: [fs-L62X-F8V]
 conflicts:
   - "Birth date kept as 1 Oct 1831 (displayed; Maydell Mohr chart / typed family history, U). Age 87y 5m 10d on the 9 Mar 1920 death certificate implies birth about 27 Sep / early Oct 1832 — a ~1-year conflict; standing rule leaves the displayed date unchanged. Place Wehdem remains U (family chart); certificate says Westphalia / Germany only for the parents' origins."
 notes: "Lydia Weiss's mother. Death 9 Mar 1920 at Brenham confirmed (C) on Texas death certificate state file 12290; buried Salem Lutheran Cemetery. Father Henry Homburg of Westphalia confirmed (C). The thirteen-week crossing and Wehdem origin are family-compiled memories (U)."
-sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index, niermann-stemwede-names, fag-82041554, mohr-family-history-typed, maydell-mohr-ancestor-chart]
+sources: [fs-tx-dc-charlotte-weiss-1920, fs-tx-dc-charlotte-weiss-1920-index, niermann-stemwede-names, fag-82041554, mohr-family-history-typed, maydell-mohr-ancestor-chart, fs-L62X-F8V]
 origin:
   flag: de
   confidence: P

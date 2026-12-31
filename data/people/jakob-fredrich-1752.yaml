@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-fredrich-1752
+name: Jakob Fredrich
+sex: M
+living: false
+confidence: P
+birth:
+  date: 28 May 1752
+  place: Beilstein, Württemberg
+  confidence: P
+  sources: [fs-LD9Y-YTB]
+death:
+  date: 12 Feb 1821
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-LD9Y-YTB]
+spouses:
+  - person: dorothea-louise-schreck
+open_questions:
+  - "The FamilySearch tree names his parents as Johann Fredrich and Anna Maria Wanner, but says the mother and her children appear in records as Mayer. Not used here until that is explained."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LD9Y-YTB]

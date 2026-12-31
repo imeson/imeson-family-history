@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margarethe-elisabeth-heidmann
+name: Margarethe Elisabeth (Heidmann) Bosse
+sex: F
+living: false
+confidence: P
+birth:
+  date: 15 Mar 1799
+  place: Oppenwehe, Westphalia
+  confidence: P
+  sources: [fs-G342-C87]
+death:
+  date: 2 Jun 1841
+  confidence: P
+  sources: [fs-G342-C87]
+parents:
+  father: johann-christoph-heitmann
+  mother: anne-marie-westerkamp
+  confidence: P
+  sources: [fs-G342-C87]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G342-C87]

@@ -11,10 +11,20 @@ birth:
   place: Wehdem, Westphalia, Germany
   confidence: P
   sources: [niermann-stemwede-names]
+death:
+  date: 25 Sep 1888
+  place: New Wehdem, Austin Co., Texas
+  confidence: P
+  sources: [fs-L6R4-553]
+parents:
+  father: johann-christoph-loesche
+  mother: margarethe-charlotte-brunsewicker
+  confidence: P
+  sources: [fs-L6R4-553]
 facts:
   - type: Immigration
     text: "Emigrated in 1858 with her husband and children."
     confidence: P
     sources: [niermann-stemwede-names, gths-emshoff-1996]
 notes: "Mother of Henrietta Bosse."
-sources: [niermann-stemwede-names, gths-emshoff-1996]
+sources: [niermann-stemwede-names, gths-emshoff-1996, fs-L6R4-553]

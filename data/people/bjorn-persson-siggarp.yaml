@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bjorn-persson-siggarp
+name: Björn Persson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1671
+  confidence: P
+  sources: [fs-LVV7-RR2]
+death:
+  date: 9 Dec 1735
+  place: Siggarp, Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-LVV7-RR2]
+spouses:
+  - person: kerstin-nilsdotter-raby
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVV7-RR2]

@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-persson-barkang
+name: Johan Persson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1676
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-KPS5-JX1, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1743-johan, fs-lommaryd-bapt-1722-marit]
+death:
+  date: Feb 1743
+  place: Lommaryd, Jönköping, Sweden
+  confidence: P
+  sources: [fs-KPS5-JX1, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1743-johan, fs-lommaryd-bapt-1722-marit]
+spouses:
+  - person: ragnhild-knutsdotter
+    marriage:
+      date: 29 Dec 1709
+      place: Lommaryd, Jönköping, Sweden
+      confidence: P
+      sources: [fs-KPS5-JX1, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1743-johan, fs-lommaryd-bapt-1722-marit]
+conflicts:
+  - "Marriage date: 29 Dec 1709 in the index, 28 Dec 1709 in the tree."
+notes: "Of Barkäng in Lommaryd. His marriage, burial and daughter Marit's baptism are in the parish register index. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KPS5-JX1, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1743-johan, fs-lommaryd-bapt-1722-marit]

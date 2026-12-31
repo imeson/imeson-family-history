@@ -17,7 +17,8 @@ death:
 parents:
   father: christof-mohr
   mother: henrietta-schloegel
-  confidence: U
+  confidence: P
+  sources: [fs-GS1Z-BQS, mohr-family-history-typed]
 spouses:
   - person: katherine-wanderlich
 facts:
@@ -44,7 +45,7 @@ facts:
 conflicts:
   - "Exact town unproven. The family's \"Silbiz\" is best read as Selbitz, a small town in the Hof district of Upper Franconia, Bavaria; Ancestry tree summaries give Hof, Bavaria as the 1873 birthplace of his son Gustav. Bavaria/Germany origin: P (family history plus compiled trees). Town: U. FOKO supports Mohr at Evangelical Selbitz 1550–1778 (P for surname home parish only)."
 notes: "Father of George E. Mohr. Friedens Cemetery confirms Heinrich 11 Sep 1847–7 Dec 1920 (C). 1920 Texas death certificate confirms the 7 Dec 1920 Washington Co. death (C)."
-sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof, foko-mohr-selbitz, matricula-home, ofb-genealogy-net]
+sources: [fs-tx-dc-henry-mohr-1920, fs-tx-dc-henry-mohr-1920-index, fs-tx-dc-gus-mohr-1949, fs-tx-dc-gus-mohr-1949-index, txgenweb-friedens, mohr-family-history-typed, maydell-mohr-ancestor-chart, ancestry-gus-mohr-hof, foko-mohr-selbitz, matricula-home, ofb-genealogy-net, fs-GS1Z-BQS]
 origin:
   flag: de
   confidence: P

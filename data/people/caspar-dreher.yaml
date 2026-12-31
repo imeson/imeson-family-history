@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: caspar-dreher
+name: Caspar Dreher
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: anna-maria-fischer-dreher
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5KS-8VS]

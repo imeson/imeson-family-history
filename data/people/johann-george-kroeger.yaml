@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-george-kroeger
+name: Johann George Kröger
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johann George Krüger
+birth:
+  date: 9 Jul 1754
+  place: Lennewitz, Westprignitz, Brandenburg
+  confidence: P
+  sources: [fs-9XMF-T4G]
+death:
+  date: 13 Nov 1832
+  place: Lennewitz, Westprignitz, Brandenburg
+  confidence: P
+  sources: [fs-9XMF-T4G]
+spouses:
+  - person: dorothea-elisabeth-hussfeldt
+    marriage:
+      date: 27 May 1794
+      place: Lennewitz, Westprignitz, Brandenburg
+      confidence: P
+      sources: [fs-9XMF-T4G]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9XMF-T4G]

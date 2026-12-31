@@ -274,6 +274,9 @@ hubs:
     lat: 51.0
     lon: 10.0
     match:
+      - Lennewitz
+      - Palatinate
+      - Mecklenburg
       - Adersbach
       - Baden
       - Gutach

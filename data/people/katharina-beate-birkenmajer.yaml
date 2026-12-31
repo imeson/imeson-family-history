@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: katharina-beate-birkenmajer
+name: Katharina Beate (Birkenmajer) Schwarz
+sex: F
+living: false
+confidence: P
+birth:
+  date: 13 Apr 1743
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-KCGJ-SY4]
+death:
+  date: 13 Feb 1828
+  place: Oberlenningen, Württemberg
+  confidence: P
+  sources: [fs-KCGJ-SY4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KCGJ-SY4]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: per-hakansson-berghem
+name: Per Håkansson
+sex: M
+living: false
+confidence: P
+birth:
+  date: Jan 1643
+  confidence: P
+  sources: [fs-L8WS-YWG]
+death:
+  date: 30 Sep 1716
+  place: Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-L8WS-YWG]
+spouses:
+  - person: kirstin-nilsdotter-berghem
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8WS-YWG]

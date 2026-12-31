@@ -23,8 +23,13 @@ open_questions:
   - Relationship to Samuel Miller, her husband's newspaper partner, unknown. Her son was named Samuel Miller Hood.
 conflicts:
   - "Death month 1831: March (Genforum, Rachel Hood Comer, 2001) vs August (Genealogy.com, Marshall, 2007)."
+facts:
+  - type: Compiled tree (parents, unproven)
+    text: "The FamilySearch tree names her parents as John Miller Sr. (1764-1822) and Catherine Bowman (1775-1844), married 1789 in Rockingham Co., Virginia. That conflicts with the reports that she was born in Ireland. No record supporting this was seen, so the parents are not added to the tree (U)."
+    confidence: U
+    sources: [fs-K1DP-QG2]
 notes: "Married John Bain Hood on 4 Oct 1804 in Knox Co., Tennessee (FamilySearch marriage index as cited on WikiTree). Mother of J. C. S. Hood. Her granddaughter Isabelle Jane Hood was probably named for her. Irish birth: her probable son Arthur Hood, a judge in Cuthbert, GA, reported his mother born in Ireland in the 1880 census (P)."
-sources: [wikitree-hood-5328, genforum-hood-1539, gcom-hood-5832, gcom-hood-6120, fs-M8G5-S21]
+sources: [wikitree-hood-5328, genforum-hood-1539, gcom-hood-5832, gcom-hood-6120, fs-M8G5-S21, fs-K1DP-QG2]
 origin:
   flag: ie
   confidence: P

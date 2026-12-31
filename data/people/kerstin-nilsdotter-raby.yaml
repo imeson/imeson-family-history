@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: kerstin-nilsdotter-raby
+name: Kerstin Nilsdotter
+sex: F
+living: false
+confidence: P
+birth:
+  date: 31 Jul 1681
+  place: Råby, Skärstad, Jönköping, Sweden
+  confidence: P
+  sources: [fs-LVV7-T7C]
+death:
+  date: 9 Jan 1745
+  confidence: P
+  sources: [fs-LVV7-T7C]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVV7-T7C]

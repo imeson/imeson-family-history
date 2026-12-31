@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-gelhorn
+name: Daniel Gelhorn
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1755
+  place: Sagemühl, Deutsch Krone, Prussia
+  confidence: P
+  sources: [fs-MYTG-22T]
+death:
+  date: "1808"
+  place: Posen, Prussia
+  confidence: P
+  sources: [fs-MYTG-22T]
+spouses:
+  - person: christine-hedwig-dalke
+    marriage:
+      date: "1785"
+      confidence: P
+      sources: [fs-MYTG-22T]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MYTG-22T]

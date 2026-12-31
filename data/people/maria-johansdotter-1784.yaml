@@ -27,5 +27,7 @@ facts:
     text: "Other children listed with her in the Staffanstorp household books: Carl Magnus b. 1805; Anna Stina b. 1807; Elisabeth b. 1813; Johannes b. 2 Jul 1816; Isac b. 11 Aug 1819; twins Fredric and Hedvig b. 15 Jun 1822; later Brita Sophia b. 14 Nov 1826 and Anders Gustaf b. 19 Aug 1829."
     confidence: C
     sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+conflicts:
+  - "Birthplace: Gränna in the Skärstad household books (kept) vs Forserum, 8 Jul 1784, in the FamilySearch tree. If the household books are right, the parents given in the tree may belong to another Maria."
 notes: "Confirmed mother (C) of Maja Lena Björklund. Also written Maria Johannesdotter. Born 1784 in Gränna (household books write Grenna)."
-sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-JQD]

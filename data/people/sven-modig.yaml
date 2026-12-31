@@ -8,6 +8,10 @@ birth:
   place: Gränna, Jönköping, Sweden
   confidence: P
   sources: [ra-granna-c7-img102-lars]
+death:
+  date: 11 Mar 1822
+  confidence: P
+  sources: [fs-GK4T-P2M]
 spouses:
   - person: ingrid-alexandersdotter
 facts:
@@ -15,5 +19,7 @@ facts:
     text: "Artilleryman (artillerikarlen), named as father of Lars on Gränna C:7, image 102, entry 61 (15/17 Aug 1788)."
     confidence: C
     sources: [ra-granna-c7-img102-lars]
+conflicts:
+  - "The FamilySearch tree makes him a son of Jon Eriksson (died 24 Jul 1758 in Ölmstad) and Gunilla Brulin, but also has him born about 1762, after that father died. The parents are not used here."
 notes: "Confirmed father (C) of Lars Mörk from Lars's 1788 Gränna birth entry."
-sources: [ra-granna-c7-img102-lars]
+sources: [ra-granna-c7-img102-lars, fs-GK4T-P2M]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-erdmann
+name: Christian Erdmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: 25 Dec 1764
+  place: Schönwalde, East Prussia
+  confidence: P
+  sources: [fs-PZ46-52Y]
+spouses:
+  - person: anna-katharina-dalke
+    marriage:
+      date: "1785"
+      confidence: P
+      sources: [fs-PZ46-52Y]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-PZ46-52Y]

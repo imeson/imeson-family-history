@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christine-hedwig-dalke
+name: Christine Hedwig (Dalke) Gelhorn
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1760"
+  place: Rohr, Kreis Rummelsburg, Pomerania
+  confidence: P
+  sources: [fs-KL6K-B45]
+death:
+  date: 17 Mar 1841
+  place: Tarutino, Bessarabia
+  confidence: P
+  sources: [fs-KL6K-B45]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KL6K-B45]

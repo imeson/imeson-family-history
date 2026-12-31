@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-christoph-loesche
+name: Johann Christoph Lösche
+sex: M
+living: false
+confidence: P
+birth:
+  date: 25 Nov 1780
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-K87M-KBV]
+death:
+  date: 1 Jan 1857
+  place: Wehdem, Westphalia
+  confidence: P
+  sources: [fs-K87M-KBV]
+spouses:
+  - person: margarethe-charlotte-brunsewicker
+    marriage:
+      date: 16 Oct 1800
+      place: Wehdem, Westphalia
+      confidence: P
+      sources: [fs-K87M-KBV]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K87M-KBV]

@@ -9,6 +9,11 @@ birth:
   confidence: P
   sources:
     - brp-i16527
+death:
+  date: 15 Oct 1846
+  place: Kulm, Akkerman, Bessarabia
+  confidence: P
+  sources: [fs-9JZ7-6QK]
 facts:
   - type: Named on child's baptism
     text: "Bessarabia Lutheran Church Book Duplicate 1835, film 1882645 Item 2 (DGS 004156086), image 306, p. 101 No. 56: named as \"Catharina geb. Bautz\", Ehefrau of Johann Rauther, mother of Gottlieb, born 11 Feb baptized 13 Feb 1835, Kulm (C). Visually verified on FamilySearch 2026-12-23. Image https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-B9D"
@@ -16,8 +21,10 @@ facts:
     sources: [fs-img-bess-dup-1835-rauther]
 conflicts:
   - "Surname Borth (compiled tree brp-i16527, kept as displayed name) vs Catharina geb. Bautz on Gottlieb's 1835 parish duplicate image, film 1882645 Item 2, image 306, p. 101 No. 56 (C, image read 2026-12-23). File id katharina-borth is kept for link stability."
+  - "Birth: about 1802 (compiled tree, kept) vs 12 Jul 1797 (FamilySearch tree)."
 notes: Displayed surname remains Borth; the original 1835 parish image confirms the maternal surname as Bautz rather than Borth.
 sources:
+  - fs-9JZ7-6QK
   - brp-i16527
   - o3-bes183xb
   - fs-img-bess-dup-1835-rauther

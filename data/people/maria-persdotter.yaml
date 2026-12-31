@@ -4,6 +4,10 @@ name: Maria Persdotter
 sex: F
 living: false
 confidence: C
+birth:
+  date: 7 May 1718
+  confidence: U
+  sources: [fs-GY5J-Y12]
 spouses:
   - person: nils-eriksson
 facts:
@@ -12,4 +16,4 @@ facts:
     confidence: C
     sources: [ra-skarstad-c2-1746-erik]
 notes: "Confirmed mother (C) of Erik Nilsson of Skärstad / Ölmstad Stomgård."
-sources: [ra-skarstad-c2-1746-erik]
+sources: [ra-skarstad-c2-1746-erik, fs-GY5J-Y12]

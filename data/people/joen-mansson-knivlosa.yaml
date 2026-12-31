@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joen-mansson-knivlosa
+name: Joen Månsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1660
+  confidence: P
+  sources: [fs-GM3T-ZSP]
+notes: "Of Knivlösa in Lommaryd, named as father on the 1690 baptism of Segrid (index)."
+sources: [fs-lommaryd-bapt-1690-segrid, fs-GM3T-ZSP]

@@ -27,5 +27,9 @@ facts:
     text: "Other children listed in the Staffanstorp household books: Carl Magnus b. 1805; Anna Stina b. 1807; Elisabeth b. 1813; Johannes b. 2 Jul 1816; Isac b. 11 Aug 1819; twins Fredric and Hedvig b. 15 Jun 1822; later Brita Sophia b. 14 Nov 1826 and Anders Gustaf b. 19 Aug 1829."
     confidence: C
     sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+  - type: Compiled tree
+    text: "The FamilySearch tree gives born 10 Nov 1774 in Forserum, married 7 Mar 1804 in Forserum, died 11 Feb 1838 in Skärstad. No sources are attached."
+    confidence: U
+    sources: [fs-LZL4-NPX]
 notes: "Confirmed father (C) of Maja Lena Björklund. Drummer. Born 1774 in Forserum per the household books. Family moved from Forserum to Staffanstorp, Skärstad, in 1814. Also written L. M. Björklund."
-sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-NPX]
