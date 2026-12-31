@@ -88,6 +88,11 @@ facts:
     confidence: C
     sources:
       - ga-vault-wilkes-reviere-richard-estate
+  - type: Death window
+    text: "Estate vouchers in the Georgia Virtual Vault compound record for Richard Reviere's estate show he died between 12 Jul 1815 and 5 Nov 1815, Wilkes Co., Georgia, testate."
+    confidence: C
+    sources:
+      - ga-vault-wilkes-reviere-richard-estate
   - type: Estate
     text: "Same loose estate file, 9 Apr 1818 receipt: Dicy as executrix paid Dr John L. Wingfield $5.50 \"for attending on her Daughter Cordelia\". Cordelia was already named as a legatee in the January 1818 estate return."
     confidence: C
@@ -137,6 +142,7 @@ facts:
     confidence: C
     sources: [fs-img-wilkes-lottery-dicey-riviere]
 conflicts:
+  - "Displayed death remains 1816 (will abstract: signed 1 May 1816, probated 5 Nov 1816). Estate vouchers in the Georgia Virtual Vault compound record (p17154coll10/id/32271) show he died between 12 Jul 1815 and 5 Nov 1815, Wilkes Co., Georgia, testate (C)."
   - "Chester Horton Brent lists Margaret Brent’s marriage to Richard Riveer on 1 October 1787 (entry 112). The entry supplies neither Richard’s parents nor his death date. Check Lancaster marriage bonds (reel 354) and the fiduciary index (reel 57) for evidence identifying the groom."
   - "Probably two different men. A Revere family manuscript at the Mary Ball Memorial Library, as quoted by the Casey/Bryan family site (live page verified; quotes the manuscript without primary record citations), says John Riveer's son Richard married Margaret Brent in 1787, had children Charles, Molly and Sukey, and died before 1792 in Virginia. This Richard died in Wilkes Co., Georgia, in 1816. If the manuscript is right, he cannot be John's son Richard. The 1789 Wilkes deed also fits poorly with a man who married in Lancaster in 1787 and died there before 1792."
   - "Birth: about 1753 (FamilySearch tree) vs about 1767 or 1771 (other online trees). The later dates suit a 1796 marriage and children under age in 1816. But if he is the Richard who held land in Wilkes by April 1789, he was probably an adult then, born no later than about 1768, which argues against 1771."

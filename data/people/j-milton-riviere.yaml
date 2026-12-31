@@ -116,10 +116,10 @@ facts:
       - early-records-ga-wilkes-paschal-est
       - early-records-ga-wilkes-wills
   - type: Census
-    text: "1850 Pike Co., Georgia, household 718: Wilton Reviere, 44, born Georgia, with Elisabeth 40 and children including Richard A., age 1."
-    confidence: P
+    text: "1850 US census, Pike Co., Georgia, District 66, 24 Oct 1850, dwelling and family 718: Milton Reviere 44, farmer, real estate $1500; Elisabeth 40; William A. 20; Cordelia A. 19; E. J. 15; Mary E. 11; Alfred M. 8; M. C. 5; Sarah E. 3; Richard A. 1; all born in Georgia. The FamilySearch index misreads the name as Wilton."
+    confidence: C
     sources:
-      - fs-MZYC-65N
+      - fs-img-1850-pike-milton-reviere
   - type: Census
     text: "1880 Nances, Muscogee Co., Georgia: Milton Rivire (per FamilySearch tree LZ5L-7CB; census image not separately cited here)."
     confidence: U
@@ -154,7 +154,7 @@ open_questions:
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is probable (P) on the 1831 and 1833 deeds, the lottery entries and compiled trees. Dicey as his mother depends on her being Richard's wife when Milton was born.
   - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
   - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
-notes: "Called Wilton on the 1850 Pike census and Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household and the son named in his 1891 will, pending a record tying that son to Tyler)."
+notes: "The 1850 Pike Co. census image writes Milton Reviere; the FamilySearch index misreads the name as Wilton. Also Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household and the son named in his 1891 will, pending a record tying that son to Tyler)."
 sources:
   - fs-img-wilkes-guardian-francis-revier-1827
   - fs-img-wilkes-guardian-thomas-revier-1827
@@ -169,7 +169,7 @@ sources:
   - cherokee-lottery-17-1
   - combs-wilkes-deed-1789
   - ga-archives-wilkes-estates
-  - fs-MZYC-65N
+  - fs-img-1850-pike-milton-reviere
   - fs-LZ5L-7CB
   - fs-LHSZ-5NX
   - fs-XHGB-VDC

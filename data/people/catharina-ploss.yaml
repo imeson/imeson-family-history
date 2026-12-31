@@ -1,9 +1,13 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: catharina-ploss
-name: Catharina (maiden name unknown) Ploß
+name: Catharina (Geyer) Ploß
 sex: F
 living: false
 confidence: C
+also_known_as:
+  - Catharina Geyer
+  - Catharina geb. Geyerin
+  - Catharina Ploß
 death:
   date: before Mar 1795
   confidence: C
@@ -12,14 +16,12 @@ spouses:
   - person: johann-erhardt-ploss
 facts:
   - type: Baptism register (granddaughter)
-    text: "Named as maternal grandmother — the late Catharina — on the 12 Mar 1795 Asch Evangelical baptism of Anna Catharina Ludwig, daughter of Isaac Ambrosius Ludwig and Eleonora née Ploß of Neuberg (Aš-evangelická 06, p. 115, #29). Already deceased (weil.) by that date. Maiden surname on the entry is unresolved and is not published."
+    text: "Named as maternal grandmother — the late Catharina, née Geyer, of Wildenau — on the 12 Mar 1795 Asch Evangelical baptism of Anna Catharina Ludwig, daughter of Isaac Ambrosius Ludwig and Eleonora née Ploß of Neuberg (Aš-evangelická 06, p. 115, #29). The entry reads \"Die Mutter: weyl. Catharina geb. Geyerin von Wildenau\". Already deceased (weil.) by that date."
     confidence: C
     sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
   - type: Origin
-    text: "Probably from Wildenau (P), as written after her given name on the 1795 baptism."
-    confidence: P
+    text: "Of Wildenau (C), as written after her maiden name on the 1795 baptism."
+    confidence: C
     sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
-notes: "Confirmed mother (C) of Eleonora (Ploß) Ludwig. Maiden name unknown. Died before March 1795. Probably from Wildenau (P)."
+notes: "Confirmed mother (C) of Eleonora (Ploß) Ludwig. Maiden surname Geyer, of Wildenau (C). Died before March 1795."
 sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
-open_questions:
-  - Recover her maiden surname from a Neuberg or Asch marriage or burial; the 1795 baptism reading is unresolved.

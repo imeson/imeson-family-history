@@ -4,11 +4,13 @@ name: Jan Danielsson
 sex: M
 living: false
 confidence: C
+also_known_as:
+  - Johan Danielsson
 birth:
-  date: "1750"
-  place: Lommaryd, Jönköping, Sweden
+  date: 23 Jun 1750
+  place: Noby, Lommaryd, Jönköping, Sweden
   confidence: C
-  sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1799-jan]
+  sources: [ra-lommaryd-c-1750-jan, ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1799-jan]
 death:
   date: 12 Feb 1799
   place: Lommaryd, Jönköping, Sweden
@@ -17,8 +19,8 @@ death:
 parents:
   father: daniel-hansson-lommaryd
   mother: kierstin-pehrsdotter-lommaryd
-  confidence: P
-  sources: [fs-lommaryd-bapt-1750-johan]
+  confidence: C
+  sources: [ra-lommaryd-c-1750-jan]
 spouses:
   - person: catrina-torstensdotter
     marriage:
@@ -27,10 +29,10 @@ spouses:
       confidence: C
       sources: [fs-lommaryd-marr-1775, ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
 facts:
-  - type: Baptism (probable)
-    text: "The only matching baptism found in the Lommaryd index is Johan, born 23 Jun 1750 and baptised the next day with a twin, Carl, parents Daniel Hansson and Kierstin Pehrsdotter. Jan is a form of Johan, and his own 1775 marriage is indexed as Johan Danielsson. The twin would have been 48 in Feb 1799; the death register says 49."
-    confidence: P
-    sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1775]
+  - type: Baptism
+    text: "Lommaryd C (C0035237_00065): Johan, born 23 Jun 1750 and baptised 24 Jun 1750 at Noby, Lommaryd, a twin of Carl; parents Daniel Hansson and Kierstin Pehrsdotter. Jan is a form of Johan, and his 1775 marriage is indexed as Johan Danielsson."
+    confidence: C
+    sources: [ra-lommaryd-c-1750-jan, fs-lommaryd-marr-1775]
   - type: Death register
     text: "Lommaryd F/1 (C0022494_00140): died 12 Feb 1799, buried 24 Feb 1799, aged 49 — confirming ca. 1750 birth and widow Cathrina Torstensdotter's later 1803 move to Vireda (C)."
     confidence: C
@@ -47,5 +49,5 @@ facts:
     text: "Children in Lommaryd A I/6–A I/7 (all born Lommaryd, C): Daniel 11 Mar 1778; Cathrina 22 Apr 1782; Marit 7 Dec 1784; Anna 11 Feb 1787; Stina 14 Mar 1792; Jan 21 Feb 1795; Sven Jaensson 17 Apr 1797."
     confidence: C
     sources: [ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby]
-notes: "Confirmed (C) as the Lommaryd farmer husband of Catrina Torstensdotter and father of the Sven Jaensson born 17 Apr 1797 at V. Noby Nedbyn. Exact death 12 Feb 1799 (C). Link from that Lommaryd Sven to Katie's Ölmstad ancestor remains P until the Vireda (1803–1823) → Ängaskog bridge is verified."
-sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1775, ra-lommaryd-f1-1799-jan, ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven]
+notes: "Confirmed (C) as the Lommaryd farmer husband of Catrina Torstensdotter and father of the Sven Jaensson born 17 Apr 1797 at V. Noby Nedbyn. Born 23 Jun 1750 and baptised 24 Jun 1750 at Noby, Lommaryd, twin of Carl (C). Parents Daniel Hansson and Kierstin Pehrsdotter confirmed (C). Exact death 12 Feb 1799 (C). Link from that Lommaryd Sven to Katie's Ölmstad ancestor remains P until the Vireda (1803–1823) → Ängaskog bridge is verified."
+sources: [ra-lommaryd-c-1750-jan, fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1775, ra-lommaryd-f1-1799-jan, ra-lommaryd-ai6-wnoby, ra-lommaryd-ai7-wnoby, ra-lommaryd-c4-img240-sven]

@@ -3832,7 +3832,7 @@ sources:
     url: https://www.portafontium.eu/iipimage/30060062/as-evangelicka-04_3110-o
     type: record
   - id: pf-asch-ev-06-1795-anna-catharina-ludwig
-    title: "Porta fontium: Aš-evangelická 06, p. 115, #29 (12 Mar 1795): Ludwig child born 12 Mar, baptised 13 Mar, in Asch; name corrected to Anna Catharina; father Isaac Ambrosius Ludwig, citizen and butcher; mother Eleonora née Ploß of Neuberg; maternal grandfather Johann Erhardt Ploß, miller and carpenter there; maternal grandmother the late Catharina of Wildenau (maiden name unresolved)"
+    title: "Porta fontium: Aš-evangelická 06, p. 115, #29 (12 Mar 1795): Ludwig child born 12 Mar, baptised 13 Mar, in Asch; name corrected to Anna Catharina; father Isaac Ambrosius Ludwig, citizen and butcher; mother Eleonora née Ploß of No. 56 in Neuberg; maternal grandfather Johann Erhardt Ploß, master carpenter; maternal grandmother the late Catharina, née Geyer, of Wildenau"
     url: https://www.portafontium.eu/iipimage/30060064/as-evangelicka-06_1170-n
     type: record
   - id: pf-asch-ev-04-1768-isaac-ludwig
@@ -4210,7 +4210,7 @@ sources:
     url: https://sok.riksarkivet.se/bildvisning/C0023508_00299
     type: record
   - id: ra-vireda-c2-1774-peter
-    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/2 (1729–1791), p. 45, image 44: Peter, born 21 Oct and baptised 23 Oct 1774, son of Pehr P:s and wife Sara P:s dotter of Våhla"
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/2 (1729–1791), p. 45, image 44: Peter, born 21 Oct and baptised 23 Oct 1774, son of Pehr H:s and wife Sara J:s dotter of Våhla"
     url: https://sok.riksarkivet.se/bildvisning/C0023506_00044
     type: record
   - id: ra-vireda-c4-1813-catrina
@@ -4284,10 +4284,6 @@ sources:
   - id: fs-L46Y-FHK
     title: "FamilySearch Family Tree: Marit Johansdotter (L46Y-FHK)"
     url: https://www.familysearch.org/tree/person/details/L46Y-FHK
-    type: tree
-  - id: fs-GN4C-J73
-    title: "FamilySearch Family Tree: Hans Persson (GN4C-J73)"
-    url: https://www.familysearch.org/tree/person/details/GN4C-J73
     type: tree
   - id: fs-KZB4-ZND
     title: "FamilySearch Family Tree: Daniel Hansson (KZB4-ZND)"
@@ -4737,3 +4733,113 @@ sources:
     title: "FamilySearch Family Tree: John Weir (26L7-P9L)"
     url: https://www.familysearch.org/tree/person/details/26L7-P9L
     type: tree
+
+  # Pass 27 — Våla name fix, Swedish/Asch/Georgia upgrades
+  - id: ra-vireda-c2-1736-pehr
+    title: "Riksarkivet: Vireda kyrkoarkiv, Födelse- och dopböcker C/2 (C0023506_00187): Pehr, born 25 Jan and baptised 1 Feb 1736 at Häggestad, son of Henrich Pehrsson and wife Sara Matthisdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023506_00187
+    type: record
+  - id: ra-vireda-c2-1762-pehr-sara
+    title: "Riksarkivet: Vireda kyrkoarkiv, Lysnings- och vigselböcker C/2 (C0023506_00143), 19 Feb 1762: Drängen Pär Hendricsson married Pigan Sara Johansdr i Våhla"
+    url: https://sok.riksarkivet.se/bildvisning/C0023506_00143
+    type: record
+  - id: ra-vireda-c4-1811-pehr
+    title: "Riksarkivet: Vireda kyrkoarkiv, Död- och begravningsböcker C/4 (C0023508_00309): crofter Pehr Henricsson from Våla on Rupphult land died 24 Nov 1811 of fever, buried 1 Dec, aged 75 years 10 months"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00309
+    type: record
+  - id: ra-vireda-ai1-p80-vahla
+    title: "Riksarkivet: Vireda kyrkoarkiv, Husförhörslängder A I/1 p. 80 (C0023486_00090): Pehr Henricsson 25 Jan 1736, Sara Johansdotter 9 Nov 1740, son Peter 1774 Dec., son Andreas 1781"
+    url: https://sok.riksarkivet.se/bildvisning/C0023486_00090
+    type: record
+  - id: ra-vireda-ai2-vahla
+    title: "Riksarkivet: Vireda kyrkoarkiv, Husförhörslängder A I/2 (C0023487_00033): Våla household of Pehr Henricsson and Sara Johansdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023487_00033
+    type: record
+  - id: ra-vireda-ai2-p42-stina
+    title: "Riksarkivet: Vireda kyrkoarkiv, Husförhörslängder A I/2 p. 42 (C0023487_00033): Stina Andersdotter born 1774 in Hagryda (Haurida parish)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023487_00033
+    type: record
+  - id: ra-vireda-c4-1816-sara
+    title: "Riksarkivet: Vireda kyrkoarkiv, Död- och begravningsböcker C/4 (C0023508_00316): widow of crofter Petter Henricson of Våla died 31 Mar 1816 of old age, buried 7 Apr, aged 75 years 5 months 22 days"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00316
+    type: record
+  - id: ra-lommaryd-c2-1719-daniel-jacob
+    title: "Riksarkivet: Lommaryd kyrkoarkiv, Födelse- och dopböcker C/2 (C0022489_00026): Daniel born 22 Jul 1719 in Västra Noby, son of Jacob Pehrsson"
+    url: https://sok.riksarkivet.se/bildvisning/C0022489_00026
+    type: record
+  - id: ra-granna-c8-1810-ingrid
+    title: "Riksarkivet: Gränna kyrkoarkiv, Död- och begravningsböcker C/8 p. 674 #77 (C0021653_00354): wife of artilleryman Sven Modig died 29 Dec 1810 of dropsy, buried 6 Jan 1811"
+    url: https://sok.riksarkivet.se/bildvisning/C0021653_00354
+    type: record
+  - id: ra-haurida-c2-1774-stina
+    title: "Riksarkivet: Haurida kyrkoarkiv, Födelse- och dopböcker (C0021732_00040): possible 4 Sep 1774 baptism of a daughter of Anders Nilsson and Maria Jonasdotter of Uppsala, Haurida"
+    url: https://sok.riksarkivet.se/bildvisning/C0021732_00040
+    type: record
+  - id: ra-vireda-c4-1799-peter-stina
+    title: "Riksarkivet: Vireda kyrkoarkiv, Lysnings- och vigselböcker C/4 (C0023508_00243), 23 Jun 1799: Drängen Pehr Pehrsson i Måsebo på Kapphults Äg. and Pig. Stina Andersdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023508_00243
+    type: record
+  - id: ra-lommaryd-c-1757-catrina
+    title: "Riksarkivet: Lommaryd kyrkoarkiv, Födelse- och dopböcker (C0035237_00095): Catrina, born 8 Oct and baptised 9 Oct 1757 at Hullaryd, daughter of Torsten Torstensson and Marit Johansdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0035237_00095
+    type: record
+  - id: ra-lommaryd-c-1750-jan
+    title: "Riksarkivet: Lommaryd kyrkoarkiv, Födelse- och dopböcker (C0035237_00065): Johan, born 23 Jun and baptised 24 Jun 1750 at Noby, twin of Carl, son of Daniel Hansson and Kierstin Pehrsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0035237_00065
+    type: record
+  - id: ra-fryele-ai7-p31-mjohult
+    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/7 p. 31 (C0021463_00041), Mjöhult Norregård: Håkan Jönsson born 5 Jun 1791 Fryele, wife Maja Catrina, daughter Stina Cajsa born 1818 Fryele, note gift uti 1838 Tofteryd"
+    url: https://sok.riksarkivet.se/bildvisning/C0021463_00041
+    type: record
+  - id: ra-fryele-c3-1791-hakan
+    title: "Riksarkivet: Fryele kyrkoarkiv, Födelse- och dopböcker C/3 (C0021479_00040): Håkan, born 5 Jun and baptised 8 Jun 1791 at Mjöhult, son of Jöns Andersson and Cajsa Persdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021479_00040
+    type: record
+  - id: ra-olmstad-c2-1750-ingrid
+    title: "Riksarkivet: Ölmstad kyrkoarkiv, Födelse- och dopböcker C/2 (C0023790_00071): Ingrid, born 22 Feb and baptised 25 Feb 1750 at Björnarp, daughter of Swen Jönsson and Ingeborg Jonsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023790_00071
+    type: record
+  - id: ra-granna-c8-1816-anders
+    title: "Riksarkivet: Gränna kyrkoarkiv, Död- och begravningsböcker C/8 (C0021653_00375): cottager Anders Pärsson on Mellby land, Gränna landsförsamling, died 23 Apr 1816, buried 28 Apr, aged 59¼"
+    url: https://sok.riksarkivet.se/bildvisning/C0021653_00375
+    type: record
+  - id: ra-granna-c8-1829-ingrid
+    title: "Riksarkivet: Gränna kyrkoarkiv, Död- och begravningsböcker C/8 (C0021653_00435): widow Ingrid Pärsdotter on Mellby Skepparegård land, Gränna landsförsamling, died 16 Apr 1829, buried 26 Apr, aged 71"
+    url: https://sok.riksarkivet.se/bildvisning/C0021653_00435
+    type: record
+  - id: pf-asch-ev-03-1742-johann-andreas-ludwig
+    title: "Porta fontium: Aš-evangelická 03 (as-evangelicka-03_3620-n): Johann Andreas Ludwig, born 20 Aug and baptised 21 Aug 1742 in Asch, son of master tailor Johann Michael Ludwig and Anna Margaretha, née Kirchhof"
+    url: https://www.portafontium.eu/iipimage/30060061/as-evangelicka-03_3620-n
+    type: record
+  - id: pf-asch-ev-08-1807-johann-andreas-ludwig
+    title: "Porta fontium: Aš-evangelická 08 (as-evangelicka-08_4250-z): master tailor and burgher Johann Andreas Ludwig of Asch died 31 Dec 1807 of consumption (Abzehrung), buried 3 Jan 1808, aged 65 years 4 months 15 days"
+    url: https://www.portafontium.eu/iipimage/30060066/as-evangelicka-08_4250-z
+    type: record
+  - id: fs-img-tarutino-marr-1838-uttecht-erdmann
+    title: "FamilySearch: St. Petersburg Lutheran Consistory register, FHL film 1882648 item 2, image 84: Johann Uttecht and Anna Erdmann, 16 Nov 1838, Tarutino, Bessarabia, entry 60"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6Q8Q-T4H
+    type: record
+  - id: fs-img-1850-pike-milton-reviere
+    title: "FamilySearch: 1850 US census, Pike Co., Georgia, District 66, 24 Oct 1850, dwelling and family 718: Milton Reviere 44, farmer, with Elisabeth 40 and children; NARA M432 roll 80. FamilySearch index misreads the name as Wilton"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HY-64VB-9Z
+    type: census
+  - id: fs-img-tx-death-robert-hill-1962
+    title: "FamilySearch: Texas death certificate image, state file 45039: Robert Hill, minister, widowed, born 9 Apr 1868 Belfast, died 25 Jul 1962 Medical Center Hospital, Tyler, Smith County, Texas, aged 94; father John Hill; mother's maiden name Sarah Sailes"
+    url: https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB1-DXB
+    type: record
+  - id: ga-vault-wilkes-reviere-richard-32259
+    title: "Georgia Archives Virtual Vault: Wilkes County estate papers of Richard Reviere, page 32259: Holland Reviere receipt 21 Dec 1818 for $381 and Harbert B. Reviere receipt 31 May 1819 for $381, each a proportionable part according to his Will"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32259
+    type: record
+  - id: ga-vault-wilkes-reviere-richard-32267
+    title: "Georgia Archives Virtual Vault: Wilkes County estate papers of Richard Reviere, account current, page 32267: Holland Reviere receipt of 21 Dec 1818"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32267
+    type: record
+  - id: ga-vault-wilkes-richard-g-32651
+    title: "Georgia Archives Virtual Vault: Wilkes County estate papers (p17154coll10/id/32651): Harbert B. Reviere appointed temporary administrator of Richard G. Reviere's estate, 1 Aug 1854"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32651
+    type: record
+  - id: ga-vault-wilkes-hb-reviere-32306
+    title: "Georgia Archives Virtual Vault: Wilkes County estate papers (p17154coll10/id/32306): H. B. Reviere died shortly before 8 Jan 1866; widow and executrix Polly"
+    url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32306
+    type: record

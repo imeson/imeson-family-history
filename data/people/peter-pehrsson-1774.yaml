@@ -20,12 +20,17 @@ burial:
   confidence: C
   sources: [ra-vireda-c4-1801-peter]
 parents:
-  father: pehr-pehrsson-vahla
-  mother: sara-pehrsdotter-vahla
+  father: pehr-henricsson-vahla
+  mother: sara-johansdotter-vahla
   confidence: C
   sources: [ra-vireda-c2-1774-peter]
 spouses:
   - person: stina-andersdotter
+    marriage:
+      date: 23 Jun 1799
+      place: Vireda, Jönköping, Sweden
+      confidence: C
+      sources: [ra-vireda-c4-1799-peter-stina]
 facts:
   - type: Occupation
     text: "Crofter (torpare) at Måsebo on Kapphult land, Vireda."
@@ -40,12 +45,18 @@ facts:
     confidence: C
     sources: [ra-vireda-c4-1801-johannes]
   - type: Baptism
-    text: "Vireda C/2, p. 45 (C0023506_00044): Peter, born 21 Oct 1774 and baptised 23 Oct, son of Pehr P:s and wife Sara P:s dotter of Våhla. The 20 Apr 1801 death age, 26 years and 6 months less one day, matches 21 Oct 1774 to the day."
+    text: "Vireda C/2, p. 45 (C0023506_00044): Peter, born 21 Oct 1774 and baptised 23 Oct, son of Pehr H:s and wife Sara J:s dotter of Våhla. The 20 Apr 1801 death age, 26 years and 6 months less one day, matches 21 Oct 1774 to the day."
     confidence: C
     sources: [ra-vireda-c2-1774-peter, ra-vireda-c4-1801-peter]
+  - type: Marriage
+    text: "Vireda C/4 (C0023508_00243), 23 Jun 1799: Drängen Pehr Pehrsson i Måsebo på Kapphults Äg. och Pig. derstädes Stina Andersdotter."
+    confidence: C
+    sources: [ra-vireda-c4-1799-peter-stina]
   - type: Death register
     text: "Vireda C/4, p. 310 (C0023508_00299): crofter Pehr Pehrsson of Måsebo on Kapphult land died 20 Apr 1801 of håll och styng, buried 26 Apr, aged 26 years and 6 months less one day. Burial was the same day his son Johannes was baptised."
     confidence: C
     sources: [ra-vireda-c4-1801-peter]
-notes: "Crofter of Måsebo, Vireda. Born 21 Oct 1774 at Våhla, Vireda; died 20 Apr 1801. Father of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson (displayed birth 1 May 1801, Vireda) is probable (P)."
-sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes, fs-vireda-bapt-1774-peter, ra-vireda-c2-1774-peter, ra-vireda-c4-1801-peter]
+conflicts:
+  - "Displayed birth remains 21 Oct 1774 (C, baptism and death age). Vireda A I/1 p. 80 (C0023486_00090) writes the birth as 1774 Dec."
+notes: "Crofter of Måsebo, Vireda. Born 21 Oct 1774 at Våhla, Vireda; died 20 Apr 1801. Married Stina Andersdotter 23 Jun 1799 in Vireda (C). Father of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson (displayed birth 1 May 1801, Vireda) is probable (P)."
+sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes, fs-vireda-bapt-1774-peter, ra-vireda-c2-1774-peter, ra-vireda-c4-1801-peter, ra-vireda-c4-1799-peter-stina, ra-vireda-ai1-p80-vahla]

@@ -19,5 +19,11 @@ facts:
     text: "Born 24 Jul 1756 in the FamilySearch tree."
     confidence: U
     sources: [fs-GK4Y-6B3]
-notes: "Confirmed mother (C) of Lars Mörk from Lars's 1788 Gränna birth entry (wife of artilleryman Sven Modig)."
-sources: [ra-granna-c7-img102-lars, fs-GK4Y-6B3]
+  - type: Death register
+    text: "Gränna C/8 p. 674 #77 (C0021653_00354): wife of artilleryman Sven Modig died 29 Dec 1810 of dropsy and was buried 6 Jan 1811."
+    confidence: C
+    sources: [ra-granna-c8-1810-ingrid]
+conflicts:
+  - "Displayed death remains 20 Dec 1810. Gränna C/8 p. 674 #77 records her death on 29 Dec 1810 and burial on 6 Jan 1811, as wife of artilleryman Sven Modig, of dropsy (C)."
+notes: "Confirmed mother (C) of Lars Mörk from Lars's 1788 Gränna birth entry (wife of artilleryman Sven Modig). Displayed death kept as 20 Dec 1810 per the standing date-conflict rule."
+sources: [ra-granna-c7-img102-lars, fs-GK4Y-6B3, ra-granna-c8-1810-ingrid]

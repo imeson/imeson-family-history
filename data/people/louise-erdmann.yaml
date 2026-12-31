@@ -8,6 +8,7 @@ also_known_as:
   - Louise Erdmann
   - Louisa Erdmann
   - Louise geb. Erdmann
+  - Anna Erdmann (1838 marriage register)
 birth:
   date: 16 Sep 1820
   place: Tarutino, Bessarabia
@@ -25,12 +26,21 @@ parents:
   sources: [fs-LCQS-JC7]
 spouses:
   - person: johann-uttecht
+    marriage:
+      date: 16 Nov 1838
+      place: Tarutino, Bessarabia
+      confidence: C
+      sources: [fs-img-tarutino-marr-1838-uttecht-erdmann]
 facts:
+  - type: Marriage
+    text: "St. Petersburg Lutheran Consistory register (FHL film 1882648 item 2, image 84), Tarutino, Bessarabia, entry 60: Johann Uttecht married Anna Erdmann on 16 Nov 1838. This file already identifies Louise Erdmann as Johann's wife; the bride is written Anna Erdmann."
+    confidence: C
+    sources: [fs-img-tarutino-marr-1838-uttecht-erdmann]
   - type: Baptism register (daughter)
     text: "Named as mother — Johann Uttecht, colonist, and his wife Louise geb. Erdmann, both Evangelical Lutheran — on the 1840 Tarutino birth/baptism of Wilhelmine Uttecht, born 10 Aug 1840. The given name on this entry is written Louise."
     confidence: C
     sources: [fs-tarutino-1840-wilhelmine-uttecht]
 conflicts:
-  - "Given name on the 1840 Tarutino baptism is written Louise (C). A 1838 marriage index conflicts (Anna / Johanna Louisa); that marriage image has not been re-read, so the index variants remain an unread conflict."
-notes: "Confirmed mother (C) of Wilhelmine (Uttecht) Suko. Named Louise geb. Erdmann on Wilhelmine's 1840 Tarutino baptism. Wife of Johann Uttecht."
-sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-LCQS-JC7]
+  - "Given name on the 1840 Tarutino baptism is written Louise (C). The 1838 Tarutino marriage register writes the bride as Anna Erdmann (C as written)."
+notes: "Confirmed mother (C) of Wilhelmine (Uttecht) Suko. Named Louise geb. Erdmann on Wilhelmine's 1840 Tarutino baptism. Wife of Johann Uttecht. The 16 Nov 1838 Tarutino marriage writes the bride as Anna Erdmann."
+sources: [fs-img-tarutino-marr-1838-uttecht-erdmann, fs-tarutino-1840-wilhelmine-uttecht, fs-LCQS-JC7]

@@ -7,17 +7,18 @@ confidence: C
 birth:
   date: 9 Apr 1868
   place: Belfast, Ireland
-  confidence: P
+  confidence: C
   sources:
+    - fs-img-tx-death-robert-hill-1962
     - fag-35949254
     - ministerial-directory-1898
 death:
   date: 25 Jul 1962
-  place: Tyler, Smith Co., Texas
-  confidence: P
+  place: Medical Center Hospital, Tyler, Smith County, Texas
+  confidence: C
   sources:
+    - fs-img-tx-death-robert-hill-1962
     - fag-35949254
-    - fs-tx-death-robert-hill-1962
 burial:
   place: Rose Hill Cemetery, Tyler, Smith Co., Texas
   confidence: P
@@ -46,16 +47,18 @@ facts:
     confidence: U
     sources: [rosdavies-sailes, fs-robert-sales-1866]
   - type: Death certificate
-    text: "The index to his Texas death certificate gives birth on 9 Apr 1868 in Belfast, death on 25 Jul 1962 in Tyler, father John Hill and mother Sarah Sailes."
-    confidence: P
-    sources: [fs-tx-death-robert-hill-1962]
+    text: "Texas death certificate, state file 45039: Robert Hill, minister, widowed, born 9 Apr 1868 in Belfast, Ireland, died 25 Jul 1962 at Medical Center Hospital, Tyler, Smith County, Texas, aged 94. Father John Hill; mother's maiden name Sarah Sailes."
+    confidence: C
+    sources: [fs-img-tx-death-robert-hill-1962]
 conflicts:
   - "Birth year: 1868 in the 1898 directory, the death certificate and Find a Grave, against 1866 if he is the Robert Sales registered at Bangor. No other Robert born 9 Apr to a Sarah was found in the Co. Down index for 1866-1869."
   - "Arrival: at age 16, about 1884 (2019 article) vs an 1870 US census record attached on Find a Grave. If the article is right, the 1870 record is another Robert Hill."
+  - "The FamilySearch index to the Texas death certificate wrongly lists Sarah Sailes as his wife. The certificate image names Sarah Sailes as his mother's maiden name."
 open_questions:
   - "Order the full civil birth entry of Robert Sales, 9 Apr 1866, Bangor, from the Northern Ireland register office (GRONI). It would show whether a father was named and where Sarah lived."
   - A Belfast baptism record naming John Hill and Sarah Sailes; his arrival year (Find a Grave lists an 1870 US census record for him, which would mean he came as a small child).
 sources:
+  - fs-img-tx-death-robert-hill-1962
   - confessional-robert-hill-2019
   - rosdavies-sailes
   - fs-robert-sales-1866
@@ -67,5 +70,5 @@ sources:
 parents:
   father: john-hill-belfast
   mother: sarah-sailes
-  confidence: P
-  sources: [fs-tx-death-robert-hill-1962, fag-35949254]
+  confidence: C
+  sources: [fs-img-tx-death-robert-hill-1962, fag-35949254]

@@ -7,6 +7,7 @@ confidence: P
 also_known_as:
   - Maja Katarina
   - Maja Catharina
+  - Maja Catrina
   - Maja Catrina Gummesdotter
   - Maja Catharina Gudmundsdotter (1819 death register)
 birth:
@@ -29,6 +30,10 @@ facts:
     text: "Fryele A I/5 p. 14: wife Maja Catharina Gummesdotter, born 1797. She came from Tofteryd in 1817 (P)."
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1814]
+  - type: Household
+    text: "Fryele A I/7 p. 31, Mjöhult Norregård (C0021463_00041): wife Maja Catrina of Håkan Jönsson, with daughter Stina Cajsa born 1818 Fryele."
+    confidence: C
+    sources: [ra-fryele-ai7-p31-mjohult]
   - type: Death
     text: "Fryele A I/5, 1819–1823, p. 254: Maja Catharina Gummesdotter died in August 1819 (C). The same household note reads \"Död d. 4. aug. 1819\" (day 4 probable, P)."
     confidence: C
@@ -43,5 +48,5 @@ facts:
     sources: [ra-fryele-c3-1818-stina-cajsa]
 conflicts:
   - "Displayed death kept as Aug 1819 (C). The household book also gives 4 Aug 1819 (P). Death place is Mjöhult Norregård, Fryele."
-notes: "Probable mother (P) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819 at Mjöhult Norregård, Fryele. Came from Tofteryd in 1817 (P). Death register writes the patronymic Gudmundsdotter."
-sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina]
+notes: "Confirmed mother (C) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819 at Mjöhult Norregård, Fryele. Came from Tofteryd in 1817 (P). Death register writes the patronymic Gudmundsdotter. Fryele A I/7 p. 31 lists her as Maja Catrina, wife of Håkan Jönsson."
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina, ra-fryele-ai7-p31-mjohult]

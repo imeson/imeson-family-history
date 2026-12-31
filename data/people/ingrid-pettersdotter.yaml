@@ -6,22 +6,34 @@ living: false
 confidence: C
 also_known_as:
   - Ingrid Persdotter
+  - Ingrid Pärsdotter
 birth:
   place: Gränna, Jönköping, Sweden
   confidence: P
   sources: [ra-granna-c7-img99-anna]
 death:
   date: 16 Apr 1829
-  confidence: U
-  sources: [fs-L67G-F1L]
+  place: Mellby Skepparegård, Gränna landsförsamling, Jönköping, Sweden
+  confidence: C
+  sources: [ra-granna-c8-1829-ingrid]
+burial:
+  date: 26 Apr 1829
+  place: Gränna landsförsamling, Jönköping, Sweden
+  confidence: C
+  sources: [ra-granna-c8-1829-ingrid]
 spouses:
   - person: anders-parsson
 conflicts:
   - "Krister Sager's compiled tree writes Ingrid Persdotter; the Gränna C:7 birth entry for daughter Anna writes Pettersdotter. Per and Petter were used interchangeably; treated as the same woman (P)."
+  - "The 1829 Gränna death register writes Ingrid Pärsdotter."
 facts:
+  - type: Death register
+    text: "Gränna C/8 (C0021653_00435): widow Ingrid Pärsdotter on Mellby Skepparegård land, Gränna landsförsamling, died 16 Apr 1829, buried 26 Apr 1829, aged 71. The register spelling is Pärsdotter."
+    confidence: C
+    sources: [ra-granna-c8-1829-ingrid]
   - type: Compiled tree
     text: "Baptised 7 Jan 1752 in the FamilySearch tree."
     confidence: U
     sources: [fs-L67G-F1L]
-notes: "Confirmed mother (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry (wife of crofter Anders Pärsson of Lappatorpet)."
-sources: [ra-granna-c7-img99-anna, fs-L67G-F1L]
+notes: "Confirmed mother (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry (wife of crofter Anders Pärsson of Lappatorpet). Died 16 Apr 1829 and buried 26 Apr 1829, widow on Mellby Skepparegård land, Gränna landsförsamling, aged 71, recorded as Ingrid Pärsdotter (C)."
+sources: [ra-granna-c7-img99-anna, ra-granna-c8-1829-ingrid, fs-L67G-F1L]

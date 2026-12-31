@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sara-matthisdotter-haggestad
+name: Sara Matthisdotter
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: henrich-pehrsson-haggestad
+facts:
+  - type: Residence
+    text: "Of Häggestad, Vireda, Jönköping, Sweden, in 1736, when son Pehr was born."
+    confidence: C
+    sources: [ra-vireda-c2-1736-pehr]
+  - type: Baptism register (son)
+    text: "Named as mother — wife Sara Matthisdotter, with Henrich Pehrsson — on the Vireda C/2 baptism of Pehr, born 25 Jan 1736 and baptised 1 Feb 1736 at Häggestad. The entry reads \"Henrich Pehrssons och h. Sara Matthisdotters barn i Häggestad\"."
+    confidence: C
+    sources: [ra-vireda-c2-1736-pehr]
+notes: "Of Häggestad, Vireda. Wife of Henrich Pehrsson (C). Mother of Pehr Henricsson, born 25 Jan 1736 (C)."
+sources: [ra-vireda-c2-1736-pehr]
