@@ -4951,4 +4951,19 @@ sources:
   - id: family-memory-tony-mohr-2026
     title: "Family memory (Tony Mohr), 31 Dec 2026: triple-R reunion of the Radach, Roloff and Reuter families"
     type: oral
-
+  - id: fs-img-lancaster-river-brent-bond-register
+    title: "FamilySearch: Lancaster County, Virginia, Marriage Register 1715–1852, p. 64, image 66, Richard River and Margaret Brent, bond dated 1 October 1787"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-99XF-JFBG
+    type: record
+  - id: fs-img-lancaster-webb-attachment-return
+    title: "FamilySearch: Lancaster County, Virginia, Judgments 1787–1789, image 234, undated sheriff’s return naming Richard Riveer Junr in the John Webb Jr attachment"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-V5MS
+    type: record
+  - id: fs-img-lancaster-webb-attachment-writ
+    title: "FamilySearch: Lancaster County, Virginia, Judgments 1787–1789, image 235, Moses Sutton against John Webb Jr, writ apparently dated October 1777"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-VGNJ
+    type: record
+  - id: fs-img-lancaster-river-probate-contest
+    title: "FamilySearch: Lancaster County, Virginia, Order Book 18, image 91, Richard River and Peter River, contested probate of John River, 18 June 1787"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKJ-WSXR-G
+    type: record

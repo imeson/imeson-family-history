@@ -147,7 +147,8 @@ facts:
     sources: [fs-img-wilkes-lottery-dicey-riviere]
 conflicts:
   - "Displayed death remains 1816 (will abstract: signed 1 May 1816, probated 5 Nov 1816). Estate vouchers in the Georgia Virtual Vault compound record (p17154coll10/id/32271) were read as implying death between 12 Jul and 5 Nov 1815. Recheck the individual vouchers and the year in the clerk’s hand before settling this discrepancy."
-  - "Chester Horton Brent lists Margaret Brent’s marriage to Richard Riveer on 1 October 1787 (entry 112). The entry supplies neither Richard’s parents nor his death date. Check Lancaster marriage bonds (reel 354) and the fiduciary index (reel 57) for evidence identifying the groom."
+  - "Lancaster County’s marriage register, p. 64, lists Richard River and Margaret Brent, of lawful age. The ditto marks carry 1 October 1787 down from John Palmer’s row. This is the bond date. The security and witnesses column lists Thomas Hubbard, Charlett Brent and George Brent. Both parent columns are blank. Brent’s genealogy (entry 112) gives the same date. Neither entry identifies the groom as John’s executor or the Wilkes landowner. Seek the original bond on reel 354 for a signature and check the fiduciary index on reel 57 for Margaret or her children."
+  - "A Lancaster sheriff’s return (Judgments, image 234) appears to call the man holding John Webb Jr.’s effects Richard Riveer Junr. The adjoining writ (image 235) concerns Moses Sutton’s claim against John Webb Jr. and appears dated October 1777 despite the 1787–1789 folder label. The return itself is undated. Junior could distinguish local namesakes and does not establish a father’s name. The identity of this man with John’s son, the 1787 groom or the Georgia testator remains unverified."
   - "Probably two different men. A Revere family manuscript at the Mary Ball Memorial Library, as quoted by the Casey/Bryan family site (live page verified; quotes the manuscript without primary record citations), says John Riveer's son Richard married Margaret Brent in 1787, had children Charles, Molly and Sukey, and died before 1792 in Virginia. This Richard died in Wilkes Co., Georgia, in 1816. If the manuscript is right, he cannot be John's son Richard. The 1789 Wilkes deed also fits poorly with a man who married in Lancaster in 1787 and died there before 1792."
   - "Birth: about 1753 (FamilySearch tree) vs about 1767 or 1771 (other online trees). The later dates suit a 1796 marriage and children under age in 1816. But if he is the Richard who held land in Wilkes by April 1789, he was probably an adult then, born no later than about 1768, which argues against 1771."
   - "Widow's death: Dicey's displayed death remains about 1826 (FamilySearch tree, U), but the 4 Nov 1822 Court of Ordinary minute proves Richard's widow (life tenant of 270 acres) was already dead by that date (C)."
@@ -161,6 +162,9 @@ open_questions:
   - "The yearly returns of guardians Kaufman Gresham (for Thomas) and John M. West (for Francis), from 1827 on, and the final division of the estate after 1827 could name Milton. The guardian bonds are found; the returns are not."
 notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C). Georgia Virtual Vault loose estate file confirms Dicy and Holland as executors and Holland/Harbert proportionate-share receipts (C)."
 sources:
+  - fs-img-lancaster-river-brent-bond-register
+  - fs-img-lancaster-webb-attachment-return
+  - fs-img-lancaster-webb-attachment-writ
   - fs-img-wilkes-revier-return-1828
   - fs-img-wilkes-revier-return-1828-oath
   - fs-img-wilkes-lottery-dicey-riviere

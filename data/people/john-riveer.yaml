@@ -49,9 +49,9 @@ facts:
     confidence: P
     sources: [lancaster-riveer-will-1787]
   - type: Probate
-    text: "On 18 June 1787 Peter produced the will after a summons at Richard’s request. Richard, a named executor, sought probate and gave bond and security. This identifies John’s son in the Virginia proceedings but leaves his later residence open."
+    text: "On 18 June 1787 Peter produced the will after a summons at Richard’s request. Peter contested the will. After hearing the arguments, the court admitted the will and granted Richard a certificate for probate on bond. This identifies John’s son in the Virginia proceedings but leaves his later residence open."
     confidence: P
-    sources: [lancaster-riveer-will-1787]
+    sources: [lancaster-riveer-will-1787, fs-img-lancaster-river-probate-contest]
   - type: Estate
     text: "The division returned on 18 January 1790 placed the share of Bushrod’s orphans, John W. and Wyatt, in Peter’s hands. The middle name appears to read Wilks. A 1782 summons names Peter as administrator of Bushrod’s estate and a 1793 summons identifies him as the boys’ guardian. Richard received land separately, so his absence from the division of personal property cannot date his death."
     confidence: P
@@ -76,6 +76,7 @@ open_questions:
   - Wife's maiden name James is U (FamilySearch tree L8YQ-HF4).
 notes: "John’s will places him in Christ Church Parish. His birthplace remains unverified. The visually verified 1725 deeds place Peter Reviere Sr. in St. Mary's White Chapel Parish. The 1725 deed names John Reviere as second son (P for the father link pending the missing-generation question)."
 sources:
+  - fs-img-lancaster-river-probate-contest
   - lancaster-riveer-will-1787
   - lancaster-riveer-division-1790
   - lva-riveer-1782
