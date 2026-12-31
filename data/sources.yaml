@@ -4951,4 +4951,63 @@ sources:
   - id: family-memory-tony-mohr-2026
     title: "Family memory (Tony Mohr), 31 Dec 2026: triple-R reunion of the Radach, Roloff and Reuter families"
     type: oral
-
+  - id: fs-img-lancaster-river-brent-bond-register
+    title: "FamilySearch: Lancaster County, Virginia, Marriage Register 1715–1852, p. 64, image 66, Richard River and Margaret Brent, bond dated 1 October 1787"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-99XF-JFBG
+    type: record
+  - id: fs-img-lancaster-webb-attachment-return
+    title: "FamilySearch: Lancaster County, Virginia, Judgments 1787–1789, image 234, undated sheriff’s return naming Richard Riveer Junr in the John Webb Jr attachment"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-V5MS
+    type: record
+  - id: fs-img-lancaster-webb-attachment-writ
+    title: "FamilySearch: Lancaster County, Virginia, Judgments 1787–1789, image 235, Moses Sutton against John Webb Jr, writ apparently dated October 1777"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C374-VGNJ
+    type: record
+  - id: fs-img-lancaster-river-probate-contest
+    title: "FamilySearch: Lancaster County, Virginia, Order Book 18, image 91, Richard River and Peter River, contested probate of John River, 18 June 1787"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKJ-WSXR-G
+    type: record
+  - id: fs-img-lancaster-bushrod-guardian-1792
+    title: "FamilySearch: Lancaster County, Virginia, Court Bonds 1790–1799, image 20, Peter’s bond for John Wilks and Wyatt, October 1792"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-89PD-Y2D1
+    type: record
+  - id: fs-img-lancaster-john-wilks-deed-1799
+    title: "FamilySearch: Lancaster County, Virginia, Deed Book 23, p. 235, image 255, John Wilks River to William, 16 September 1799"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-6Y8G
+    type: record
+  - id: fs-img-lancaster-john-wilks-bounds-1799
+    title: "FamilySearch: Lancaster County, Virginia, Deed Book 23, p. 236, image 256, sixteen acres by Morattico Road"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-6YF3
+    type: record
+  - id: fs-img-lancaster-john-wilks-ack-1799
+    title: "FamilySearch: Lancaster County, Virginia, Deed Book 23, image 257, John W. Reveer acknowledgment"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-6YH4
+    type: record
+  - id: fs-img-lancaster-johnson-173
+    title: "FamilySearch: Lancaster County, Virginia, Deed Book 23, p. 173, image 193, Johnson Rever"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-6RT9
+    type: record
+  - id: fs-img-lancaster-johnson-363
+    title: "FamilySearch: Lancaster County, Virginia, Deed Book 23, p. 363, image 383, conveyance to Thomas of the late Johnson’s land"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9PF-6T2V
+    type: record
+  - id: fs-img-wilkes-revier-schooling
+    title: "FamilySearch: Wilkes County, Georgia, estate returns, image 124, Richard’s estate, item 8, schooling"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-TF61
+    type: record
+  - id: fs-img-wilkes-revier-maintenance
+    title: "FamilySearch: Wilkes County, Georgia, estate returns, image 166, family support, 2 November 1818"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93L-TFPL
+    type: record
+  - id: fs-img-wilkes-west-sale-heading
+    title: "FamilySearch: Wilkes County, Georgia, John M. West estate sale, 15 November 1831, image 11"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-893L-5984
+    type: record
+  - id: fs-img-wilkes-west-sale-holland
+    title: "FamilySearch: Wilkes County, Georgia, John M. West sale continuation, image 12, Holland Revier and David Cooper"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93L-59FJ
+    type: record
+  - id: fs-img-wilkes-revier-return-1827
+    title: "FamilySearch: Wilkes County, Georgia, Holland’s return for Richard’s estate, February 1827, image 365"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93L-T9QH-S
+    type: record
