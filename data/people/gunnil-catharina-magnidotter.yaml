@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gunnil-catharina-magnidotter
+name: Gunnil (Gunilla) Catharina Magnidotter
+sex: F
+living: false
+confidence: P
+also_known_as:
+  - Gunilla Catharina Magnidotter
+  - "Gunnil Cath: Magnidotter"
+  - "Gunilla Cath. Magnid."
+birth:
+  date: "1760"
+  confidence: P
+  sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
+spouses:
+  - person: gudmund-carlsson-norra-ryd
+facts:
+  - type: Birth
+    text: "Household books give birth year 1760. Tofteryd A I/10 (1815–1819), Norra Ryd p. 46, writes 23 Oct 1760 (P). Birthplace is not stated."
+    confidence: P
+    sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
+  - type: Residence
+    text: Resident of Norra Ryd, Tofteryd, Jönköping, Sweden, 1793–1819.
+    confidence: C
+    sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
+  - type: Baptism register (daughter)
+    text: "Named as mother — \"hustru Gunnil Catharina Magnidotter\" — with Soldat Gudmund Carlsson, on the 1797 Tofteryd C I/3 baptism of Maria Catharina at Norra Ryd."
+    confidence: P
+    sources: [ra-tofteryd-c3-1797-maria-catharina]
+  - type: Household
+    text: "Tofteryd household books A I/6, A I/8, A I/9 and A I/10, Norra Ryd: wife of Gudmund Carlsson (b. 23 Jun 1758), with children listed in the books only (no separate person pages for the siblings): Magnus b. 1786 (19 Apr per A I/9 and A I/10; A I/6 reads 17 Apr), Christina Magdalena b. 25 Dec 1788, Gustaf b. 26 Feb 1791, Maria Catharina b. 23 Jul 1793 (marked dead), Maria Catharina b. 2 May 1797, Inga Lisa b. 1799 (15 Nov or 15 Feb; A I/9 reads 1794?), Johanna b. 16 May 1802."
+    confidence: P
+    sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
+notes: "Of Norra Ryd, Tofteryd. Also known as Gunilla Catharina Magnidotter. Wife of Gudmund Carlsson (P). Probable mother of Maja Catharina Gummesdotter / Gudmundsdotter, born 1797 (P). Birth year 1760 from the household books (P); A I/10 gives 23 Oct. Children other than Maja Catharina (b. 1797) are named in the household books only — no separate person pages."
+sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd, ra-tofteryd-c3-1797-maria-catharina]

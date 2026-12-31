@@ -4,6 +4,10 @@ name: Jöns Andersson
 sex: M
 living: false
 confidence: C
+birth:
+  date: "1753"
+  confidence: P
+  sources: [ra-fryele-ai4-mjohult-norregard]
 spouses:
   - person: cajsa-persdotter-mjohult
 facts:
@@ -15,5 +19,23 @@ facts:
     text: "Named as father — Jöns Andersson, with Cajsa Persdotter — on the Fryele C/3 baptism of Håkan, born 5 Jun 1791 and baptised 8 Jun 1791 at Mjöhult."
     confidence: C
     sources: [ra-fryele-c3-1791-hakan]
-notes: "Of Mjöhult, Fryele. Husband of Cajsa Persdotter (C). Father of Håkan Jönsson, born 5 Jun 1791 (C)."
-sources: [ra-fryele-c3-1791-hakan]
+  - type: Marriage
+    text: "Marriage 14 Nov 1787, Fryele: \"Nº 5. den 14 Nov: vigdes drängen Jöns Andersson från B… i Nydahla samt Enkm: Cajsa Persdotter i Mjöhult\" — the farmhand Jöns Andersson from a farm beginning \"B…\" in Nydala parish married the widow Cajsa Persdotter of Mjöhult (P; farm name unresolved)."
+    confidence: P
+    sources: [ra-fryele-c3-1787-jons-cajsa]
+  - type: Origin
+    text: Origin Nydala parish (P), from the 1787 Fryele marriage entry.
+    confidence: P
+    sources: [ra-fryele-c3-1787-jons-cajsa]
+  - type: Household
+    text: "Fryele A I/4 p. 7, Mjöhult Norregård: Jöns Andersson b. 1753, wife Cathrina b. 1750, son Anders b. 1782, son Håkan b. 5 Jun 1791. No birthplace written."
+    confidence: P
+    sources: [ra-fryele-ai4-mjohult-norregard]
+  - type: Household
+    text: "Anders b. 1782 predates the 1787 marriage and is probably Cajsa's son by her first marriage (U). No person file for Anders."
+    confidence: U
+    sources: [ra-fryele-ai4-mjohult-norregard, ra-fryele-c3-1787-jons-cajsa]
+open_questions:
+  - Resolve the farm name beginning "B…" in Nydala parish on the 14 Nov 1787 Fryele marriage.
+notes: "Of Mjöhult, Fryele. Husband of Cajsa Persdotter (C). Father of Håkan Jönsson, born 5 Jun 1791 (C). Birth year 1753 from Fryele A I/4 Mjöhult Norregård (P); no birthplace written. Married the widow Cajsa Persdotter on 14 Nov 1787 in Fryele (P); origin Nydala parish (P). Household also lists Anders b. 1782, probably Cajsa's son by a first marriage (U) — no person file for Anders."
+sources: [ra-fryele-c3-1791-hakan, ra-fryele-c3-1787-jons-cajsa, ra-fryele-ai4-mjohult-norregard]
