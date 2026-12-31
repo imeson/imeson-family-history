@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabet-larsdotter-skog-1684
+name: Elisabet Larsdotter (Skog) Bastubacka
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1684"
+  confidence: P
+  sources: [fs-L4BZ-ZGD]
+death:
+  date: "1727"
+  confidence: P
+  sources: [fs-L4BZ-ZGD]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L4BZ-ZGD]

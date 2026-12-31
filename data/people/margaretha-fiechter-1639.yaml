@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-fiechter-1639
+name: Margaretha (Fiechter) Staiger
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1639"
+  confidence: P
+  sources: [fs-K46B-B97]
+parents:
+  father: hans-fiechter-1605
+  confidence: P
+  sources: [fs-K46B-B97]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K46B-B97]

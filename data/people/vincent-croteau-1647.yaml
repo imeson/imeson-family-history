@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: vincent-croteau-1647
+name: Vincent Croteau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [fs-PJ16-NCM]
+death:
+  date: "1709"
+  confidence: P
+  sources: [fs-PJ16-NCM]
+spouses:
+  - person: jeanne-godequin-1648
+    marriage:
+      date: 22 Sep 1669
+      place: Québec
+      confidence: P
+      sources: [fs-LV7G-5JV]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-PJ16-NCM]

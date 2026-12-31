@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: noel-cote-1672
+name: Noël Côté
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1672"
+  confidence: P
+  sources: [fs-LB49-93R]
+death:
+  date: "1701"
+  confidence: P
+  sources: [fs-LB49-93R]
+parents:
+  father: jean-cote-1644
+  mother: anne-couture-1652
+  confidence: P
+  sources: [fs-LB49-93R]
+spouses:
+  - person: marie-madeleine-drouin-1680
+    marriage:
+      date: 28 Feb 1696
+      place: Sainte-Famille, Île d'Orléans, Quebec
+      confidence: P
+      sources: [fs-L6XX-XKZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LB49-93R]

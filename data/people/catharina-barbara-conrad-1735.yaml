@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharina-barbara-conrad-1735
+name: Catharina Barbara (Conrad) Finck
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1735"
+  confidence: P
+  sources: [fs-GH26-FHZ]
+parents:
+  father: georg-friedrich-conrad-1710
+  mother: margarethe-seibold-1714
+  confidence: P
+  sources: [fs-GH26-FHZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GH26-FHZ]

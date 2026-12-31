@@ -13,6 +13,11 @@ death:
   date: 12 Jun 1794
   confidence: P
   sources: [zimbelmann-neipp]
+parents:
+  father: michel-neipp-1680
+  mother: elisabetha-barho-1684
+  confidence: P
+  sources: [fs-KD3H-8VZ]
 spouses:
   - person: anna-hanssmann
     marriage:
@@ -21,4 +26,4 @@ spouses:
       confidence: P
       sources: [zimbelmann-neipp]
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-neipp]
+sources: [zimbelmann-neipp, fs-KD3H-8VZ]

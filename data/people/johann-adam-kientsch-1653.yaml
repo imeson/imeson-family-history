@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-adam-kientsch-1653
+name: Johann Adam Kientsch
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1653"
+  confidence: P
+  sources: [fs-LHYR-XLG]
+death:
+  date: "1713"
+  confidence: P
+  sources: [fs-LHYR-XLG]
+parents:
+  father: christoph-kientsch-1616
+  mother: anna-catharina-mueller-1615
+  confidence: P
+  sources: [fs-LHYR-XLG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHYR-XLG]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margreta-jakobsdotter-1699
+name: Margreta (Jakobsdotter) Nikula
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1699"
+  confidence: P
+  sources: [fs-P7H2-8SN]
+death:
+  date: "1764"
+  confidence: P
+  sources: [fs-P7H2-8SN]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-P7H2-8SN]

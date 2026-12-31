@@ -12,6 +12,11 @@ death:
   date: 30 Sep 1747
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: jacob-heinzelmann-1648
+  mother: anna-maria-kraemer-1652
+  confidence: P
+  sources: [fs-L7F4-J4G]
 spouses:
   - person: bartholomaeus-widmer
-sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart, fs-L7F4-J4G]

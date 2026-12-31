@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: luc-sauve-1774
+name: Luc Sauvé dit Laplante
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1774"
+  confidence: P
+  sources: [fs-LBRL-8QD]
+death:
+  date: "1849"
+  confidence: P
+  sources: [fs-LBRL-8QD]
+parents:
+  father: pierre-sauve-1739
+  mother: francoise-agathe-mallet-1747
+  confidence: P
+  sources: [fs-LBRL-8QD]
+spouses:
+  - person: pelagie-rocbrune-1780
+    marriage:
+      date: 23 Nov 1801
+      place: Vaudreuil, Quebec
+      confidence: P
+      sources: [fs-GNK2-G8L]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LBRL-8QD]

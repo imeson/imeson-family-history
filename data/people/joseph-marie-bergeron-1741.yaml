@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-marie-bergeron-1741
+name: Joseph Marie Bergeron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1741"
+  confidence: P
+  sources: [fs-L2R7-87F]
+death:
+  date: "1815"
+  confidence: P
+  sources: [fs-L2R7-87F]
+parents:
+  father: jean-baptiste-bergeron-1704
+  mother: marie-angelique-croteau-1708
+  confidence: P
+  sources: [fs-L2R7-87F]
+spouses:
+  - person: marie-marthe-cote-1749
+    marriage:
+      date: 3 Feb 1766
+      place: Saint-Antoine-de-Tilly, Quebec
+      confidence: P
+      sources: [fs-93V8-LFZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2R7-87F]

@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-jakob-jauss-1684
+name: Johann Jakob Jauss
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1684"
+  confidence: P
+  sources: [fs-9KLP-58N]
+spouses:
+  - person: anna-maria-schaefer-1686
+    marriage:
+      date: 9 Oct 1708
+      confidence: P
+      sources: [fs-27SD-9DF]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9KLP-58N]

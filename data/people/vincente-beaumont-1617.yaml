@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: vincente-beaumont-1617
+name: Vincente (Beaumont) Paquet
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1617"
+  confidence: P
+  sources: [nosorigines-ped-25982]
+death:
+  date: "1658"
+  confidence: P
+  sources: [nosorigines-ped-25982]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-25982]

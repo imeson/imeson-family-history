@@ -7,7 +7,7 @@
   var params = new URLSearchParams(location.search);
   var mode = localStorage.getItem('fh-mode') || 'compact';
   var regionEls = [], T = { x: 0, y: 0, k: 1 }, bounds = null, cards = {}, highlighted = null, highlightedK = null;
-  var MINK = 0.02, MAXK = 2.5;
+  var MINK = 0.005, MAXK = 2.5;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function apply() {

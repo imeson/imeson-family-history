@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-crete-1626
+name: Jean Crête
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1626"
+  confidence: P
+  sources: [nosorigines-ped-471258]
+death:
+  date: "1717"
+  confidence: P
+  sources: [nosorigines-ped-471258]
+parents:
+  father: antoine-crete-1592
+  mother: jeanne-legrand-1595
+  confidence: P
+  sources: [nosorigines-ped-16816]
+spouses:
+  - person: marguerite-gaulin-1627
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-471258, nosorigines-ped-16816]

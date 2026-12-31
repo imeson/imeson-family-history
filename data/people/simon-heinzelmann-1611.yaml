@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simon-heinzelmann-1611
+name: Simon Heinzelmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1611"
+  confidence: P
+  sources: [fs-K8F3-59Y]
+death:
+  date: "1684"
+  confidence: P
+  sources: [fs-K8F3-59Y]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K8F3-59Y]

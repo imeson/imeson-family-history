@@ -12,8 +12,13 @@ death:
   date: "1747"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: francois-barbeau-1651
+  mother: marie-marguerite-hedouin-1655
+  confidence: P
+  sources: [nosorigines-ped-39566]
 spouses:
   - person: marie-anne-bisson-1688
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-39566]

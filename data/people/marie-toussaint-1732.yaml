@@ -12,6 +12,11 @@ death:
   date: "1775"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: jean-toussaint-1696
+  mother: suzanne-mimaux-1700
+  confidence: P
+  sources: [nosorigines-ped-38874]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-38874]

@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacobina-schmidt
+name: Jacobina (Schmidt) Neuwirth
+sex: F
+living: false
+confidence: P
+parents:
+  father: hans-georg-schmid
+  confidence: P
+  sources: [fs-L4S2-BKM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L4S2-BKM]

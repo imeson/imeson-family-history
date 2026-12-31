@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-morel-1670
+name: Anne (Morel) Tiers
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1670"
+  confidence: P
+  sources: [fs-2XG7-4SK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-2XG7-4SK]

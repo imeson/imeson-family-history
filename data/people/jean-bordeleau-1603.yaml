@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-bordeleau-1603
+name: Jean Bordeleau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1603"
+  confidence: P
+  sources: [fs-GXLN-6BY]
+death:
+  date: "1669"
+  confidence: P
+  sources: [fs-GXLN-6BY]
+spouses:
+  - person: marie-villain-1602
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GXLN-6BY]

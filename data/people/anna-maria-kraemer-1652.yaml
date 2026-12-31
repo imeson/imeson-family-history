@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-kraemer-1652
+name: Anna Maria (Krämer) Heinzelmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1652"
+  confidence: P
+  sources: [fs-KFDQ-N8T]
+death:
+  date: "1714"
+  confidence: P
+  sources: [fs-KFDQ-N8T]
+parents:
+  father: wilhelm-kraemer-1620
+  mother: anna-brinkmann-1616
+  confidence: P
+  sources: [fs-KFDQ-N8T]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KFDQ-N8T]

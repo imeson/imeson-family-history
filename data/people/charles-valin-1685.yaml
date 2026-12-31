@@ -12,8 +12,13 @@ death:
   date: "1744"
   confidence: P
   sources: [nosorigines-ped-raiche]
+parents:
+  father: nicolas-valin-1646
+  mother: anne-trut-1664
+  confidence: P
+  sources: [nosorigines-ped-662834]
 spouses:
   - person: therese-turcot-1695
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche]
+sources: [nosorigines-ped-raiche, nosorigines-ped-662834]

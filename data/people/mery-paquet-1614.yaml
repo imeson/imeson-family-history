@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mery-paquet-1614
+name: Méry Paquet
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1614"
+  confidence: P
+  sources: [nosorigines-ped-25982]
+spouses:
+  - person: vincente-beaumont-1617
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-25982]

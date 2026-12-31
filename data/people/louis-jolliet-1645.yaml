@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-jolliet-1645
+name: Louis Jolliet
+sex: M
+living: false
+confidence: P
+birth:
+  date: about Sep 1645
+  place: Québec
+  confidence: P
+  sources: [nosorigines-ped-771166, dcb-jolliet]
+death:
+  date: "1700"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+parents:
+  father: jean-jolliet
+  mother: marie-dabancourt
+  confidence: P
+  sources: [dcb-jolliet]
+spouses:
+  - person: claire-francoise-bissot-1656
+    marriage:
+      date: 7 Oct 1675
+      place: Québec
+      confidence: P
+      sources: [dcb-jolliet]
+notes: "The explorer who travelled the Mississippi with Father Marquette in 1673. Baptised at Québec on 21 Sep 1645 and died in 1700 (Dictionary of Canadian Biography, which confirms his wife but names none of his children). The descent through his son Charles rests on the NosOrigines chart. From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771166, dcb-jolliet]

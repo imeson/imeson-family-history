@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-philipp-banschbacher-1645
+name: Hans Philipp Banschbacher
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1645"
+  confidence: P
+  sources: [fs-MSKC-XCF]
+spouses:
+  - person: maria-barbara-schuetz-1646
+    marriage:
+      date: 14 Jan 1668
+      confidence: P
+      sources: [fs-KPWR-XL2]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MSKC-XCF]

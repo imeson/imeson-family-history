@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-martin-1608
+name: Anne (Martin) Côté
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1608"
+  confidence: P
+  sources: [nosorigines-ped-206608]
+death:
+  date: "1684"
+  confidence: P
+  sources: [nosorigines-ped-206608]
+notes: "The Dictionary of Canadian Biography says she was probably not a daughter of Abraham Martin, so no parents are given. From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-206608, dcb-martin]

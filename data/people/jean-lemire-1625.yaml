@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-lemire-1625
+name: Jean Lemire
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1625"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+death:
+  date: "1684"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+spouses:
+  - person: louise-marsolet-1640
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771167]

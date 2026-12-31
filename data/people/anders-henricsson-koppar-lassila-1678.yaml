@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anders-henricsson-koppar-lassila-1678
+name: Anders Henricsson Koppar-Lassila
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1678"
+  confidence: P
+  sources: [fs-GSFC-LZ1]
+death:
+  date: "1762"
+  confidence: P
+  sources: [fs-GSFC-LZ1]
+spouses:
+  - person: lisa-henrichsdotter-1668
+    marriage:
+      date: 26 Dec 1700
+      confidence: P
+      sources: [fs-LZKL-418]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GSFC-LZ1]

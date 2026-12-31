@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-belanger-1668
+name: Charles Bélanger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1668"
+  confidence: P
+  sources: [nosorigines-ped-30269]
+parents:
+  father: charles-belanger-1640
+  mother: barbe-delphine-cloutier-1650
+  confidence: P
+  sources: [nosorigines-ped-30269]
+spouses:
+  - person: genevieve-gagnon-1674
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30269]

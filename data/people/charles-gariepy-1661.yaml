@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charles-gariepy-1661
+name: Charles Gariépy
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1661"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+death:
+  date: "1737"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+parents:
+  father: francois-gariepy-1630
+  mother: marie-oudin-1641
+  confidence: P
+  sources: [nosorigines-ped-740373]
+spouses:
+  - person: marie-anne-cloutier-1664
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-740373]

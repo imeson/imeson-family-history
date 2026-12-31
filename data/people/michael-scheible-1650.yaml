@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michael-scheible-1650
+name: Michael Scheible
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1650"
+  confidence: P
+  sources: [fs-LZKP-W9N]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZKP-W9N]

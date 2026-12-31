@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-noerrlinger-1591
+name: Maria (Nörrlinger) Frank
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1591"
+  confidence: P
+  sources: [fs-P361-S94]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-P361-S94]

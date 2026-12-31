@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andre-bergeron-1642
+name: André Bergeron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1642"
+  confidence: P
+  sources: [fs-L2F7-RD2]
+death:
+  date: "1712"
+  confidence: P
+  sources: [fs-L2F7-RD2]
+parents:
+  father: pierre-bergeron-1606
+  mother: catherine-marchand-1622
+  confidence: P
+  sources: [fs-L2F7-RD2]
+spouses:
+  - person: marguerite-dumais-1659
+    marriage:
+      date: 9 Jul 1673
+      place: Québec
+      confidence: P
+      sources: [fs-LZD7-8LW]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2F7-RD2]

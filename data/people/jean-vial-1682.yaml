@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-vial-1682
+name: Jean Vial
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1682"
+  confidence: P
+  sources: [fs-2WNJ-P3Y]
+parents:
+  father: george-vial-1660
+  confidence: P
+  sources: [fs-2WNJ-P3Y]
+spouses:
+  - person: catherine-vasserot-1674
+    marriage:
+      date: "1706"
+      place: Dürrmenz, Württemberg
+      confidence: P
+      sources: [fs-27C3-6S5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-2WNJ-P3Y]

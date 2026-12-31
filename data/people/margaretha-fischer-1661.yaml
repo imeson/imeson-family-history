@@ -14,7 +14,11 @@ death:
   place: Trossingen, Württemberg
   confidence: P
   sources: [zimbelmann-christian-irion]
+parents:
+  father: michel-fischer-1632
+  confidence: P
+  sources: [fs-LBPY-SNT]
 spouses:
   - person: christian-irion-1656
 notes: "From published compilations; not checked against the church registers."
-sources: [zimbelmann-christian-irion, egf-irion-ancestors]
+sources: [zimbelmann-christian-irion, egf-irion-ancestors, fs-LBPY-SNT]

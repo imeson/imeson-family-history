@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-margaretha-weissenburger-1722
+name: Maria Margaretha (Weißenburger) Welcker
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1722"
+  confidence: P
+  sources: [fs-GZNW-GCZ]
+death:
+  date: "1762"
+  confidence: P
+  sources: [fs-GZNW-GCZ]
+parents:
+  father: johann-georg-jacob-weissenburger-1693
+  mother: margaretha-huell-1685
+  confidence: P
+  sources: [fs-GZNW-GCZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GZNW-GCZ]

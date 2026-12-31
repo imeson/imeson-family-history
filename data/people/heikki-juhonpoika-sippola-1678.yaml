@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: heikki-juhonpoika-sippola-1678
+name: Heikki Juhonpoika Sippola
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1678"
+  confidence: P
+  sources: [fs-9DYX-DJH]
+death:
+  date: "1748"
+  confidence: P
+  sources: [fs-9DYX-DJH]
+spouses:
+  - person: susanna-gustavsdotter-1684
+    marriage:
+      date: about 1703
+      confidence: P
+      sources: [fs-GS9D-L6C]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9DYX-DJH]

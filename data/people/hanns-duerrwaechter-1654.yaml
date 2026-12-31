@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hanns-duerrwaechter-1654
+name: Hanns Dürrwächter
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1654"
+  confidence: P
+  sources: [fs-L5K4-5VQ]
+death:
+  date: "1694"
+  confidence: P
+  sources: [fs-L5K4-5VQ]
+spouses:
+  - person: anna-barbara-rubens-1655
+    marriage:
+      date: about 1678
+      confidence: P
+      sources: [fs-LT89-KCM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5K4-5VQ]

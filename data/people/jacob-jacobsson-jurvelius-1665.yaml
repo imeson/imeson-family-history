@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-jacobsson-jurvelius-1665
+name: Jacob Jacobsson Jurvelius
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1665"
+  confidence: P
+  sources: [fs-K2FF-GTF]
+death:
+  date: "1731"
+  confidence: P
+  sources: [fs-K2FF-GTF]
+parents:
+  father: jacob-jurvelius-1630
+  mother: rachel-bertilsdotter-1630
+  confidence: P
+  sources: [fs-K2FF-GTF]
+spouses:
+  - person: carin-baldt
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K2FF-GTF]

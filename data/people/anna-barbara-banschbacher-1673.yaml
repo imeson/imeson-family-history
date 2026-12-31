@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-barbara-banschbacher-1673
+name: Anna Barbara (Banschbacher) Vogler
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [fs-KPWR-XL2]
+death:
+  date: "1737"
+  confidence: P
+  sources: [fs-KPWR-XL2]
+parents:
+  father: hans-philipp-banschbacher-1645
+  mother: maria-barbara-schuetz-1646
+  confidence: P
+  sources: [fs-KPWR-XL2]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KPWR-XL2]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: abraham-martin-1589
+name: Abraham Martin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1589"
+  confidence: P
+  sources: [nosorigines-ped-30269]
+death:
+  date: 8 Sep 1664
+  place: Québec
+  confidence: P
+  sources: [nosorigines-ped-30269, dcb-martin]
+spouses:
+  - person: marguerite-langlois-1602
+notes: "A pilot at Québec. The Plains of Abraham are presumed to be named after him (Dictionary of Canadian Biography). From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30269, dcb-martin]

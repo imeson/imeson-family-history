@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-pelletier-1627
+name: Jean Pelletier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1627"
+  confidence: P
+  sources: [nosorigines-ped-45464]
+death:
+  date: "1698"
+  confidence: P
+  sources: [nosorigines-ped-45464]
+spouses:
+  - person: anne-langlois-1637
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-45464]

@@ -12,6 +12,11 @@ death:
   date: "1756"
   confidence: P
   sources: [nosorigines-ped-poirier]
+parents:
+  father: jean-baptiste-moreau-1669
+  mother: marie-anne-rodrigue-1673
+  confidence: P
+  sources: [nosorigines-ped-788109]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+sources: [nosorigines-ped-poirier, nosorigines-ped-788109]

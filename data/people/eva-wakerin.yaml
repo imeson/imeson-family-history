@@ -4,7 +4,20 @@ name: "Eva (Wakerin) Kübler"
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1703"
+  confidence: P
+  sources: [fs-9V1K-S1S]
+burial:
+  date: 10 Dec 1778
+  confidence: P
+  sources: [fs-9V1K-S1S]
+parents:
+  father: christian-wacker
+  mother: ursula-klenck-1663
+  confidence: P
+  sources: [fs-9V1K-S1S]
 spouses:
   - person: hans-georg-kuebler
 notes: "Named as mother of Barbara Kübler in one compiled tree. The ending -in is the old feminine form, so the family name may be Waker or Wacker."
-sources: [zim-f66970, pfeifle-sinkbeil-book]
+sources: [zim-f66970, pfeifle-sinkbeil-book, fs-9V1K-S1S]

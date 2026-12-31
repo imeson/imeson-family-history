@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillemette-hebert
+name: Guillemette (Hébert) Couillard
+sex: F
+living: false
+confidence: P
+parents:
+  father: louis-hebert-1575
+  mother: marie-rollet
+  confidence: P
+  sources: [dcb-hebert]
+notes: "From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-couillard, dcb-hebert]

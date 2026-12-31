@@ -12,8 +12,13 @@ death:
   date: "1753"
   confidence: P
   sources: [nosorigines-ped-raiche]
+parents:
+  father: jacques-voyer-1655
+  mother: jeanne-routhier-1666
+  confidence: P
+  sources: [nosorigines-ped-662833]
 spouses:
   - person: marie-therese-renaud-1689
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-raiche]
+sources: [nosorigines-ped-raiche, nosorigines-ped-662833]

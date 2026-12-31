@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: edme-aime-moreau-1681
+name: Edmé-Aimé Moreau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1681"
+  confidence: P
+  sources: [nosorigines-ped-50060]
+death:
+  date: "1754"
+  confidence: P
+  sources: [nosorigines-ped-50060]
+spouses:
+  - person: francoise-forestier-1685
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-50060]

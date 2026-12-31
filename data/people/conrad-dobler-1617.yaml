@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: conrad-dobler-1617
+name: Conrad Dobler
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1617"
+  confidence: P
+  sources: [fs-9KX5-P2K]
+death:
+  date: "1705"
+  confidence: P
+  sources: [fs-9KX5-P2K]
+spouses:
+  - person: barbara-daucher-1620
+    marriage:
+      date: 25 Jul 1643
+      place: Hegnach, Württemberg
+      confidence: P
+      sources: [fs-LHNQ-ZCG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9KX5-P2K]

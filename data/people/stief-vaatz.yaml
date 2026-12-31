@@ -12,6 +12,11 @@ birth:
   confidence: U
   sources:
     - zim-f96221
+parents:
+  father: christian-stief
+  mother: hanna-reinhardt
+  confidence: P
+  sources: [fs-G24J-DHH]
 spouses:
   - person: friedrich-vaatz
 facts:
@@ -26,4 +31,4 @@ facts:
 conflicts:
   - First name Katharina (Stumpp) vs Maria (Zimbelmann) vs Martha Katharine (Koblenz EWZ ancestor card for another descendant).
 notes: "Display name uses Martha Katharine from the Koblenz card (P). A possible brother of Karolina, Friedrich Vaatz b. 20 Feb 1820 Neuplatendorf, m. Karoline Leitz 15 Feb 1844 Prischib, appears on a card carrying that ancestor note (U); not added as a separate person until confirmed."
-sources: [zim-f96221, o3-bess-koblenz-kloest]
+sources: [zim-f96221, o3-bess-koblenz-kloest, fs-G24J-DHH]

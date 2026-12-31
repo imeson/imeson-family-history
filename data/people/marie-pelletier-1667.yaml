@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-pelletier-1667
+name: Marie (Pelletier) Gerbert
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1667"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+death:
+  date: "1725"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+parents:
+  father: jean-pelletier-1627
+  mother: anne-langlois-1637
+  confidence: P
+  sources: [nosorigines-ped-206609]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-206609]

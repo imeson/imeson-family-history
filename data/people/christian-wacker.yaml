@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-wacker
+name: Christian Wacker
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: ursula-klenck-1663
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LBRK-PZS]

@@ -12,6 +12,11 @@ death:
   date: "1787"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: ambroise-trudel-1708
+  mother: angelique-therese-parent-1713
+  confidence: P
+  sources: [nosorigines-ped-835143]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-835143]

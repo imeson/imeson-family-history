@@ -8,8 +8,13 @@ birth:
   date: "1685"
   confidence: P
   sources: [nosorigines-ped-poirier]
+parents:
+  father: jean-desrosiers-1657
+  mother: francoise-petronille-dandonneau-1665
+  confidence: P
+  sources: [nosorigines-ped-788109]
 spouses:
   - person: marie-anne-jeanne-moreau-1699
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+sources: [nosorigines-ped-poirier, nosorigines-ped-788109]

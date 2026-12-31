@@ -4,7 +4,27 @@ name: Johannes Ochner
 sex: M
 living: false
 confidence: P
+birth:
+  date: 6 Oct 1728
+  place: Dennach, Württemberg
+  confidence: P
+  sources: [fs-LBGZ-MMT]
+death:
+  date: 31 Mar 1796
+  confidence: P
+  sources: [fs-LBGZ-MMT]
+parents:
+  father: matthaeus-ochner-1691
+  mother: margaretha-faas-1698
+  confidence: P
+  sources: [fs-LBGZ-MMT]
 spouses:
   - person: anna-maria-mitschele
+    marriage:
+      date: 2 Nov 1757
+      place: Feldrennach, Württemberg
+      confidence: P
+      sources: [fs-LBGZ-MMT]
 sources:
   - zim-f73963
+  - fs-LBGZ-MMT

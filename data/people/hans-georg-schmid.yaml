@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-georg-schmid
+name: Hans Georg Schmid
+sex: M
+living: false
+confidence: P
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-M6MV-K3T]

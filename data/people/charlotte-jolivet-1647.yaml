@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: charlotte-jolivet-1647
+name: Charlotte (Jolivet) Girardin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [fs-PMML-X7P]
+death:
+  date: "1689"
+  confidence: P
+  sources: [fs-PMML-X7P]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-PMML-X7P]

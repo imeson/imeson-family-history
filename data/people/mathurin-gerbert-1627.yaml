@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mathurin-gerbert-1627
+name: Mathurin Gerbert
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1627"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+death:
+  date: "1687"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+spouses:
+  - person: elisabeth-isabelle-targer-1634
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-206609]

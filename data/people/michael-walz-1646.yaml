@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michael-walz-1646
+name: Michael Walz
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1646"
+  confidence: P
+  sources: [fs-LKQD-S2H]
+death:
+  date: "1714"
+  confidence: P
+  sources: [fs-LKQD-S2H]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LKQD-S2H]

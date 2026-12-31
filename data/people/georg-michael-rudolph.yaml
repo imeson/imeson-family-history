@@ -4,7 +4,25 @@ name: Georg Michael Rudolph
 sex: M
 living: false
 confidence: P
+birth:
+  date: 3 Jul 1762
+  confidence: P
+  sources: [fs-L4S2-1QT]
+death:
+  date: 25 Mar 1819
+  confidence: P
+  sources: [fs-L4S2-1QT]
+parents:
+  father: johann-andreas-rudolph-1724
+  mother: christina-catharina-vogler-1729
+  confidence: P
+  sources: [fs-L4S2-1QT]
 spouses:
   - person: katharina-neuwirth
+    marriage:
+      date: 5 Feb 1788
+      confidence: P
+      sources: [fs-L4S2-1QT]
 sources:
   - zim-f75165
+  - fs-L4S2-1QT

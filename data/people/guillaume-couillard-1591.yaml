@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-couillard-1591
+name: Guillaume Couillard de Lespinay
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1591
+  confidence: P
+  sources: [dcb-couillard]
+death:
+  date: 4 Mar 1663
+  place: Québec
+  confidence: P
+  sources: [dcb-couillard]
+spouses:
+  - person: guillemette-hebert
+    marriage:
+      date: about 26 Aug 1621
+      place: Québec
+      confidence: P
+      sources: [dcb-couillard]
+notes: "Carpenter, seaman and caulker. One revision of his biography has him baptised at Saint-Servan (Saint-Malo) on 11 Oct 1588. His parents are given differently in two versions of it, so they are not linked. From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-couillard]

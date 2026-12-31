@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: theodorus-voegelein-1652
+name: Theodorus Vögelein
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1652"
+  confidence: P
+  sources: [fs-KLZ1-X8H]
+death:
+  date: "1731"
+  confidence: P
+  sources: [fs-KLZ1-X8H]
+parents:
+  father: hans-vogler-1626
+  confidence: P
+  sources: [fs-KLZ1-X8H]
+spouses:
+  - person: anna-katharina-funk-1682
+    marriage:
+      date: 31 Aug 1703
+      confidence: P
+      sources: [fs-GZZ4-QQ7]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KLZ1-X8H]

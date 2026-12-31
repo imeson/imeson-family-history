@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-bourgery-1620
+name: Jean-Baptiste Bourgery
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1620"
+  confidence: P
+  sources: [nosorigines-ped-50059]
+death:
+  date: "1657"
+  confidence: P
+  sources: [nosorigines-ped-50059]
+spouses:
+  - person: marie-gendre-1621
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-50059]

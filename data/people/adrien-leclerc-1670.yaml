@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adrien-leclerc-1670
+name: Adrien Leclerc
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1670"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+death:
+  date: "1746"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+parents:
+  father: jean-leclerc-1635
+  mother: marie-blanquet-1631
+  confidence: P
+  sources: [nosorigines-ped-30278]
+spouses:
+  - person: genevieve-paradis-1679
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30278]

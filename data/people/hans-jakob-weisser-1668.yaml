@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-jakob-weisser-1668
+name: Hans Jakob Weisser
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1668"
+  confidence: P
+  sources: [fs-GV2N-654]
+death:
+  date: "1708"
+  confidence: P
+  sources: [fs-GV2N-654]
+parents:
+  father: hans-ulrich-weisser-1640
+  confidence: P
+  sources: [fs-GV2N-654]
+spouses:
+  - person: maria-fleig-1675
+    marriage:
+      date: 9 Feb 1697
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [fs-27S8-KDN]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GV2N-654]

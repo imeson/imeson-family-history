@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-hanssmann-1649
+name: Jacob Hanssmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1649"
+  confidence: P
+  sources: [fs-KZMQ-G6Y]
+death:
+  date: "1695"
+  confidence: P
+  sources: [fs-KZMQ-G6Y]
+spouses:
+  - person: barbara-weisser-1650
+    marriage:
+      date: about 1673
+      confidence: P
+      sources: [fs-K84Y-NTZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KZMQ-G6Y]

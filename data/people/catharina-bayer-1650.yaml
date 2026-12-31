@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharina-bayer-1650
+name: Catharina (Bayer) Neipp
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1650"
+  confidence: P
+  sources: [fs-K4JM-P7X]
+death:
+  date: "1725"
+  confidence: P
+  sources: [fs-K4JM-P7X]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K4JM-P7X]

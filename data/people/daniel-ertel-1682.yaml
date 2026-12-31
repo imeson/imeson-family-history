@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-ertel-1682
+name: Daniel Ertel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1682"
+  confidence: P
+  sources: [fs-KZ5F-PNF]
+death:
+  date: "1744"
+  confidence: P
+  sources: [fs-KZ5F-PNF]
+spouses:
+  - person: maria-catharina-hessert-1693
+    marriage:
+      date: 31 Jan 1713
+      confidence: P
+      sources: [fs-KLX2-HT8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KZ5F-PNF]

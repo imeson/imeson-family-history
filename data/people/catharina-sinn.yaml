@@ -4,7 +4,21 @@ name: Catharina (Sinn) Ruff
 sex: F
 living: false
 confidence: P
+birth:
+  date: 29 Nov 1731
+  place: Loßburg, Württemberg
+  confidence: P
+  sources: [fs-LZPD-7S7]
+death:
+  date: 29 Nov 1805
+  confidence: P
+  sources: [fs-LZPD-7S7]
+parents:
+  father: franz-anton-sinn-1702
+  confidence: P
+  sources: [fs-LZPD-7S7]
 spouses:
   - person: johann-georg-ruff
 sources:
   - zim-f73963
+  - fs-LZPD-7S7

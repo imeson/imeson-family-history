@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeanne-dumas-1673
+name: Jeanne (Dumas) Marceau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [fs-LC3B-NWY]
+death:
+  date: "1737"
+  confidence: P
+  sources: [fs-LC3B-NWY]
+parents:
+  father: francois-dumas-1640
+  mother: marguerite-foy-1638
+  confidence: P
+  sources: [fs-LC3B-NWY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LC3B-NWY]

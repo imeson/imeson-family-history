@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-anne-hardy-1633
+name: Marie-Anne (Hardy) Mallet
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1633"
+  confidence: P
+  sources: [fs-LBHK-BPL]
+death:
+  date: "1726"
+  confidence: P
+  sources: [fs-LBHK-BPL]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LBHK-BPL]

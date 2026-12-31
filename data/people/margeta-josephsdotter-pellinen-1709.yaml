@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margeta-josephsdotter-pellinen-1709
+name: Margeta Josephsdotter (Pellinen) Lassila
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1709"
+  confidence: P
+  sources: [fs-GSF4-4HX]
+death:
+  date: "1747"
+  confidence: P
+  sources: [fs-GSF4-4HX]
+parents:
+  father: josef-juhonpoika-stor-pellinen-1690
+  confidence: P
+  sources: [fs-GSF4-4HX]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GSF4-4HX]

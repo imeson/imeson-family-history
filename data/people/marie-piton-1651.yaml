@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-piton-1651
+name: Marie (Piton) Bergevin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+death:
+  date: "1728"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-212427]

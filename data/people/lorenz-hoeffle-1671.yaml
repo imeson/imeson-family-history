@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lorenz-hoeffle-1671
+name: Lorenz Höffle
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1671"
+  confidence: P
+  sources: [fs-KZ8V-GTR]
+death:
+  date: "1754"
+  confidence: P
+  sources: [fs-KZ8V-GTR]
+parents:
+  father: hans-jerg-hoeffle-1640
+  mother: maria-scheible-1645
+  confidence: P
+  sources: [fs-KZ8V-GTR]
+spouses:
+  - person: anna-baurenfeind-1675
+    marriage:
+      date: 9 Feb 1697
+      confidence: P
+      sources: [fs-LYN1-PGC]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KZ8V-GTR]

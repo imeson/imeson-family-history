@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lars-andersson-friis-1696
+name: Lars Andersson Friis
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1696"
+  confidence: P
+  sources: [fs-LWMQ-W5M]
+death:
+  date: "1768"
+  confidence: P
+  sources: [fs-LWMQ-W5M]
+parents:
+  father: anders-frijs-1640
+  mother: maria-catharina-mejer-1650
+  confidence: P
+  sources: [fs-LWMQ-W5M]
+spouses:
+  - person: maria-jakobsdotter-1706
+    marriage:
+      date: 16 Mar 1738
+      place: Raahe, Finland
+      confidence: P
+      sources: [fs-GQH6-9SY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LWMQ-W5M]

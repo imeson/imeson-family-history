@@ -19,6 +19,11 @@ death:
   confidence: P
   sources:
     - sorensen-f17739
+parents:
+  father: johann-georg-scheible-1729
+  mother: eva-katherine-tiers-1728
+  confidence: P
+  sources: [fs-27C3-D3T]
 spouses:
   - person: david-bellon-father
 conflicts:
@@ -35,3 +40,4 @@ sources:
   - sorensen-f17739
   - webgo-andreas-bellon
   - eb-scattered
+  - fs-27C3-D3T

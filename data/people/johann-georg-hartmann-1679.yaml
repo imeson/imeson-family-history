@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-hartmann-1679
+name: Johann Georg Hartmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1679"
+  confidence: P
+  sources: [fs-L1MP-PLB]
+death:
+  date: "1750"
+  confidence: P
+  sources: [fs-L1MP-PLB]
+spouses:
+  - person: maria-mueller-1681
+    marriage:
+      date: 20 Apr 1706
+      place: Grüntal, Württemberg
+      confidence: P
+      sources: [fs-LZV3-W48]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L1MP-PLB]

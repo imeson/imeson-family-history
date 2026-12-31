@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-johann-vollmer-1657
+name: Jacob Johann Vollmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1657"
+  confidence: P
+  sources: [fs-PH6Y-2JS]
+death:
+  date: "1731"
+  confidence: P
+  sources: [fs-PH6Y-2JS]
+parents:
+  father: jacob-vollmer-1630
+  confidence: P
+  sources: [fs-PH6Y-2JS]
+spouses:
+  - person: margarete-koster
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-PH6Y-2JS]

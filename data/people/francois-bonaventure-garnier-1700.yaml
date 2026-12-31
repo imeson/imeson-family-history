@@ -8,8 +8,13 @@ birth:
   date: "1700"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: isaac-joseph-garnier-1663
+  mother: marie-houde-1669
+  confidence: P
+  sources: [nosorigines-ped-860183]
 spouses:
   - person: marguerite-denevers-1694
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-860183]

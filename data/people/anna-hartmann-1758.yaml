@@ -9,7 +9,16 @@ birth:
   place: Untermusbach, Württemberg
   confidence: P
   sources: [schwarzwald-emigrants]
+death:
+  date: "1813"
+  confidence: P
+  sources: [fs-LHVJ-BTL]
+parents:
+  father: hans-martin-hartmann-1720
+  mother: anna-maria-stoll-1729
+  confidence: P
+  sources: [fs-LHVJ-BTL]
 spouses:
   - person: johannes-finkbeiner-1755
 notes: "From published compilations; not checked against the church registers."
-sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors]
+sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors, fs-LHVJ-BTL]

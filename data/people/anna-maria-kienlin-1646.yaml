@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-kienlin-1646
+name: Anna Maria (Kienlin) Bofinger
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1646"
+  confidence: P
+  sources: [fs-LVXQ-RBK]
+death:
+  date: "1689"
+  confidence: P
+  sources: [fs-LVXQ-RBK]
+parents:
+  father: johann-kuehnlin-1620
+  mother: maria-cleophe-heerbrand-1620
+  confidence: P
+  sources: [fs-LVXQ-RBK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVXQ-RBK]

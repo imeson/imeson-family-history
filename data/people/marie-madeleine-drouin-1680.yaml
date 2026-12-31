@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-drouin-1680
+name: Marie Madeleine (Drouin) Côté
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1680"
+  confidence: P
+  sources: [fs-LCFV-7F8]
+death:
+  date: "1702"
+  confidence: P
+  sources: [fs-LCFV-7F8]
+parents:
+  father: nicolas-drouin-1652
+  mother: marie-loignon-1658
+  confidence: P
+  sources: [fs-LCFV-7F8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LCFV-7F8]

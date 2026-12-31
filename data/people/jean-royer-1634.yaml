@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-royer-1634
+name: Jean Royer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1634"
+  confidence: P
+  sources: [nosorigines-ped-35681]
+spouses:
+  - person: madeleine-dubois-1640
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-35681]

@@ -12,6 +12,10 @@ death:
   date: 22 Jun 1732
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: michael-eck-1620
+  confidence: P
+  sources: [fs-KNQR-FV8]
 spouses:
   - person: jakob-widmer-1646
-sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart, fs-KNQR-FV8]

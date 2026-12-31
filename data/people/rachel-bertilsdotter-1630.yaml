@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rachel-bertilsdotter-1630
+name: Rachel (Bertilsdotter) Jurvelius
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1630"
+  confidence: P
+  sources: [fs-MTKX-TH8]
+death:
+  date: "1697"
+  confidence: P
+  sources: [fs-MTKX-TH8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MTKX-TH8]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: valentin-maier-1615
+name: Valentin Maier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1615"
+  confidence: P
+  sources: [fs-LT2J-B2C]
+death:
+  date: "1676"
+  confidence: P
+  sources: [fs-LT2J-B2C]
+spouses:
+  - person: catharina-schilling-1623
+    marriage:
+      date: "1647"
+      place: Altdorf, Württemberg
+      confidence: P
+      sources: [fs-LW1M-ZPQ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LT2J-B2C]

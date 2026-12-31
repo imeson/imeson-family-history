@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-fortin-1638
+name: Louis Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1638"
+  confidence: P
+  sources: [fs-LZLC-BSK]
+death:
+  date: "1687"
+  confidence: P
+  sources: [fs-LZLC-BSK]
+spouses:
+  - person: catherine-godin-1659
+    marriage:
+      date: 21 Nov 1672
+      place: Montréal, Quebec
+      confidence: P
+      sources: [fs-LCLY-M37]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZLC-BSK]

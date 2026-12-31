@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marguerite-foy-1638
+name: Marguerite (Foy) Dumas
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1638"
+  confidence: P
+  sources: [fs-LJGC-83Z]
+death:
+  date: "1718"
+  confidence: P
+  sources: [fs-LJGC-83Z]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LJGC-83Z]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-roy-1633
+name: Jean Roy
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1633"
+  confidence: P
+  sources: [fs-LRXG-SYN]
+death:
+  date: "1676"
+  confidence: P
+  sources: [fs-LRXG-SYN]
+spouses:
+  - person: francoise-bouat-1640
+    marriage:
+      date: 5 Jun 1659
+      place: La Rochelle, France
+      confidence: P
+      sources: [fs-LDWK-RK5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LRXG-SYN]

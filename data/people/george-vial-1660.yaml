@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: george-vial-1660
+name: George Vial
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1660"
+  confidence: P
+  sources: [fs-2WNJ-5W8]
+death:
+  date: "1720"
+  confidence: P
+  sources: [fs-2WNJ-5W8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-2WNJ-5W8]

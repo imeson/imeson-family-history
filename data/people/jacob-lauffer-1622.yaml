@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-lauffer-1622
+name: Jacob Lauffer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1622"
+  confidence: P
+  sources: [fs-LWJ4-G4Z]
+death:
+  date: "1674"
+  confidence: P
+  sources: [fs-LWJ4-G4Z]
+parents:
+  father: hans-lauffer-1584
+  mother: anna-kempf-1594
+  confidence: P
+  sources: [fs-LWJ4-G4Z]
+spouses:
+  - person: anna-kaiser-1642
+    marriage:
+      date: 16 Jun 1663
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [fs-KT72-15R]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LWJ4-G4Z]

@@ -14,6 +14,11 @@ death:
   place: Schwenningen, Württemberg
   confidence: P
   sources: [zimbelmann-klaiber]
+parents:
+  father: johannes-klaiber-1660
+  mother: agatha-schlenker-1670
+  confidence: P
+  sources: [fs-L64S-N32]
 spouses:
   - person: elisabeth-schopp-1700
     marriage:
@@ -22,4 +27,4 @@ spouses:
       confidence: P
       sources: [zimbelmann-klaiber]
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-klaiber]
+sources: [zimbelmann-klaiber, fs-L64S-N32]

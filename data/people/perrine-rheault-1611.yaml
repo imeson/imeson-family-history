@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: perrine-rheault-1611
+name: Perrine (Rheault) Thériault
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1611"
+  confidence: P
+  sources: [nosorigines-ped-110972]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-110972]

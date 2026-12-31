@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-adam-stoll-1704
+name: Johann Adam Stoll
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1704"
+  confidence: P
+  sources: [fs-G1CV-RNG]
+spouses:
+  - person: agatha-huss-1704
+    marriage:
+      date: 12 Nov 1725
+      place: Untermusbach, Württemberg
+      confidence: P
+      sources: [fs-LZV3-W8W]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G1CV-RNG]

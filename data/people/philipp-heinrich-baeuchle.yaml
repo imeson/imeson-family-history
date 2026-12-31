@@ -19,4 +19,6 @@ spouses:
       date: "about 1772"
       confidence: U
       sources: [zim-baeuchle]
+open_questions:
+  - "The FamilySearch tree names parents who both died after he did, in 1818 and 1821. Not used here."
 sources: [zim-baeuchle]

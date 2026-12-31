@@ -12,5 +12,10 @@ death:
   date: "1835"
   confidence: P
   sources: [fs-GJF5-197]
+parents:
+  father: heinrich-ludwig-buschmann-1736
+  mother: marie-catharine-holwede-1731
+  confidence: P
+  sources: [fs-L2NH-6X7]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
-sources: [fs-GJF5-197]
+sources: [fs-GJF5-197, fs-L2NH-6X7]

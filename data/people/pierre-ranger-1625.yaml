@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-ranger-1625
+name: Pierre Ranger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1625"
+  confidence: P
+  sources: [fs-LD9N-1VL]
+death:
+  date: "1669"
+  confidence: P
+  sources: [fs-LD9N-1VL]
+spouses:
+  - person: jeanne-boutin-1632
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LD9N-1VL]

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-tiers-1696
+name: Pierre Tiers
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1696"
+  confidence: P
+  sources: [fs-KCFN-Q84]
+death:
+  date: "1773"
+  confidence: P
+  sources: [fs-KCFN-Q84]
+parents:
+  father: jean-tiers-1670
+  mother: anne-morel-1670
+  confidence: P
+  sources: [fs-KCFN-Q84]
+spouses:
+  - person: suzanne-vasserot-1765
+    marriage:
+      date: "1726"
+      place: Schönenberg, Württemberg
+      confidence: P
+      sources: [fs-27C3-D95]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KCFN-Q84]

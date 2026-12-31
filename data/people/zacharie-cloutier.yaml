@@ -4,7 +4,17 @@ name: Zacharie Cloutier
 sex: M
 living: false
 confidence: P
+birth:
+  date: "1590"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+death:
+  date: "1677"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+spouses:
+  - person: sainte-dupont-1596
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Drouin, p. 201. Known here only as the father named for Anne in Robert Drouin's entry. His own entry has not been read yet."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-740373]

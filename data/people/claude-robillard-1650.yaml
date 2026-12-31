@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claude-robillard-1650
+name: Claude Robillard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1650"
+  confidence: P
+  sources: [fs-LF72-VNN]
+death:
+  date: "1719"
+  confidence: P
+  sources: [fs-LF72-VNN]
+spouses:
+  - person: marie-grandin-1649
+    marriage:
+      date: about 1672
+      confidence: P
+      sources: [fs-L69H-L23]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LF72-VNN]

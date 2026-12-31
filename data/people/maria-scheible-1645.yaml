@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-scheible-1645
+name: Maria (Scheible) Höffle
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1645"
+  confidence: P
+  sources: [fs-LK1V-KLX]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LK1V-KLX]

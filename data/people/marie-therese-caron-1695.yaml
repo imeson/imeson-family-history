@@ -12,6 +12,11 @@ death:
   date: "1755"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: jean-caron-1672
+  mother: rosalie-simard-1680
+  confidence: P
+  sources: [nosorigines-ped-418485]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-418485]

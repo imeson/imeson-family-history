@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-schlenker-1611
+name: Jakob Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1611"
+  confidence: P
+  sources: [fs-LC5J-WXH]
+death:
+  date: "1688"
+  confidence: P
+  sources: [fs-LC5J-WXH]
+spouses:
+  - person: agatha-lauffer-1622
+    marriage:
+      date: "1641"
+      place: Württemberg
+      confidence: P
+      sources: [fs-LWFJ-852]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LC5J-WXH]

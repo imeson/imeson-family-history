@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-vital-caron-1699
+name: Joseph-Vital Caron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1699"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+death:
+  date: "1748"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+parents:
+  father: vital-caron-1663
+  mother: marguerite-gagnon-1663
+  confidence: P
+  sources: [nosorigines-ped-771166]
+spouses:
+  - person: josephte-charlotte-jolliet-1715
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771166]

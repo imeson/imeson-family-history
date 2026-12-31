@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-cartier-1647
+name: Guillaume Cartier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [nosorigines-ped-471251]
+death:
+  date: "1719"
+  confidence: P
+  sources: [nosorigines-ped-471251]
+spouses:
+  - person: marie-etiennette-garnier-1666
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-471251]

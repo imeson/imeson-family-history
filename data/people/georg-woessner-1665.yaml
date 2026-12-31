@@ -14,6 +14,11 @@ death:
   place: Sulgen, Württemberg
   confidence: P
   sources: [zimbelmann-woessner-parents]
+parents:
+  father: simon-woessner-1645
+  mother: anna-naef-1645
+  confidence: P
+  sources: [fs-M4LB-JVQ]
 spouses:
   - person: anna-jaeckle-1676
     marriage:
@@ -21,7 +26,5 @@ spouses:
       place: Sulgen, Württemberg
       confidence: P
       sources: [zimbelmann-woessner-parents]
-open_questions:
-  - "The same tree names his parents as Simon Wößner and Anna Naef."
-notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
-sources: [zimbelmann-woessner-parents]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. The Zimbelmann tree and the FamilySearch tree name the same parents."
+sources: [zimbelmann-woessner-parents, fs-M4LB-JVQ]

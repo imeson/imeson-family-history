@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-rollet
+name: Marie (Rollet) Hébert
+sex: F
+living: false
+confidence: P
+notes: "Widow of François Dufeu when she married Louis Hébert. From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-hebert]

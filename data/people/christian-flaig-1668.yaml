@@ -14,6 +14,11 @@ death:
   place: Mönchweiler, Baden
   confidence: P
   sources: [zimbelmann-christian-flaig]
+parents:
+  father: hans-flaig-1642
+  mother: catharina-cammerer-1643
+  confidence: P
+  sources: [fs-M82N-R3L]
 spouses:
   - person: margaretha-burgbacher
     marriage:
@@ -22,4 +27,4 @@ spouses:
       confidence: P
       sources: [zimbelmann-christian-flaig]
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-christian-flaig]
+sources: [zimbelmann-christian-flaig, fs-M82N-R3L]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christine-puls-1642
+name: Christine (Puls) Schmidt
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1642"
+  confidence: P
+  sources: [fs-L6G4-16V]
+death:
+  date: "1725"
+  confidence: P
+  sources: [fs-L6G4-16V]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L6G4-16V]

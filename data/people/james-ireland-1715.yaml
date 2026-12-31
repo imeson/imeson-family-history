@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-ireland-1715
+name: James Ireland
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1715"
+  confidence: P
+  sources: [fs-LHXY-R86]
+death:
+  date: "1753"
+  confidence: P
+  sources: [fs-LHXY-R86]
+spouses:
+  - person: elspeth-young-1716
+    marriage:
+      date: 17 Nov 1735
+      place: Ferry-Port-on-Craig, Fife, Scotland
+      confidence: P
+      sources: [fs-L811-8RG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHXY-R86]

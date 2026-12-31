@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-trudel-1669
+name: Jean Trudel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1669"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+parents:
+  father: jean-trudel-1629
+  mother: marguerite-thomas-1633
+  confidence: P
+  sources: [nosorigines-ped-835143]
+spouses:
+  - person: louise-mathieu-1670
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-835143]

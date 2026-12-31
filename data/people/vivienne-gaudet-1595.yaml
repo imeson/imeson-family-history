@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: vivienne-gaudet-1595
+name: Vivienne (Gaudet) Gailloux
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1595"
+  confidence: P
+  sources: [nosorigines-ped-16816]
+conflicts:
+  - "She would have been about 49 when Pierre Gailloux was born."
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-16816]

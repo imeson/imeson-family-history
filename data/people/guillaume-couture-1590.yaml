@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-couture-1590
+name: Guillaume Couture
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1590"
+  confidence: P
+  sources: [fs-LT7W-9GJ]
+death:
+  date: "1640"
+  confidence: P
+  sources: [fs-LT7W-9GJ]
+spouses:
+  - person: madeleine-malet-1595
+    marriage:
+      date: 25 May 1614
+      place: Saint-Godard, Rouen, France
+      confidence: P
+      sources: [fs-L8PY-ZHM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LT7W-9GJ]

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mattheus-schlenker-1642
+name: Mattheus Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1642"
+  confidence: P
+  sources: [fs-LWFJ-852]
+death:
+  date: "1702"
+  confidence: P
+  sources: [fs-LWFJ-852]
+parents:
+  father: jakob-schlenker-1611
+  mother: agatha-lauffer-1622
+  confidence: P
+  sources: [fs-LWFJ-852]
+spouses:
+  - person: anna-held-1642
+    marriage:
+      date: 29 Jun 1668
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [fs-K8B3-L9R]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LWFJ-852]

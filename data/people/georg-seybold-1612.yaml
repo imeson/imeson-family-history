@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-seybold-1612
+name: Georg Seybold
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1612"
+  confidence: P
+  sources: [fs-KZ23-NNQ]
+death:
+  date: "1681"
+  confidence: P
+  sources: [fs-KZ23-NNQ]
+spouses:
+  - person: anna-bettinger-1614
+    marriage:
+      date: "1638"
+      place: Renningen, Württemberg
+      confidence: P
+      sources: [fs-K67K-DSZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KZ23-NNQ]

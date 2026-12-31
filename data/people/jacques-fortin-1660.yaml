@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-fortin-1660
+name: Jacques Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1660"
+  confidence: P
+  sources: [nosorigines-ped-25982]
+death:
+  date: "1730"
+  confidence: P
+  sources: [nosorigines-ped-25982]
+parents:
+  father: julien-fortin-1621
+  mother: genevieve-gamache-1636
+  confidence: P
+  sources: [nosorigines-ped-25982]
+spouses:
+  - person: catherine-biville-1674
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-25982]

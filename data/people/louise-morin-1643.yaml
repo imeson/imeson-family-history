@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louise-morin-1643
+name: Louise (Morin) Cloutier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1643"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+death:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-740373]
+parents:
+  father: noel-morin-1616
+  mother: helene-desportes
+  confidence: P
+  sources: [nosorigines-ped-740373]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-740373]

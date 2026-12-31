@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-caron-1641
+name: Jean-Baptiste Caron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1641"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+death:
+  date: "1706"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+parents:
+  father: robert-caron-1603
+  mother: marie-crevet-1615
+  confidence: P
+  sources: [nosorigines-ped-418485]
+spouses:
+  - person: marguerite-gagnon-1645
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-418485]

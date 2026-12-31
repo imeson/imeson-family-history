@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-menard-1653
+name: Jacques Ménard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1653"
+  confidence: P
+  sources: [nosorigines-ped-35681]
+death:
+  date: "1716"
+  confidence: P
+  sources: [nosorigines-ped-35681]
+spouses:
+  - person: marie-madeleine-royer-1662
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-35681]

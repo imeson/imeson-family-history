@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andreas-burgbacher-1654
+name: Andreas Burgbacher
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1654"
+  confidence: P
+  sources: [fs-GJTG-VMQ]
+death:
+  date: "1728"
+  confidence: P
+  sources: [fs-GJTG-VMQ]
+spouses:
+  - person: barbara-hackenjos-1656
+    marriage:
+      date: 18 Feb 1679
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [fs-27S8-2N5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GJTG-VMQ]

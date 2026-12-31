@@ -4,7 +4,18 @@ name: "Hans Georg Kübler"
 sex: M
 living: false
 confidence: P
+birth:
+  date: 7 Feb 1691
+  place: Hornberg, Württemberg
+  confidence: P
+  sources: [fs-MV52-1TY]
 spouses:
   - person: eva-wakerin
+    marriage:
+      date: 13 Feb 1725
+      confidence: P
+      sources: [fs-MV52-1TY]
+open_questions:
+  - "The FamilySearch tree has two rival sets of parents for him, so none are added here."
 notes: "Named as father of Barbara Kübler in one compiled tree."
-sources: [zim-f66970, pfeifle-sinkbeil-book]
+sources: [zim-f66970, pfeifle-sinkbeil-book, fs-MV52-1TY]

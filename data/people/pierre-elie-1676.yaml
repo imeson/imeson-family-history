@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-elie-1676
+name: Pierre Élie
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1676"
+  confidence: P
+  sources: [nosorigines-ped-471258]
+death:
+  date: "1760"
+  confidence: P
+  sources: [nosorigines-ped-471258]
+parents:
+  father: jean-elie-1617
+  mother: jeanne-labbe-1640
+  confidence: P
+  sources: [nosorigines-ped-471258]
+spouses:
+  - person: marie-rosalie-pepin-1684
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-471258]

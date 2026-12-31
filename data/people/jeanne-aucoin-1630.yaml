@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeanne-aucoin-1630
+name: Jeanne (Aucoin) Girouard
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1630"
+  confidence: P
+  sources: [nosorigines-ped-110973]
+death:
+  date: "1718"
+  confidence: P
+  sources: [nosorigines-ped-110973]
+parents:
+  father: martin-aucoin-1595
+  mother: barbe-minguet-1600
+  confidence: P
+  sources: [nosorigines-ped-110973]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-110973]

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-kaefer-1657
+name: Maria (Kaefer) Schorpp
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1657"
+  confidence: P
+  sources: [fs-MTC2-9VK]
+death:
+  date: "1733"
+  confidence: P
+  sources: [fs-MTC2-9VK]
+parents:
+  father: hans-jacob-kaefer-1622
+  mother: brigitta-hauser-1624
+  confidence: P
+  sources: [fs-MTC2-9VK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MTC2-9VK]

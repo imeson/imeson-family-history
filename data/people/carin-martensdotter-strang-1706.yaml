@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carin-martensdotter-strang-1706
+name: Carin Mårtensdotter (Strang) Härmälä
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1706"
+  confidence: P
+  sources: [fs-L7FD-H3V]
+death:
+  date: "1757"
+  confidence: P
+  sources: [fs-L7FD-H3V]
+parents:
+  father: marten-andersson-storcaino-1681
+  mother: anna-andersdotter-strang-1682
+  confidence: P
+  sources: [fs-L7FD-H3V]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L7FD-H3V]

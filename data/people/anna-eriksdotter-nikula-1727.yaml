@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-eriksdotter-nikula-1727
+name: Anna Eriksdotter (Nikula) Borg
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1727"
+  confidence: P
+  sources: [fs-LD3H-3L4]
+death:
+  date: "1808"
+  confidence: P
+  sources: [fs-LD3H-3L4]
+parents:
+  father: erik-johansson-nikula-1684
+  mother: margreta-jakobsdotter-1699
+  confidence: P
+  sources: [fs-LD3H-3L4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LD3H-3L4]

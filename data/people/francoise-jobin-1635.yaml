@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francoise-jobin-1635
+name: Françoise (Jobin) Dandonneau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1635"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+death:
+  date: "1702"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+parents:
+  father: jacques-jobin-1600
+  mother: marguerite-roy-1600
+  confidence: P
+  sources: [nosorigines-ped-788109]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-788109]

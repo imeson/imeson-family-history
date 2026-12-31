@@ -12,6 +12,11 @@ death:
   date: "1749"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: jean-dumont-1662
+  mother: marguerite-morin-1671
+  confidence: P
+  sources: [nosorigines-ped-383832]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-383832]

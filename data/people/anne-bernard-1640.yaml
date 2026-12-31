@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-bernard-1640
+name: Anne (Bernard) Desforges
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1640"
+  confidence: P
+  sources: [fs-MJ94-V66]
+death:
+  date: "1687"
+  confidence: P
+  sources: [fs-MJ94-V66]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MJ94-V66]

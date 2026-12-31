@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-bourgery-1654
+name: Marie (Bourgery) Robert
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1654"
+  confidence: P
+  sources: [nosorigines-ped-50059]
+death:
+  date: "1719"
+  confidence: P
+  sources: [nosorigines-ped-50059]
+parents:
+  father: jean-baptiste-bourgery-1620
+  mother: marie-gendre-1621
+  confidence: P
+  sources: [nosorigines-ped-50059]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-50059]

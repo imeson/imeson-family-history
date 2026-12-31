@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nicole-legrand-1648
+name: Nicole (LeGrand) Noël
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1648"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+death:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30278]

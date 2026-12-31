@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-fournier-1619
+name: Guillaume Fournier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1619"
+  confidence: P
+  sources: [fs-LX39-LZM]
+death:
+  date: "1699"
+  confidence: P
+  sources: [fs-LX39-LZM]
+spouses:
+  - person: francoise-hebert-1638
+    marriage:
+      date: 20 Nov 1651
+      place: Québec
+      confidence: P
+      sources: [fs-LR9R-DJQ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LX39-LZM]

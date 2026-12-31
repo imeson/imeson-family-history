@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-jacob-weissenburger-1682
+name: Johann Jacob Weißenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1682"
+  confidence: P
+  sources: [fs-LQYD-9SL]
+death:
+  date: "1742"
+  confidence: P
+  sources: [fs-LQYD-9SL]
+parents:
+  father: jacob-weissenburger-1655
+  confidence: P
+  sources: [fs-LQYD-9SL]
+spouses:
+  - person: anna-maria-reinhardt-1674
+    marriage:
+      date: 26 May 1711
+      confidence: P
+      sources: [fs-LHTB-TWY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LQYD-9SL]

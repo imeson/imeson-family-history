@@ -7,11 +7,24 @@ confidence: P
 also_known_as:
   - Lars Isaksson
 birth:
-  date: "1779"
+  date: 19 Jul 1779
   place: Räiha, Kaarlela, Finland
   confidence: P
-  sources: [sshy-kaarlela-raiha-1824]
+  sources: [sshy-kaarlela-raiha-1824, fs-L697-5WR]
+death:
+  date: 20 May 1850
+  confidence: P
+  sources: [fs-L697-5WR]
+parents:
+  father: isak-larsson-friis-1742
+  mother: maria-mattsdotter-borg-1756
+  confidence: P
+  sources: [fs-L697-5WR]
 spouses:
   - person: maja-lisa-raiha
+    marriage:
+      date: 13 Oct 1809
+      confidence: P
+      sources: [fs-L697-5WR]
 notes: "Head of the Räiha household in Kaarlela rippikirja 1824–35 with wife Maja Lisa and daughter Anna Brita (b. 1816). Named Lars Isaacsson on the 1816 Korplax baptism."
-sources: [sshy-kaarlela-raiha-1824, sshy-kaarlela-syntyneet_1808-1841-58]
+sources: [sshy-kaarlela-raiha-1824, sshy-kaarlela-syntyneet_1808-1841-58, fs-L697-5WR]

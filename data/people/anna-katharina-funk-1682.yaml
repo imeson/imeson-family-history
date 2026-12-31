@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-katharina-funk-1682
+name: Anna Katharina (Funk) Vögelein
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1682"
+  confidence: P
+  sources: [fs-KLZ1-XJB]
+death:
+  date: "1718"
+  confidence: P
+  sources: [fs-KLZ1-XJB]
+parents:
+  father: johann-philipp-funck-1655
+  mother: anna-baier-1652
+  confidence: P
+  sources: [fs-KLZ1-XJB]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KLZ1-XJB]

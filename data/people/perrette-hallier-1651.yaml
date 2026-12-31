@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: perrette-hallier-1651
+name: Perrette (Hallier) Bordeleau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [fs-LV7G-NQ4]
+death:
+  date: "1700"
+  confidence: P
+  sources: [fs-LV7G-NQ4]
+parents:
+  father: jean-hallier-1669
+  mother: barbe-marignan
+  confidence: P
+  sources: [fs-LV7G-NQ4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LV7G-NQ4]

@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-labreche-1686
+name: Pierre Labrèche
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1686"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+death:
+  date: "1766"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+spouses:
+  - person: marie-anne-baron-1691
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771167]

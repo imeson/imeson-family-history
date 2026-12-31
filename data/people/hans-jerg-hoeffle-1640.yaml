@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-jerg-hoeffle-1640
+name: Hans Jerg Höffle
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1640"
+  confidence: P
+  sources: [fs-KCTQ-2DH]
+spouses:
+  - person: maria-scheible-1645
+    marriage:
+      date: 25 Jan 1670
+      confidence: P
+      sources: [fs-KZ8V-GTR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KCTQ-2DH]

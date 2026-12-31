@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-joseph-bergeron-1770
+name: Jean Joseph Bergeron
+sex: M
+living: false
+confidence: P
+birth:
+  date: 20 Nov 1770
+  place: Saint-Nicolas, Lévis, Quebec
+  confidence: P
+  sources: [fs-93V8-LFZ]
+death:
+  date: 7 Feb 1839
+  place: St. Raphael's, Glengarry, Ontario
+  confidence: P
+  sources: [fs-93V8-LFZ]
+parents:
+  father: joseph-marie-bergeron-1741
+  mother: marie-marthe-cote-1749
+  confidence: P
+  sources: [fs-93V8-LFZ]
+spouses:
+  - person: marguerite-clausier-1792
+    marriage:
+      date: 16 Jan 1815
+      place: Rigaud, Quebec
+      confidence: P
+      sources: [fs-LBYW-YYR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-93V8-LFZ]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-boilard-1645
+name: Jean-Baptiste Boilard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1645"
+  confidence: P
+  sources: [fs-LVG9-CLM]
+death:
+  date: "1737"
+  confidence: P
+  sources: [fs-LVG9-CLM]
+spouses:
+  - person: jeanne-marandeau-1656
+    marriage:
+      date: 18 Nov 1680
+      place: Québec
+      confidence: P
+      sources: [fs-LVDD-VSR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVG9-CLM]

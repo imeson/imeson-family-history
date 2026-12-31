@@ -13,7 +13,12 @@ death:
   date: 25 May 1727
   confidence: U
   sources: [bonnie-roloff-ancestor-chart]
+parents:
+  father: jacob-widmer-1610
+  mother: anna-vogel-1619
+  confidence: P
+  sources: [fs-KF5M-J2D]
 spouses:
   - person: anna-eck
 notes: "Furthest Widmer on Dick Suko's chart (~11 generations above Katherine). Generation links read from taped chart layout (U)."
-sources: [bonnie-roloff-ancestor-chart]
+sources: [bonnie-roloff-ancestor-chart, fs-KF5M-J2D]

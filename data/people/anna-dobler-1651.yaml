@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-dobler-1651
+name: Anna (Dobler) Hauser
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [fs-LHNQ-ZCG]
+death:
+  date: "1691"
+  confidence: P
+  sources: [fs-LHNQ-ZCG]
+parents:
+  father: conrad-dobler-1617
+  mother: barbara-daucher-1620
+  confidence: P
+  sources: [fs-LHNQ-ZCG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHNQ-ZCG]

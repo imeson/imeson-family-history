@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claude-robert-1701
+name: Claude Robert dit Breton
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1701"
+  confidence: P
+  sources: [fs-L56J-11S]
+death:
+  date: "1791"
+  confidence: P
+  sources: [fs-L56J-11S]
+parents:
+  father: andre-robert-1656
+  mother: marie-madeleine-enard-1667
+  confidence: P
+  sources: [fs-L56J-11S]
+spouses:
+  - person: francoise-poupardeau-1702
+    marriage:
+      date: 15 Aug 1723
+      place: Nicolet, Quebec
+      confidence: P
+      sources: [fs-K2FD-637]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L56J-11S]

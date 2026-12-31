@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabeth-barbara-jauss-1711
+name: Elisabeth Barbara (Jauss) Wiedmaier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1711"
+  confidence: P
+  sources: [fs-27SD-9DF]
+death:
+  date: "1790"
+  confidence: P
+  sources: [fs-27SD-9DF]
+parents:
+  father: johann-jakob-jauss-1684
+  mother: anna-maria-schaefer-1686
+  confidence: P
+  sources: [fs-27SD-9DF]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-27SD-9DF]

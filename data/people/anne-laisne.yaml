@@ -4,7 +4,15 @@ name: Anne (Laisné) Bisson
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1654"
+  confidence: P
+  sources: [nosorigines-ped-39566]
+death:
+  date: "1725"
+  confidence: P
+  sources: [nosorigines-ped-39566]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Bisson. Widow of Étienne Contant."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-39566]

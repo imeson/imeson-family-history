@@ -12,8 +12,13 @@ death:
   date: "1750"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: mathurin-martineau-1654
+  mother: marguerite-madeleine-fiset-1667
+  confidence: P
+  sources: [nosorigines-ped-107478]
 spouses:
   - person: genevieve-arcand-1708
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-107478]

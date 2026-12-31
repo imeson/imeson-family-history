@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-louise-bolper-1651
+name: Marie Louise (Bolper) Marceau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [fs-LZD5-8Q3]
+death:
+  date: "1728"
+  confidence: P
+  sources: [fs-LZD5-8Q3]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZD5-8Q3]

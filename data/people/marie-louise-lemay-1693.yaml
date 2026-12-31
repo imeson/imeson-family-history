@@ -12,6 +12,11 @@ death:
   date: "1765"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: charles-lemay-1669
+  mother: louise-houde-1673
+  confidence: P
+  sources: [nosorigines-ped-471252]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-471252]

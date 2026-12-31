@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-desforges-1628
+name: Jean Desforges
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1628"
+  confidence: P
+  sources: [fs-9VRG-XFX]
+death:
+  date: "1689"
+  confidence: P
+  sources: [fs-9VRG-XFX]
+spouses:
+  - person: anne-bernard-1640
+    marriage:
+      date: "1655"
+      place: Périgord, France
+      confidence: P
+      sources: [fs-9KD3-BFF]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9VRG-XFX]

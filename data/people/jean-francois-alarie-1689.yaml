@@ -8,8 +8,13 @@ birth:
   date: "1689"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: rene-alarie-1646
+  mother: louise-thibault-1667
+  confidence: P
+  sources: [nosorigines-ped-471252]
 spouses:
   - person: marie-louise-lemay-1693
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-471252]

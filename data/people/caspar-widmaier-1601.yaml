@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: caspar-widmaier-1601
+name: Caspar Widmaier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1601"
+  confidence: P
+  sources: [fs-LCL8-347]
+death:
+  date: "1672"
+  confidence: P
+  sources: [fs-LCL8-347]
+spouses:
+  - person: magdalena-buecheler-1628
+    marriage:
+      date: 1 Feb 1650
+      confidence: P
+      sources: [fs-G9P4-YVX]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LCL8-347]

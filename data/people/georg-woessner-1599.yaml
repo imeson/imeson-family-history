@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-woessner-1599
+name: Georg Wößner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1599"
+  confidence: P
+  sources: [fs-K46D-S6K]
+death:
+  date: "1664"
+  confidence: P
+  sources: [fs-K46D-S6K]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K46D-S6K]

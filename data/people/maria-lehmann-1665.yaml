@@ -14,7 +14,12 @@ death:
   place: Tennenbronn, Baden
   confidence: P
   sources: [zimbelmann-steiger]
+parents:
+  father: christoph-lehmann-1620
+  mother: maria-fischer-1625
+  confidence: P
+  sources: [fs-27S8-CNK]
 spouses:
   - person: hans-steiger-1658
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-steiger]
+sources: [zimbelmann-steiger, fs-27S8-CNK]

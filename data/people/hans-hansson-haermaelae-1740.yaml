@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-hansson-haermaelae-1740
+name: Hans Hansson Härmälä
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1740"
+  confidence: P
+  sources: [fs-L7NX-QTH]
+death:
+  date: "1808"
+  confidence: P
+  sources: [fs-L7NX-QTH]
+parents:
+  father: hans-hansson-haermaelae-1698
+  mother: carin-martensdotter-strang-1706
+  confidence: P
+  sources: [fs-L7NX-QTH]
+spouses:
+  - person: anna-catharina-larsdotter-friis-1744
+    marriage:
+      date: 17 Jun 1760
+      confidence: P
+      sources: [fs-GQH6-9KC]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L7NX-QTH]

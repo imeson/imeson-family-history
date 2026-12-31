@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-jacob-hirnwurst-1624
+name: Hans Jacob Hirnwurst
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1624"
+  confidence: P
+  sources: [fs-GMNL-HMF]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GMNL-HMF]

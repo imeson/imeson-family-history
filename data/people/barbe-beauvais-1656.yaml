@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: barbe-beauvais-1656
+name: Barbe (Beauvais) Brunet
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1656"
+  confidence: P
+  sources: [fs-L5GN-TPY]
+death:
+  date: "1746"
+  confidence: P
+  sources: [fs-L5GN-TPY]
+parents:
+  father: jacques-beauvais-1623
+  mother: jeanne-solde-1632
+  confidence: P
+  sources: [fs-L5GN-TPY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5GN-TPY]

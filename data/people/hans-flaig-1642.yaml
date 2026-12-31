@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-flaig-1642
+name: Hans Flaig
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1642"
+  confidence: P
+  sources: [fs-2SCW-FZM]
+death:
+  date: "1698"
+  confidence: P
+  sources: [fs-2SCW-FZM]
+parents:
+  father: bartholomaeus-flaig-1610
+  mother: maria-faller-1616
+  confidence: P
+  sources: [fs-2SCW-FZM]
+spouses:
+  - person: catharina-cammerer-1643
+    marriage:
+      date: about 1667
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [fs-M82N-R3L]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-2SCW-FZM]

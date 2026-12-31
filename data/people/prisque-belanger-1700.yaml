@@ -12,8 +12,13 @@ death:
   date: "1770"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: charles-belanger-1668
+  mother: genevieve-gagnon-1674
+  confidence: P
+  sources: [nosorigines-ped-30269]
 spouses:
   - person: genevieve-gosselin-1706
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-30269]

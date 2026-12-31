@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-leneuf-1631
+name: Anne (LeNeuf) Desrosiers
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1631"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+death:
+  date: "1711"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+parents:
+  father: michel-leneuf-1601
+  confidence: P
+  sources: [nosorigines-ped-788109]
+notes: "The Dictionary of Canadian Biography gives her marriage contract with Antoine Desrosiers as 24 Nov 1647. It says she arrived in 1636, aged about four, and may have been Michel Leneuf's daughter outside marriage. Her mother is not named. From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-788109, dcb-leneuf]

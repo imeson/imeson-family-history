@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andre-bergeron-1675
+name: André Bergeron
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1675"
+  confidence: P
+  sources: [fs-LZD7-8LW]
+death:
+  date: "1740"
+  confidence: P
+  sources: [fs-LZD7-8LW]
+parents:
+  father: andre-bergeron-1642
+  mother: marguerite-dumais-1659
+  confidence: P
+  sources: [fs-LZD7-8LW]
+spouses:
+  - person: marie-grenon-1679
+    marriage:
+      date: 14 Apr 1698
+      place: Neuville, Quebec
+      confidence: P
+      sources: [fs-L6Q3-JYD]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZD7-8LW]

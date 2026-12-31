@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-ericsdotter-1705
+name: Anna (Ericsdotter) Stortarvonen
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1705"
+  confidence: P
+  sources: [fs-LZVD-B4K]
+death:
+  date: "1753"
+  confidence: P
+  sources: [fs-LZVD-B4K]
+parents:
+  father: erich-mattsson-lilltarvonen-1670
+  mother: malin-mattsdotter-1669
+  confidence: P
+  sources: [fs-LZVD-B4K]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZVD-B4K]

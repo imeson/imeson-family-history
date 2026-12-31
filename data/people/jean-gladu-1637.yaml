@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-gladu-1637
+name: Jean Gladu dit Cognac
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1637"
+  confidence: P
+  sources: [fs-LTP1-R43]
+death:
+  date: "1684"
+  confidence: P
+  sources: [fs-LTP1-R43]
+spouses:
+  - person: marie-langlois-1636
+    marriage:
+      date: about Oct 1665
+      place: Québec
+      confidence: P
+      sources: [fs-LTP1-QH8]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LTP1-R43]

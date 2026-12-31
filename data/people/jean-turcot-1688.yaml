@@ -5,9 +5,14 @@ sex: M
 living: false
 confidence: P
 birth:
+  date: "1643"
   place: Diocese of Luçon, Poitou, France
   confidence: P
-  sources: [tanguay-v1]
+  sources: [tanguay-v1, nosorigines-ped-662834]
+death:
+  date: "1729"
+  confidence: P
+  sources: [nosorigines-ped-662834]
 parents:
   father: antoine-turcot
   mother: jeanne-mandin
@@ -23,4 +28,4 @@ spouses:
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Turcot, p. 576."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-662834]

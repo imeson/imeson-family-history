@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-jacob-weissenburger-1669
+name: Johann Jacob Weißenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1669"
+  confidence: P
+  sources: [fs-KV2L-1YP]
+death:
+  date: "1725"
+  confidence: P
+  sources: [fs-KV2L-1YP]
+spouses:
+  - person: anna-maria-kober-1670
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KV2L-1YP]

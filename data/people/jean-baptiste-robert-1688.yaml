@@ -12,8 +12,13 @@ death:
   date: "1748"
   confidence: P
   sources: [nosorigines-ped-thibodeau]
+parents:
+  father: louis-robert-1638
+  mother: marie-bourgery-1654
+  confidence: P
+  sources: [nosorigines-ped-50059]
 spouses:
   - person: genevieve-brabant-1697
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-thibodeau]
+sources: [nosorigines-ped-thibodeau, nosorigines-ped-50059]

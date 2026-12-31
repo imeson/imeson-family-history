@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharina-cammerer-1643
+name: Catharina (Cammerer) Flaig
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1643"
+  confidence: P
+  sources: [fs-27S8-LML]
+death:
+  date: "1713"
+  confidence: P
+  sources: [fs-27S8-LML]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-27S8-LML]

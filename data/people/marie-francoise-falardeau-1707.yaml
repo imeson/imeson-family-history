@@ -12,6 +12,11 @@ death:
   date: "1789"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: guillaume-falardeau-1669
+  mother: marie-ambroise-bergevin-1676
+  confidence: P
+  sources: [nosorigines-ped-212427]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-212427]

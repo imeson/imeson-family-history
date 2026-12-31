@@ -4,8 +4,26 @@ name: Johann Daniel Weißenburger
 sex: M
 living: false
 confidence: P
+birth:
+  date: "1712"
+  confidence: P
+  sources: [fs-LHTB-TWY]
+death:
+  date: "1765"
+  confidence: P
+  sources: [fs-LHTB-TWY]
+parents:
+  father: johann-jacob-weissenburger-1682
+  mother: anna-maria-reinhardt-1674
+  confidence: P
+  sources: [fs-LHTB-TWY]
 spouses:
   - person: anna-barbara-oertel
+    marriage:
+      date: 13 Feb 1736
+      confidence: P
+      sources: [fs-LHTB-TWY]
 notes: Zimbelmann family F27890 (not opened).
 sources:
   - zim-f27889
+  - fs-LHTB-TWY

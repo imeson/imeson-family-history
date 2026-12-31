@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-michaud-1640
+name: Jean Michaud
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1640"
+  confidence: P
+  sources: [fs-LVH7-YHF]
+death:
+  date: "1689"
+  confidence: P
+  sources: [fs-LVH7-YHF]
+spouses:
+  - person: marie-marchesseau-1638
+    marriage:
+      date: 25 Nov 1670
+      place: Beauport, Quebec
+      confidence: P
+      sources: [fs-LH15-X3Z]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVH7-YHF]

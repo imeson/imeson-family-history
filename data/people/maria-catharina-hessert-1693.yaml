@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-catharina-hessert-1693
+name: Maria Catharina (Hessert) Ertel
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1693"
+  confidence: P
+  sources: [fs-L7T1-NK7]
+death:
+  date: "1770"
+  confidence: P
+  sources: [fs-L7T1-NK7]
+parents:
+  father: georg-bernhardt-hessert-1655
+  confidence: P
+  sources: [fs-L7T1-NK7]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L7T1-NK7]

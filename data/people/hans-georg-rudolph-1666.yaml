@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-georg-rudolph-1666
+name: Hans Georg Rudolph
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1666"
+  confidence: P
+  sources: [fs-LVGV-TQW]
+death:
+  date: "1709"
+  confidence: P
+  sources: [fs-LVGV-TQW]
+parents:
+  father: gabriel-rudolph-1630
+  confidence: P
+  sources: [fs-LVGV-TQW]
+spouses:
+  - person: maria-margretha-hainen-1670
+    marriage:
+      date: Apr 1691
+      confidence: P
+      sources: [fs-GD99-R38]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVGV-TQW]

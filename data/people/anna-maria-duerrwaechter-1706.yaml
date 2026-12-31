@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-duerrwaechter-1706
+name: Anna Maria (Dürrwächter) Scheible
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1706"
+  confidence: P
+  sources: [fs-LZKP-4S2]
+death:
+  date: "1751"
+  confidence: P
+  sources: [fs-LZKP-4S2]
+parents:
+  father: johann-bernhard-duerrwaechter-1682
+  confidence: P
+  sources: [fs-LZKP-4S2]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZKP-4S2]

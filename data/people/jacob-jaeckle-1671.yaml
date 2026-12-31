@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-jaeckle-1671
+name: Jacob Jäckle
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1671"
+  confidence: P
+  sources: [fs-K85Q-HGX]
+death:
+  date: "1727"
+  confidence: P
+  sources: [fs-K85Q-HGX]
+spouses:
+  - person: maria-schmidt-1665
+    marriage:
+      date: 18 Jun 1695
+      place: Mönchweiler, Baden
+      confidence: P
+      sources: [fs-27S8-VMP]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K85Q-HGX]

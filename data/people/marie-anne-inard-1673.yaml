@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-anne-inard-1673
+name: Marie-Anne (Inard) Arcand
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [nosorigines-ped-107478]
+death:
+  date: "1741"
+  confidence: P
+  sources: [nosorigines-ped-107478]
+parents:
+  father: paul-inard-1647
+  mother: marie-debonville-1651
+  confidence: P
+  sources: [nosorigines-ped-107478]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-107478]

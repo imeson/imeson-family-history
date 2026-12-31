@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: claire-francoise-bissot-1656
+name: Claire-Françoise (Bissot) Jolliet
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1656"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+death:
+  date: "1710"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+parents:
+  father: francois-bissot-1612
+  mother: marie-couillard
+  confidence: P
+  sources: [dcb-bissot]
+notes: "The Dictionary of Canadian Biography names her as the daughter of François Bissot who married the explorer Louis Jolliet. From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771166, dcb-bissot]

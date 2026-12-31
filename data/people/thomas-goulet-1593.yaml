@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: thomas-goulet-1593
+name: Thomas Goulet
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1593"
+  confidence: P
+  sources: [nosorigines-ped-30277]
+spouses:
+  - person: marie-chalumel-1600
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30277]
