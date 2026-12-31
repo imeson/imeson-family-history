@@ -6,11 +6,26 @@ living: false
 confidence: C
 also_known_as:
   - Andreas Ludwig
-death:
-  date: before 7 Dec 1818
+birth:
+  date: 20 Aug 1742
   place: Asch, Bohemia
   confidence: C
-  sources: [pf-asch-ev-10-1818-gertraud-ludwig]
+  sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
+death:
+  date: 31 Dec 1807
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-08-1807-johann-andreas-ludwig]
+burial:
+  date: 3 Jan 1808
+  place: Asch, Bohemia
+  confidence: C
+  sources: [pf-asch-ev-08-1807-johann-andreas-ludwig]
+parents:
+  father: johann-michael-ludwig
+  mother: anna-margaretha-kirchhof
+  confidence: C
+  sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
 spouses:
   - person: gertraud-margareth-merz
     marriage:
@@ -19,6 +34,10 @@ spouses:
       confidence: C
       sources: [pf-asch-ev-03-1764-ludwig-merz]
 facts:
+  - type: Baptism
+    text: "Aš-evangelická 03 (30060061/as-evangelicka-03_3620-n): Johann Andreas Ludwig, born 20 Aug 1742 and baptised 21 Aug 1742 in Asch; son of master tailor Johann Michael Ludwig and Anna Margaretha, née Kirchhof (nat. Kirchhöfin)."
+    confidence: C
+    sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
   - type: Marriage
     text: "Aš-evangelická 03, p. 291, #44 (14 Oct 1764): master Andreas Ludwig, tailor of Asch, married Gertraudt Merzin, also of Asch. This entry confirms his trade as tailor (C)."
     confidence: C
@@ -28,12 +47,12 @@ facts:
     confidence: C
     sources: [pf-asch-ev-04-1791-ludwig-ploss]
   - type: Occupation
-    text: "Citizen and tailor (Bürger und Schneider) of Asch. Named as master Andreas Ludwig, tailor, on the 14 Oct 1764 marriage, and as master Andreas Ludwig, citizen and tailor, on the 18 Aug 1768 baptism of a son named Isaac."
+    text: "Citizen and tailor (Bürger und Schneider) of Asch. Named as master Andreas Ludwig, tailor, on the 14 Oct 1764 marriage, and as master Andreas Ludwig, citizen and tailor, on the 18 Aug 1768 baptism of a son named Isaac. The 1807 death register calls him master tailor and burgher."
     confidence: C
-    sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-04-1791-ludwig-ploss]
-  - type: Death
-    text: "Already deceased by 7 Dec 1818, when his widow Gertraud Margareth was buried as widow of the late master Joh. Andreas Ludwig, citizen and tailor of Asch."
+    sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-08-1807-johann-andreas-ludwig]
+  - type: Death register
+    text: "Aš-evangelická 08 (30060066/as-evangelicka-08_4250-z): master tailor and burgher Johann Andreas Ludwig of Asch died 31 Dec 1807 of consumption (Abzehrung), buried 3 Jan 1808, aged 65 years 4 months 15 days."
     confidence: C
-    sources: [pf-asch-ev-10-1818-gertraud-ludwig]
-notes: "Confirmed father (C) of Isaac Ambrosius Ludwig. Citizen and tailor of Asch (C). Married Gertraud Margareth Merz on 14 Oct 1764 in Asch (C). Died before 7 Dec 1818 (C). Later pencil notes on the marriage giving a birth day and a 31 Dec 1807 death are unverified (U) and are not used as displayed dates."
-sources: [pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-10-1818-gertraud-ludwig]
+    sources: [pf-asch-ev-08-1807-johann-andreas-ludwig]
+notes: "Confirmed father (C) of Isaac Ambrosius Ludwig. Citizen and tailor of Asch (C). Born 20 Aug 1742 and baptised 21 Aug 1742 in Asch (C). Parents Johann Michael Ludwig and Anna Margaretha Kirchhof confirmed (C). Married Gertraud Margareth Merz on 14 Oct 1764 in Asch (C). Died 31 Dec 1807 and buried 3 Jan 1808 in Asch (C). The former displayed death \"before 7 Dec 1818\" is replaced by this register date."
+sources: [pf-asch-ev-03-1742-johann-andreas-ludwig, pf-asch-ev-08-1807-johann-andreas-ludwig, pf-asch-ev-03-1764-ludwig-merz, pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-04-1768-isaac-ludwig, pf-asch-ev-10-1818-gertraud-ludwig]

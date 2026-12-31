@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ingeborg-jonsdotter-bjornarp
+name: Ingeborg Jonsdotter
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: sven-jonsson-bjornarp
+facts:
+  - type: Residence
+    text: "Of Björnarp, Ölmstad, Jönköping, Sweden, in 1750, when daughter Ingrid was born."
+    confidence: C
+    sources: [ra-olmstad-c2-1750-ingrid]
+  - type: Baptism register (daughter)
+    text: "Named as mother — Ingeborg Jonsdotter, with Swen Jönsson — on the Ölmstad C/2 baptism of Ingrid, born 22 Feb 1750 and baptised 25 Feb 1750 at Björnarp."
+    confidence: C
+    sources: [ra-olmstad-c2-1750-ingrid]
+notes: "Of Björnarp, Ölmstad. Wife of Sven Jönsson (C). Mother of Ingrid Svensdotter, born 22 Feb 1750 (C)."
+sources: [ra-olmstad-c2-1750-ingrid]

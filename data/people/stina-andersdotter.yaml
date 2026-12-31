@@ -11,6 +11,11 @@ birth:
   sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes]
 spouses:
   - person: peter-pehrsson-1774
+    marriage:
+      date: 23 Jun 1799
+      place: Vireda, Jönköping, Sweden
+      confidence: C
+      sources: [ra-vireda-c4-1799-peter-stina]
 facts:
   - type: Household
     text: "Vireda A I/2, image 33, croft Måsebo: wife Stina Andersdotter, born in Vireda; later labelled widow. Son Johannes, born 24 Apr 1801 in Vireda."
@@ -20,11 +25,18 @@ facts:
     text: "Named as mother — wife Stina Andersdotter — on the Vireda C/4 baptism of Johannes, born 24 Apr 1801 and baptised 26 Apr, of Måsebo on Kapphult land, with crofter Peter Pehrsson. An interlinear 26 on the entry is read as her age (P for the attribution)."
     confidence: C
     sources: [ra-vireda-c4-1801-johannes]
+  - type: Marriage
+    text: "Vireda C/4 (C0023508_00243), 23 Jun 1799: Pig. Stina Andersdotter of Måsebo on Kapphult land married Drängen Pehr Pehrsson of the same place."
+    confidence: C
+    sources: [ra-vireda-c4-1799-peter-stina]
   - type: Widow
     text: "Widow by 1801, after the April 1801 death of crofter Peter Pehrsson."
     confidence: C
     sources: [ra-vireda-ai2-masebo]
 conflicts:
   - "Household-book birth year is written 177[?] with the last digit crossed (U). Age 26 in April 1801 supports birth about 1775 (P); displayed birth is about 1775."
-notes: "Wife of crofter Peter Pehrsson of Måsebo, Vireda. Born in Vireda; about 1775 (P). Widow by 1801 (C). Mother of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson is probable (P)."
-sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes]
+  - "Displayed birth remains about 1775, Vireda. Vireda A I/2 p. 42 (C0023487_00033) gives her birth as 1774 in Hagryda (Haurida parish)."
+open_questions:
+  - "A possible match is the 4 Sep 1774 Haurida baptism of a daughter of Anders Nilsson and Maria Jonasdotter of Uppsala, Haurida (C0021732_00040). That identification is not yet proven; those parents are not added."
+notes: "Wife of crofter Peter Pehrsson of Måsebo, Vireda. Born in Vireda; about 1775 (P). Married Peter Pehrsson 23 Jun 1799 in Vireda (C). Widow by 1801 (C). Mother of Johannes born 24 Apr 1801 at Måsebo (C). Identification of that Johannes with the site's Johannes Petersson is probable (P)."
+sources: [ra-vireda-ai2-masebo, ra-vireda-c4-1801-johannes, ra-vireda-c4-1799-peter-stina, ra-vireda-ai2-p42-stina, ra-haurida-c2-1774-stina]

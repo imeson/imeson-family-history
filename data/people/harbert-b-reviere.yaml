@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: harbert-b-reviere
+name: Harbert B. Reviere
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Herbert B. Reviere
+  - H. B. Reviere
+  - Harbert B. Revere
+death:
+  date: shortly before 8 Jan 1866
+  place: Wilkes Co., Georgia
+  confidence: C
+  sources: [ga-vault-wilkes-hb-reviere-32306]
+parents:
+  father: richard-reviere-1753
+  confidence: P
+  sources: [ga-vault-wilkes-reviere-richard-32259, ga-vault-wilkes-reviere-richard-estate]
+facts:
+  - type: Estate receipt
+    text: "Signed receipt of 31 May 1819 for $381, \"my proportionable part ... according to his Will\", received from Dicey Reviere, executrix, and Holland Reviere, executor (Georgia Virtual Vault, Wilkes County estate papers, page 32259)."
+    confidence: C
+    sources: [ga-vault-wilkes-reviere-richard-32259]
+  - type: Estate
+    text: "Appointed temporary administrator of Richard G. Reviere's estate on 1 Aug 1854, Wilkes Co., Georgia."
+    confidence: C
+    sources: [ga-vault-wilkes-richard-g-32651]
+  - type: Death
+    text: "Died shortly before 8 Jan 1866 in Wilkes Co., Georgia, as H. B. Reviere; widow and executrix Polly. Polly is named here only; she is not a separate person page."
+    confidence: C
+    sources: [ga-vault-wilkes-hb-reviere-32306]
+notes: "The 1819 receipt shows him as a legatee taking an equal share of Richard Reviere's estate, which strongly suggests a son, though \"son\" is not written. Mother not set. Widow and executrix Polly is mentioned only in these notes."
+sources: [ga-vault-wilkes-reviere-richard-32259, ga-vault-wilkes-richard-g-32651, ga-vault-wilkes-hb-reviere-32306]

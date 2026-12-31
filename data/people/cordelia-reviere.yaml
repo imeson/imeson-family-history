@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cordelia-reviere
+name: Cordelia Reviere
+sex: F
+living: false
+confidence: C
+parents:
+  father: richard-reviere-1753
+  mother: dicey-gresham
+  confidence: P
+  sources: [ga-vault-wilkes-reviere-richard-img10, ga-vault-wilkes-reviere-richard-estate]
+facts:
+  - type: Estate
+    text: "A 9 Apr 1818 receipt from Dr. John L. Wingfield to \"Dycy Riveire Executrix of the Estate of Richard Riveire decd\" is for \"attending on her daughter Cordelia\" (Georgia Virtual Vault, page 32255)."
+    confidence: C
+    sources: [ga-vault-wilkes-reviere-richard-img10]
+notes: "Daughter of Dicey Reviere (C, 9 Apr 1818 receipt: \"her daughter Cordelia\"). Father Richard Reviere is probable (P): the receipt names Dicey as executrix of Richard's estate, and Cordelia was a legatee, but the receipt does not write \"daughter of Richard\". Distinct from Wyatt Reviere's daughter Cordelia Charlton."
+sources: [ga-vault-wilkes-reviere-richard-img10, ga-vault-wilkes-reviere-richard-estate]

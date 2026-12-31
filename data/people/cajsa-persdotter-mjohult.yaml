@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cajsa-persdotter-mjohult
+name: Cajsa Persdotter
+sex: F
+living: false
+confidence: C
+spouses:
+  - person: jons-andersson-mjohult
+facts:
+  - type: Residence
+    text: "Of Mjöhult, Fryele, Jönköping, Sweden, in 1791, when son Håkan was born."
+    confidence: C
+    sources: [ra-fryele-c3-1791-hakan]
+  - type: Baptism register (son)
+    text: "Named as mother — Cajsa Persdotter, with Jöns Andersson — on the Fryele C/3 baptism of Håkan, born 5 Jun 1791 and baptised 8 Jun 1791 at Mjöhult."
+    confidence: C
+    sources: [ra-fryele-c3-1791-hakan]
+notes: "Of Mjöhult, Fryele. Wife of Jöns Andersson (C). Mother of Håkan Jönsson, born 5 Jun 1791 (C)."
+sources: [ra-fryele-c3-1791-hakan]

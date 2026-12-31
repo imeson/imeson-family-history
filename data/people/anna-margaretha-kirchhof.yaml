@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-margaretha-kirchhof
+name: Anna Margaretha (Kirchhof) Ludwig
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Anna Margaretha Kirchhof
+  - Anna Margaretha Kirchhöfin
+  - nat. Kirchhöfin
+spouses:
+  - person: johann-michael-ludwig
+facts:
+  - type: Baptism register (son)
+    text: "Named as mother — Anna Margaretha, written nat. Kirchhöfin — on the Asch Evangelical baptism of Johann Andreas Ludwig, born 20 Aug 1742 and baptised 21 Aug 1742, wife of master tailor Johann Michael Ludwig."
+    confidence: C
+    sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
+open_questions:
+  - "Their marriage is not in the Asch registers for 1719–1742."
+notes: "Wife of master tailor Johann Michael Ludwig of Asch (C). Maiden name Kirchhof, written nat. Kirchhöfin on the 1742 baptism. Mother of Johann Andreas Ludwig, born 20 Aug 1742 (C)."
+sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]

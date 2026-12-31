@@ -10,10 +10,19 @@ birth:
   date: 5 Jun 1791
   place: Mjöhult, Fryele, Jönköping, Sweden
   confidence: C
-  sources: [ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
+  sources: [ra-fryele-c3-1791-hakan, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-ai7-p31-mjohult]
+parents:
+  father: jons-andersson-mjohult
+  mother: cajsa-persdotter-mjohult
+  confidence: C
+  sources: [ra-fryele-c3-1791-hakan]
 spouses:
   - person: maja-catharina-mjohult
 facts:
+  - type: Baptism
+    text: "Fryele C/3 (C0021479_00040): Håkan, born 5 Jun 1791 and baptised 8 Jun 1791 at Mjöhult, Fryele; son of Jöns Andersson and Cajsa Persdotter."
+    confidence: C
+    sources: [ra-fryele-c3-1791-hakan]
   - type: Birth register (daughter)
     text: "Named as father — \"Håkan Jönsson\" — in the Fryele birth/baptism entry for Stina Cajsa at Mjöhult (C/3, C0021479, image 79, left page, top entry). The register probably reads born 29 Jul 1818 and baptised 30 Jul 1818 (P for the birth day)."
     confidence: P
@@ -26,7 +35,9 @@ facts:
     text: "Fryele A I/5 p. 14: Håkan Jönsson, born 5 Jun 1791, with wife Maja Catharina Gummesdotter, born 1797, and daughter Stina Cajsa. By the 1819–1823 book (p. 254) he had a second wife, Maja Catharina Johansdotter, born 1798. First wife Maja Catharina Gummesdotter died August 1819."
     confidence: C
     sources: [ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
-notes: "Probable father (P) of Stina Cajsa Håkansdotter of Fryele. Born 5 Jun 1791 at Mjöhult, Fryele. First wife Maja Catharina Gummesdotter; by 1819–23 a second wife, Maja Catharina Johansdotter."
-open_questions:
-  - Find his parents in Fryele household books.
-sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819]
+  - type: Household
+    text: "Fryele A I/7 p. 31, Mjöhult Norregård (C0021463_00041): Håkan Jönsson, born 5 Jun 1791 Fryele, with wife Maja Catrina and daughter Stina Cajsa, born 1818 Fryele."
+    confidence: C
+    sources: [ra-fryele-ai7-p31-mjohult]
+notes: "Confirmed father (C) of Stina Cajsa Håkansdotter of Fryele. Born 5 Jun 1791 and baptised 8 Jun 1791 at Mjöhult, Fryele (C). Parents Jöns Andersson and Cajsa Persdotter confirmed (C). First wife Maja Catharina Gummesdotter; by 1819–23 a second wife, Maja Catharina Johansdotter."
+sources: [ra-fryele-c3-1791-hakan, ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-ai7-p31-mjohult]

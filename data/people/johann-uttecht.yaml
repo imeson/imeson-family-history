@@ -24,9 +24,13 @@ spouses:
     marriage:
       date: 16 Nov 1838
       place: Tarutino, Bessarabia
-      confidence: P
-      sources: [fs-LCQS-N29]
+      confidence: C
+      sources: [fs-img-tarutino-marr-1838-uttecht-erdmann, fs-LCQS-N29]
 facts:
+  - type: Marriage
+    text: "St. Petersburg Lutheran Consistory register (FHL film 1882648 item 2, image 84), Tarutino, Bessarabia, entry 60: Johann Uttecht married Anna Erdmann on 16 Nov 1838. The bride is written Anna Erdmann."
+    confidence: C
+    sources: [fs-img-tarutino-marr-1838-uttecht-erdmann]
   - type: Occupation
     text: "Tarutino colonist (Tarutiner Kolonist), named as father of Wilhelmine Uttecht on her 27 Nov 1859 Tarutino marriage to Samuel Sucko (main register fol. 48, #47)."
     confidence: C
@@ -35,5 +39,7 @@ facts:
     text: "Named as father — Johann Uttecht, colonist — on the 1840 Tarutino birth/baptism of Wilhelmine Uttecht, born 10 Aug 1840. The same entry names the mother as Louise geb. Erdmann (C)."
     confidence: C
     sources: [fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index]
-notes: "Confirmed father (C) of Wilhelmine (Uttecht) Suko. Tarutino colonist. Wife Louise (Louisa) Erdmann is confirmed (C) on Wilhelmine's 1840 baptism."
-sources: [fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index, fs-LCQS-N29]
+conflicts:
+  - "The 1838 Tarutino marriage writes the bride as Anna Erdmann. Wilhelmine's 1840 baptism names the mother as Louise geb. Erdmann. Louise Erdmann is already identified as Johann's wife; the given-name difference is noted as written."
+notes: "Confirmed father (C) of Wilhelmine (Uttecht) Suko. Tarutino colonist. Married 16 Nov 1838 in Tarutino (C); the register writes the bride as Anna Erdmann. Wife Louise (Louisa) Erdmann is confirmed (C) on Wilhelmine's 1840 baptism."
+sources: [fs-img-tarutino-marr-1838-uttecht-erdmann, fs-tarutino-1859-suko-uttecht, fs-tarutino-1840-wilhelmine-uttecht, fs-tarutino-1840-wilhelmine-uttecht-index, fs-LCQS-N29]

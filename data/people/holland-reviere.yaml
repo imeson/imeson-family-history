@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: holland-reviere
+name: Holland Reviere
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Holland Revere
+  - Holland Revier
+parents:
+  father: richard-reviere-1753
+  confidence: P
+  sources: [ga-vault-wilkes-reviere-richard-32259, ga-vault-wilkes-reviere-richard-32267, ga-vault-wilkes-reviere-richard-estate]
+facts:
+  - type: Estate
+    text: "Co-executor, with Dicey Reviere, of Richard Reviere's estate, Wilkes Co., Georgia (C)."
+    confidence: C
+    sources: [ga-vault-wilkes-reviere-richard-estate, ga-vault-wilkes-reviere-richard-32259]
+  - type: Estate receipt
+    text: "Signed receipt of 21 Dec 1818 for $381, \"my proportionable part of the property according to his Will\" (Georgia Virtual Vault, Wilkes County estate papers, page 32259; also on the account current, page 32267)."
+    confidence: C
+    sources: [ga-vault-wilkes-reviere-richard-32259, ga-vault-wilkes-reviere-richard-32267]
+notes: "Co-executor of Richard Reviere's estate with Dicey Reviere (C). The receipts show him as a legatee taking an equal share, which strongly suggests a son of Richard Reviere, though \"son\" is not written on those receipts. Mother not set."
+sources: [ga-vault-wilkes-reviere-richard-estate, ga-vault-wilkes-reviere-richard-32259, ga-vault-wilkes-reviere-richard-32267]

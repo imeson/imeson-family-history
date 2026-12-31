@@ -13,10 +13,6 @@ death:
   place: Västra Noby, Lommaryd, Jönköping, Sweden
   confidence: C
   sources: [ra-lommaryd-f1-1770-daniel, fs-lommaryd-bur-1770-daniel]
-parents:
-  father: hans-persson-lommaryd
-  confidence: P
-  sources: [fs-KZB4-ZND]
 spouses:
   - person: kierstin-pehrsdotter-lommaryd
 facts:
@@ -24,9 +20,13 @@ facts:
     text: "Lommaryd F/1, p. 202 (C0022494_00109): Daniel Hansson of W. Noby died 24 Apr 1770 of bröstsjuka, aged 50 years 8 months."
     confidence: C
     sources: [ra-lommaryd-f1-1770-daniel]
+  - type: Baptism (rejected match)
+    text: "Lommaryd C/2 (C0022489_00026): the Daniel born 22 Jul 1719 in Västra Noby was a son of Jacob Pehrsson, not of Hans. That entry is not this Daniel Hansson."
+    confidence: C
+    sources: [ra-lommaryd-c2-1719-daniel-jacob]
 conflicts:
   - "Displayed birth remains about 1720. The 24 Apr 1770 death age, 50 years 8 months, implies a birth about Aug 1719."
 open_questions:
-  - "The link to Hans Persson rests on the 22 Jul 1719 birth fitting the age at death and on a compiled tree. An estate or household record naming both would settle it."
-notes: "Probable father of Jan Danielsson. Jan named a son Daniel in 1778, which fits. Death 24 Apr 1770 at W. Noby (Västra Noby) is confirmed from the Lommaryd burial register (C)."
-sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bur-1770-daniel, ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1770-daniel, fs-KZB4-ZND]
+  - "Daniel Hansson's own baptism is unknown. The 22 Jul 1719 Västra Noby baptism is a son of Jacob Pehrsson, not of Hans."
+notes: "Probable father of Jan Danielsson. Jan named a son Daniel in 1778, which fits. Death 24 Apr 1770 at W. Noby (Västra Noby) is confirmed from the Lommaryd burial register (C). The former link to Hans Persson is withdrawn: Lommaryd C/2 shows the 22 Jul 1719 Daniel of Västra Noby was a son of Jacob Pehrsson (C0022489_00026)."
+sources: [fs-lommaryd-bapt-1750-johan, fs-lommaryd-marr-1740, fs-lommaryd-bur-1770-daniel, ra-lommaryd-ai6-wnoby, ra-lommaryd-f1-1770-daniel, ra-lommaryd-c2-1719-daniel-jacob, fs-KZB4-ZND]

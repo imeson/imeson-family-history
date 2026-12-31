@@ -1,0 +1,54 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: sara-johansdotter-vahla
+name: Sara Johansdotter
+sex: F
+living: false
+confidence: C
+also_known_as:
+  - Sara Johansdr
+  - Sara J:s dotter
+birth:
+  date: about Oct 1740
+  place: Vireda, Jönköping, Sweden
+  confidence: P
+  sources: [ra-vireda-ai1-p80-vahla, ra-vireda-c4-1816-sara]
+death:
+  date: 31 Mar 1816
+  place: Våla, Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c4-1816-sara]
+burial:
+  date: 7 Apr 1816
+  place: Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c4-1816-sara]
+spouses:
+  - person: pehr-henricsson-vahla
+    marriage:
+      date: 19 Feb 1762
+      place: Vireda, Jönköping, Sweden
+      confidence: C
+      sources: [ra-vireda-c2-1762-pehr-sara]
+facts:
+  - type: Marriage
+    text: "Vireda C/2 (C0023506_00143), 19 Feb 1762: Pigan Sara Johansdr i Våhla married Drängen Pär Hendricsson."
+    confidence: C
+    sources: [ra-vireda-c2-1762-pehr-sara]
+  - type: Death register
+    text: "Vireda C/4 (C0023508_00316): widow of crofter Petter Henricson of Våla died 31 Mar 1816 of old age, buried 7 Apr 1816, aged 75 years 5 months 22 days."
+    confidence: C
+    sources: [ra-vireda-c4-1816-sara]
+  - type: Household
+    text: "Vireda A I/1 p. 80 (C0023486_00090): Sara Johansdotter, born 9 Nov 1740, wife of Pehr Henricsson; sons Peter (1774 Dec.) and Andreas (1781). The household books place her birth in Vireda."
+    confidence: C
+    sources: [ra-vireda-ai1-p80-vahla, ra-vireda-ai2-vahla]
+  - type: Residence
+    text: "Of Våhla, Vireda, Jönköping, Sweden, in Oct 1774, when son Peter was born."
+    confidence: C
+    sources: [ra-vireda-c2-1774-peter]
+conflicts:
+  - "Displayed birth is about Oct 1740 (P). The 31 Mar 1816 death age, 75 years 5 months 22 days, implies a birth about 9 Oct 1740. Vireda A I/1 p. 80 writes 9 Nov 1740."
+open_questions:
+  - "No matching baptism was found in Vireda C/2 for 1740."
+notes: "Named as Sara J:s dotter, wife of Pehr H:s, on the 1774 Vireda baptism of son Peter. Wife of Pehr Henricsson (C). Mother of Peter, born 1774 (C)."
+sources: [ra-vireda-c2-1762-pehr-sara, ra-vireda-c4-1816-sara, ra-vireda-ai1-p80-vahla, ra-vireda-ai2-vahla, ra-vireda-c2-1774-peter]

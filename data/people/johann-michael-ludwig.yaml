@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-michael-ludwig
+name: Johann Michael Ludwig
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: anna-margaretha-kirchhof
+facts:
+  - type: Occupation
+    text: "Master tailor (Schneider) in Asch, Bohemia, named as father of Johann Andreas Ludwig on the 1742 Asch baptism."
+    confidence: C
+    sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
+  - type: Baptism register (son)
+    text: "Named as father on the Asch Evangelical baptism of Johann Andreas Ludwig, born 20 Aug 1742 and baptised 21 Aug 1742, with wife Anna Margaretha, née Kirchhof."
+    confidence: C
+    sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]
+open_questions:
+  - "Their marriage is not in the Asch registers for 1719–1742."
+notes: "Master tailor in Asch. Husband of Anna Margaretha Kirchhof (C). Father of Johann Andreas Ludwig, born 20 Aug 1742 (C)."
+sources: [pf-asch-ev-03-1742-johann-andreas-ludwig]

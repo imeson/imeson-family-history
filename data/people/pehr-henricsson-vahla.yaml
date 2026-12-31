@@ -1,0 +1,68 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pehr-henricsson-vahla
+name: Pehr Henricsson
+sex: M
+living: false
+confidence: C
+also_known_as:
+  - Pär Hendricsson
+  - Petter Henricson
+  - Pehr H:s
+birth:
+  date: 25 Jan 1736
+  place: Häggestad, Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c2-1736-pehr, ra-vireda-ai1-p80-vahla]
+death:
+  date: 24 Nov 1811
+  place: Våla, Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c4-1811-pehr]
+burial:
+  date: 1 Dec 1811
+  place: Vireda, Jönköping, Sweden
+  confidence: C
+  sources: [ra-vireda-c4-1811-pehr]
+parents:
+  father: henrich-pehrsson-haggestad
+  mother: sara-matthisdotter-haggestad
+  confidence: C
+  sources: [ra-vireda-c2-1736-pehr]
+spouses:
+  - person: sara-johansdotter-vahla
+    marriage:
+      date: 19 Feb 1762
+      place: Vireda, Jönköping, Sweden
+      confidence: C
+      sources: [ra-vireda-c2-1762-pehr-sara]
+facts:
+  - type: Baptism
+    text: "Vireda C/2 (C0023506_00187): born 25 Jan 1736 and baptised 1 Feb 1736 at Häggestad, Vireda; son of Henrich Pehrsson and wife Sara Matthisdotter of Häggestad."
+    confidence: C
+    sources: [ra-vireda-c2-1736-pehr]
+  - type: Marriage
+    text: "Vireda C/2 (C0023506_00143), 19 Feb 1762: Drängen Pär Hendricsson married Pigan Sara Johansdr i Våhla."
+    confidence: C
+    sources: [ra-vireda-c2-1762-pehr-sara]
+  - type: Death register
+    text: "Vireda C/4 (C0023508_00309): crofter (torpare) Pehr Henricsson from Våla on Rupphult land died 24 Nov 1811 of fever, buried 1 Dec 1811, aged 75 years 10 months."
+    confidence: C
+    sources: [ra-vireda-c4-1811-pehr]
+  - type: Household
+    text: "Vireda A I/1 p. 80 (C0023486_00090): Pehr Henricsson, born 25 Jan 1736; wife Sara Johansdotter, born 9 Nov 1740; son Peter, 1774 Dec.; son Andreas, 1781."
+    confidence: C
+    sources: [ra-vireda-ai1-p80-vahla]
+  - type: Household
+    text: "Vireda A I/2 (C0023487_00033) continues the Våla household of Pehr Henricsson and Sara Johansdotter."
+    confidence: C
+    sources: [ra-vireda-ai2-vahla]
+  - type: Residence
+    text: "Of Våhla, Vireda, Jönköping, Sweden, in Oct 1774, when son Peter was born."
+    confidence: C
+    sources: [ra-vireda-c2-1774-peter]
+  - type: Occupation
+    text: "Crofter (torpare) from Våla on Rupphult land, Vireda, at his death in 1811."
+    confidence: C
+    sources: [ra-vireda-c4-1811-pehr]
+notes: "Named as Pehr H:s on the 1774 Vireda baptism of son Peter. The 1762 marriage writes Pär Hendricsson; the household books and 1811 death write Pehr Henricsson. Husband of Sara Johansdotter (C). Father of Peter, born 1774 (C)."
+sources: [ra-vireda-c2-1736-pehr, ra-vireda-c2-1762-pehr-sara, ra-vireda-c4-1811-pehr, ra-vireda-ai1-p80-vahla, ra-vireda-ai2-vahla, ra-vireda-c2-1774-peter]

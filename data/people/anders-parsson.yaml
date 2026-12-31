@@ -12,8 +12,14 @@ birth:
   sources: [ra-granna-c7-img99-anna]
 death:
   date: 23 Apr 1816
-  confidence: U
-  sources: [fs-L67G-FQ4]
+  place: Mellby, Gränna landsförsamling, Jönköping, Sweden
+  confidence: C
+  sources: [ra-granna-c8-1816-anders]
+burial:
+  date: 28 Apr 1816
+  place: Gränna landsförsamling, Jönköping, Sweden
+  confidence: C
+  sources: [ra-granna-c8-1816-anders]
 spouses:
   - person: ingrid-pettersdotter
 facts:
@@ -21,9 +27,13 @@ facts:
     text: "Crofter (torpare) of Lappatorpet, Gränna, named as father of Anna on Gränna C:7, image 99, entry 32 (7/11 May 1788)."
     confidence: C
     sources: [ra-granna-c7-img99-anna]
+  - type: Death register
+    text: "Gränna C/8 (C0021653_00375): cottager on Mellby land, Gränna landsförsamling, died 23 Apr 1816, buried 28 Apr 1816, aged 59¼."
+    confidence: C
+    sources: [ra-granna-c8-1816-anders]
   - type: Compiled tree
     text: "Born 25 May 1762 in the FamilySearch tree."
     confidence: U
     sources: [fs-L67G-FQ4]
-notes: "Confirmed father (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry."
-sources: [ra-granna-c7-img99-anna, fs-L67G-FQ4]
+notes: "Confirmed father (C) of Anna Andersdotter from Anna's 1788 Gränna birth entry. Died 23 Apr 1816 and buried 28 Apr 1816, a cottager on Mellby land, Gränna landsförsamling, aged 59¼ (C)."
+sources: [ra-granna-c7-img99-anna, ra-granna-c8-1816-anders, fs-L67G-FQ4]

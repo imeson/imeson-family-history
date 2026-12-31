@@ -39,7 +39,11 @@ facts:
     confidence: C
     sources: [pf-asch-ev-04-1791-ludwig-ploss]
   - type: Baptism register (daughter)
-    text: "Named as mother — Eleonora née Ploß of Neuberg — on the 12 Mar 1795 Asch baptism of daughter Anna Catharina Ludwig (Aš-evangelická 06, p. 115, #29). The same entry names her father Johann Erhardt Ploß, miller and carpenter in Neuberg, and her late mother Catharina."
+    text: "Named as mother — Eleonora née Ploß of Neuberg — on the 12 Mar 1795 Asch baptism of daughter Anna Catharina Ludwig (Aš-evangelická 06, p. 115, #29). The same entry names her as from No. 56 in Neuberg, her father Johann Erhardt Ploß, master carpenter, and her late mother Catharina, née Geyer, of Wildenau."
+    confidence: C
+    sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
+  - type: Residence
+    text: "Of No. 56 in Neuberg, as named on the 12 Mar 1795 Asch baptism of daughter Anna Catharina Ludwig."
     confidence: C
     sources: [pf-asch-ev-06-1795-anna-catharina-ludwig]
   - type: Marriage register (daughter)
@@ -56,5 +60,5 @@ facts:
     sources: [pf-asch-ev-31-1842-eleonora-ludwig, pf-asch-ev-04-1791-ludwig-ploss]
 conflicts:
   - "The 1842 Asch death entry writes her given names as Eva Magdalena rather than Eleonora Catharina. Death date, burial, widowhood, and identity as Isaac Ludwig's widow are confirmed (C); the clerk's given-name form is noted as written."
-notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig. Also named Eleonora Catharina Ploß on the Nov 1791 marriage. Of Neuberg (Podhradí), Bohemia. Parents Johann Erhardt Ploß and Catharina (maiden name unknown) confirmed (C). Married Isaac Ambrosius Ludwig in November 1791 in Asch (C; probably 8 Nov, P). Birth 8 Dec 1770 (P). Died 1 June 1842 in Asch, buried 3 June (C); the death clerk wrote Eva Magdalena."
+notes: "Confirmed mother (C) of Anna Katharina Margaretha Ludwig. Also named Eleonora Catharina Ploß on the Nov 1791 marriage. Of No. 56 in Neuberg (Podhradí), Bohemia (C). Parents Johann Erhardt Ploß, master carpenter, and Catharina (Geyer) Ploß of Wildenau confirmed (C). Married Isaac Ambrosius Ludwig in November 1791 in Asch (C; probably 8 Nov, P). Birth 8 Dec 1770 (P). Died 1 June 1842 in Asch, buried 3 June (C); the death clerk wrote Eva Magdalena."
 sources: [pf-asch-ev-04-1791-ludwig-ploss, pf-asch-ev-06-1795-anna-catharina-ludwig, pf-asch-ev-10-1818-reiner-ludwig, pf-asch-ev-10-1817-sophia-ludwig, pf-asch-ev-31-1842-eleonora-ludwig]
