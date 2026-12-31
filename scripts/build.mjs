@@ -344,10 +344,12 @@ if (!/^[a-z0-9-]+$/.test(themeName) || !fs.existsSync(path.join(THEME_DIR, 'them
   process.exit(1);
 }
 const { createTheme } = await import(pathToFileURL(path.join(THEME_DIR, 'theme.mjs')).href);
+const extraRootFirst = EXTRA[0] ? String(people.get(EXTRA[0].root)?.name || '').split(' ')[0] : '';
 const theme = createTheme({
   title: config.title,
   subtitle: config.subtitle || '',
   noindex: !config.allowIndexing,
+  coupleRoots: [rootFirst, extraRootFirst].filter(Boolean),
   nav: [
     { href: '/tree/', label: EXTRA.length ? config.treeLabel || 'Tree' : 'Tree' },
     ...EXTRA.map(t => ({ href: t.path, label: t.navLabel || t.label })),
@@ -530,11 +532,24 @@ function ageDeathSvg({ svgId, title, desc, series, people, axisBuckets, yMax = 1
       ptsMed.push({ x: xAt(i), y: yAt(b.median), sparse: b.sparse });
     });
     const line = (pts, cls) => {
-      if (pts.length < 2) return '';
-      return '<polyline class="' + cls + '" fill="none" points="'
-        + pts.map(p => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join(' ') + '"'
+      // Draw only through full cohorts (n >= 3). Sparse cohorts stay as faded dots.
+      const runs = [];
+      let run = [];
+      for (const p of pts) {
+        if (p.sparse) {
+          if (run.length) runs.push(run);
+          run = [];
+        } else {
+          run.push(p);
+        }
+      }
+      if (run.length) runs.push(run);
+      return runs.filter(r => r.length >= 2).map(r =>
+        '<polyline class="' + cls + '" fill="none" points="'
+        + r.map(p => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join(' ') + '"'
         + (s.color ? ' style="stroke:' + esc(s.color) + '"' : '')
-        + '/>';
+        + '/>'
+      ).join('');
     };
     svg += '<g class="age-death-series age-death-series-' + esc(s.key) + '">';
     svg += line(ptsAvg, 'age-death-avg');

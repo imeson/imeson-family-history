@@ -193,9 +193,14 @@ export function createTheme(site) {
 
   function couplesPage(list) {
     const groups = [...new Set(list.map(c => c.group))];
+    const roots = (site.coupleRoots || []).filter(Boolean);
+    const whose = roots.length >= 2
+      ? esc(roots[0]) + '\u2019s and ' + esc(roots[1]) + '\u2019s'
+      : roots.length === 1 ? esc(roots[0]) + '\u2019s' : 'the family\u2019s';
+    const lede = 'One page for each of ' + whose + ' great-grandparent couples, showing that couple with their own parents and grandparents. To see everyone at once, <a href="/tree/">open the full tree</a>.';
     return page({
       title: 'Couples | ' + site.title, desc: 'An illustrated tree for each great-grandparent couple', current: '/trees/',
-      body: '<main class="couples"><h1>A tree for each couple</h1><p class="lede">Each one shows a couple with their parents and grandparents. For everyone at once, open the full tree.</p>'
+      body: '<main class="couples"><h1>Great-grandparent couples</h1><p class="lede">' + lede + '</p>'
         + groups.map(g => '<section><h2>' + name(g) + '</h2><ul class="couple-list">' + list.filter(c => c.group === g).map(c => '<li><a href="/trees/' + esc(c.slug) + '/"><span class="frames">' + coupleFrames(c) + '</span><b>' + name(coupleName(c)) + '</b></a>' + (c.married ? '<span class="muted">Married ' + esc(c.married) + '</span>' : '') + '</li>').join('') + '</ul></section>').join('') + '</main>',
     });
   }
