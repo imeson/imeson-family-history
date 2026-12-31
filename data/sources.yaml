@@ -7775,3 +7775,91 @@ sources:
     title: "FamilySearch Family Tree: Jean Dufrene (GV6V-S94)"
     url: https://www.familysearch.org/tree/person/details/GV6V-S94
     type: tree
+  - id: nsa-164
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26 p. 53, Marie Joseph Savoye baptism, 7 October 1706"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=164"
+    type: church-index
+  - id: nsa-1633
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26a p. 7, Poirier–Savoye marriage, 14 October 1727"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=1633"
+    type: church-index
+  - id: nsa-1243
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26 p. 291, Savoye–Babinot marriage, 16 January 1709"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=1243"
+    type: church-index
+  - id: nsa-795
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26 p. 167, Marie Joseph Savoye baptism, 16 November 1719"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=795"
+    type: church-index
+  - id: nsa-2695
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26a p. 260, Dupuis–Savoye marriage, 20 January 1744"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=2695"
+    type: church-index
+  - id: nsa-3121
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26a p. 392, Marie Breau burial, 24 October 1749"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=3121"
+    type: church-index
+  - id: nsa-1317
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26 p. 315, Brau–Hebert marriage, 18 December 1715"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=1317"
+    type: church-index
+  - id: nsa-1310
+    title: "Nova Scotia Archives, St. Jean-Baptiste register transcription, RG 1 vol. 26 p. 313, Le Ber–Brau marriage, 23 May 1714"
+    url: "https://archives.novascotia.ca/acadian/archives/?ID=1310"
+    type: church-index
+  - id: gfan-6606
+    title: "Francogène, Falardeau and Bergevin"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=006606"
+    type: tree
+  - id: gfan-747
+    title: "Francogène, Bergevin and Piton"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=747"
+    type: tree
+  - id: gfan-5955
+    title: "Francogène, Savard and Tellier"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=5955"
+    type: tree
+  - id: gfan-695
+    title: "Francogène, Tellier and Mézeray"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=695"
+    type: tree
+  - id: gfan-tri581
+    title: "Francogène, Hordouille and Savard, TRI0581"
+    url: "https://francogene.com/triangulation/TRI0581.php"
+    type: tree
+  - id: fo-savart-1623
+    title: "Fichier Origine, Simon Savart, master cartwright and Montreuil family"
+    url: "https://www.fichierorigine.com/fr/repertoire/savard/-savart-5"
+    type: tree
+  - id: fo-savart-1655
+    title: "Fichier Origine, Simon Savart and Françoise Tellier"
+    url: "https://www.fichierorigine.com/fr/repertoire/savard/-savart-4"
+    type: tree
+  - id: fo-bergevin
+    title: "Fichier Origine, Jean Bergevin dit Langevin"
+    url: "https://www.fichierorigine.com/fr/repertoire/bergevin/-langevin"
+    type: tree
+  - id: fo-falardeau
+    title: "Fichier Origine, Guillaume Falardeau"
+    url: "https://www.fichierorigine.com/fr/repertoire/falardeau/-folardeau"
+    type: tree
+  - id: fo-piton
+    title: "Fichier Origine, Marie Piton"
+    url: "https://www.fichierorigine.com/fr/repertoire/piton/-pithon/-pitault"
+    type: tree
+  - id: brassard-piton
+    title: "Gilles Brassard, Marie Piton, fille du roy, no. 154, Paris notarial records"
+    url: "https://conversationsancetres.wordpress.com/2022/04/05/154-marie-piton-fille-du-roy/"
+    type: article
+  - id: sgq-falardeau
+    title: "Société de généalogie de Québec, L’Ancêtre 12(5), Falardeau baptisms and marriages"
+    url: "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V12-N05.pdf#page=15"
+    type: article
+  - id: bulletin-falardeau
+    title: "Falardeau family bulletin 1(2), children of Guillaume and Ambroise"
+    url: "https://blog.falardeau.ca/Bulletins/Volume1no2.pdf#page=2"
+    type: article
+  - id: pq-savart-1595
+    title: "Patrimoine Québec, Simon Savart born 1595, I16091"
+    url: "https://patrimoinequebec.ca/lefureteur/individual.php?ged=patrimoinequebec2&pid=I16091"
+    type: tree

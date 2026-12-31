@@ -5,12 +5,17 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1621"
+  date: "about 1621"
   confidence: P
   sources: [nosorigines-ped-212427]
+parents:
+  father: quentin-hordouille
+  mother: marie-souhaitte
+  confidence: P
+  sources: [fo-savart-1655, gfan-tri581]
 death:
-  date: "1703"
+  date: "24 Nov 1703"
   confidence: P
-  sources: [nosorigines-ped-212427]
-notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-212427]
+  sources: [gfan-tri581]
+notes: "Fichier Origine cites two contracts of 25 February 1663 before Nicolas Chauvin at Noisy-le-Sec (AD93/Et135). Marie arranged for the Montreuil property while planning to join her husband in Trois-Rivières."
+sources: [nosorigines-ped-212427, fo-savart-1623, fo-savart-1655, gfan-tri581]

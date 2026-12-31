@@ -5,19 +5,24 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1655"
-  confidence: P
-  sources: [nosorigines-ped-212427]
-death:
-  date: "1715"
+  date: "about 1655"
   confidence: P
   sources: [nosorigines-ped-212427]
 parents:
   father: simon-savard-1623
   mother: marie-hordouille-1621
   confidence: P
-  sources: [nosorigines-ped-212427]
+  sources: [nosorigines-ped-212427, gfan-5955, fo-savart-1655, gfan-tri581]
 spouses:
   - person: francoise-tellier-1668
-notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-212427]
+    marriage:
+      date: "1681"
+      place: "Quebec"
+      confidence: P
+      sources: [gfan-5955, fo-savart-1655]
+death:
+  date: "23 Mar 1715"
+  confidence: P
+  sources: [gfan-5955]
+notes: "Baptized 10 March 1655 at Saints-Pierre-et-Paul, Montreuil, France. Francogène dates the Becquet contract to 27 October 1681. Fichier Origine uses that day for the Sillery marriage."
+sources: [nosorigines-ped-212427, gfan-5955, fo-savart-1655, gfan-tri581]

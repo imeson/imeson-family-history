@@ -16,9 +16,12 @@ parents:
   father: simon-savard-1655
   mother: francoise-tellier-1668
   confidence: P
-  sources: [nosorigines-ped-212427]
+  sources: [nosorigines-ped-212427, gfan-5955]
 spouses:
   - person: marie-francoise-falardeau-1707
-open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix, nosorigines-ped-212427]
+    marriage:
+      date: "14 Nov 1724"
+      place: "Charlesbourg, Quebec"
+      confidence: P
+      sources: [sgq-falardeau, bulletin-falardeau, gfan-6606, gfan-5955]
+sources: [nosorigines-ped-212427, nosorigines-ped-lacroix, sgq-falardeau, bulletin-falardeau, gfan-6606, gfan-5955]

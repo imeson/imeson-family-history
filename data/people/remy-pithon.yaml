@@ -1,0 +1,12 @@
+id: remy-pithon
+name: "Rémy Pithon"
+sex: M
+living: false
+confidence: P
+parents:
+  father: claude-pithon
+  mother: clemence-malleval
+  confidence: P
+  sources: [fo-piton, brassard-piton]
+notes: "Paris master hatter. The proposed identification rests on the Saint-Paul parish connection and the notarial reconstruction by Brassard, also used by Fichier Origine. Check the link to the migrant separately."
+sources: [fo-piton, brassard-piton]

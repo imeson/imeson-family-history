@@ -13,4 +13,9 @@ parents:
   confidence: P
   sources: [gfan-46444, acadia-1671, acadia-1686]
 notes: "The 1686 census names Marie as Vincent Breau’s widow. Their younger daughter Marie, nine in 1686, is distinct from the older Marie, nine in 1671, who married Germain Savoie. The widow’s reported ages differ between censuses."
-sources: [gfan-86123, acadia-1671, acadia-1686, gfan-46444]
+facts:
+  - type: Family
+    text: "The marriages of Jeanne Brau in 1714 and René Brau in 1715 independently identify both parents as Vincent Brau, deceased, and Marie Bourg."
+    confidence: P
+    sources: [nsa-1310, nsa-1317]
+sources: [gfan-86123, acadia-1671, acadia-1686, gfan-46444, nsa-1310, nsa-1317]

@@ -5,12 +5,17 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1651"
+  date: "about 1651"
   confidence: P
   sources: [nosorigines-ped-212427]
+parents:
+  father: remy-pithon
+  confidence: P
+  sources: [fo-piton, brassard-piton, gfan-747]
 death:
-  date: "1728"
+  date: "25 Apr 1728"
+  place: "Beauport, Quebec"
   confidence: P
-  sources: [nosorigines-ped-212427]
-notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-212427]
+  sources: [fo-piton, gfan-747]
+notes: "Fille du roi from Paris, associated with Saint-Paul. Brassard reports Marie Poilen in the Québec marriage entry and Marie Balain in the contract. Fichier Origine favors Françoise Lamy based on the Paris research. The 1658 guardianship does not name the children. Her mother remains unresolved."
+sources: [nosorigines-ped-212427, fo-piton, brassard-piton, gfan-747]

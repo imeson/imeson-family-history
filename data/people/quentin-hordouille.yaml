@@ -1,0 +1,13 @@
+id: quentin-hordouille
+name: "Quentin Hordouille"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: marie-souhaitte
+    marriage:
+      date: "15 Nov 1615"
+      confidence: P
+      sources: [fo-savart-1655]
+notes: "Fichier Origine gives Quantin and describes him as a carpenter."
+sources: [fo-savart-1623, fo-savart-1655, gfan-tri581]

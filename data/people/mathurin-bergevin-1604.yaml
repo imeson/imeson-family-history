@@ -4,15 +4,20 @@ name: Mathurin Bergevin
 sex: M
 living: false
 confidence: P
-birth:
-  date: "1604"
-  confidence: P
-  sources: [nosorigines-ped-212427]
 death:
   date: "1637"
   confidence: P
   sources: [nosorigines-ped-212427]
+birth:
+  date: "about 1604"
+  confidence: P
+  sources: [nosorigines-ped-212427]
 spouses:
   - person: marie-tesnier-1610
-notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-212427]
+    marriage:
+      date: "26 Apr 1634"
+      place: "Saint-Jacques, Angers, France"
+      confidence: P
+      sources: [fo-bergevin]
+notes: "Fichier Origine estimates a birth around 1604 at Saint-Nicolas, Angers, and reports burial on 15 November 1637 at Saint-Jacques."
+sources: [nosorigines-ped-212427, gfan-747, fo-bergevin]

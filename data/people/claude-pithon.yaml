@@ -1,0 +1,9 @@
+id: claude-pithon
+name: "Claude Pithon"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: clemence-malleval
+notes: "Paris mason. The 13 April 1641 inventory of the couple’s property names Rémy among the petitioners. Archives nationales, Paris, MC/ET/CV/662."
+sources: [fo-piton, brassard-piton]
