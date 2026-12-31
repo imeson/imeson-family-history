@@ -1,0 +1,15 @@
+id: madeleine-dugas
+name: "Madeleine (Dugas) Bourgeois"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1664"
+  confidence: P
+  sources: [ac-bourgeois-dugas, acadia-1671, acadia-1686]
+parents:
+  father: abraham-dugas
+  mother: marguerite-doucet
+  confidence: P
+  sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+sources: [ac-bourgeois-dugas, acadia-1671, acadia-1686, gfan-42835]

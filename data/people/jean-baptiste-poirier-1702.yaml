@@ -16,8 +16,14 @@ parents:
   father: michel-poirier-1674
   mother: madeleine-bourgeois-1683
   confidence: P
+  sources: [ac-poirier-1727, ac-poirier-1698]
 spouses:
   - person: marie-josephte-savoie-1706
+    marriage:
+      date: "14 Oct 1727"
+      place: "Port-Royal, Acadia"
+      confidence: P
+      sources: [gfan-85607, ac-poirier-1727]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+sources: [nosorigines-ped-poirier, ac-poirier-1727, ac-poirier-1698, gfan-85607]

@@ -1,0 +1,16 @@
+id: jeanne-trahan
+name: "Jeanne (Trahan) Bourgeois"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1631"
+  confidence: P
+  sources: [gfan-84316, acadia-1671, acadia-1686, ac-bourgeois-dugas, dcb-jacques-bourgeois]
+parents:
+  father: guillaume-trahan
+  mother: francoise-corbineau
+  confidence: P
+  sources: [gfan-115976, ac-chinon-1627, ac-trahan-1636, gfan-115980, gfan-84316]
+notes: "The published family reconstruction names Françoise Corbineau as Jeanne’s mother. The passenger list does not name the children."
+sources: [gfan-84316, acadia-1671, acadia-1686, ac-bourgeois-dugas, dcb-jacques-bourgeois, gfan-115976, ac-chinon-1627, ac-trahan-1636, gfan-115980]

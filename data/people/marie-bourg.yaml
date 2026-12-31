@@ -1,0 +1,16 @@
+id: marie-bourg
+name: "Marie (Bourg) Brault"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1645"
+  confidence: P
+  sources: [gfan-86123, acadia-1671, acadia-1686]
+parents:
+  father: antoine-bourg
+  mother: antoinette-landry
+  confidence: P
+  sources: [gfan-46444, acadia-1671, acadia-1686]
+notes: "The 1686 census names Marie as Vincent Breau’s widow. Their younger daughter Marie, nine in 1686, is distinct from the older Marie, nine in 1671, who married Germain Savoie. The widow’s reported ages differ between censuses."
+sources: [gfan-86123, acadia-1671, acadia-1686, gfan-46444]

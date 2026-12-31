@@ -1,0 +1,19 @@
+id: guillaume-trahan
+name: "Guillaume Trahan"
+sex: M
+living: false
+confidence: P
+parents:
+  father: nicolas-trahan
+  mother: renee-desloges
+  confidence: P
+  sources: [gfan-115976, gfan-115980, ac-trahan-1636]
+spouses:
+  - person: francoise-corbineau
+    marriage:
+      date: "13 Jul 1627"
+      place: "Saint-Étienne, Chinon, France"
+      confidence: P
+      sources: [gfan-115976, ac-chinon-1627, gfan-115980]
+notes: "The 1636 Saint-Jean passenger list quoted in the biography describes an edge-tool maker from Bourgueil traveling with his wife, two children and a servant. It leaves the children unnamed. The marriage index points to Chinon, image 180 of 230. Both family sheets give 13 July, while the biography also reports 17 July. Birthplace and year remain uncertain."
+sources: [gfan-115976, gfan-115980, ac-trahan-1636, ac-chinon-1627, gfan-84316]

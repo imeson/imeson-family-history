@@ -1,0 +1,13 @@
+id: abraham-dugas
+name: "Abraham Dugas"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1616"
+  confidence: P
+  sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+spouses:
+  - person: marguerite-doucet
+notes: "The 1671 transcription lists Abraham as a gunsmith and Magdeleine as seven. It calls his wife Marie Judith Doucet. The 1686 census and Francogène use Marguerite Doucet."
+sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]

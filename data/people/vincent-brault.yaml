@@ -1,0 +1,13 @@
+id: vincent-brault
+name: "Vincent Brault"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1631"
+  confidence: P
+  sources: [gfan-86123, acadia-1671]
+spouses:
+  - person: marie-bourg
+notes: "In 1671 Vincent Brot, 40, and Marie Bourg, 26, had four children at Port-Royal. Their eldest listed child was Marie, aged nine."
+sources: [gfan-86123, acadia-1671]

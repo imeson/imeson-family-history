@@ -1,0 +1,18 @@
+id: michel-poirier-elder
+name: "Michel Poirier"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1651"
+  confidence: P
+  sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]
+parents:
+  father: jean-poirier-acadie
+  mother: jeanne-chebrat
+  confidence: P
+  sources: [gfan-84040, acadia-1671, ac-poirier-boudreau]
+spouses:
+  - person: marie-boudreau
+notes: "The 1671 census describes a bachelor Michel as the son of the late Jehan Poirier. In 1686 Michel and Marie Boudrot lived at Beaubassin with six children, including Michel, 12."
+sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]

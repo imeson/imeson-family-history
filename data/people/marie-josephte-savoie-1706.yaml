@@ -16,6 +16,12 @@ parents:
   father: germain-savoie-1654
   mother: marie-brault-1662
   confidence: P
+  sources: [gfan-85607, ac-poirier-1727]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+facts:
+  - type: Baptism
+    text: "Francogène distinguishes a 5 October 1706 birth from a 7 October baptism at Port-Royal. The date of baptism also appears as her birth date in some compilations."
+    confidence: P
+    sources: [gfan-85607]
+sources: [nosorigines-ped-poirier, gfan-85607, ac-poirier-1727]

@@ -1,0 +1,17 @@
+id: katharina-widmer-1865
+name: "Katharina Widmer"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "9 Apr 1865"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [drefs-wittenberg-misc]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: P
+  sources: [drefs-wittenberg-misc]
+notes: "The Drefs index names Jakob Widmer and Friederika Irion on film 1768035, p. 362. Check the parish image to distinguish birth and baptism dates."
+sources: [drefs-wittenberg-misc]

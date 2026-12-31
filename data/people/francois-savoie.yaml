@@ -1,0 +1,13 @@
+id: francois-savoie
+name: "François Savoie"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1621"
+  confidence: P
+  sources: [gfan-85608, acadia-1671]
+spouses:
+  - person: catherine-lejeune
+notes: "The 1671 Port-Royal census lists farmer François Scavois, 50, Catherine Lejeune, 38, and their son Germain, 16. No specific French hometown is established."
+sources: [gfan-85608, acadia-1671]

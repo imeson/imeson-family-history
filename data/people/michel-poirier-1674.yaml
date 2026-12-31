@@ -5,11 +5,26 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1674"
+  date: "about 1674"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nosorigines-ped-poirier, acadia-1686, ac-poirier-1698, ac-poirier-boudreau]
 spouses:
   - person: madeleine-bourgeois-1683
+    marriage:
+      date: "1698"
+      place: "Beaubassin, Acadia"
+      confidence: P
+      sources: [ac-poirier-1698]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+parents:
+  father: michel-poirier-elder
+  mother: marie-boudreau
+  confidence: P
+  sources: [acadia-1686, ac-poirier-1698, ac-poirier-boudreau]
+facts:
+  - type: Census
+    text: "The Beaubassin census lists a twelve-year-old Michel with Michel Poirier and Marie Boudrot in 1686. The family sheets identify this younger Michel as the husband of Madeleine Bourgeois."
+    confidence: P
+    sources: [acadia-1686, ac-poirier-1698, ac-poirier-boudreau]
+sources: [nosorigines-ped-poirier, acadia-1686, ac-poirier-1698, ac-poirier-boudreau]

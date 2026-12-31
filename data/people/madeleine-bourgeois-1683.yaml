@@ -5,9 +5,19 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1683"
+  date: "about 1683"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nosorigines-ped-poirier, acadia-1686, ac-poirier-1698, ac-bourgeois-dugas]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+parents:
+  father: germain-bourgeois
+  mother: madeleine-dugas
+  confidence: P
+  sources: [acadia-1686, ac-poirier-1698, ac-bourgeois-dugas]
+facts:
+  - type: Census
+    text: "The 1686 Beaubassin household of Germain Bourgeois and Magdelaine Dugas includes Magdelaine, aged three. The family sheets link her to Michel Poirier."
+    confidence: P
+    sources: [acadia-1686, ac-poirier-1698, ac-bourgeois-dugas]
+sources: [nosorigines-ped-poirier, acadia-1686, ac-poirier-1698, ac-bourgeois-dugas]
