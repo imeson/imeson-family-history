@@ -1,0 +1,18 @@
+id: germain-bourgeois
+name: "Germain Bourgeois"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1650"
+  confidence: P
+  sources: [ac-bourgeois-dugas, acadia-1671, acadia-1686]
+parents:
+  father: jacques-bourgeois
+  mother: jeanne-trahan
+  confidence: P
+  sources: [gfan-84316, acadia-1671, acadia-1686, ac-bourgeois-dugas, dcb-jacques-bourgeois]
+spouses:
+  - person: madeleine-dugas
+notes: "The Beaubassin census of 1686 lists Germain with Magdelaine Dugas and a three-year-old Magdelaine. The family reconstruction distinguishes the older children of Germain’s first marriage."
+sources: [ac-bourgeois-dugas, acadia-1671, acadia-1686, gfan-84316, dcb-jacques-bourgeois]

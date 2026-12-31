@@ -5,13 +5,23 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1662"
+  date: "about 1662"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nosorigines-ped-poirier, gfan-85607, gfan-86123, acadia-1671, acadia-1686]
 death:
   date: "1749"
   confidence: P
   sources: [nosorigines-ped-poirier]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+parents:
+  father: vincent-brault
+  mother: marie-bourg
+  confidence: P
+  sources: [gfan-85607, gfan-86123, acadia-1671, acadia-1686]
+facts:
+  - type: Census
+    text: "Marie was nine in the 1671 Brot household. The 1686 entry with Germain Savoye gives her age as 21, suggesting about 1665 instead of 1662."
+    confidence: P
+    sources: [gfan-85607, gfan-86123, acadia-1671, acadia-1686]
+sources: [nosorigines-ped-poirier, gfan-85607, gfan-86123, acadia-1671, acadia-1686]

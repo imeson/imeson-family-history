@@ -1,0 +1,13 @@
+id: antoine-bourg
+name: "Antoine Bourg"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1609"
+  confidence: P
+  sources: [gfan-46444, acadia-1671, acadia-1686]
+spouses:
+  - person: antoinette-landry
+notes: "In 1671 Antoine and Antoinette reported a married daughter Marie, 26. The ages given for the parents differ sharply between 1671 and 1686."
+sources: [gfan-46444, acadia-1671, acadia-1686]

@@ -5,11 +5,26 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1654"
+  date: "about 1654"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nosorigines-ped-poirier, gfan-85607, gfan-85608, acadia-1671, acadia-1686]
 spouses:
   - person: marie-brault-1662
+    marriage:
+      date: "about 1678"
+      place: "Acadia"
+      confidence: P
+      sources: [gfan-85607, gfan-85608, gfan-86123]
 open_questions:
-  - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+  - Check the parish registers against the published family reconstructions.
+parents:
+  father: francois-savoie
+  mother: catherine-lejeune
+  confidence: P
+  sources: [gfan-85607, gfan-85608, acadia-1671, acadia-1686]
+facts:
+  - type: Census
+    text: "In 1671 Germain was 16 in the Scavois household. In 1686 Germain Savoye, 31, and Marie Barault, 21, had sons Germain and François at Port-Royal."
+    confidence: P
+    sources: [gfan-85607, gfan-85608, acadia-1671, acadia-1686]
+sources: [nosorigines-ped-poirier, gfan-85607, gfan-85608, acadia-1671, acadia-1686, gfan-86123]

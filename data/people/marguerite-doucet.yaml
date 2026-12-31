@@ -1,0 +1,11 @@
+id: marguerite-doucet
+name: "Marguerite (Doucet) Dugas"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1625"
+  confidence: P
+  sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+notes: "The 1671 transcription uses Marie Judith. The 1686 census and family reconstruction use Marguerite."
+sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]

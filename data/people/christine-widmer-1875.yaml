@@ -1,0 +1,17 @@
+id: christine-widmer-1875
+name: "Christine Widmer"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "15 Feb 1875"
+  place: "Wittenberg, Bessarabia"
+  confidence: P
+  sources: [bsgr-wittenberg-1870s]
+parents:
+  father: jacob-widmer
+  mother: dorothea-finkbeiner
+  confidence: P
+  sources: [bsgr-wittenberg-1870s]
+notes: "The birth and baptism index gives register entry 6, p. 290, volume 828-14/202 part 1. The date has not been checked against the manuscript."
+sources: [bsgr-wittenberg-1870s]

@@ -5011,3 +5011,83 @@ sources:
     title: "FamilySearch: Wilkes County, Georgia, Holland’s return for Richard’s estate, February 1827, image 365"
     url: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93L-T9QH-S
     type: record
+  - id: gfan-42835
+    title: "Francogène, GFAN 42835 — Abraham Dugas and Marguerite Doucet"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=042835"
+    type: tree
+  - id: gfan-46444
+    title: "Francogène, GFAN 46444 — Antoine Bourg and Antoinette Landry"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=46444"
+    type: tree
+  - id: gfan-84040
+    title: "Francogène, GFAN 84040 — Michel Poirier and Marie Boudreau"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=084040"
+    type: tree
+  - id: gfan-84316
+    title: "Francogène, GFAN 84316 — Jacques Bourgeois and Jeanne Trahan"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=84316"
+    type: tree
+  - id: gfan-85607
+    title: "Francogène, GFAN 85607 — Germain Savoie and Marie Brault"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=85607"
+    type: tree
+  - id: gfan-85608
+    title: "Francogène, GFAN 85608 — François Savoie and Catherine Lejeune"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=85608"
+    type: tree
+  - id: gfan-86123
+    title: "Francogène, GFAN 86123 — Vincent Brault and Marie Bourg"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=86123"
+    type: tree
+  - id: gfan-115976
+    title: "Francogène, GFAN 115976 — Guillaume Trahan and Françoise Corbineau"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=115976"
+    type: tree
+  - id: gfan-115980
+    title: "Francogène, GFAN 115980 — Nicolas Trahan and Renée Desloges"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=115980"
+    type: tree
+  - id: acadia-1671
+    title: "Acadian Ancestral Home, 1671 Acadian census, English transcription"
+    url: "https://www.acadian-home.org/census1671.html"
+    type: census
+  - id: acadia-1686
+    title: "Acadian Ancestral Home, 1686 Acadian census, English transcription"
+    url: "https://www.acadian-home.org/census1686.html"
+    type: census
+  - id: ac-poirier-1727
+    title: "NosOrigines — Jean-Baptiste Poirier and Marie-Josephte Savoie"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Jean-Baptiste&pid=631600"
+    type: tree
+  - id: ac-poirier-1698
+    title: "NosOrigines — Michel Poirier and Madeleine Bourgeois"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Michel&lng=en&pid=574738"
+    type: tree
+  - id: ac-poirier-boudreau
+    title: "NosOrigines — Michel Poirier and Marie Boudreau"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Michel&pid=628913"
+    type: tree
+  - id: ac-bourgeois-dugas
+    title: "NosOrigines — Germain Bourgeois and Madeleine Dugas"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bourgeois_Germain&pid=19113"
+    type: tree
+  - id: ac-chinon-1627
+    title: "NosOrigines — Françoise Corbineau, Chinon marriage reference, image 180 of 230"
+    url: "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Corbineau_Francoise&pid=8154"
+    type: tree
+  - id: ac-trahan-1636
+    title: "NosOrigines, Guillaume Trahan biography quoting the Saint-Jean embarkation roll"
+    url: "https://www.nosorigines.qc.ca/biography.aspx?id=1947&name=Trahan_Guillaume"
+    type: article
+  - id: dcb-jacques-bourgeois
+    title: "Dictionary of Canadian Biography, Jacques (Jacob) Bourgeois"
+    url: "https://www.biographi.ca/en/bio/bourgeois_jacques_2E.html"
+    type: article
+  - id: drefs-wittenberg-misc
+    title: "R. Reuben Drefs Collection, Wittenberg births, selected years 1816–1865, Widmer entries"
+    url: "https://www.blackseagr.org/pdfs/st-petes/wittenberg-births-misc.pdf"
+    type: church-index
+  - id: bsgr-wittenberg-1870s
+    title: "Black Sea German Research, Wittenberg village births and baptisms, December 1869–1871 and 1873–1879, Tarutino parish"
+    url: "https://www.blackseagr.org/pdfs/st-petes/wittenberg-births-187x.pdf"
+    type: church-index

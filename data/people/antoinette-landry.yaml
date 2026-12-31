@@ -1,0 +1,10 @@
+id: antoinette-landry
+name: "Antoinette (Landry) Bourg"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1618"
+  confidence: P
+  sources: [gfan-46444, acadia-1671, acadia-1686]
+sources: [gfan-46444, acadia-1671, acadia-1686]

@@ -1,0 +1,9 @@
+id: nicolas-trahan
+name: "Nicolas Trahan"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: renee-desloges
+notes: "Compiled sources identify the couple as Guillaume’s parents. Check the Saint-Étienne register at Chinon for the wording of his 1627 marriage."
+sources: [gfan-115976, gfan-115980, ac-trahan-1636]

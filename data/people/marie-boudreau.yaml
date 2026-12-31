@@ -1,0 +1,15 @@
+id: marie-boudreau
+name: "Marie (Boudreau) Poirier"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1653"
+  confidence: P
+  sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]
+parents:
+  father: michel-boudrot
+  mother: michelle-aucoin
+  confidence: P
+  sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]
+sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]

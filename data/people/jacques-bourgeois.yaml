@@ -1,0 +1,13 @@
+id: jacques-bourgeois
+name: "Jacques Bourgeois"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1621"
+  confidence: P
+  sources: [gfan-84316, acadia-1671, acadia-1686, ac-bourgeois-dugas, dcb-jacques-bourgeois]
+spouses:
+  - person: jeanne-trahan
+notes: "The 1671 census lists Jacob Bourgeois as a surgeon and Germain, 21, among his children. The Dictionary of Canadian Biography identifies Jacques as a founder of Beaubassin."
+sources: [gfan-84316, acadia-1671, acadia-1686, ac-bourgeois-dugas, dcb-jacques-bourgeois]

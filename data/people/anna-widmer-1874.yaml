@@ -1,6 +1,8 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: anna-widmer-1874
-name: Anna Widmer
+name: Anna Dorothea Widmer
+also_known_as:
+  - Anna Widmer
 sex: F
 living: false
 confidence: P
@@ -8,11 +10,11 @@ birth:
   date: "28 Jun 1874"
   place: "Wittenberg, Bessarabia"
   confidence: P
-  sources: [o3-bes187xb]
+  sources: [o3-bes187xb, bsgr-wittenberg-1870s]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes187xb]
-notes: "Odessa3: film 1884120/1 p246 #36; place written Wittenburg in the index (P)."
-sources: [o3-bes187xb]
+notes: "The BSGR entry for the same date, page and number gives Anna Dorothea. She may also be the undated Dorothea of the later family cards. Odessa3: film 1884120/1 p246 #36; place written Wittenburg in the index (P)."
+sources: [o3-bes187xb, bsgr-wittenberg-1870s]

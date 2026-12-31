@@ -1,0 +1,13 @@
+id: michel-boudrot
+name: "Michel Boudrot"
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1600"
+  confidence: P
+  sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]
+spouses:
+  - person: michelle-aucoin
+notes: "The Port-Royal household included Marie, 18, in 1671. The 1686 census identifies Michel as lieutenant general of the jurisdiction of Port-Royal."
+sources: [gfan-84040, acadia-1671, acadia-1686, ac-poirier-boudreau]

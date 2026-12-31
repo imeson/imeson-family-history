@@ -1,0 +1,9 @@
+id: jean-poirier-acadie
+name: "Jean Poirier"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: jeanne-chebrat
+notes: "The 1671 entry for Michel identifies his deceased father as Jehan. The identification of Jeanne as his mother comes from compiled genealogies."
+sources: [gfan-84040, acadia-1671, ac-poirier-boudreau]

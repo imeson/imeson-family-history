@@ -1,0 +1,10 @@
+id: catherine-lejeune
+name: "Catherine (Lejeune) Savoie"
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1633"
+  confidence: P
+  sources: [gfan-85608, acadia-1671]
+sources: [gfan-85608, acadia-1671]
