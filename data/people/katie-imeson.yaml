@@ -1,11 +1,11 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: katie-imeson
-name: Katharine Lynn (Mohr) Imeson
+name: Katherine Lynn (Mohr) Imeson
 sex: F
 living: true
 confidence: C
 also_known_as:
-  - Katharine Lynn Imeson (Mohr)
+  - Katherine Lynn Imeson (Mohr)
   - Katie Imeson
   - Katie Mohr
 birth:
@@ -18,7 +18,7 @@ parents:
   confidence: C
 spouses:
   - person: blake-imeson
-notes: "Root of Katharine's tree (/katharine/). Named as Blake (Katie) Imeson in Elizabeth Imeson's 2018 obituary, and as granddaughter Katie (Blake) Imeson in Dan Mohr's 2024 obituary. Birth year from 2002 family register (U)."
+notes: "Root of Katherine's tree (/katherine/). Named as Blake (Katie) Imeson in Elizabeth Imeson's 2018 obituary, and as granddaughter Katie (Blake) Imeson in Dan Mohr's 2024 obituary. Birth year from 2002 family register (U)."
 sources:
   - ei-obit
   - dan-mohr-obit

@@ -73,12 +73,12 @@
   "treeLabel": "Blake's tree",
   "trees": [
     {
-      "key": "katharine",
+      "key": "katherine",
       "root": "katie-imeson",
-      "path": "/katharine/",
-      "label": "Katharine's family tree",
-      "navLabel": "Katharine's tree",
-      "subtitle": "Katharine Lynn (Mohr) Imeson's ancestors on every line, with sources",
+      "path": "/katherine/",
+      "label": "Katherine's family tree",
+      "navLabel": "Katherine's tree",
+      "subtitle": "Katherine Lynn (Mohr) Imeson's ancestors on every line, with sources",
       "branches": [
         {
           "key": "mohr",
