@@ -12,11 +12,6 @@ birth:
   place: Gränna, Jönköping, Sweden
   confidence: C
   sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
-parents:
-  father: johannes-jonsson-hult
-  mother: lisa-jonsdotter-1750
-  confidence: U
-  sources: [fs-LZL4-JQD]
 spouses:
   - person: lars-magnus-bjorklund
 facts:

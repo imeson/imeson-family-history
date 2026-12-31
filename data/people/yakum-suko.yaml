@@ -1,23 +1,19 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
 id: yakum-suko
-name: Joachim (Yakum) Sucko
+name: Yakum (Joachim?) Suko
 sex: M
 living: false
 confidence: U
 birth:
-  date: about 1755
-  place: Mecklenburg
+  date: "1791"
+  place: Prussia
   confidence: U
-  sources: [fs-K24R-CXR]
+  sources: [bonnie-roloff-ancestor-chart]
 death:
-  date: 9 Feb 1822
   place: Tarutino, Bessarabia
   confidence: U
-  sources: [fs-K24R-CXR, bonnie-roloff-ancestor-chart]
-spouses:
-  - person: maria-dorothea-rebnitz
+  sources: [bonnie-roloff-ancestor-chart]
 conflicts:
-  - "Birth: the family chart says 1791, in Prussia, which would make him about 17 when Joachim was born. The FamilySearch tree and WikiTree both name the father Joachim Sucko, and FamilySearch gives 1755 to 9 Feb 1822. The 1791 date is treated as a mistake for the same man."
-  - "Wife's surname: Rominger on WikiTree, Rebnitz in the FamilySearch tree."
-notes: "Furthest Suko named on Dick Suko's Bonnie Roloff ancestor chart. Yakum looks like a Russian spelling of Joachim. The parent link is still unproven (U)."
-sources: [fs-K24R-CXR, bonnie-roloff-ancestor-chart, bertha-suko-descendants-2002, wikitree-sucko-2]
+  - "Birth 1791 would make him about 17 at Joachim's 1808 birth—chronologically implausible as Joachim's father. WikiTree instead names Joachim Sucko and Maria Dorothea Rominger. Keep as chart-only Unverified lead."
+notes: "Furthest Suko named on Dick Suko's Bonnie Roloff ancestor chart. The 1791 date is probably wrong; do not treat as confirmed parentage."
+sources: [bonnie-roloff-ancestor-chart, bertha-suko-descendants-2002, wikitree-sucko-2]

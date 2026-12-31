@@ -13,11 +13,6 @@ death:
   place: Skärstad, Jönköping, Sweden
   confidence: P
   sources: [fs-KL1Z-8YX]
-parents:
-  father: erik-larsson-skarstad
-  mother: ingeborg-nilsdotter-skarstad
-  confidence: U
-  sources: [fs-KL1Z-8YX]
 spouses:
   - person: maria-persdotter
 facts:

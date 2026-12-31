@@ -12,11 +12,6 @@ death:
   date: 20 Dec 1810
   confidence: U
   sources: [fs-GK4Y-6B3]
-parents:
-  father: alexander-eliasson
-  mother: brita-andersdotter-granna
-  confidence: U
-  sources: [fs-GK4Y-6B3]
 spouses:
   - person: sven-modig
 facts:

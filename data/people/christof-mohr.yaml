@@ -16,11 +16,6 @@ death:
   place: Berlin, Washington Co., Texas
   confidence: P
   sources: [fs-GS1Z-BQS]
-parents:
-  father: johann-adam-mohr
-  mother: johanna-henriette-grimm
-  confidence: P
-  sources: [fs-GS1Z-BQS]
 spouses:
   - person: henrietta-schloegel
 facts:
@@ -28,5 +23,7 @@ facts:
     text: "The FamilySearch tree attaches a baptism record for Johann Christoph Carl Mohr, 20 Sep 1823, Selbitz, and a Texas death record for C. Mohr. It lists Henry Mohr (1847-1920), husband of Katherine Wunderlich, among his children. The attached record was seen as a title, not opened."
     confidence: P
     sources: [fs-GS1Z-BQS]
+open_questions:
+  - "The FamilySearch tree names his parents as Johann Adam Heinrich Christoph Mohr (1801-1874) and Johanna Henriette Margaretha Grimm, but dates their marriage to 4 Mar 1830, over six years after his birth. The 1823 Selbitz baptism should name his parents."
 notes: "The \"Silbiz\" of the typed family history is Selbitz, near Hof (P). He came to Texas and died at Berlin, Washington Co."
 sources: [mohr-family-history-typed, maydell-mohr-ancestor-chart, fs-GS1Z-BQS]

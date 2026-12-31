@@ -17,11 +17,6 @@ death:
   place: Brenham, Washington Co., Texas
   confidence: P
   sources: [fs-LZ5W-7B5]
-parents:
-  father: adam-homburg
-  mother: anne-marie-elizabeth-metz
-  confidence: U
-  sources: [fs-LZ5W-7B5]
 spouses:
   - person: williamine-homburg
     marriage:

@@ -14,11 +14,6 @@ death:
   place: Lommaryd, Jönköping, Sweden
   confidence: P
   sources: [fs-KPS5-JX1, fs-lommaryd-marr-1709-johan, fs-lommaryd-bur-1743-johan, fs-lommaryd-bapt-1722-marit]
-parents:
-  father: per-mansson-barkang
-  mother: sara-hakansdotter-barkang
-  confidence: U
-  sources: [fs-KPS5-JX1]
 spouses:
   - person: ragnhild-knutsdotter
     marriage:

@@ -11,11 +11,6 @@ birth:
   place: Ljungarum, Jönköping County, Sweden
   confidence: C
   sources: [ra-olmstad-ai7-norregard-ljunggren]
-parents:
-  father: nils-persson-ekeberg
-  mother: anna-nilsdotter-ekeberg
-  confidence: U
-  sources: [fs-GXTF-NDM]
 spouses:
   - person: lars-ljunggren
 facts:

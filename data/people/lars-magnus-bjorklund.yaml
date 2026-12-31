@@ -12,11 +12,6 @@ birth:
   place: Forserum, Jönköping, Sweden
   confidence: C
   sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, ra-malmback-c1-1810-maja-lena]
-parents:
-  father: carl-bjorkellund
-  mother: annica-andersdotter
-  confidence: U
-  sources: [fs-LZL4-NPX]
 spouses:
   - person: maria-johansdotter-1784
 facts:

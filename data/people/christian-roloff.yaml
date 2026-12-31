@@ -19,9 +19,7 @@ death:
     - o3-bes187xd
 parents:
   father: johann-roloff
-  mother: anna-christina-nicodemus
-  confidence: P
-  sources: [fs-MGWZ-847]
+  confidence: U
 conflicts:
   - "Marriage: 24 Nov 1813 (compiled tree) vs 21 Nov 1813 (FamilySearch tree)."
 notes: From a compiled online tree that cites the Kulm family book (Tarutino church district) and Bessarabian church records; Odessa3 confirms the death date (P).
@@ -41,7 +39,7 @@ facts:
     confidence: P
     sources: [o3-bes187xd]
 open_questions:
-  - "The compiled tree says Christian may have been Johann Roloff's son but gives no proof, but the FamilySearch tree agrees and attaches 11 sources to Johann, so the link is now P. Those sources were not opened."
+  - "The compiled tree says Christian may have been Johann Roloff's son but gives no proof, so that link is marked U. The FamilySearch tree agrees and attaches 11 sources to Johann, which were not opened."
 sources:
   - fs-MGWZ-847
   - brp-i26852

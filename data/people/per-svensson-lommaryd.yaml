@@ -13,11 +13,6 @@ death:
   place: Lommaryd, Jönköping, Sweden
   confidence: P
   sources: [fs-L48B-P2B, fs-lommaryd-marr-1708-per]
-parents:
-  father: sven-persson-1651
-  mother: karin-persdotter-1645
-  confidence: U
-  sources: [fs-L48B-P2B]
 spouses:
   - person: segrid-joensdotter
     marriage:

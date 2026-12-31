@@ -6,13 +6,6 @@ living: false
 confidence: P
 also_known_as:
   - Johann Ferdinand Roloff
-spouses:
-  - person: anna-christina-nicodemus
-    marriage:
-      date: "1790"
-      place: Marienwerder, West Prussia
-      confidence: P
-      sources: [fs-LZWV-3XP]
 birth:
   date: "1760"
   confidence: P

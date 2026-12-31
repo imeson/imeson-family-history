@@ -14,11 +14,6 @@ death:
   date: 16 Apr 1829
   confidence: U
   sources: [fs-L67G-F1L]
-parents:
-  father: par-johansson-granna
-  mother: maria-johansdotter-granna
-  confidence: U
-  sources: [fs-L67G-F1L]
 spouses:
   - person: anders-parsson
 conflicts:

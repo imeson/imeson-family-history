@@ -14,11 +14,6 @@ death:
   date: 23 Apr 1816
   confidence: U
   sources: [fs-L67G-FQ4]
-parents:
-  father: par-andersson-granna
-  mother: maria-larsdotter-granna
-  confidence: U
-  sources: [fs-L67G-FQ4]
 spouses:
   - person: ingrid-pettersdotter
 facts:

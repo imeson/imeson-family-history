@@ -4281,29 +4281,13 @@ sources:
     title: "FamilySearch Family Tree: Ragnhild Knutsdotter (KPS5-J2R)"
     url: https://www.familysearch.org/tree/person/details/KPS5-J2R
     type: tree
-  - id: fs-KP34-Z6L
-    title: "FamilySearch Family Tree: Per Månsson (KP34-Z6L)"
-    url: https://www.familysearch.org/tree/person/details/KP34-Z6L
-    type: tree
-  - id: fs-KP34-ZK6
-    title: "FamilySearch Family Tree: Sara Håkansdotter (KP34-ZK6)"
-    url: https://www.familysearch.org/tree/person/details/KP34-ZK6
-    type: tree
   - id: fs-L46Y-FHK
     title: "FamilySearch Family Tree: Marit Johansdotter (L46Y-FHK)"
     url: https://www.familysearch.org/tree/person/details/L46Y-FHK
     type: tree
-  - id: fs-lommaryd-bur-1751-kierstin
-    title: "FamilySearch, Sweden Burials index: Kierstin Danielsdotter, buried 24 Mar 1751, Lommaryd, born 1691"
-    url: https://www.familysearch.org/ark:/61903/1:1:FKR5-MZZ
-    type: index
   - id: fs-GN4C-J73
     title: "FamilySearch Family Tree: Hans Persson (GN4C-J73)"
     url: https://www.familysearch.org/tree/person/details/GN4C-J73
-    type: tree
-  - id: fs-GN4C-PWC
-    title: "FamilySearch Family Tree: Kierstin Danielsdotter (GN4C-PWC)"
-    url: https://www.familysearch.org/tree/person/details/GN4C-PWC
     type: tree
   - id: fs-KZB4-ZND
     title: "FamilySearch Family Tree: Daniel Hansson (KZB4-ZND)"
@@ -4325,10 +4309,6 @@ sources:
     title: "FamilySearch, Sweden Baptisms index: Segrid, baptised 23 Feb 1690, Lommaryd, daughter of Joen Månsson of Knivlösa"
     url: https://www.familysearch.org/ark:/61903/1:1:VW7B-5JT
     type: index
-  - id: fs-lommaryd-bur-1711-karin
-    title: "FamilySearch, Sweden Burials index: Karin Persdotter, wife of Sven Persson, buried 19 Nov 1711, Lommaryd"
-    url: https://www.familysearch.org/ark:/61903/1:1:FKRP-SWP
-    type: index
   - id: fs-L48B-P2B
     title: "FamilySearch Family Tree: Per Svensson (L48B-P2B)"
     url: https://www.familysearch.org/tree/person/details/L48B-P2B
@@ -4341,14 +4321,6 @@ sources:
     title: "FamilySearch Family Tree: Joen Månsson (GM3T-ZSP)"
     url: https://www.familysearch.org/tree/person/details/GM3T-ZSP
     type: tree
-  - id: fs-GM3T-6Z6
-    title: "FamilySearch Family Tree: Sven Persson (GM3T-6Z6)"
-    url: https://www.familysearch.org/tree/person/details/GM3T-6Z6
-    type: tree
-  - id: fs-GM3T-DHW
-    title: "FamilySearch Family Tree: Karin Persdotter (GM3T-DHW)"
-    url: https://www.familysearch.org/tree/person/details/GM3T-DHW
-    type: tree
   - id: fs-LZL4-NPX
     title: "FamilySearch Family Tree: Lars Magnus Björklund (LZL4-NPX)"
     url: https://www.familysearch.org/tree/person/details/LZL4-NPX
@@ -4356,54 +4328,6 @@ sources:
   - id: fs-LZL4-JQD
     title: "FamilySearch Family Tree: Maria Johansdotter (LZL4-JQD)"
     url: https://www.familysearch.org/tree/person/details/LZL4-JQD
-    type: tree
-  - id: fs-LZL4-JHV
-    title: "FamilySearch Family Tree: Carl Björkellund (LZL4-JHV)"
-    url: https://www.familysearch.org/tree/person/details/LZL4-JHV
-    type: tree
-  - id: fs-LZL4-J8C
-    title: "FamilySearch Family Tree: Annica Andersdotter (LZL4-J8C)"
-    url: https://www.familysearch.org/tree/person/details/LZL4-J8C
-    type: tree
-  - id: fs-GF3D-KSJ
-    title: "FamilySearch Family Tree: Stephan Håkansson (GF3D-KSJ)"
-    url: https://www.familysearch.org/tree/person/details/GF3D-KSJ
-    type: tree
-  - id: fs-GF3D-TCX
-    title: "FamilySearch Family Tree: Sara Jonsdotter (GF3D-TCX)"
-    url: https://www.familysearch.org/tree/person/details/GF3D-TCX
-    type: tree
-  - id: fs-LZL4-JDN
-    title: "FamilySearch Family Tree: Johannes Jonsson (LZL4-JDN)"
-    url: https://www.familysearch.org/tree/person/details/LZL4-JDN
-    type: tree
-  - id: fs-LZL4-JX9
-    title: "FamilySearch Family Tree: Lisa Jonsdotter (LZL4-JX9)"
-    url: https://www.familysearch.org/tree/person/details/LZL4-JX9
-    type: tree
-  - id: fs-GX9F-ZDJ
-    title: "FamilySearch Family Tree: Jon Zachariasson (GX9F-ZDJ)"
-    url: https://www.familysearch.org/tree/person/details/GX9F-ZDJ
-    type: tree
-  - id: fs-K41L-T5S
-    title: "FamilySearch Family Tree: Karin Johansdotter (K41L-T5S)"
-    url: https://www.familysearch.org/tree/person/details/K41L-T5S
-    type: tree
-  - id: fs-K649-DM5
-    title: "FamilySearch Family Tree: Johan Svensson (K649-DM5)"
-    url: https://www.familysearch.org/tree/person/details/K649-DM5
-    type: tree
-  - id: fs-K677-36G
-    title: "FamilySearch Family Tree: Ragnil Bengtsdotter (K677-36G)"
-    url: https://www.familysearch.org/tree/person/details/K677-36G
-    type: tree
-  - id: fs-GF39-63M
-    title: "FamilySearch Family Tree: Johannes Carlsson (GF39-63M)"
-    url: https://www.familysearch.org/tree/person/details/GF39-63M
-    type: tree
-  - id: fs-GF39-C52
-    title: "FamilySearch Family Tree: Greta Larsdotter (GF39-C52)"
-    url: https://www.familysearch.org/tree/person/details/GF39-C52
     type: tree
   - id: fs-LZL4-DL8
     title: "FamilySearch Family Tree: Carl Jönsson Wetterholm (LZL4-DL8)"
@@ -4449,14 +4373,6 @@ sources:
     title: "FamilySearch Family Tree: Kierstin Nilsdotter (GXTF-NDM)"
     url: https://www.familysearch.org/tree/person/details/GXTF-NDM
     type: tree
-  - id: fs-GXTF-5VD
-    title: "FamilySearch Family Tree: Nils Persson (GXTF-5VD)"
-    url: https://www.familysearch.org/tree/person/details/GXTF-5VD
-    type: tree
-  - id: fs-GXTF-XHW
-    title: "FamilySearch Family Tree: Anna Nilsdotter (GXTF-XHW)"
-    url: https://www.familysearch.org/tree/person/details/GXTF-XHW
-    type: tree
   - id: fs-KL1Z-8YX
     title: "FamilySearch Family Tree: Nils Eriksson (KL1Z-8YX)"
     url: https://www.familysearch.org/tree/person/details/KL1Z-8YX
@@ -4464,14 +4380,6 @@ sources:
   - id: fs-GY5J-Y12
     title: "FamilySearch Family Tree: Maria Persdotter (GY5J-Y12)"
     url: https://www.familysearch.org/tree/person/details/GY5J-Y12
-    type: tree
-  - id: fs-L7NR-BMY
-    title: "FamilySearch Family Tree: Erik Larsson (L7NR-BMY)"
-    url: https://www.familysearch.org/tree/person/details/L7NR-BMY
-    type: tree
-  - id: fs-L7NR-BS4
-    title: "FamilySearch Family Tree: Ingeborg Nilsdotter (L7NR-BS4)"
-    url: https://www.familysearch.org/tree/person/details/L7NR-BS4
     type: tree
   - id: fs-LVXT-QNH
     title: "FamilySearch Family Tree: Håkan Persson (LVXT-QNH)"
@@ -4513,38 +4421,6 @@ sources:
     title: "FamilySearch Family Tree: Ingrid Pettersdotter (L67G-F1L)"
     url: https://www.familysearch.org/tree/person/details/L67G-F1L
     type: tree
-  - id: fs-PM3G-SWY
-    title: "FamilySearch Family Tree: Alexander Eliasson (PM3G-SWY)"
-    url: https://www.familysearch.org/tree/person/details/PM3G-SWY
-    type: tree
-  - id: fs-PM3L-K5B
-    title: "FamilySearch Family Tree: Brita Andersdotter (PM3L-K5B)"
-    url: https://www.familysearch.org/tree/person/details/PM3L-K5B
-    type: tree
-  - id: fs-PM3L-NJF
-    title: "FamilySearch Family Tree: Elias Wasilowitz (PM3L-NJF)"
-    url: https://www.familysearch.org/tree/person/details/PM3L-NJF
-    type: tree
-  - id: fs-PM3L-J78
-    title: "FamilySearch Family Tree: Anna Nilsdotter (PM3L-J78)"
-    url: https://www.familysearch.org/tree/person/details/PM3L-J78
-    type: tree
-  - id: fs-PMRB-KWG
-    title: "FamilySearch Family Tree: Pär Andersson (PMRB-KWG)"
-    url: https://www.familysearch.org/tree/person/details/PMRB-KWG
-    type: tree
-  - id: fs-PMRB-D9B
-    title: "FamilySearch Family Tree: Maria Larsdotter (PMRB-D9B)"
-    url: https://www.familysearch.org/tree/person/details/PMRB-D9B
-    type: tree
-  - id: fs-PM3G-9C1
-    title: "FamilySearch Family Tree: Pär Johansson (PM3G-9C1)"
-    url: https://www.familysearch.org/tree/person/details/PM3G-9C1
-    type: tree
-  - id: fs-PM3G-686
-    title: "FamilySearch Family Tree: Maria Johansdotter (PM3G-686)"
-    url: https://www.familysearch.org/tree/person/details/PM3G-686
-    type: tree
   - id: fs-LCR8-Q3S
     title: "FamilySearch Family Tree: Jacob Gottlieb Kerner (LCR8-Q3S)"
     url: https://www.familysearch.org/tree/person/details/LCR8-Q3S
@@ -4560,14 +4436,6 @@ sources:
   - id: fs-L568-H88
     title: "FamilySearch Family Tree: Margaretha Kerner (L568-H88)"
     url: https://www.familysearch.org/tree/person/details/L568-H88
-    type: tree
-  - id: fs-LB95-DQ6
-    title: "FamilySearch Family Tree: Jakob Kerner (LB95-DQ6)"
-    url: https://www.familysearch.org/tree/person/details/LB95-DQ6
-    type: tree
-  - id: fs-GQ2T-LLX
-    title: "FamilySearch Family Tree: Sara Margaretha Kerner (GQ2T-LLX)"
-    url: https://www.familysearch.org/tree/person/details/GQ2T-LLX
     type: tree
   - id: fs-K8CT-895
     title: "FamilySearch Family Tree: Johann Michael Kicherer (K8CT-895)"
@@ -4693,22 +4561,6 @@ sources:
     title: "FamilySearch Family Tree: Johann Friedrich Weiss (L62X-F46)"
     url: https://www.familysearch.org/tree/person/details/L62X-F46
     type: tree
-  - id: fs-GW4S-W52
-    title: "FamilySearch Family Tree: Adam Weiss (GW4S-W52)"
-    url: https://www.familysearch.org/tree/person/details/GW4S-W52
-    type: tree
-  - id: fs-MRLJ-9TG
-    title: "FamilySearch Family Tree: Anna Weiss (MRLJ-9TG)"
-    url: https://www.familysearch.org/tree/person/details/MRLJ-9TG
-    type: tree
-  - id: fs-G7XY-YV4
-    title: "FamilySearch Family Tree: Adam Homburg (G7XY-YV4)"
-    url: https://www.familysearch.org/tree/person/details/G7XY-YV4
-    type: tree
-  - id: fs-GQDS-3FY
-    title: "FamilySearch Family Tree: Anne Marie Elizabeth Homburg (GQDS-3FY)"
-    url: https://www.familysearch.org/tree/person/details/GQDS-3FY
-    type: tree
   - id: fs-LZP6-X8K
     title: "FamilySearch Family Tree: Hermann Henrich Dreyer (LZP6-X8K)"
     url: https://www.familysearch.org/tree/person/details/LZP6-X8K
@@ -4741,21 +4593,9 @@ sources:
     title: "FamilySearch Family Tree: Johanna Henrietta Schlegel (LVFK-DNG)"
     url: https://www.familysearch.org/tree/person/details/LVFK-DNG
     type: tree
-  - id: fs-G3MH-7NB
-    title: "FamilySearch Family Tree: Johann Adam Heinrich Christoph Mohr (G3MH-7NB)"
-    url: https://www.familysearch.org/tree/person/details/G3MH-7NB
-    type: tree
-  - id: fs-G3MH-3B4
-    title: "FamilySearch Family Tree: Johanna Henriette Margaretha Mohr (G3MH-3B4)"
-    url: https://www.familysearch.org/tree/person/details/G3MH-3B4
-    type: tree
   - id: fs-LZWV-3XP
     title: "FamilySearch Family Tree: Johann Ferdinand Roloff (LZWV-3XP)"
     url: https://www.familysearch.org/tree/person/details/LZWV-3XP
-    type: tree
-  - id: fs-9K6R-9Z4
-    title: "FamilySearch Family Tree: Anna Christina Roloff (9K6R-9Z4)"
-    url: https://www.familysearch.org/tree/person/details/9K6R-9Z4
     type: tree
   - id: fs-MGWZ-847
     title: "FamilySearch Family Tree: Christian Roloff (MGWZ-847)"
@@ -4788,14 +4628,6 @@ sources:
   - id: fs-9KQC-1WL
     title: "FamilySearch Family Tree: Dorothea Louise Fredrich (9KQC-1WL)"
     url: https://www.familysearch.org/tree/person/details/9KQC-1WL
-    type: tree
-  - id: fs-GMBK-D57
-    title: "FamilySearch Family Tree: Johann Fredrich (GMBK-D57)"
-    url: https://www.familysearch.org/tree/person/details/GMBK-D57
-    type: tree
-  - id: fs-GMSF-Z45
-    title: "FamilySearch Family Tree: Anna Maria Fredrich (GMSF-Z45)"
-    url: https://www.familysearch.org/tree/person/details/GMSF-Z45
     type: tree
   - id: fs-K6CJ-9PR
     title: "FamilySearch Family Tree: Nicolaus Schreck (K6CJ-9PR)"
@@ -4853,21 +4685,9 @@ sources:
     title: "FamilySearch Family Tree: Christine Hedwig Gelhorn (KL6K-B45)"
     url: https://www.familysearch.org/tree/person/details/KL6K-B45
     type: tree
-  - id: fs-LC38-V7R
-    title: "FamilySearch Family Tree: Joachim Sucko (LC38-V7R)"
-    url: https://www.familysearch.org/tree/person/details/LC38-V7R
-    type: tree
   - id: fs-LC38-VWZ
     title: "FamilySearch Family Tree: Friederike Brunsch (LC38-VWZ)"
     url: https://www.familysearch.org/tree/person/details/LC38-VWZ
-    type: tree
-  - id: fs-K24R-CXR
-    title: "FamilySearch Family Tree: Joachim Sucko (K24R-CXR)"
-    url: https://www.familysearch.org/tree/person/details/K24R-CXR
-    type: tree
-  - id: fs-KZ1G-WKS
-    title: "FamilySearch Family Tree: Maria Dorothea Sucko (KZ1G-WKS)"
-    url: https://www.familysearch.org/tree/person/details/KZ1G-WKS
     type: tree
   - id: fs-9W39-C1L
     title: "FamilySearch Family Tree: Samuel Brunsch (9W39-C1L)"
@@ -4876,14 +4696,6 @@ sources:
   - id: fs-L25Z-HPQ
     title: "FamilySearch Family Tree: Eva Rosine Brunsch (L25Z-HPQ)"
     url: https://www.familysearch.org/tree/person/details/L25Z-HPQ
-    type: tree
-  - id: fs-2WNW-LF3
-    title: "FamilySearch Family Tree: Andreas Seeger (2WNW-LF3)"
-    url: https://www.familysearch.org/tree/person/details/2WNW-LF3
-    type: tree
-  - id: fs-LH8W-CYH
-    title: "FamilySearch Family Tree: Anna Maria Seeger (LH8W-CYH)"
-    url: https://www.familysearch.org/tree/person/details/LH8W-CYH
     type: tree
   - id: fs-MQ75-S8C
     title: "FamilySearch Family Tree: Catharina Hartmann (MQ75-S8C)"
