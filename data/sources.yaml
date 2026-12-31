@@ -4246,7 +4246,7 @@ sources:
     url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93G-7BJ
     type: record
   - id: fs-img-wilkes-will-richard-revier-1816
-    title: "FamilySearch: Wilkes Co., Georgia, Wills 1818-1819, p. 43: will of Richard Revier. Read in the machine transcript 30 Dec 2026"
+    title: "FamilySearch: Wilkes Co., Georgia, Wills 1818-1819, pp. 42–43, image 471, recorded will of Richard Revier. Handwriting checked 31 Dec 2026"
     url: https://www.familysearch.org/ark:/61903/3:1:3QS7-893L-PYZL
     type: record
   - id: fs-balaryd-bapt-1713-torsten
@@ -4842,4 +4842,16 @@ sources:
   - id: ga-vault-wilkes-hb-reviere-32306
     title: "Georgia Archives Virtual Vault: Wilkes County estate papers (p17154coll10/id/32306): H. B. Reviere died shortly before 8 Jan 1866; widow and executrix Polly"
     url: https://vault.georgiaarchives.org/digital/collection/p17154coll10/id/32306
+    type: record
+  - id: fs-img-wilkes-revier-return-1828
+    title: "FamilySearch: Wilkes County, Georgia, estate returns, p. 341, image 464, Holland Revier for Richard Revier, receipts 5 and 6"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-T9S4-F
+    type: record
+  - id: fs-img-wilkes-revier-return-1828-oath
+    title: "FamilySearch: Wilkes County, Georgia, estate returns, pp. 342–343, image 465, continuation and oath of Holland Revier, 30 September 1828"
+    url: https://www.familysearch.org/ark:/61903/3:1:3QS7-L93L-T9SQ-Y
+    type: record
+  - id: fs-img-upson-reviere-gibson-1836
+    title: "FamilySearch: Upson County, Georgia, Milton Reviere to Silvanus Gibson, 19 December 1836, recorded 15 June 1837"
+    url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-79JV-M
     type: record
