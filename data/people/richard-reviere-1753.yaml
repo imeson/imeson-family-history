@@ -37,6 +37,14 @@ spouses:
         - fs-LCTP-88Z
         - fs-LHSZ-5NX
 facts:
+  - type: Schooling and household expenses
+    text: "Item 8 in the estate account appears to pay Sam Dozier $16 for schooling children. The November 1818 return also describes provisions used to support the family. Neither entry names the children. The later payment for Milton cannot be classified as tuition on this evidence."
+    confidence: P
+    sources: [fs-img-wilkes-revier-schooling, fs-img-wilkes-revier-maintenance]
+  - type: West estate sale
+    text: "The sale recorded for John M. West on 15 November 1831 lists Holland Revier and David Cooper as buyers. Cooper’s name also appears in Holland’s 1827 return for Richard’s estate. Compare the West estate obligations with Francis Revier’s guardianship bond before identifying this West with his guardian. Purchases do not establish kinship."
+    confidence: P
+    sources: [fs-img-wilkes-west-sale-heading, fs-img-wilkes-west-sale-holland, fs-img-wilkes-revier-return-1827, fs-img-wilkes-guardian-francis-revier-1827]
   - type: Estate account
     text: "Holland Revier’s return for Richard Revier’s estate, sworn 30 September 1828, appears to list a payment of $10.37½ “for Milton Revier” on p. 341. Look immediately below John Wilkerson, between entries 4 and 7. The line refers to receipts 5 and 6. Richard’s will provided for his children’s schooling and maintenance, but the entry gives neither a purpose nor a relationship. The identification with the Milton who sold his interest in lot 240 in 1831 is probable."
     confidence: P
@@ -162,6 +170,11 @@ open_questions:
   - "The yearly returns of guardians Kaufman Gresham (for Thomas) and John M. West (for Francis), from 1827 on, and the final division of the estate after 1827 could name Milton. The guardian bonds are found; the returns are not."
 notes: "Wilkes Co., Georgia, testator of 1816 whose will names wife Dysa and son Holland. Present in Wilkes by April 1789 as an adjoining landowner (P), and in Nov 1792 as Harris estate appraiser (P). FamilySearch tree LHSZ-5NX places his birth about 1753 in Lancaster Co., Virginia (U). Identification with the Lancaster son of John Riveer remains unproven. By 4 Nov 1822 his widow's life estate had ended by her death (C). Georgia Virtual Vault loose estate file confirms Dicy and Holland as executors and Holland/Harbert proportionate-share receipts (C)."
 sources:
+  - fs-img-wilkes-revier-schooling
+  - fs-img-wilkes-revier-maintenance
+  - fs-img-wilkes-west-sale-heading
+  - fs-img-wilkes-west-sale-holland
+  - fs-img-wilkes-revier-return-1827
   - fs-img-lancaster-river-brent-bond-register
   - fs-img-lancaster-webb-attachment-return
   - fs-img-lancaster-webb-attachment-writ
