@@ -10,7 +10,7 @@ import { validateTreeData, validateTreeJs } from './check-tree.mjs';
 import { createViews, validateFrontPage } from './views.mjs';
 import { esc, linkify, CONFTXT, badge } from './html.mjs';
 import { computeOrigins, validateOriginRules, FLAG_META, flagImgHtml } from './origin.mjs';
-import { compileNameRules, computeInsights, computeSideInsights, computeContemporaries, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
+import { compileNameRules, computeInsights, computeSideInsights, computeContemporaries, computeAgeAtDeathOverTime, firstGivenName, behindTheNameSlug, validateMilitary } from './insights.mjs';
 import { validatePlaces, computeMigrations, lifeMapEligibleIds, collectAncestors } from './migrations.mjs';
 import { validateDocuments, validateDocumentsText, documentViewerHtml, documentsIndexHtml, indexByPerson } from './documents.mjs';
 import { validateChapters, chapterPageHtml, chaptersIndexHtml } from './chapters.mjs';
@@ -438,6 +438,259 @@ function migrationsPage(migData) {
   h += '<script src="/assets/migrations.js"><\/script>';
   return h;
 }
+function sideChartLabel(side) {
+  const extra = (config.trees || []).find(t => t.root === side.root);
+  if (extra?.label) {
+    const base = extra.label.replace(/\s+family tree$/i, '').replace(/['\u2019]s$/i, '');
+    return base + '\'s side';
+  }
+  return side.name + '\'s side';
+}
+
+function fmtAge(n) {
+  if (n == null || Number.isNaN(n)) return '—';
+  return (Math.round(n * 10) / 10).toFixed(1);
+}
+
+function ageDeathTable(buckets) {
+  let h = '<div class="age-death-table-wrap"><table class="age-death-table">';
+  h += '<caption class="visually-hidden">Age at death by birth cohort</caption>';
+  h += '<thead><tr><th scope="col">Birth cohort</th><th scope="col">n</th><th scope="col">Average</th><th scope="col">Median</th></tr></thead><tbody>';
+  for (const b of buckets) {
+    h += '<tr' + (b.sparse ? ' class="is-sparse"' : '') + '>'
+      + '<th scope="row">' + esc(b.label) + (b.sparse ? ' <span class="muted">(few)</span>' : '') + '</th>'
+      + '<td>' + b.n + '</td>'
+      + '<td>' + fmtAge(b.average) + '</td>'
+      + '<td>' + fmtAge(b.median) + '</td>'
+      + '</tr>';
+  }
+  h += '</tbody></table></div>';
+  return h;
+}
+
+function ageDeathSvg({ svgId, title, desc, series, people, axisBuckets, yMax = 110 }) {
+  const W = 860, H = 448;
+  const pad = { l: 70, r: 18, t: 20, b: 70 };
+  const plotW = W - pad.l - pad.r;
+  const plotH = H - pad.t - pad.b;
+  const buckets = axisBuckets || series[0]?.buckets || [];
+  const n = Math.max(buckets.length, 1);
+  const xAt = i => pad.l + (n === 1 ? plotW / 2 : (i + 0.5) * (plotW / n));
+  const yAt = age => pad.t + plotH - (Math.max(0, Math.min(yMax, age)) / yMax) * plotH;
+  const indexByStart = new Map(buckets.map((b, i) => [b.start, i]));
+
+  let svg = '<svg class="age-death-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-labelledby="' + svgId + '-title ' + svgId + '-desc">';
+  svg += '<title id="' + svgId + '-title">' + esc(title) + '</title>';
+  svg += '<desc id="' + svgId + '-desc">' + esc(desc) + '</desc>';
+  svg += '<rect class="age-death-plot" x="' + pad.l + '" y="' + pad.t + '" width="' + plotW + '" height="' + plotH + '"/>';
+
+  for (let age = 0; age <= yMax; age += 10) {
+    const y = yAt(age);
+    svg += '<line class="age-death-grid" x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '"/>';
+    svg += '<text class="age-death-ytick" x="' + (pad.l - 8) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end">' + age + '</text>';
+  }
+  svg += '<text class="age-death-axis-label" transform="translate(18 ' + (pad.t + plotH / 2) + ') rotate(-90)" text-anchor="middle">Age at death</text>';
+
+  buckets.forEach((b, i) => {
+    const x = xAt(i);
+    svg += '<text class="age-death-xtick" x="' + x.toFixed(1) + '" y="' + (pad.t + plotH + 22) + '" text-anchor="middle">' + b.start + '</text>';
+    svg += '<text class="age-death-n' + (b.sparse ? ' is-sparse' : '') + '" x="' + x.toFixed(1) + '" y="' + (pad.t + plotH + 38) + '" text-anchor="middle">n=' + b.n + '</text>';
+  });
+  svg += '<text class="age-death-axis-label" x="' + (pad.l + plotW / 2) + '" y="' + (H - 8) + '" text-anchor="middle">Birth year cohort</text>';
+
+  svg += '<g class="age-death-scatter">';
+  for (const pe of people) {
+    const start = pe.birthYear - (pe.birthYear % 25);
+    const i = indexByStart.get(start);
+    if (i == null) continue;
+    const bucket = buckets[i];
+    const jitter = ((pe.id.length * 17 + pe.birthYear * 13) % 11) - 5;
+    const x = xAt(i) + jitter;
+    const y = yAt(pe.age);
+    const tip = pe.name + ', born ' + pe.birthYear + ', died at ' + pe.age;
+    const sparse = bucket?.sparse ? ' is-sparse' : '';
+    const sideClass = pe.plotSide ? ' age-death-dot-' + pe.plotSide : '';
+    const sideColor = pe.plotSide && pe.plotSide !== 'both' && pe.plotSide !== 'neither'
+      ? (SIDES.find(s => s.key === pe.plotSide)?.color || '')
+      : '';
+    svg += '<a href="/people/' + esc(pe.id) + '/">'
+      + '<circle class="age-death-dot' + sideClass + sparse + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.2"'
+      + (sideColor ? ' style="fill:' + esc(sideColor) + '"' : '') + '>'
+      + '<title>' + esc(tip) + '</title></circle></a>';
+  }
+  svg += '</g>';
+
+  for (const s of series) {
+    const ptsAvg = [];
+    const ptsMed = [];
+    s.buckets.forEach(b => {
+      const i = indexByStart.get(b.start);
+      if (i == null) return;
+      ptsAvg.push({ x: xAt(i), y: yAt(b.average), sparse: b.sparse, n: b.n, label: b.label, avg: b.average, med: b.median });
+      ptsMed.push({ x: xAt(i), y: yAt(b.median), sparse: b.sparse });
+    });
+    const line = (pts, cls) => {
+      if (pts.length < 2) return '';
+      return '<polyline class="' + cls + '" fill="none" points="'
+        + pts.map(p => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join(' ') + '"'
+        + (s.color ? ' style="stroke:' + esc(s.color) + '"' : '')
+        + '/>';
+    };
+    svg += '<g class="age-death-series age-death-series-' + esc(s.key) + '">';
+    svg += line(ptsAvg, 'age-death-avg');
+    svg += line(ptsMed, 'age-death-med');
+    ptsAvg.forEach((p, idx) => {
+      const med = ptsMed[idx];
+      svg += '<circle class="age-death-avg-dot' + (p.sparse ? ' is-sparse' : '') + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.4"'
+        + (s.color ? ' style="fill:' + esc(s.color) + '"' : '') + '>'
+        + '<title>' + esc(s.label + ', ' + p.label + ': average ' + fmtAge(p.avg) + ', n=' + p.n) + '</title></circle>';
+      svg += '<circle class="age-death-med-dot' + (p.sparse ? ' is-sparse' : '') + '" cx="' + med.x.toFixed(1) + '" cy="' + med.y.toFixed(1) + '" r="3.6"'
+        + (s.color ? ' style="stroke:' + esc(s.color) + '"' : '') + '>'
+        + '<title>' + esc(s.label + ', ' + p.label + ': median ' + fmtAge(p.med) + ', n=' + p.n) + '</title></circle>';
+    });
+    svg += '</g>';
+  }
+
+  svg += '</svg>';
+  return svg;
+}
+
+function renderAgeAtDeathSection() {
+  const data = computeAgeAtDeathOverTime(people, SIDES);
+  for (const w of data.warnings) console.warn('warning: age-at-death: ' + w);
+  const ex = data.excluded;
+  const excludedTotal = people.size - data.included;
+  console.log(
+    'Age at death: ' + data.included + ' included, ' + excludedTotal + ' excluded ('
+    + ex.living + ' living, '
+    + (ex.missingBoth + ex.missingBirth + ex.missingDeath) + ' missing birth or death year, '
+    + (ex.rangeBirth + ex.rangeDeath) + ' range-only dates, '
+    + ex.impossible + ' impossible ages).'
+  );
+
+  const sideMeta = SIDES.map(s => ({ ...s, chartLabel: sideChartLabel(s) }));
+  const viewKeys = ['combined', ...SIDES.map(s => s.key), ...(TWO_SIDES ? ['overlay'] : [])];
+  const filters = [
+    { key: 'all', label: 'All deaths' },
+    { key: 'survived', label: 'Survived childhood (lived past 5)' },
+  ];
+
+  function peopleFor(view, filter) {
+    let rows = data.people;
+    if (view === 'combined' || view === 'overlay') rows = data.people;
+    else rows = data.people.filter(p => p.sides.includes(view));
+    if (filter === 'survived') rows = rows.filter(p => p.age > 5);
+    if (view === 'overlay') {
+      return rows.map(p => ({
+        ...p,
+        plotSide: p.sides.length > 1 ? 'both' : (p.sides[0] || 'neither'),
+      }));
+    }
+    return rows;
+  }
+
+  function seriesFor(view, filter) {
+    if (view === 'overlay') {
+      return sideMeta.map(s => ({
+        key: s.key,
+        label: s.chartLabel,
+        color: s.color,
+        buckets: data.views[s.key][filter].buckets,
+      }));
+    }
+    const stats = data.views[view][filter];
+    const label = view === 'combined' ? 'Combined' : (sideMeta.find(s => s.key === view)?.chartLabel || view);
+    const color = view === 'combined' ? null : sideMeta.find(s => s.key === view)?.color;
+    return [{ key: view, label, color, buckets: stats.buckets }];
+  }
+
+  function panelHtml(view, filter, visible) {
+    const stats = view === 'overlay'
+      ? null
+      : data.views[view][filter];
+    const series = seriesFor(view, filter);
+    const scatter = peopleFor(view, filter);
+    const axisBuckets = view === 'overlay'
+      ? data.views.combined[filter].buckets
+      : data.views[view][filter].buckets;
+    const title = (view === 'overlay' ? 'Both sides' : (view === 'combined' ? 'Combined' : sideMeta.find(s => s.key === view)?.chartLabel))
+      + ', ' + (filter === 'survived' ? 'survived childhood' : 'all deaths');
+    const desc = 'Average and median age at death by 25-year birth cohort. Each faint dot is one deceased person.';
+    let summary;
+    if (view === 'overlay') {
+      summary = sideMeta.map(s => s.chartLabel + ': ' + data.views[s.key][filter].summary).join(' ');
+    } else {
+      summary = stats.summary;
+    }
+    const svgId = 'age-death-' + view + '-' + filter;
+    let h = '<div class="age-death-panel" data-age-view="' + view + '" data-age-filter="' + filter + '"' + (visible ? '' : ' hidden') + '>';
+    h += '<div class="age-death-chart">' + ageDeathSvg({ svgId, title, desc, series, people: scatter, axisBuckets }) + '</div>';
+    h += '<ul class="age-death-legend">';
+    if (view === 'overlay') {
+      for (const s of sideMeta) {
+        h += '<li><i class="age-death-swatch" style="background:' + esc(s.color) + '"></i>' + esc(s.chartLabel) + ' average</li>';
+      }
+    } else {
+      h += '<li><i class="age-death-swatch age-death-swatch-avg"></i>Average</li>';
+    }
+    h += '<li><i class="age-death-swatch age-death-swatch-med"></i>Median</li>';
+    h += '<li><i class="age-death-swatch age-death-swatch-dot"></i>Each person</li>';
+    h += '</ul>';
+    h += '<p class="age-death-summary">' + esc(summary) + '</p>';
+    if (view === 'overlay') {
+      for (const s of sideMeta) {
+        h += '<h3>' + esc(s.chartLabel) + '</h3>';
+        h += ageDeathTable(data.views[s.key][filter].buckets);
+      }
+    } else {
+      h += ageDeathTable(stats.buckets);
+    }
+    h += '</div>';
+    return h;
+  }
+
+  let h = '<section id="age-at-death"><h2>Age at death over time</h2>';
+  h += '<p>How long deceased relatives lived, grouped by the 25-year span they were born in. Living relatives are omitted. A cohort with fewer than three people is shown faded, with its count.</p>';
+  h += '<div class="age-death-controls no-print">';
+  h += '<div class="insight-sides" role="tablist" aria-label="Age at death view">';
+  const viewButtons = [
+    { key: 'combined', label: 'Combined' },
+    ...sideMeta.map(s => ({ key: s.key, label: s.chartLabel })),
+    ...(TWO_SIDES ? [{ key: 'overlay', label: 'Both sides' }] : []),
+  ];
+  for (const v of viewButtons) {
+    h += '<button type="button" class="age-death-tab" data-age-view="' + v.key + '" aria-selected="' + (v.key === 'combined' ? 'true' : 'false') + '">' + esc(v.label) + '</button>';
+  }
+  h += '</div>';
+  h += '<div class="age-death-filters" role="group" aria-label="Which deaths to include">';
+  for (const f of filters) {
+    h += '<button type="button" class="age-death-filter" data-age-filter="' + f.key + '" aria-pressed="' + (f.key === 'all' ? 'true' : 'false') + '">' + esc(f.label) + '</button>';
+  }
+  h += '</div></div>';
+
+  for (const view of viewKeys) {
+    for (const f of filters) {
+      h += panelHtml(view, f.key, view === 'combined' && f.key === 'all');
+    }
+  }
+
+  h += '<p class="muted small">Infant and early-childhood deaths pull the earlier averages down. “Survived childhood” keeps only people who lived past age 5, so the later rise is easier to see.</p>';
+  h += '<p class="muted small">Ages use birth year and death year, or completed years when both dates are exact days. Dates that are only a range, and ages under 0 or over 110, are left out. Cohorts follow birth year, from the 1500s to today.</p>';
+  h += '<script>(function(){'
+    + 'var root=document.getElementById("age-at-death");if(!root)return;'
+    + 'var view="combined",filter="all";'
+    + 'function show(){'
+    + 'root.querySelectorAll(".age-death-panel").forEach(function(p){p.hidden=!(p.dataset.ageView===view&&p.dataset.ageFilter===filter)});'
+    + 'root.querySelectorAll(".age-death-tab").forEach(function(b){b.setAttribute("aria-selected",b.dataset.ageView===view?"true":"false")});'
+    + 'root.querySelectorAll(".age-death-filter").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.ageFilter===filter?"true":"false")});'
+    + '}'
+    + 'root.querySelectorAll(".age-death-tab").forEach(function(b){b.addEventListener("click",function(){view=b.dataset.ageView;show()})});'
+    + 'root.querySelectorAll(".age-death-filter").forEach(function(b){b.addEventListener("click",function(){filter=b.dataset.ageFilter;show()})});'
+    + '})()<\/script>';
+  h += '</section>';
+  return h;
+}
+
 function insightsPage() {
   const bySide = computeSideInsights(people, origins, SIDES, nameRules);
   const nameLink = (id) => {
@@ -716,6 +969,7 @@ function insightsPage() {
   h += '<li><a href="#military">Military &amp; conflicts</a></li>';
   h += '<li><a href="#lifelines">Lifelines horizon</a></li>';
   h += '<li><a href="#contemporaries">Who was alive together</a></li>';
+  h += '<li><a href="#age-at-death">Age at death over time</a></li>';
   h += '<li><a href="#occupations">Trades &amp; occupations</a></li>';
   h += '<li><a href="#surnames">Last names (<span data-toc-count="surnames">' + tocSurname + '</span>)</a></li>';
   h += '<li><a href="#first-names">First names (<span data-toc-count="first-names">' + tocFirst + '</span>)</a></li>';
@@ -812,6 +1066,8 @@ function insightsPage() {
     h += '<script id="contemporaries-data" type="application/json">' + JSON.stringify(contemp).replace(/</g, '\\u003c') + '</script>';
     h += '</section>';
 
+    h += renderAgeAtDeathSection();
+
     h += '<section id="occupations"><h2>Trades &amp; occupations</h2>';
     h += '<p>Roles parsed at build time from Occupation facts and notes (farmers and <i>hemmansägare</i>, teachers, weavers, smiths, stockingers, carpenters, shoemakers, soldiers, ministers, tailors, and more). Living people are omitted.</p>';
     if (!occ.roles.length) {
@@ -858,7 +1114,7 @@ function insightsPage() {
     + 'const raw=(location.hash||"").replace(/^#/,"");'
     + 'return keyOf((raw.match(/^side=(.+)$/i)||[])[1])||DEFAULT}'
     + 'function sectionFromHash(){const raw=(location.hash||"").replace(/^#/,"");'
-    + 'return /^(overall|ancestry|interesting-history|military|lifelines|contemporaries|occupations|surnames|first-names)$/.test(raw)?raw:""}'
+    + 'return /^(overall|ancestry|interesting-history|military|lifelines|contemporaries|age-at-death|occupations|surnames|first-names)$/.test(raw)?raw:""}'
     + 'function setUrl(side,section){const url=new URL(location.href);'
     + 'if(side===DEFAULT)url.searchParams.delete("side");else url.searchParams.set("side",SLUGS[side]);'
     + 'const path=url.pathname+url.search+(section?"#"+section:"");'
@@ -1061,7 +1317,7 @@ let sb = '<main class="list"><h1>Sources (' + sources.size + ')</h1><p>Every sou
 for (const t of types) { const list = [...sources.values()].filter(s => (s.type || 'web') === t).sort((a, b) => a.title.localeCompare(b.title)); sb += '<h2>' + esc(t.replace(/-/g, ' ')) + ' (' + list.length + ')</h2><ul class="slist">' + list.map(s => '<li id="' + esc(s.id) + '" data-n="' + esc(s.title.toLowerCase()) + '"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <span class="muted">[' + esc(s.id) + ']</span>' + (citedBy.has(s.id) ? '<div class="citedby">Cited for: ' + [...citedBy.get(s.id)].map(id => '<a href="/people/' + esc(id) + '/">' + esc(people.get(id).name) + '</a>').join(', ') + '</div>' : '<div class="citedby muted">Not cited by a person yet</div>') + '</li>').join('') + '</ul>'; }
 sb += '</main><script>const f=document.getElementById("filter");f.addEventListener("input",()=>{const q=f.value.toLowerCase();for(const li of document.querySelectorAll(".slist li"))li.hidden=!li.dataset.n.includes(q)})<\/script>';
 write('sources/index.html', page({ current: '/sources/', title: 'Sources | ' + config.title, body: sb }));
-write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, interesting history, names, and military service in this family history.', body: insightsPage() }));
+write('insights/index.html', page({ current: '/insights/', title: 'Insights | ' + config.title, desc: 'Overall stats, ancestry by nation, age at death over time, interesting history, names, and military service in this family history.', body: insightsPage() }));
 {
   const mysteries = computeMysteries(people, SIDES);
   write('mysteries/index.html', page({

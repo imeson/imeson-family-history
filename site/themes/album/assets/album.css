@@ -153,8 +153,11 @@ a.plate:hover b{text-decoration:underline;text-decoration-color:var(--gold)}
 .plist{columns:2;column-gap:48px}.plist li{break-inside:avoid;line-height:1.35}
 :is(.plist li,.slist li,.insight-story,.nation,.nation-static,.insight-mil li,table.facts td){border-bottom:1px dotted #8a744a}
 .conf{font-family:Alegreya,Georgia,serif}
-.filter-note,.insight-controls,.overall-stat,.info-popover,.btn-small,.insight-side-tab,.mig-layout{background:var(--card);border-color:var(--line);border-radius:3px}
-.album :is(.insight-side-tab,.btn-small,.mig-side-tab,.mig-btn,.mig-story){font:inherit;font-size:17px}
+.filter-note,.insight-controls,.overall-stat,.info-popover,.btn-small,.insight-side-tab,.age-death-tab,.age-death-filter,.mig-layout{background:var(--card);border-color:var(--line);border-radius:3px}
+.album :is(.insight-side-tab,.age-death-tab,.age-death-filter,.btn-small,.mig-side-tab,.mig-btn,.mig-story){font:inherit;font-size:17px}
+.album .age-death-svg{font-family:Alegreya,Georgia,serif}
+.album .age-death-plot{fill:var(--plate)}
+.album .age-death-table th,.album .age-death-table td{border-bottom:1px dotted #8a744a}
 .insight-fold-title,.overall-stat-value{font-family:var(--fell);font-weight:400}.insight-fold-title{font-size:28px}.overall-stat-value{font-size:2rem}
 .overall-stat-label,.overall-stat-meta{font-size:17px}.insights h3{font-size:22px}
 .album :is(.mig-toolbar,.mig-stories,.mig-story-caption,.mig-inspector,.mig-stage,.mig-btn,.mig-story,.mig-side-tab:not([aria-selected=true])){background:var(--card)}.album :is(.mig-stage,.mig-inspector,.mig-btn,.mig-side-tab){border-radius:3px}.album .mig-map-wrap,.album svg.map{background:var(--mig-water)}

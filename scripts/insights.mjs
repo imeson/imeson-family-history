@@ -698,3 +698,214 @@ function collectAncestorsDirect(people, rootId) {
   if (people.has(rootId)) walk(rootId);
   return set;
 }
+
+const YEAR_TOKEN = /\b(1[0-9]{3}|20[0-9]{2})\b/g;
+const YEAR_SPAN = /\b\d{3,4}\s*[–—\/-]\s*\d{2,4}\b/;
+
+function yearsInDate(s) {
+  return [...String(s ?? '').matchAll(YEAR_TOKEN)].map(m => +m[1]);
+}
+
+/**
+ * Year for the age-at-death chart. Accepts '1957', '12 Mar 2011', 'abt 1750',
+ * 'bef 1820'. Returns null when the date is missing, unparsed, or only a range
+ * ('about 1826-28', '1797 or 1799', '1880 (or 1890)').
+ */
+export function parseLifespanYear(raw) {
+  const s = String(raw ?? '').trim();
+  if (!s) return null;
+  if (/\b(?:between|bet\.?)\b/i.test(s)) return null;
+  for (const inner of [...s.matchAll(/\(([^)]*)\)/g)].map(m => m[1])) {
+    if (/\bor\b/i.test(inner) && yearsInDate(inner).length) return null;
+  }
+  const core = s.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!core) return null;
+  if (YEAR_SPAN.test(core)) return null;
+  const years = [...new Set(yearsInDate(core))];
+  if (years.length !== 1) return null;
+  return years[0];
+}
+
+function lifespanDateKind(raw) {
+  const s = String(raw ?? '').trim();
+  if (!s) return 'missing';
+  if (parseLifespanYear(s) != null) return 'year';
+  return 'range';
+}
+
+/**
+ * Age at death for the Insights chart. Year difference, or completed years
+ * when both dates are exact day-month-year values.
+ */
+export function chartAgeAtDeath(birthRaw, deathRaw) {
+  const birthYear = parseLifespanYear(birthRaw);
+  const deathYear = parseLifespanYear(deathRaw);
+  if (birthYear == null || deathYear == null) return null;
+  const b = parseVerifiableDate(birthRaw);
+  const d = parseVerifiableDate(deathRaw);
+  let age = deathYear - birthYear;
+  if (b && d && b.month != null && b.day != null && d.month != null && d.day != null) {
+    age = d.year - b.year;
+    if (d.month < b.month || (d.month === b.month && d.day < b.day)) age--;
+  }
+  return { age, birthYear, deathYear };
+}
+
+function medianOf(values) {
+  if (!values.length) return null;
+  const a = [...values].sort((x, y) => x - y);
+  const mid = Math.floor(a.length / 2);
+  return a.length % 2 ? a[mid] : (a[mid - 1] + a[mid]) / 2;
+}
+
+function meanOf(values) {
+  if (!values.length) return null;
+  return values.reduce((s, n) => s + n, 0) / values.length;
+}
+
+function bucketStart(year) {
+  return year - (year % 25);
+}
+
+function summarizeBuckets(rows) {
+  const map = new Map();
+  for (const r of rows) {
+    const start = bucketStart(r.birthYear);
+    if (!map.has(start)) map.set(start, []);
+    map.get(start).push(r);
+  }
+  const starts = [...map.keys()].sort((a, b) => a - b);
+  return starts.map(start => {
+    const group = map.get(start);
+    const ages = group.map(r => r.age);
+    return {
+      start,
+      end: start + 24,
+      label: start + '\u2013' + (start + 24),
+      n: group.length,
+      average: meanOf(ages),
+      median: medianOf(ages),
+      sparse: group.length < 3,
+      people: group,
+    };
+  });
+}
+
+function summarySentence(rows) {
+  const s1700 = rows.filter(r => r.birthYear >= 1700 && r.birthYear <= 1799);
+  const s1900 = rows.filter(r => r.birthYear >= 1900);
+  const fmt = n => (Math.round(n * 10) / 10).toFixed(1);
+  if (s1700.length && s1900.length) {
+    return 'Ancestors born in the 1700s lived to an average of ' + fmt(meanOf(s1700.map(r => r.age)))
+      + '; those born after 1900 to ' + fmt(meanOf(s1900.map(r => r.age))) + '.';
+  }
+  if (s1700.length) {
+    return 'Ancestors born in the 1700s lived to an average of ' + fmt(meanOf(s1700.map(r => r.age))) + '.';
+  }
+  if (s1900.length) {
+    return 'People born after 1900 lived to an average of ' + fmt(meanOf(s1900.map(r => r.age))) + '.';
+  }
+  if (rows.length) {
+    return 'The ' + rows.length + ' people in this view lived to an average of ' + fmt(meanOf(rows.map(r => r.age))) + '.';
+  }
+  return 'No deceased people in this view have both a birth year and a death year.';
+}
+
+function viewStats(rows) {
+  return {
+    n: rows.length,
+    buckets: summarizeBuckets(rows),
+    summary: summarySentence(rows),
+    people: rows,
+  };
+}
+
+/**
+ * Age at death by 25-year birth cohort. Living people are omitted.
+ * Impossible ages (under 0 or over 110) are listed in `warnings`.
+ */
+export function computeAgeAtDeathOverTime(people, sides) {
+  const sideSets = (sides || []).map(s => ({
+    key: s.key,
+    name: s.name,
+    color: s.color,
+    ids: collectSide(people, s.root),
+  }));
+
+  function sidesOf(id) {
+    return sideSets.filter(s => s.ids.has(id)).map(s => s.key);
+  }
+
+  const excluded = {
+    living: 0,
+    missingBirth: 0,
+    missingDeath: 0,
+    missingBoth: 0,
+    rangeBirth: 0,
+    rangeDeath: 0,
+    impossible: 0,
+  };
+  const warnings = [];
+  const included = [];
+
+  for (const p of people.values()) {
+    if (p.living) { excluded.living++; continue; }
+    const birthKind = lifespanDateKind(p.birth?.date);
+    const deathKind = lifespanDateKind(p.death?.date);
+    if (birthKind === 'missing' && deathKind === 'missing') { excluded.missingBoth++; continue; }
+    if (birthKind === 'missing') { excluded.missingBirth++; continue; }
+    if (deathKind === 'missing') { excluded.missingDeath++; continue; }
+    if (birthKind === 'range') { excluded.rangeBirth++; continue; }
+    if (deathKind === 'range') { excluded.rangeDeath++; continue; }
+
+    const parsed = chartAgeAtDeath(p.birth?.date, p.death?.date);
+    if (!parsed) {
+      excluded.rangeBirth++;
+      continue;
+    }
+    if (parsed.age < 0 || parsed.age > 110) {
+      excluded.impossible++;
+      warnings.push(
+        p.id + ': impossible age at death ' + parsed.age
+        + ' (born ' + p.birth.date + ', died ' + p.death.date + ')'
+      );
+      continue;
+    }
+    included.push({
+      id: p.id,
+      name: p.name,
+      birthYear: parsed.birthYear,
+      deathYear: parsed.deathYear,
+      age: parsed.age,
+      sides: sidesOf(p.id),
+    });
+  }
+
+  included.sort((a, b) => a.birthYear - b.birthYear || a.name.localeCompare(b.name, 'en'));
+
+  const survived = rows => rows.filter(r => r.age > 5);
+  const onSide = (rows, key) => rows.filter(r => r.sides.includes(key));
+
+  const views = {
+    combined: {
+      all: viewStats(included),
+      survived: viewStats(survived(included)),
+    },
+  };
+  for (const s of sideSets) {
+    const rows = onSide(included, s.key);
+    views[s.key] = {
+      all: viewStats(rows),
+      survived: viewStats(survived(rows)),
+    };
+  }
+
+  return {
+    people: included,
+    sides: sideSets.map(s => ({ key: s.key, name: s.name, color: s.color })),
+    views,
+    excluded,
+    included: included.length,
+    warnings,
+  };
+}
