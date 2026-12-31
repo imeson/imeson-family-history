@@ -124,10 +124,17 @@
         },
         {
           "key": "peterson",
-          "person": "doris-peterson",
-          "label": "Peterson",
+          "person": "albin-waldrun-peterson",
+          "label": "Peterson / Mörk",
           "color": "#3f8f3f",
-          "origin": "Not yet traced"
+          "origin": "Paxton, Illinois; Iowa; Ölmstad, Sweden"
+        },
+        {
+          "key": "hackerson",
+          "person": "olga-matilda-hackerson",
+          "label": "Hackerson / Carlson",
+          "color": "#c23b3b",
+          "origin": "Laurens, Iowa; Sweden"
         }
       ]
     }
