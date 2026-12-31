@@ -1,0 +1,49 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-radach-1859
+name: Johann Radach
+sex: M
+living: false
+confidence: P
+birth:
+  date: "14 Jan 1859"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+death:
+  date: "7 Mar 1940"
+  place: "Warden, Washington"
+  confidence: U
+  sources: [brp-i15963]
+burial:
+  place: "Sunset Memorial Gardens"
+  confidence: U
+  sources: [brp-i15963]
+spouses:
+  - person: justine-rauther-1863
+    marriage:
+      date: "19 Nov 1882"
+      place: "Tarutino, Bessarabia"
+      confidence: P
+      sources: [o3-bess188m]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 185x: 'Radach, Johann 14 Jan 1859 Kulm Christian Schelske, Christina'; film 1884093/2 p79 #8 (P)."
+    confidence: P
+    sources: [o3-bes185xb]
+  - type: Immigration
+    text: "1901: arrived on the Augusta Victoria with wife Justina and six children, all listed from Kulm, Bessarabia (GRHS passenger list, ref 00237)."
+    confidence: P
+    sources: [o3-grhspass, o3-grhsship]
+  - type: Census
+    text: "1910 census: lived with wife Justina and five sons. 1920 census: lived in the town of Warden with wife Justina and sons Gottlieb and William Theo. (compiled tree, citing census schedules)."
+    confidence: U
+    sources: [brp-i15963]
+  - type: Family
+    text: "Son Fred (Gottfried) Radach farmed near Warden; grandson Lee Radach was born on the homestead in 1927."
+    confidence: P
+    sources: [cbh-lee-radach-2020]
+conflicts:
+  - "US arrival date: 18 May 1901, New York (GRHS ship list, Augusta Victoria, ref 00237) vs 9 May 1901 (brpedersen compiled tree)."
+  - "Marriage day: 19 Nov 1882 (Odessa3 Bessarabia marriages index) vs also shown as 17 Nov 1882 (Rauter report, as noted on the brpedersen compiled tree)."
+notes: "Parents Christian Radach and Christina Schelske; person files not created for them. Father Christian Radach died 11 Jul 1859 at Kulm, age 34 (Odessa3 Bessarabia deaths 185x: 'Radach, Christian 11 Jul 1859 Kulm', film 1884093/2 p104 #18, P). Odessa3 marriage index: 'Radach, Johann 19 Nov 1882 Rauther, Justina Tarutino 1895610/1 476 72'. GRHS ship list ref 00237: Augusta Victoria, 18 May 1901, New York."
+sources: [o3-bes185xb, o3-bes185xd, o3-bess188m, o3-grhspass, o3-grhsship, brp-i15963, cbh-lee-radach-2020]

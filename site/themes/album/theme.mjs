@@ -90,7 +90,8 @@ export function createTheme(site) {
   }
 
   // ---------- person page ----------
-  const srcLinks = list => list.map(s => '<li><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a></li>').join('');
+  const srcTitle = s => s.url ? '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title);
+  const srcLinks = list => list.map(s => '<li>' + srcTitle(s) + '</li>').join('');
 
   // Click a row to see what "confirmed" or "probable" means here and which records it rests on.
   function evidenceRow(e) {
@@ -151,7 +152,7 @@ export function createTheme(site) {
       block('Notes', p.notesHtml ? '<p class="story">' + p.notesHtml + '</p>' : ''),
       block('Audio', p.audio.map(a => '<div class="audio"><p><b>' + esc(a.title) + '</b>' + (a.source ? ' <a href="' + esc(a.source.url) + '" rel="noopener">Source</a>' : '') + '</p>' + (a.url ? '<audio controls preload="none" src="' + esc(a.url) + '"></audio><p class="muted small"><a href="' + esc(a.url) + '" rel="noopener">Open audio file</a></p>' : '') + '</div>').join('')),
       block(p.images.some(im => im.photo) ? 'Photos and records' : 'Records', pics.length ? '<div class="scraps">' + pics.map(im => '<figure class="' + (im.photo ? 'photo' : 'record') + '"><a href="' + esc(im.src) + '"><img loading="lazy" src="' + esc(im.src) + '" alt="' + esc(im.caption) + '"></a><figcaption>' + esc(im.caption) + (im.source ? ' <a href="' + esc(im.source.url) + '" rel="noopener">Source</a>' : '') + '</figcaption></figure>').join('') + '</div>' : ''),
-      block('Where this came from', p.sources.length ? '<ol class="srclist">' + p.sources.map(s => '<li><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + '</a> <a class="muted srcid" href="/sources/#' + esc(s.id) + '">' + esc(s.id) + '</a></li>').join('') + '</ol>' : '<p class="muted">No sources yet.</p>'),
+      block('Where this came from', p.sources.length ? '<ol class="srclist">' + p.sources.map(s => '<li>' + srcTitle(s) + ' <a class="muted srcid" href="/sources/#' + esc(s.id) + '">' + esc(s.id) + '</a></li>').join('') + '</ol>' : '<p class="muted">No sources yet.</p>'),
     );
     return page({
       title: p.name + ' | ' + site.title, desc: [p.name, p.lifespan].filter(Boolean).join(' '),
