@@ -12,12 +12,17 @@ birth:
 death:
   date: "10 Sep 1863"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes186xd]
+  confidence: C
+  sources: [o3-bes186xd, fs-img-wittenberg-death-1863-heinrich]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes186xb]
-notes: "Odessa3 birth film 1884095/3 p313 #36 pb 32; death film 1884099/3 p387 #23, age 1y2m6d (P)."
-sources: [o3-bes186xb, o3-bes186xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Diarrhoe" (diarrhea). Died 10 Sep 1863 at 2am; age 1J 2M 6T. Buried 12 Sep 1863.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1863-heinrich]
+notes: "Odessa3 birth film 1884095/3 p313 #36 pb 32; death film 1884099/3 p387 #23, age 1y2m6d. Register image: died 10 Sep 1863 at 2am, Diarrhoe, buried 12 Sep 1863 (C)."
+sources: [o3-bes186xb, o3-bes186xd, fs-img-wittenberg-death-1863-heinrich]

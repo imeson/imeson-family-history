@@ -37,7 +37,16 @@ facts:
     text: "Odessa3 early Bessarabian births: 'Widmer, Jakob 28 Feb 1826 Wittenberg Georg Flaig, Margaretha'; film 1766619-6 p57 (P)."
     confidence: P
     sources: [o3-bess-early-births]
+  - type: Family
+    text: "Eighteen children of Jakob Widmer and Friederika Irion are recorded on this site: Jakob (1849), Friedrich (1851), Georg (1852), Daniel (1853), Anna Maria (1855), Daniel (1857), Andreas (1858), Margaretha (1861), Heinrich (1862), Rosina (1863), Samuel (1866), Christoph (1867), Johann Martin (1868), Christoph (1870), Friedericka (1871), Johannes (1872), Anna (1874), and Dorothea. Eight died in childhood according to the Wittenberg Lutheran death registers: five of Gicht or Gichter (convulsions) — Daniel in 1855, Christoph in 1868, Johann Martin in 1868, Rosina in 1870, and Christoph in 1870; Margaretha of Masern (measles) in the January–February 1862 epidemic; Heinrich of Diarrhoe (diarrhea) in 1863; and Johannes of Bräune (diphtheria/croup) in the August–October 1875 wave."
+    confidence: C
+    sources: [fs-img-wittenberg-death-1855-daniel, fs-img-wittenberg-death-1862-margaretha, fs-img-wittenberg-death-1863-heinrich, fs-img-wittenberg-death-1868-christoph, fs-img-wittenberg-death-1868-johann-martin, fs-img-wittenberg-death-1870-rosina, fs-img-wittenberg-death-1870-christoph, fs-img-wittenberg-death-1875-johannes]
+  - type: Family
+    text: "Koblenz EWZ Alexandrowka card for Jakob Widmer (b. 28 Feb 1826) and Friederike Irion lists children Friedrich, Samuel, and Torotea, and notes: \"there were 3 children who emigrated to America [ total of 17 children- 7 died as infants]\"."
+    confidence: U
+    sources: [o3-bess-koblenz-alexwkak]
 conflicts:
   - "Compiled trees give birth 18 Feb 1826 vs chart/parish image 28 Feb; father listed variously as Johann Georg (b.1790) or Johann Jakob Georg (b.1778). Both were sons of Andreas Widmer and Christina Baesch. The baptism names the father as Georg, and Johann Jakob had other wives through these years, so Johann Georg is the better fit."
+  - "Child count: this site now records 18 named children. The Koblenz EWZ Alexandrowka card says 17 children, 7 died as infants. The Wittenberg death registers confirm 8 childhood deaths among the named children."
 notes: "Drefs confirms Jakob Widmer × Friedrika Irion, 28 Oct 1848, Tarutino (C)—matches the family chart exactly. Wittenberg parish image names mother Margaretha geb. Flaig and father Georg Widmer (C)."
-sources: [zimbelmann-widmer-irion, egf-margaretha-flaig, drefs-bess-184m, o3-bess-early-births, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, fs-img-wittenberg-bapt-1766619]
+sources: [zimbelmann-widmer-irion, egf-margaretha-flaig, drefs-bess-184m, o3-bess-early-births, bonnie-roloff-ancestor-chart, suko-roloff-1990-printouts, fs-img-wittenberg-bapt-1766619, fs-img-wittenberg-death-1855-daniel, fs-img-wittenberg-death-1862-margaretha, fs-img-wittenberg-death-1863-heinrich, fs-img-wittenberg-death-1868-christoph, fs-img-wittenberg-death-1868-johann-martin, fs-img-wittenberg-death-1870-rosina, fs-img-wittenberg-death-1870-christoph, fs-img-wittenberg-death-1875-johannes, o3-bess-koblenz-alexwkak]

@@ -9,10 +9,21 @@ birth:
   place: "Wittenberg, Bessarabia"
   confidence: P
   sources: [o3-bes185xb]
+death:
+  date: "1 Jan 1905"
+  place: "Wittenberg, Bessarabia"
+  confidence: U
+  sources: [o3-bess-koblenz-katzbach, o3-bess-koblenz-albotak]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes185xb]
-notes: "Odessa3: film 1883185/1 p248 #32 (P)."
-sources: [o3-bes185xb]
+spouses:
+  - name: Luise Stern
+    marriage:
+      date: "2 Nov 1873"
+      confidence: U
+      sources: [o3-bess-koblenz-albotak, o3-bess-koblenz-katzbach]
+notes: "Odessa3: film 1883185/1 p248 #32 (P). Koblenz EWZ Albota card: Widmer Georg 3 Aug 1852 Wittenberg m. 2 Nov 1873, wife Stern Luise, parents Jakob Widmer 28 Feb 1826 and Irion Friederike 7 Jul 1831 (U). Katzbach card: d. 1 Jan 1905 in Wittenberg (U)."
+sources: [o3-bes185xb, o3-bess-koblenz-albotak, o3-bess-koblenz-katzbach]

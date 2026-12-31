@@ -12,12 +12,17 @@ birth:
 death:
   date: "5 Jul 1855"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes185xd]
+  confidence: C
+  sources: [o3-bes185xd, fs-img-wittenberg-death-1855-daniel]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes185xb]
-notes: "Odessa3 birth film 1883188/1 p257 #44; death film 1884075/1 p610 #13. Older Daniel; a later brother of the same name was born 1857 (P)."
-sources: [o3-bes185xb, o3-bes185xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Gichter" (convulsions). Died 5 Jul 1855 at noon; age 1J 8M 6T (the Odessa3 index implies 1y 8m 5d). Buried 6 Jul 1855.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1855-daniel]
+notes: "Odessa3 birth film 1883188/1 p257 #44; death film 1884075/1 p610 #13. Register image: died 5 Jul 1855 at noon, age 1J 8M 6T, Gichter, buried 6 Jul 1855 (C). Older Daniel; a later brother of the same name was born 1857 (P)."
+sources: [o3-bes185xb, o3-bes185xd, fs-img-wittenberg-death-1855-daniel]

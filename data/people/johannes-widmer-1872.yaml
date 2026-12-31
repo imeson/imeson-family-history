@@ -11,12 +11,17 @@ birth:
 death:
   date: "17 Sep 1875"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes187xd]
+  confidence: C
+  sources: [o3-bes187xd, fs-img-wittenberg-death-1875-johannes]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes187xd]
-notes: "Odessa3 death only: film 1884121/3 p341 #49, age 3y 1m 19d (implies birth about Jul 1872). No matching birth row found in Pass 14 (P)."
-sources: [o3-bes187xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Bräune" (diphtheria/croup). Died 17 Sep 1875 at 9am; age 3J 1M 19T. Buried 18 Sep 1875. One of 20 Wittenberg children who died of Bräune from August to October 1875, including his cousin Katharine Widmer (daughter of Jakob Jr. and Dorothea Finkbeiner, #48 on the same page).'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1875-johannes]
+notes: "Odessa3 death only: film 1884121/3 p341 #49, age 3y 1m 19d (implies birth about Jul 1872). No matching birth row found in Pass 14 (P). Register image: died 17 Sep 1875 at 9am, Bräune, buried 18 Sep 1875 (C)."
+sources: [o3-bes187xd, fs-img-wittenberg-death-1875-johannes]

@@ -12,11 +12,16 @@ death:
   date: "14 Sep 1875"
   place: "Wittenberg, Bessarabia"
   confidence: P
-  sources: [o3-bes187xd]
+  sources: [o3-bes187xd, fs-img-wittenberg-death-1875-johannes]
 parents:
   father: jacob-widmer
   mother: dorothea-finkbeiner
   confidence: P
   sources: [o3-bes187xd]
-notes: "Odessa3 death only: film 1884121/3 p341 #48, age 2y 6m 16d (implies birth about Mar 1873). Place written Wittenburg (P)."
-sources: [o3-bes187xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Bräune" (diphtheria/croup). Death entry #48 on the same page as Johannes Widmer (#49), age 2y 6m 16d, died 14 Sep 1875. One of 20 Wittenberg children who died of Bräune from August to October 1875.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1875-johannes]
+notes: "Odessa3 death only: film 1884121/3 p341 #48, age 2y 6m 16d (implies birth about Mar 1873). Place written Wittenburg (P). Same register page as Johannes Widmer #49; cause Bräune (C)."
+sources: [o3-bes187xd, fs-img-wittenberg-death-1875-johannes]

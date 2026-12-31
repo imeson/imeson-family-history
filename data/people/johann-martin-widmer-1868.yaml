@@ -12,12 +12,17 @@ birth:
 death:
   date: "29 Dec 1868"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes186xd]
+  confidence: C
+  sources: [o3-bes186xd, fs-img-wittenberg-death-1868-johann-martin]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes186xb]
-notes: "Odessa3 birth film 1884110/3 p343 #65; death film 1884110/3 p383 #43, age 10d (P)."
-sources: [o3-bes186xb, o3-bes186xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Gicht" (convulsions). Died 29 Dec 1868 at 4pm; age 10 Tage. Buried 31 Dec 1868.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1868-johann-martin]
+notes: "Odessa3 birth film 1884110/3 p343 #65; death film 1884110/3 p383 #43, age 10d. Register image: died 29 Dec 1868 at 4pm, Gicht, buried 31 Dec 1868 (C)."
+sources: [o3-bes186xb, o3-bes186xd, fs-img-wittenberg-death-1868-johann-martin]
