@@ -65,8 +65,82 @@
     return parts.join('');
   }
 
-  // Curved arc between two hubs; offset for dual-side parallel curves
-  function arcPath(fromHub, toHub, offsetSign) {
+  // Hub markers: r=3.6 (selected 5.5) plus 1.2 stroke. Life-journey stops use r=7.5.
+  const HUB_R = 3.6;
+  const HUB_STROKE = 1.2;
+  const LIFE_HUB_R = 7.5;
+  const ARC_END_GAP_PX = 2;
+
+  function lerp2(a, b, t) {
+    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  }
+
+  function quadPoint(p0, p1, p2, t) {
+    const u = 1 - t;
+    return [
+      u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0],
+      u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1],
+    ];
+  }
+
+  function quadTangent(p0, p1, p2, t) {
+    return [
+      2 * (1 - t) * (p1[0] - p0[0]) + 2 * t * (p2[0] - p1[0]),
+      2 * (1 - t) * (p1[1] - p0[1]) + 2 * t * (p2[1] - p1[1]),
+    ];
+  }
+
+  // Convert CSS pixels to world (pre-zoom) SVG units so the gap stays constant on screen.
+  function cssPxToWorld(px) {
+    const svg = els.svg;
+    const rect = svg && svg.getBoundingClientRect();
+    const cssPerVb = rect && rect.width && rect.height
+      ? Math.min(rect.width / VB.w, rect.height / VB.h)
+      : 1;
+    const k = (state && state.view && state.view.k) || 1;
+    const cssPerWorld = cssPerVb * k;
+    return cssPerWorld > 0 ? px / cssPerWorld : px;
+  }
+
+  // Largest t in [0,1] whose remaining arc length to the destination is `remain`.
+  function tForRemainingArcLength(p0, p1, p2, remain) {
+    const N = 80;
+    const pts = new Array(N + 1);
+    for (let i = 0; i <= N; i++) pts[i] = quadPoint(p0, p1, p2, i / N);
+    const segs = new Array(N);
+    let total = 0;
+    for (let i = 0; i < N; i++) {
+      segs[i] = Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]);
+      total += segs[i];
+    }
+    // Short hops: keep a visible stub rather than swallowing the whole curve.
+    const target = Math.min(remain, total * 0.45);
+    if (target <= 0 || total <= 0) return 1;
+    let acc = 0;
+    for (let i = N - 1; i >= 0; i--) {
+      const seg = segs[i];
+      if (acc + seg >= target) {
+        const leftover = target - acc;
+        const frac = seg > 1e-9 ? leftover / seg : 0;
+        return (i + 1 - frac) / N;
+      }
+      acc += seg;
+    }
+    return 0;
+  }
+
+  // de Casteljau split of a quadratic: left piece P0–Q–R keeps the original shape.
+  function splitQuadLeft(p0, p1, p2, t) {
+    const q = lerp2(p0, p1, t);
+    const r = lerp2(p1, p2, t);
+    const end = lerp2(q, r, t);
+    return { ctrl: q, end };
+  }
+
+  // Curved arc between two hubs; offset for dual-side parallel curves.
+  // Start stays at the origin hub. End stops a fixed screen distance before the
+  // destination marker so the arrowhead sits just outside the dot at any zoom.
+  function arcPath(fromHub, toHub, offsetSign, destRadius) {
     const [x1, y1] = project(fromHub.lon, fromHub.lat);
     const [x2, y2] = project(toHub.lon, toHub.lat);
     const dx = x2 - x1, dy = y2 - y1;
@@ -76,17 +150,18 @@
     const bend = Math.min(90, 18 + dist * 0.12) * (offsetSign || 1);
     const cx = mx + nx * bend;
     const cy = my + ny * bend;
-    // Shorten end slightly so arrowhead sits cleanly
-    const t = 0.92;
-    const ex = (1 - t) * (1 - t) * x1 + 2 * (1 - t) * t * cx + t * t * x2;
-    const ey = (1 - t) * (1 - t) * y1 + 2 * (1 - t) * t * cy + t * t * y2;
+    const p0 = [x1, y1], p1 = [cx, cy], p2 = [x2, y2];
+    const markerR = destRadius != null ? destRadius : HUB_R;
+    const stopDist = markerR + HUB_STROKE / 2 + cssPxToWorld(ARC_END_GAP_PX);
+    const t = tForRemainingArcLength(p0, p1, p2, stopDist);
+    const split = splitQuadLeft(p0, p1, p2, t);
+    const tan = quadTangent(p0, p1, p2, t);
     return {
-      d: 'M' + x1.toFixed(2) + ',' + y1.toFixed(2) + ' Q' + cx.toFixed(2) + ',' + cy.toFixed(2) + ' ' + ex.toFixed(2) + ',' + ey.toFixed(2),
-      end: [ex, ey],
-      angle: Math.atan2(
-        2 * (1 - t) * (cy - y1) + 2 * t * (y2 - cy),
-        2 * (1 - t) * (cx - x1) + 2 * t * (x2 - cx)
-      ),
+      d: 'M' + x1.toFixed(2) + ',' + y1.toFixed(2)
+        + ' Q' + split.ctrl[0].toFixed(2) + ',' + split.ctrl[1].toFixed(2)
+        + ' ' + split.end[0].toFixed(2) + ',' + split.end[1].toFixed(2),
+      end: split.end,
+      angle: Math.atan2(tan[1], tan[0]),
     };
   }
 
@@ -381,7 +456,7 @@
       if (a.hub === b.hub) continue;
       const from = hubById.get(a.hub), to = hubById.get(b.hub);
       if (!from || !to) continue;
-      const arc = arcPath(from, to, 1);
+      const arc = arcPath(from, to, 1, LIFE_HUB_R);
       const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
       g.setAttribute('class', 'arc-group life-arc');
       const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
@@ -762,10 +837,13 @@
     state.view.y = sy - (sy - y) * (nk / k);
     state.view.k = nk;
     applyView();
+    // Recompute arc cutoffs so the end gap stays a fixed screen distance.
+    renderArcsAndHubs();
   }
   function resetView() {
     state.view = { x: 0, y: 0, k: 1 };
     applyView();
+    renderArcsAndHubs();
   }
   function presetView(p) {
     // Fit preset bbox into viewBox via scale/translate of the world group
@@ -778,6 +856,7 @@
     state.view.x = (VB.w - (x0 + x1) * k) / 2;
     state.view.y = (VB.h - (y0 + y1p) * k) / 2;
     applyView();
+    renderArcsAndHubs();
   }
 
   function wirePanZoom() {
@@ -1050,6 +1129,7 @@
     await loadBasemap();
     wireControls();
     wirePanZoom();
+    window.addEventListener('resize', () => { renderArcsAndHubs(); });
     clearSelection();
     const params = new URLSearchParams(location.search);
     const personParam = params.get('person');
