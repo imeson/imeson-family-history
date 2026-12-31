@@ -1,11 +1,9 @@
 # Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
-id: kristin-mohr
-name: Kristin Renee Mohr
+id: kit-mohr
+name: Kit Renee Mohr
 sex: F
 living: true
 confidence: U
-also_known_as:
-  - Kristi Mohr
 birth:
   date: "1989"
   place: Denver, Colorado
