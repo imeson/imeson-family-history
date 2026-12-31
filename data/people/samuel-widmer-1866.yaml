@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: samuel-widmer-1866
+name: Samuel Widmer
+sex: M
+living: false
+confidence: U
+birth:
+  date: "6 Jul 1866"
+  place: "Wittenberg, Bessarabia"
+  confidence: U
+  sources: [o3-bess-koblenz-alexwkak]
+death:
+  date: "9 Sep 1924"
+  place: "Wittenberg, Bessarabia"
+  confidence: U
+  sources: [o3-bess-koblenz-alexwkak]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: U
+  sources: [o3-bess-koblenz-alexwkak]
+facts:
+  - type: Marriage
+    text: "Koblenz EWZ card: married 9 Jan 1897 in Tarutino."
+    confidence: U
+    sources: [o3-bess-koblenz-alexwkak]
+notes: "Koblenz EWZ Alexandrowka card: Samuel Widmer, born 6 Jul 1866 Malojaroslawetz I, married 9 Jan 1897 in Tarutino, died 9 Sep 1924 in Wittenberg; parents Jakob Widmer 28 Feb 1826 and Irion Friederika 7 Jul 1831 (U). The Alexandrowka family card for Jakob lists Samuel among the children."
+sources: [o3-bess-koblenz-alexwkak]

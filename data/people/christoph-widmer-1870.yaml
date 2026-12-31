@@ -12,12 +12,17 @@ birth:
 death:
   date: "9 Aug 1870"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes187xd]
+  confidence: C
+  sources: [o3-bes187xd, fs-img-wittenberg-death-1870-christoph]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes187xb]
-notes: "Odessa3 birth film 1884111/2 p359 #1; death film 1884111/2 p413 #30. Younger Christoph after the 1867 brother (P)."
-sources: [o3-bes187xb, o3-bes187xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Gicht" (convulsions). Died 9 Aug 1870 at 8pm; age about 7M 8T. Buried 11 Aug 1870.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1870-christoph]
+notes: "Odessa3 birth film 1884111/2 p359 #1; death film 1884111/2 p413 #30. Register image: died 9 Aug 1870 at 8pm, about 7M 8T, Gicht, buried 11 Aug 1870 (C). Younger Christoph after the 1867 brother (P)."
+sources: [o3-bes187xb, o3-bes187xd, fs-img-wittenberg-death-1870-christoph]

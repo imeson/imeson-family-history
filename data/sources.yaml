@@ -4855,3 +4855,61 @@ sources:
     title: "FamilySearch: Upson County, Georgia, Milton Reviere to Silvanus Gibson, 19 December 1836, recorded 15 June 1837"
     url: https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q5-79JV-M
     type: record
+
+  # Widmer children: Wittenberg death-register images and Koblenz EWZ cards
+  - id: fs-img-wittenberg-death-1855-daniel
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1855, p610 #13"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DTN3-JRD
+    type: familysearch
+    note: "DGS 004280475, image 589. Daniel Widmer, died 5 Jul 1855 at noon, age 1J 8M 6T, Gichter, buried 6 Jul 1855."
+  - id: fs-img-wittenberg-death-1862-margaretha
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1862, p357 #23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-DT5S-SM7
+    type: familysearch
+    note: "DGS 004139512, image 716. Margaretha Widmer, died 19 Jan 1862 at 4pm, age 11M 20T, Masern, buried 21 Jan 1862."
+  - id: fs-img-wittenberg-death-1863-heinrich
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1863, p387 #23"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-68J9-MKG
+    type: familysearch
+    note: "DGS 004280518, image 808. Heinrich Widmer, died 10 Sep 1863 at 2am, age 1J 2M 6T, Diarrhoe, buried 12 Sep 1863."
+  - id: fs-img-wittenberg-death-1868-christoph
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1868, p359 #2"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HY-6X79-JZX
+    type: familysearch
+    note: "DGS 004280512, image 335. Christoph Widmer, died 14 Jan 1868 at 3pm, age 16 days, Gicht, buried 16 Jan 1868; mother Friederika geb. Irion."
+  - id: fs-img-wittenberg-death-1868-johann-martin
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1868, p383 #43"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6619-1X8
+    type: familysearch
+    note: "DGS 004156089, image 815. Johann Martin Widmer, died 29 Dec 1868 at 4pm, age 10 Tage, Gicht, buried 31 Dec 1868."
+  - id: fs-img-wittenberg-death-1870-rosina
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1870, p412 #15"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6LC7-PJY
+    type: familysearch
+    note: "DGS 004156090, image 595. Rosina Widmer, died 16 Feb 1870, age 6J 4M 8(?)T, Gicht, buried 18 Feb 1870."
+  - id: fs-img-wittenberg-death-1870-christoph
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1870, p413 #30"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HT-6LC7-P1J
+    type: familysearch
+    note: "DGS 004156090, image 596. Christoph Widmer, died 9 Aug 1870 at 8pm, age about 7M 8T, Gicht, buried 11 Aug 1870."
+  - id: fs-img-wittenberg-death-1875-johannes
+    title: "Russia, Lutheran Church Book Duplicates, 1833-1885: Malojaroslawetz I (Wittenberg) deaths 1875, p341 #49"
+    url: https://www.familysearch.org/ark:/61903/3:1:S3HY-67F7-S4R
+    type: familysearch
+    note: "DGS 004280537, image 929. Johannes Widmer, died 17 Sep 1875 at 9am, age 3J 1M 19T, Bräune, buried 18 Sep 1875. Same page #48: Katharine Widmer, died 14 Sep 1875, age 2y 6m 16d, Bräune."
+  - id: o3-bess-koblenz-alexwkak
+    title: "Odessa3: Koblenz EWZ ancestor cards (Alexandrowka extraction)"
+    url: https://www.odessa3.org/collections/bess/koblenz/link/alexwkak.txt
+    type: index
+    note: "Compiled from 1940 EWZ questionnaires. Jakob Widmer b. 28 Feb 1826 card lists children Friedrich, Samuel, Torotea and notes 17 children, 7 died as infants, 3 emigrated to America. Samuel Widmer card: b. 6 Jul 1866 Malojaroslawetz I, m. 9 Jan 1897 Tarutino, d. 9 Sep 1924 Wittenberg."
+  - id: o3-bess-koblenz-katzbach
+    title: "Odessa3: Koblenz EWZ ancestor cards (Katzbach extraction)"
+    url: https://www.odessa3.org/collections/bess/koblenz/link/katzbach.txt
+    type: index
+    note: "Compiled from 1940 EWZ questionnaires. Jakob Widmer b. 28 Feb 1826 card lists Dorothea died. Georg Widmer card: b. 3 Aug 1852 Wittenberg, d. 1 Jan 1905 in Wittenberg, wife Stern Luise."
+  - id: o3-bess-koblenz-albotak
+    title: "Odessa3: Koblenz EWZ ancestor cards (Albota extraction)"
+    url: https://www.odessa3.org/collections/bess/koblenz/link/albotak.txt
+    type: index
+    note: "Compiled from 1940 EWZ questionnaires. Widmer Georg 3 Aug 1852 Wittenberg m. 2 Nov 1873, wife Stern Luise, parents Jakob Widmer 28 Feb 1826 and Irion Friederike 7 Jul 1831."
+

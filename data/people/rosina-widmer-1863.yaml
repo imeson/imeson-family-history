@@ -12,12 +12,17 @@ birth:
 death:
   date: "16 Feb 1870"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes187xd]
+  confidence: C
+  sources: [o3-bes187xd, fs-img-wittenberg-death-1870-rosina]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes186xb]
-notes: "Odessa3 birth film 1884099/3 p350 #53 pb 32; death film 1884111/2 p412 #15 (P)."
-sources: [o3-bes186xb, o3-bes187xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Gicht" (convulsions). Died 16 Feb 1870; age 6J 4M 8(?)T (the day count is uncertain on the image; the Odessa3 index implies 6y 4m 7d). Buried 18 Feb 1870. Whooping cough (Keuchhusten) killed other village children that month.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1870-rosina]
+notes: "Odessa3 birth film 1884099/3 p350 #53 pb 32; death film 1884111/2 p412 #15. Register image: died 16 Feb 1870, age 6J 4M 8(?)T, Gicht, buried 18 Feb 1870 (C)."
+sources: [o3-bes186xb, o3-bes187xd, fs-img-wittenberg-death-1870-rosina]

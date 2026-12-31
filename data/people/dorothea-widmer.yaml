@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dorothea-widmer
+name: Dorothea Widmer
+sex: F
+living: false
+confidence: U
+also_known_as:
+  - Torotea Widmer
+death:
+  confidence: U
+  sources: [o3-bess-koblenz-katzbach, o3-bess-koblenz-alexwkak]
+parents:
+  father: jacob-widmer-1826
+  mother: friederika-irion
+  confidence: U
+  sources: [o3-bess-koblenz-katzbach, o3-bess-koblenz-alexwkak]
+notes: "Koblenz EWZ Katzbach card for Jakob Widmer (b. 28 Feb 1826) and Irion Friederika lists Dorothea among the children and marks her died, with no dates (U). The Alexandrowka card lists Torotea among the children (U)."
+sources: [o3-bess-koblenz-katzbach, o3-bess-koblenz-alexwkak]

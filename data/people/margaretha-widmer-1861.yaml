@@ -12,12 +12,17 @@ birth:
 death:
   date: "19 Jan 1862"
   place: "Wittenberg, Bessarabia"
-  confidence: P
-  sources: [o3-bes186xd]
+  confidence: C
+  sources: [o3-bes186xd, fs-img-wittenberg-death-1862-margaretha]
 parents:
   father: jacob-widmer-1826
   mother: friederika-irion
   confidence: P
   sources: [o3-bes186xb]
-notes: "Odessa3 birth film 1884094/2 p18 #17 pb 32; death film 1884095/3 p357 #23, age 11m20d (P)."
-sources: [o3-bes186xb, o3-bes186xd]
+facts:
+  - type: Cause of death
+    text: 'Register, column "Krankheit und Todesart": "Masern" (measles). Died 19 Jan 1862 at 4pm; age 11M 20T. Buried 21 Jan 1862. One of 22 Wittenberg children who died of measles from 1 Jan to 11 Feb 1862, per the same register pages.'
+    confidence: C
+    sources: [fs-img-wittenberg-death-1862-margaretha]
+notes: "Odessa3 birth film 1884094/2 p18 #17 pb 32; death film 1884095/3 p357 #23, age 11m20d. Register image: died 19 Jan 1862 at 4pm, Masern, buried 21 Jan 1862 (C)."
+sources: [o3-bes186xb, o3-bes186xd, fs-img-wittenberg-death-1862-margaretha]
