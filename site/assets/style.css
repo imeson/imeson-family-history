@@ -161,4 +161,37 @@ code{background:#eee;padding:1px 4px;border-radius:4px}
 .lifelines-tip{position:absolute;z-index:4;min-width:10rem;max-width:min(280px,80vw);padding:8px 11px;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(34,48,63,.12);pointer-events:none;display:grid;gap:3px}
 .lifelines-tip strong{font-size:.95rem;line-height:1.25}
 .lifelines-tip-meta{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
-@media (max-width:600px){h1{font-size:1.45rem}dl.fam{grid-template-columns:1fr}dl.fam dt{margin-top:6px}header.top nav{gap:10px;font-size:.9rem}.insight-names{grid-template-columns:1fr}.insight-toc ul{gap:6px 14px;font-size:.95rem}.insight-side-tab{flex:1 1 auto;text-align:center}.overall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overall-stat{min-height:0}.alive-row{grid-template-columns:1fr}.alive-track{grid-column:1;grid-row:3}.alive-axis{margin-left:0}.mystery-name{font-size:1.1rem}}
+/* Age at death over time */
+.age-death-controls{display:flex;flex-direction:column;gap:10px;margin:.6em 0 1em}
+.age-death-tab,.age-death-filter{appearance:none;background:#f7f4ec;border:1px solid var(--line);border-radius:8px;padding:6px 14px;font:inherit;font-size:.95rem;color:var(--ink);cursor:pointer}
+.age-death-tab:hover,.age-death-tab:focus-visible,.age-death-filter:hover,.age-death-filter:focus-visible{border-color:var(--accent);outline:2px solid transparent}
+.age-death-tab[aria-selected="true"],.age-death-filter[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.age-death-filters{display:flex;flex-wrap:wrap;gap:6px}
+.age-death-chart{margin:0 0 .8em;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.age-death-svg{display:block;width:100%;min-width:680px;height:auto}
+.age-death-plot{fill:var(--card);stroke:var(--line)}
+.age-death-grid{stroke:var(--line);stroke-width:1}
+.age-death-ytick,.age-death-xtick,.age-death-n,.age-death-axis-label{fill:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.age-death-axis-label{font-size:14px}
+.age-death-n.is-sparse,.age-death-dot.is-sparse,.age-death-avg-dot.is-sparse,.age-death-med-dot.is-sparse{opacity:.38}
+.age-death-avg{stroke:var(--accent);stroke-width:2.4}
+.age-death-med{stroke:var(--ink);stroke-width:1.8;stroke-dasharray:5 4}
+.age-death-avg-dot{fill:var(--accent);stroke:var(--card);stroke-width:1}
+.age-death-med-dot{fill:var(--card);stroke:var(--ink);stroke-width:1.6}
+.age-death-dot{fill:var(--muted);opacity:.28}
+.age-death-dot-a{fill:#2f6db5}.age-death-dot-b{fill:#c45c26}.age-death-dot-both{fill:#5a6a7a}.age-death-dot-neither{fill:var(--muted)}
+.age-death-scatter a:hover .age-death-dot,.age-death-scatter a:focus .age-death-dot{opacity:.9}
+.age-death-legend{list-style:none;padding:0;margin:0 0 .8em;display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--muted);font-size:.9rem}
+.age-death-legend li{display:inline-flex;align-items:center;gap:6px}
+.age-death-swatch{display:inline-block;width:1.1em;height:.45em;border-radius:2px;background:var(--accent)}
+.age-death-swatch-med{background:transparent;border-top:2px dashed var(--ink);height:0;border-radius:0}
+.age-death-swatch-dot{width:.55em;height:.55em;border-radius:50%;background:var(--muted);opacity:.55}
+.age-death-summary{margin:.2em 0 .8em;line-height:1.5}
+.age-death-table-wrap{overflow-x:auto;margin:0 0 1em}
+.age-death-table{border-collapse:collapse;width:100%;max-width:36rem}
+.age-death-table th,.age-death-table td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.age-death-table thead th{color:var(--muted);font-weight:650}
+.age-death-table td:nth-child(n+2),.age-death-table th:nth-child(n+2){text-align:right}
+.age-death-table tr.is-sparse{opacity:.62}
+.age-death-panel[hidden]{display:none!important}
+@media (max-width:600px){h1{font-size:1.45rem}dl.fam{grid-template-columns:1fr}dl.fam dt{margin-top:6px}header.top nav{gap:10px;font-size:.9rem}.insight-names{grid-template-columns:1fr}.insight-toc ul{gap:6px 14px;font-size:.95rem}.insight-side-tab,.age-death-tab,.age-death-filter{flex:1 1 auto;text-align:center}.overall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overall-stat{min-height:0}.alive-row{grid-template-columns:1fr}.alive-track{grid-column:1;grid-row:3}.alive-axis{margin-left:0}.mystery-name{font-size:1.1rem}.age-death-table{max-width:none}.age-death-svg{min-width:640px}}
