@@ -2,3 +2,6 @@
 /katharine /katherine/ 301
 /katharine/ /katherine/ 301
 /katharine/* /katherine/:splat 301
+# Former Couples page when the Peterson branch still pointed at Doris Peterson.
+/trees/doris-peterson /trees/albin-waldrun-peterson-and-olga-matilda-hackerson/ 301
+/trees/doris-peterson/ /trees/albin-waldrun-peterson-and-olga-matilda-hackerson/ 301
