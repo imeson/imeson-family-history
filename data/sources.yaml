@@ -7863,3 +7863,11 @@ sources:
     title: "Patrimoine Québec, Simon Savart born 1595, I16091"
     url: "https://patrimoinequebec.ca/lefureteur/individual.php?ged=patrimoinequebec2&pid=I16091"
     type: tree
+  - id: sgq-jolliet-1678
+    title: "Société de généalogie de Québec, L’Ancêtre 3(7), NDQ-225, baptism B-2544, Charles Marie, 12 June 1678"
+    url: "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V03-N07.pdf#page=17"
+    type: church-index
+  - id: estuaire-anticosti
+    title: "L’Estuaire, L’occupation historique de l’île d’Anticosti (1680–1895), notes 31 and 35, Jolliet family notarial records"
+    url: "https://semaphore.uqar.ca/id/eprint/2880/1/L%27occupation%20historique%20de%20l%27%C3%AEle%20d%27Anticosti%20%281680-1895%29.pdf"
+    type: article
