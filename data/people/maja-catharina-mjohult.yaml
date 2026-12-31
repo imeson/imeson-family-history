@@ -11,14 +11,20 @@ also_known_as:
   - Maja Catrina Gummesdotter
   - Maja Catharina Gudmundsdotter (1819 death register)
 birth:
-  date: 1797
-  confidence: C
-  sources: [ra-fryele-ai5-mjohult-1814]
+  date: 2 May 1797
+  place: Norra Ryd, Tofteryd, Jönköping, Sweden
+  confidence: P
+  sources: [ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
 death:
   date: Aug 1819
   place: Mjöhult Norregård, Fryele, Jönköping, Sweden
   confidence: C
   sources: [ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina]
+parents:
+  father: gudmund-carlsson-norra-ryd
+  mother: gunnil-catharina-magnidotter
+  confidence: P
+  sources: [ra-tofteryd-c3-1797-maria-catharina, ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
 spouses:
   - person: hakan-jonsson-mjohult
 facts:
@@ -26,10 +32,26 @@ facts:
     text: "Named as mother — \"Maja Catharina\" (no patronymic on this entry) — in the Fryele birth/baptism entry for Stina Cajsa at Mjöhult (C/3, C0021479, image 79). The register probably reads born 29 Jul 1818 and baptised 30 Jul 1818 (P for the birth day)."
     confidence: P
     sources: [ra-fryele-c3-1818-stina-cajsa]
+  - type: Baptism
+    text: "Tofteryd C I/3 (C0023368, image 45), 1797: \"d. 2 Junii Soldat Gudmund Carlsson och hustru Gunnil Catharina Magnidotter barn i norra Ryd och döpt d. 5 D:o — Nom: Maria Catharina\"."
+    confidence: P
+    sources: [ra-tofteryd-c3-1797-maria-catharina]
   - type: Household
-    text: "Fryele A I/5 p. 14: wife Maja Catharina Gummesdotter, born 1797. She came from Tofteryd in 1817 (P)."
+    text: "Tofteryd household books A I/6, A I/8, A I/9 and A I/10: listed at Norra Ryd with parents Gudmund Carlsson and Gunnil / Gunilla Catharina Magnidotter. A I/8, A I/9 and A I/10 give her birth as 2 May 1797."
     confidence: C
-    sources: [ra-fryele-ai5-mjohult-1814]
+    sources: [ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
+  - type: Household
+    text: "An older sister of the same name, Maria Catharina, born 23 Jul 1793, is marked dead in Tofteryd A I/6."
+    confidence: C
+    sources: [ra-tofteryd-ai6-norra-ryd]
+  - type: Household
+    text: "Fryele A I/5 p. 14: wife Maja Catharina Gummesdotter, born 1797. She came from Tofteryd in 1817 (C)."
+    confidence: C
+    sources: [ra-fryele-ai5-mjohult-1814, ra-tofteryd-ai10-norra-ryd]
+  - type: Migration
+    text: Moved from Norra Ryd, Tofteryd to Fryele in 1817.
+    confidence: C
+    sources: [ra-tofteryd-ai10-norra-ryd]
   - type: Household
     text: "Fryele A I/7 p. 31, Mjöhult Norregård (C0021463_00041): wife Maja Catrina of Håkan Jönsson, with daughter Stina Cajsa born 1818 Fryele."
     confidence: C
@@ -48,5 +70,6 @@ facts:
     sources: [ra-fryele-c3-1818-stina-cajsa]
 conflicts:
   - "Displayed death kept as Aug 1819 (C). The household book also gives 4 Aug 1819 (P). Death place is Mjöhult Norregård, Fryele."
-notes: "Confirmed mother (C) of Stina Cajsa Håkansdotter of Fryele. Born 1797; died August 1819 at Mjöhult Norregård, Fryele. Came from Tofteryd in 1817 (P). Death register writes the patronymic Gudmundsdotter. Fryele A I/7 p. 31 lists her as Maja Catrina, wife of Håkan Jönsson."
-sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina, ra-fryele-ai7-p31-mjohult]
+  - "Household books A I/6–A I/10 give born 2 May 1797; the Tofteryd C I/3 baptism entry reads born 2 Jun, baptised 5 Jun 1797. Her death age (22 years 4 months, Aug 1819) fits May."
+notes: "Confirmed mother (C) of Stina Cajsa Håkansdotter of Fryele. Born 1797 at Norra Ryd, Tofteryd (P); died August 1819 at Mjöhult Norregård, Fryele. Came from Tofteryd in 1817 (C). Death register writes the patronymic Gudmundsdotter. Fryele A I/7 p. 31 lists her as Maja Catrina, wife of Håkan Jönsson. Parents Gudmund Carlsson and Gunnil (Gunilla) Catharina Magnidotter of Norra Ryd (P). An older sister of the same name, born 1793, died young (C)."
+sources: [ra-fryele-c3-1818-stina-cajsa, ra-fryele-ai5-mjohult-1814, ra-fryele-ai5-mjohult-1819, ra-fryele-c3-1819-maja-catharina, ra-fryele-ai7-p31-mjohult, ra-tofteryd-c3-1797-maria-catharina, ra-tofteryd-ai6-norra-ryd, ra-tofteryd-ai8-norra-ryd, ra-tofteryd-ai9-norra-ryd, ra-tofteryd-ai10-norra-ryd]
