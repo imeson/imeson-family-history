@@ -26,6 +26,8 @@ parents:
   mother: dicey-gresham
   confidence: P
   sources:
+    - fs-img-wilkes-revier-return-1828
+    - fs-img-wilkes-revier-return-1828-oath
     - fs-img-upson-deed-reviere-1831
     - ga-lottery-1821-monroe
     - early-records-ga-wilkes-lottery-1819
@@ -40,6 +42,14 @@ spouses:
         - fs-MZYC-65N
         - fs-LZ5L-7CB
 facts:
+  - type: Estate account
+    text: "Holland Revier’s return for Richard Revier’s estate, sworn 30 September 1828, appears to list a payment of $10.37½ “for Milton Revier” on p. 341. Look immediately below John Wilkerson, between entries 4 and 7. The line refers to receipts 5 and 6. Richard’s will provided for his children’s schooling and maintenance, but the entry gives neither a purpose nor a relationship. The identification with the Milton who sold his interest in lot 240 in 1831 is probable."
+    confidence: P
+    sources: [fs-img-wilkes-revier-return-1828, fs-img-wilkes-revier-return-1828-oath, fs-img-wilkes-will-richard-revier-1816, fs-img-upson-deed-reviere-1831]
+  - type: Land sale
+    text: "On 19 December 1836 Milton Reviere of Upson County sold Silvanus Gibson lot 171 in the 16th district, originally Houston County and then Upson, for $900. Recorded 15 June 1837. This is a separate tract from the orphans’ lot 240."
+    confidence: P
+    sources: [fs-img-upson-reviere-gibson-1836]
   - type: Will
     text: "Named 'my beloved Son in law Milton Riviere' and appointed executor in the will of Andrew Elliott of Upson Co., Georgia (5 Apr 1857; proved 6 Oct 1862). The probate record notes the will and two codicils proved and Milton qualified as executor."
     confidence: C
@@ -152,10 +162,14 @@ open_questions:
   - "Best places to look for proof of his parents: the loose Wilkes estate papers of Richard Reviere (Georgia Archives RG 257-2-2, folder 1515) and of Richard G. and H. B. Reviere (folders 1516 and 1513). A receipt or division naming Milton would settle it."
   - "Find the grant of lot 240, 11th District, and any Wilkes guardian return of 1819-1830 for Richard Reviere's orphans. Either could name every child. The Upson deeds of 1831 and 1833 are found; they give shares but no relationship."
   - Parent link to Richard Revier of Wilkes (d. 1816) and Dicey Gresham is probable (P) on the 1831 and 1833 deeds, the lottery entries and compiled trees. Dicey as his mother depends on her being Richard's wife when Milton was born.
-  - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. This neither proves nor disproves that he was a son."
+  - "The abstract of Richard Reviere's Wilkes estate returns (1818-1827) names legatees Cordelia, Holland, Harbert B. and Dicy, but not Milton. Holland’s later return appears to name Milton. Locate receipts 5 and 6 to identify the payee and purpose."
   - "Will names wife 'E. C. Riviere' (not Melinda); identity relative to Elizabeth Melinda (Elliott) Riviere remains an open naming conflict."
 notes: "The 1850 Pike Co. census image writes Milton Reviere; the FamilySearch index misreads the name as Wilton. Also Milton / J. Milton on the FamilySearch tree (LZ5L-7CB). Probable father of Richard Andrews Riviere Sr. (P from the 1850 household and the son named in his 1891 will, pending a record tying that son to Tyler)."
 sources:
+  - fs-img-wilkes-revier-return-1828
+  - fs-img-wilkes-revier-return-1828-oath
+  - fs-img-wilkes-will-richard-revier-1816
+  - fs-img-upson-reviere-gibson-1836
   - fs-img-wilkes-guardian-francis-revier-1827
   - fs-img-wilkes-guardian-thomas-revier-1827
   - fs-img-upson-deed-reviere-1831
