@@ -35,9 +35,14 @@ facts:
     text: Family arrived on the Fürst Bismarck, 3 May 1901 (compiled tree, P).
     confidence: P
     sources: [brp-i16017]
+  - type: Family
+    text: "Family memory (Tony Mohr): about 1966 the family attended an annual reunion of the \"triple R\" families, Radach, Roloff and Reuter (pronounced Row-ters), in eastern Washington; the Roloffs stopped attending by the 1970s. The three families were first cousins, descended from Gottlieb Rauther and Justine Strümske through Justine (Radach), Magdalena (Roloff) and Johann (Rauther/Rauter)."
+    confidence: U
+    sources: [family-memory-tony-mohr-2026]
 conflicts:
   - "Death day: 4 Mar 1950 (Find a Grave obituary transcription / 2002 chart) vs 6 Mar 1950 (1990 printout and brpedersen compiled tree). Both remain open pending an obituary image; burial is in Washington, not Oregon."
 notes: "Ewald's mother. Place of death and burial are Washington (Walla Walla / Warden). The March 1950 death-day conflict is still unresolved."
 sources:
   - fag-14812973
   - brp-i16017
+  - family-memory-tony-mohr-2026

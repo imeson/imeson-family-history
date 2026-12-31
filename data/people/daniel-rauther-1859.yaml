@@ -14,5 +14,12 @@ parents:
   mother: justine-struemske
   confidence: P
   sources: [o3-bes185xb]
-notes: "Odessa3: film 1884093/2 p83 #67 (P)."
-sources: [o3-bes185xb]
+spouses:
+  - name: Karolina Mueller
+    marriage:
+      date: "19 Nov 1882"
+      place: "Tarutino, Bessarabia"
+      confidence: P
+      sources: [o3-bess188m]
+notes: "Odessa3: film 1884093/2 p83 #67 (P). Marriage index: 'Rauther, Daniel 19 Nov 1882 Mueller, Karolina Tarutino 1895610/1 476 73' (P)."
+sources: [o3-bes185xb, o3-bess188m]

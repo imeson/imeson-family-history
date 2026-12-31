@@ -712,6 +712,10 @@ sources:
     title: "Odessa3: Bessarabia marriages 187x"
     url: http://odessa3.org/collections/stpete/bess/link/bess187m.txt
     type: church-index
+  - id: o3-bess188m
+    title: "Odessa3: Bessarabia marriages 188x"
+    url: http://odessa3.org/collections/stpete/bess/link/bess188m.txt
+    type: church-index
   - id: o3-neus186b
     title: "Odessa3: Neusatz births 186x"
     url: http://odessa3.org/collections/stpete/neusatz/link/neus186b.txt
@@ -1272,6 +1276,18 @@ sources:
   - id: brp-i15449
     title: "Ancestors of Brenda & Glen (TNG, compiled tree): Anna Christina Radach"
     url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15449&tree=Ancestors
+    type: tree
+  - id: brp-i15962
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Justine Rauther (1863)"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15962&tree=Ancestors
+    type: tree
+  - id: brp-i15963
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Johann Radach (1859)"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15963&tree=Ancestors
+    type: tree
+  - id: brp-i15720
+    title: "Ancestors of Brenda & Glen (TNG, compiled tree): Johann Rauther (1857)"
+    url: https://www.brpedersen.com/genealogy/getperson.php?personID=I15720&tree=Ancestors
     type: tree
   - id: brp-i18267
     title: "Ancestors of Brenda & Glen (TNG, compiled tree): Andreas Strümske"
@@ -4912,4 +4928,27 @@ sources:
     url: https://www.odessa3.org/collections/bess/koblenz/link/albotak.txt
     type: index
     note: "Compiled from 1940 EWZ questionnaires. Widmer Georg 3 Aug 1852 Wittenberg m. 2 Nov 1873, wife Stern Luise, parents Jakob Widmer 28 Feb 1826 and Irion Friederike 7 Jul 1831."
+  - id: o3-grhspass
+    title: "Odessa3 / GRHS: German Russian passenger lists"
+    url: http://www.odessa3.org/collections/ships/link/grhspass.txt
+    type: index
+  - id: o3-grhsship
+    title: "Odessa3 / GRHS: German Russian ship arrivals"
+    url: http://www.odessa3.org/collections/ships/link/grhsship.txt
+    type: index
+  - id: cbh-lee-radach-2020
+    title: "Columbia Basin Herald: Lee Radach obituary (19 Aug 2020)"
+    url: https://columbiabasinherald.com/news/2020/aug/19/lee-radach-2/
+    type: obituary
+  - id: o3-stumpp38
+    title: "Odessa3: Karl Stumpp, 1938 list of Bessarabian colonists (towns)"
+    url: https://www.odessa3.org/collections/towns/link/stumpp38.txt
+    type: index
+  - id: o3-kulm-1848
+    title: "Odessa3: Kulm 1848 village history (L. R. Ketterling translation)"
+    url: https://www.odessa3.org/collections/history/link/kulm.txt
+    type: history
+  - id: family-memory-tony-mohr-2026
+    title: "Family memory (Tony Mohr), 31 Dec 2026: triple-R reunion of the Radach, Roloff and Reuter families"
+    type: oral
 

@@ -1,0 +1,47 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-rauther-1857
+name: Johann Rauther
+sex: M
+living: false
+confidence: P
+also_known_as:
+  - Johann Rauter
+birth:
+  date: "5 Apr 1857"
+  place: "Kulm, Bessarabia"
+  confidence: P
+  sources: [o3-bes185xb]
+death:
+  date: "5 Feb 1946"
+  place: "Warden, Washington"
+  confidence: U
+  sources: [brp-i15720]
+parents:
+  father: gottlieb-rauther
+  mother: justine-struemske
+  confidence: P
+  sources: [o3-bes185xb]
+spouses:
+  - name: Maria Funk
+    marriage:
+      date: "12 Jan 1884"
+      place: "Tarutino, Bessarabia"
+      confidence: P
+      sources: [o3-bess188m]
+facts:
+  - type: Birth record (index)
+    text: "Odessa3 Bessarabia births 185x: 'Rauter, Johann 5 Apr 1857 Kulm Gottlieb Strumke?, Justina'; film 1884103/2 p393 #30 (P)."
+    confidence: P
+    sources: [o3-bes185xb]
+  - type: Family
+    text: "Ancestor of the Warden Rauter families."
+    confidence: U
+    sources: [brp-i15720]
+  - type: Family
+    text: "Family memory (Tony Mohr): about 1966 the family attended an annual reunion of the \"triple R\" families, Radach, Roloff and Reuter (pronounced Row-ters), in eastern Washington; the Roloffs stopped attending by the 1970s. The three families were first cousins, descended from Gottlieb Rauther and Justine Strümske through Justine (Radach), Magdalena (Roloff) and Johann (Rauther/Rauter)."
+    confidence: U
+    sources: [family-memory-tony-mohr-2026]
+conflicts:
+  - "Marriage place: Tarutino (Odessa3 Bessarabia marriages index) vs Kulm (brpedersen compiled tree)."
+notes: "Odessa3 birth index uses the spelling Rauter and names parents Gottlieb and Justina. Marriage index: 'Rauther, Johann 12 Jan 1884 Funk, Maria Tarutino 1895617/1 479 6'. Death 5 Feb 1946 at Warden is from the compiled tree (U). Distinct from johann-rauther (born 1801)."
+sources: [o3-bes185xb, o3-bess188m, brp-i15720, family-memory-tony-mohr-2026]
