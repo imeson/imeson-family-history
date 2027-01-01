@@ -4,30 +4,9 @@ name: Anton Bergeron
 sex: M
 living: false
 confidence: C
-birth:
-  date: 12 Sep 1829
-  place: Montebello, Papineau, Quebec
-  confidence: P
-  sources: [fs-LBYW-YYR]
-death:
-  date: 1 Nov 1896
-  place: Glengarry, Ontario
-  confidence: P
-  sources: [fs-LBYW-YYR]
-parents:
-  father: jean-joseph-bergeron-1770
-  mother: marguerite-clausier-1792
-  confidence: P
-  sources: [fs-LBYW-YYR]
 spouses:
   - person: delphine-tovette
-    marriage:
-      date: 9 Feb 1875
-      place: Williamstown, Ontario
-      confidence: P
-      sources: [fs-LBYW-YYR]
-conflicts:
-  - "The FamilySearch tree dates the marriage to 9 Feb 1875, more than six years after Delphine was born."
+open_questions:
+  - "A match to Antoine Bergeron (1829–1896) and Delphine Thauvette (1833–1912) of Glengarry, Ontario, with about 200 ancestors from compiled trees, was unlinked on 31 Dec 2026 until proven: their Williamstown marriage is dated 9 Feb 1875, after Josephine Delphine's 27 Oct 1868 birth. Restorable from commit 31be319 once her 1868 baptism is found."
 sources:
   - sbn-dufresne-15
-  - fs-LBYW-YYR
