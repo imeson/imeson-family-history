@@ -36,9 +36,12 @@ export function createTheme(site) {
   // On the zoomable tree the search box moves the tree itself, so it keeps the ids tree.js uses.
   function header({ current = '', treeSearch = false } = {}) {
     const [input, list] = treeSearch ? ['q', 'results'] : ['site-q', 'site-results'];
+    const searchIcon = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.4 15.4 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
     return '<header class="top"><a class="brand" href="/">' + esc(site.title) + '</a>'
+      + '<button type="button" class="search-btn" aria-label="Search" aria-expanded="false" aria-controls="site-search">' + searchIcon + '</button>'
       + '<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Contents</button>'
-      + '<div class="searchbox"><input id="' + input + '" type="search" placeholder="' + (treeSearch ? 'Find someone on the tree' : 'Name, place or year') + '" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="' + list + '" aria-label="' + (treeSearch ? 'Find someone on the tree' : 'Search the family by name, place or year') + '">'
+      + '<div class="searchbox" id="site-search"><input id="' + input + '" type="search" placeholder="' + (treeSearch ? 'Find someone on the tree' : 'Name, place or year') + '" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="' + list + '" aria-label="' + (treeSearch ? 'Find someone on the tree' : 'Search the family by name, place or year') + '">'
+      + '<button type="button" class="search-close" aria-label="Close search">&times;</button>'
       + '<ul id="' + list + '" role="listbox" aria-label="Search results" hidden></ul></div>'
       + '<nav id="site-nav" aria-label="Site">' + site.nav.map(n => '<a href="' + esc(n.href) + '"' + (n.href === current ? ' aria-current="page"' : '') + '>' + esc(n.label) + '</a>').join('') + '</nav></header>';
   }
