@@ -126,6 +126,13 @@ code{background:#eee;padding:1px 4px;border-radius:4px}
 .alive-years{grid-column:1;grid-row:2;font-size:.78rem}
 .alive-track{grid-column:2;grid-row:1 / span 2;position:relative;height:14px;background:#f3efe4;border-radius:4px;overflow:hidden}
 .alive-bar{position:absolute;top:2px;bottom:2px;border-radius:3px;min-width:3px;opacity:.9}
+.occ-controls{display:flex;flex-direction:column;gap:10px;margin:.6em 0 1em}
+.occ-side-tab{appearance:none;background:#f7f4ec;border:1px solid var(--line);border-radius:8px;padding:6px 14px;font:inherit;font-size:.95rem;color:var(--ink);cursor:pointer}
+.occ-side-tab:hover,.occ-side-tab:focus-visible{border-color:var(--accent);outline:2px solid transparent}
+.occ-side-tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.occ-view[hidden],.occ-scope [data-occ-panel][hidden]{display:none!important}
+.occ-both{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2em 1.6em;align-items:start}
+.occ-scope h3{margin:.2em 0 .5em}
 .occ-roles{display:flex;flex-wrap:wrap;gap:6px;margin:.5em 0 1em}
 .occ-roles .mig-btn,[data-occ-role]{appearance:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--ink)}
 .occ-roles [aria-pressed="true"]{background:#e8f0fa;border-color:var(--accent);color:var(--accent);font-weight:600}
@@ -194,4 +201,4 @@ code{background:#eee;padding:1px 4px;border-radius:4px}
 .age-death-table td:nth-child(n+2),.age-death-table th:nth-child(n+2){text-align:right}
 .age-death-table tr.is-sparse{opacity:.62}
 .age-death-panel[hidden]{display:none!important}
-@media (max-width:600px){h1{font-size:1.45rem}dl.fam{grid-template-columns:1fr}dl.fam dt{margin-top:6px}header.top nav{gap:10px;font-size:.9rem}.insight-names{grid-template-columns:1fr}.insight-toc ul{gap:6px 14px;font-size:.95rem}.insight-side-tab,.age-death-tab,.age-death-filter{flex:1 1 auto;text-align:center}.overall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overall-stat{min-height:0}.alive-row{grid-template-columns:1fr}.alive-track{grid-column:1;grid-row:3}.alive-axis{margin-left:0}.mystery-name{font-size:1.1rem}.age-death-table{max-width:none}.age-death-svg{min-width:640px}}
+@media (max-width:600px){h1{font-size:1.45rem}dl.fam{grid-template-columns:1fr}dl.fam dt{margin-top:6px}header.top nav{gap:10px;font-size:.9rem}.insight-names{grid-template-columns:1fr}.insight-toc ul{gap:6px 14px;font-size:.95rem}.insight-side-tab,.age-death-tab,.age-death-filter,.occ-side-tab{flex:1 1 auto;text-align:center}.overall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.overall-stat{min-height:0}.alive-row{grid-template-columns:1fr}.alive-track{grid-column:1;grid-row:3}.alive-axis{margin-left:0}.mystery-name{font-size:1.1rem}.age-death-table{max-width:none}.age-death-svg{min-width:640px}.occ-both{grid-template-columns:1fr}}

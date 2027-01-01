@@ -152,15 +152,38 @@
 (function occupations() {
   const root = document.getElementById('occupations');
   if (!root) return;
-  root.querySelectorAll('[data-occ-role]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const role = btn.dataset.occRole;
-      root.querySelectorAll('[data-occ-role]').forEach((b) => {
-        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
-      });
-      root.querySelectorAll('[data-occ-panel]').forEach((panel) => {
-        panel.hidden = panel.dataset.occPanel !== role;
+
+  let view = 'combined';
+
+  function showView() {
+    root.querySelectorAll('[data-occ-view-panel]').forEach((panel) => {
+      panel.hidden = panel.dataset.occViewPanel !== view;
+    });
+    root.querySelectorAll('[data-occ-view]').forEach((btn) => {
+      btn.setAttribute('aria-selected', btn.dataset.occView === view ? 'true' : 'false');
+    });
+  }
+
+  root.querySelectorAll('[data-occ-scope]').forEach((scope) => {
+    scope.querySelectorAll('[data-occ-role]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const role = btn.dataset.occRole;
+        scope.querySelectorAll('[data-occ-role]').forEach((b) => {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        scope.querySelectorAll('[data-occ-panel]').forEach((panel) => {
+          panel.hidden = panel.dataset.occPanel !== role;
+        });
       });
     });
   });
+
+  root.querySelectorAll('[data-occ-view]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      view = btn.dataset.occView || 'combined';
+      showView();
+    });
+  });
+
+  showView();
 })();
