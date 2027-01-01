@@ -3,19 +3,19 @@ id: jean-francois-lemire-1675
 name: Jean-François Lemire
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1675"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 death:
   date: "1754"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 parents:
   father: jean-lemire-1625
   mother: louise-marsolet-1640
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 spouses:
   - person: francoise-foucault-1679

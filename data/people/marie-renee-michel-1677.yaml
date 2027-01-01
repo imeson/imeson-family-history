@@ -3,19 +3,19 @@ id: marie-renee-michel-1677
 name: Marie Renée (Michel) Sauvé
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1677"
-  confidence: P
+  confidence: U
   sources: [fs-LH15-X3Z]
 death:
   date: "1750"
-  confidence: P
+  confidence: U
   sources: [fs-LH15-X3Z]
 parents:
   father: jean-michaud-1640
   mother: marie-marchesseau-1638
-  confidence: P
+  confidence: U
   sources: [fs-LH15-X3Z]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LH15-X3Z]

@@ -3,18 +3,18 @@ id: agnes-waltz-1687
 name: Agnes (Waltz) Ruof
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1687"
-  confidence: P
+  confidence: U
   sources: [fs-KPS6-X6N]
 death:
   date: "1757"
-  confidence: P
+  confidence: U
   sources: [fs-KPS6-X6N]
 parents:
   father: michael-walz-1646
-  confidence: P
+  confidence: U
   sources: [fs-KPS6-X6N]
 conflicts:
   - "She would have been about 47 when Johann Georg Ruff was born."

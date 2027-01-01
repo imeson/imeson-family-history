@@ -3,15 +3,15 @@ id: louis-gagne-1612
 name: Louis Gagné
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1612"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 parents:
   father: louis-gagne-1580
   mother: marie-launay-1590
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 spouses:
   - person: marie-michel-1620

@@ -3,15 +3,15 @@ id: rene-cloutier-1651
 name: René Cloutier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1651"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206609]
 parents:
   father: zacharie-cloutier-1617
   mother: madeleine-emard-1626
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206609]
 spouses:
   - person: marie-elisabeth-leblanc-1658

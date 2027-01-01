@@ -7961,3 +7961,11 @@ sources:
     title: "Riksarkivet: Ölmstads kyrkoarkiv, Födelse- och dopböcker C/1 (1666–1735), C0023789: negative search, births May 1718 (image 162)"
     url: https://sok.riksarkivet.se/bildvisning/C0023789_00162
     type: record
+  - id: gfan-1982
+    title: "Francogène, GFAN 1982 — Mathurin Lelièvre (Claude Lelièvre and Judith Caillan)"
+    url: "https://www.francogene.com/ymtx/gfangfna.php?no=1982"
+    type: tree
+  - id: mytrees-keay-terras-1756
+    title: "MyTrees: William Keay and Euphemia Terras married 1756 in Forgan"
+    url: https://www.mytrees.com/ancestry-family/ir000150-489/Family_Preview_for_William_Keay_married_1756_Euphemia_Terras_in_Forgan.html
+    type: tree

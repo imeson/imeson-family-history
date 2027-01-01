@@ -11,16 +11,12 @@ birth:
   place: Kaarlela, Finland
   confidence: P
   sources: [sshy-kaarlela-raiha-1824, fs-L7JZ-24F]
-parents:
-  father: anders-hansson-haermaelae-1764
-  mother: maria-mattsdotter-valkama-1761
-  confidence: P
-  sources: [fs-L7JZ-24F]
 spouses:
   - person: lars-isaacsson-raiha
 conflicts:
   - "Compiled tree (unsourced) gives surname Härmälä and marriage 1809; keep Härmälä as U until a primary record confirms it."
 open_questions:
-  - "The FamilySearch tree also holds a second set of parents for her. The set used here is the one shown first, with 16 sources attached to her."
+  - "The FamilySearch tree holds two rival parent sets for her; neither is used until a primary record confirms the join."
+  - "Parents from FamilySearch tree removed 31 Dec 2026: rival parent sets."
 notes: "Named Maja Lisa on the 1816 Korplax baptism of daughter Anna Brita and in the Räiha household book. Härmälä is U."
 sources: [sshy-kaarlela-raiha-1824, sshy-kaarlela-syntyneet_1808-1841-58, fs-L7JZ-24F]

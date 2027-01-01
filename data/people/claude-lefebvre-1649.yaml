@@ -3,14 +3,14 @@ id: claude-lefebvre-1649
 name: Claude Lefebvre
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1649"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 death:
   date: "1690"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 spouses:
   - person: marie-arcular-1651

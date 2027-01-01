@@ -3,25 +3,25 @@ id: joerg-dietrich-koerner-1653
 name: Jörg Dietrich Körner
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1653"
-  confidence: P
+  confidence: U
   sources: [fs-LW1M-CK2]
 death:
   date: "1728"
-  confidence: P
+  confidence: U
   sources: [fs-LW1M-CK2]
 parents:
   father: jerg-dietrich-koerner-1623
   mother: anna-barbara-schneider-1622
-  confidence: P
+  confidence: U
   sources: [fs-LW1M-CK2]
 spouses:
   - person: anna-katharina-majer-1657
     marriage:
       date: 26 Nov 1678
-      confidence: P
+      confidence: U
       sources: [fs-27SD-943]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LW1M-CK2]

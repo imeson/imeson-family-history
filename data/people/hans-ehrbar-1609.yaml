@@ -3,10 +3,10 @@ id: hans-ehrbar-1609
 name: Hans Ehrbar
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1609"
-  confidence: P
+  confidence: U
   sources: [fs-2SH6-RC2]
 spouses:
   - person: anna-margreth-knechts-1625

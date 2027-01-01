@@ -3,10 +3,10 @@ id: vincent-brun-1616
 name: Vincent Brun
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1616"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 spouses:
   - person: marie-renee-brault-1616

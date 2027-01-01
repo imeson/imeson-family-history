@@ -3,14 +3,14 @@ id: jean-cote-1607
 name: Jean Côté
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1607"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206608]
 death:
   date: "1661"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206608]
 spouses:
   - person: anne-martin-1608

@@ -3,10 +3,10 @@ id: louis-gagne-1580
 name: Louis Gagné
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1580"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 spouses:
   - person: marie-launay-1590

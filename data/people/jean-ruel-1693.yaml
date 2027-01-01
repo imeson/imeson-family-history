@@ -3,26 +3,26 @@ id: jean-ruel-1693
 name: Jean Ruel
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1693"
-  confidence: P
+  confidence: U
   sources: [fs-LH7Q-RP3]
 death:
   date: "1768"
-  confidence: P
+  confidence: U
   sources: [fs-LH7Q-RP3]
 parents:
   father: clement-ruel-1646
   mother: marguerite-leclerc-1660
-  confidence: P
+  confidence: U
   sources: [fs-LH7Q-RP3]
 spouses:
   - person: marie-marthe-fournier-1699
     marriage:
       date: 15 Nov 1719
       place: Saint-Pierre-de-la-Rivière-du-Sud, Quebec
-      confidence: P
+      confidence: U
       sources: [fs-LRFJ-72G]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LH7Q-RP3]

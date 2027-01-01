@@ -3,19 +3,19 @@ id: marguerite-badeau-1673
 name: Marguerite (Badeau) L'Hérault
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1673"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 death:
   date: "1711"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 parents:
   father: jean-badeau-1641
   mother: marguerite-chalifoux-1652
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-383832]

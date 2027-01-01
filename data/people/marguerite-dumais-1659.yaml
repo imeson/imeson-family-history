@@ -3,19 +3,19 @@ id: marguerite-dumais-1659
 name: Marguerite (Dumais) Bergeron
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1659"
-  confidence: P
+  confidence: U
   sources: [fs-KN8K-VL8]
 death:
   date: "1720"
-  confidence: P
+  confidence: U
   sources: [fs-KN8K-VL8]
 parents:
   father: jean-dumais-1633
   mother: jeanne-voidy-1637
-  confidence: P
+  confidence: U
   sources: [fs-KN8K-VL8]
 conflicts:
   - "The tree dates the marriage to 9 Jul 1673, when she would have been about 14."

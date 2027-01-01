@@ -3,10 +3,10 @@ id: jean-royer-1634
 name: Jean Royer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1634"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-35681]
 spouses:
   - person: madeleine-dubois-1640

@@ -3,10 +3,10 @@ id: mathurin-trut-1625
 name: Mathurin Trut
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1625"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-662834]
 spouses:
   - person: marguerite-gareman-1639

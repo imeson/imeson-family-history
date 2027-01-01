@@ -3,10 +3,10 @@ id: mery-paquet-1614
 name: Méry Paquet
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1614"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: vincente-beaumont-1617

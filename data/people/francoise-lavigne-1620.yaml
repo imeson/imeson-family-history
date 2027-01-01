@@ -3,14 +3,14 @@ id: francoise-lavigne-1620
 name: Françoise (LaVigne) Tiers
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [fs-G8FF-HH7]
 death:
   date: "1660"
-  confidence: P
+  confidence: U
   sources: [fs-G8FF-HH7]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-G8FF-HH7]

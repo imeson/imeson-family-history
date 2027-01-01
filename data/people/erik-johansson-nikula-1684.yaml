@@ -3,14 +3,14 @@ id: erik-johansson-nikula-1684
 name: Erik Johansson Nikula
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1684"
-  confidence: P
+  confidence: U
   sources: [fs-LR19-88R]
 death:
   date: "1767"
-  confidence: P
+  confidence: U
   sources: [fs-LR19-88R]
 spouses:
   - person: margreta-jakobsdotter-1699

@@ -3,25 +3,25 @@ id: johann-georg-mitschele-1690
 name: Johann Georg Mitschele
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1690"
-  confidence: P
+  confidence: U
   sources: [fs-K2YM-F8J]
 death:
   date: "1740"
-  confidence: P
+  confidence: U
   sources: [fs-K2YM-F8J]
 parents:
   father: johann-hans-mitschele-1663
   mother: margaretha-hummel-1664
-  confidence: P
+  confidence: U
   sources: [fs-K2YM-F8J]
 spouses:
   - person: maria-barbara-nofer-1689
     marriage:
       date: 27 Jul 1716
-      confidence: P
+      confidence: U
       sources: [fs-L1TC-8JC]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-K2YM-F8J]

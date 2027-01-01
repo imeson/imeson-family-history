@@ -3,26 +3,26 @@ id: pierre-grenon-1646
 name: Pierre Grenon
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1646"
-  confidence: P
+  confidence: U
   sources: [fs-LT56-4FB]
 death:
   date: "1712"
-  confidence: P
+  confidence: U
   sources: [fs-LT56-4FB]
 parents:
   father: pierre-grenon-1681
   mother: marie-soseaux-1618
-  confidence: P
+  confidence: U
   sources: [fs-LT56-4FB]
 spouses:
   - person: marie-lavoie-1657
     marriage:
       date: 6 Feb 1676
       place: Québec
-      confidence: P
+      confidence: U
       sources: [fs-LVSN-VJY]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LT56-4FB]

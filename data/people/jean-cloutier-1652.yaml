@@ -3,19 +3,19 @@ id: jean-cloutier-1652
 name: Jean Cloutier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1652"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 death:
   date: "1709"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 parents:
   father: jean-cloutier-1620
   mother: marie-martin-1635
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 spouses:
   - person: louise-belanger-1657

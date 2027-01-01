@@ -3,14 +3,14 @@ id: pierre-poupardeau-1644
 name: Pierre Poupardeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1644"
-  confidence: P
+  confidence: U
   sources: [fs-L631-4RV]
 death:
   date: "1689"
-  confidence: P
+  confidence: U
   sources: [fs-L631-4RV]
 spouses:
   - person: madeleine-mareschal-1650

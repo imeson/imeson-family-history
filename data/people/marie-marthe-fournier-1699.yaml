@@ -3,19 +3,19 @@ id: marie-marthe-fournier-1699
 name: Marie Marthe (Fournier) Ruel
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [fs-LZFR-VP4]
 death:
   date: "1794"
-  confidence: P
+  confidence: U
   sources: [fs-LZFR-VP4]
 parents:
   father: simon-fournier-1667
   mother: anne-catherine-rousseau-1668
-  confidence: P
+  confidence: U
   sources: [fs-LZFR-VP4]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LZFR-VP4]

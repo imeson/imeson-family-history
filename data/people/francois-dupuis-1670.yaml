@@ -3,10 +3,10 @@ id: francois-dupuis-1670
 name: François Dupuis
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1670"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771166]
 spouses:
   - person: marguerite-banliac-1681

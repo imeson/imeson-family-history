@@ -3,19 +3,19 @@ id: catharina-ehrbar-1645
 name: Catharina (Ehrbar) Ruff
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1645"
-  confidence: P
+  confidence: U
   sources: [fs-LJR3-3KQ]
 death:
   date: "1731"
-  confidence: P
+  confidence: U
   sources: [fs-LJR3-3KQ]
 parents:
   father: hans-ehrbar-1609
   mother: anna-margreth-knechts-1625
-  confidence: P
+  confidence: U
   sources: [fs-LJR3-3KQ]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LJR3-3KQ]

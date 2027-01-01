@@ -3,14 +3,14 @@ id: johann-jacob-weissenburger-1669
 name: Johann Jacob Weißenburger
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [fs-KV2L-1YP]
 death:
   date: "1725"
-  confidence: P
+  confidence: U
   sources: [fs-KV2L-1YP]
 spouses:
   - person: anna-maria-kober-1670

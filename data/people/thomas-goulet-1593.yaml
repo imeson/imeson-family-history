@@ -3,10 +3,10 @@ id: thomas-goulet-1593
 name: Thomas Goulet
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1593"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30277]
 spouses:
   - person: marie-chalumel-1600

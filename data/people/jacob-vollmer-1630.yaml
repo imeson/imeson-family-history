@@ -3,10 +3,10 @@ id: jacob-vollmer-1630
 name: Jacob Vollmer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1630"
-  confidence: P
+  confidence: U
   sources: [fs-G22R-WWC]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-G22R-WWC]

@@ -3,14 +3,14 @@ id: pierre-ranger-1625
 name: Pierre Ranger
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1625"
-  confidence: P
+  confidence: U
   sources: [fs-LD9N-1VL]
 death:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [fs-LD9N-1VL]
 spouses:
   - person: jeanne-boutin-1632

@@ -3,14 +3,14 @@ id: bertrand-chaine-1622
 name: Bertrand Chaîné
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1622"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206608]
 death:
   date: "1683"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206608]
 spouses:
   - person: elisabeth-aubert-1654

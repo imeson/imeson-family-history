@@ -3,19 +3,19 @@ id: etienne-parent-1674
 name: Étienne Parent
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1674"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 death:
   date: "1756"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 parents:
   father: pierre-parent-1616
   mother: jeanne-badeau-1639
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 spouses:
   - person: marie-therese-chevalier-1675

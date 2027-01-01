@@ -3,10 +3,10 @@ id: antoine-crete-1592
 name: Antoine Crête
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1592"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-16816]
 spouses:
   - person: jeanne-legrand-1595

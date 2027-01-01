@@ -3,14 +3,14 @@ id: francois-sauve-1622
 name: François Sauvé dit Laplante
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1622"
-  confidence: P
+  confidence: U
   sources: [fs-L76C-J9N]
 death:
   date: "1696"
-  confidence: P
+  confidence: U
   sources: [fs-L76C-J9N]
 spouses:
   - person: marie-malleret-1627

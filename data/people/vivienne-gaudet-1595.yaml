@@ -3,10 +3,10 @@ id: vivienne-gaudet-1595
 name: Vivienne (Gaudet) Gailloux
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1595"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-16816]
 conflicts:
   - "She would have been about 49 when Pierre Gailloux was born."

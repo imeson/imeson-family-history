@@ -3,26 +3,26 @@ id: pierre-sauve-1739
 name: Pierre Sauvé dit Laplante
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1739"
-  confidence: P
+  confidence: U
   sources: [fs-KPSG-741]
 death:
   date: "1795"
-  confidence: P
+  confidence: U
   sources: [fs-KPSG-741]
 parents:
   father: charles-sauve-1712
   mother: marie-josephe-leger-1718
-  confidence: P
+  confidence: U
   sources: [fs-KPSG-741]
 spouses:
   - person: francoise-agathe-mallet-1747
     marriage:
       date: 8 Apr 1766
       place: Montréal, Quebec
-      confidence: P
+      confidence: U
       sources: [fs-LBRL-8QD]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KPSG-741]

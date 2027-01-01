@@ -3,15 +3,15 @@ id: anne-pelletier-1656
 name: Anne (Pelletier) Lizotte
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1656"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 parents:
   father: jean-pelletier-1627
   mother: anne-langlois-1637
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-45464]

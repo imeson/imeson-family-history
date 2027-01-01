@@ -3,19 +3,19 @@ id: charles-belanger-1640
 name: Charles Bélanger
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1640"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30269]
 death:
   date: "1692"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30269]
 parents:
   father: francois-belanger-1612
   mother: marie-guyon-1624
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30269]
 spouses:
   - person: barbe-delphine-cloutier-1650

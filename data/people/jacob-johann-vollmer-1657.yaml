@@ -3,18 +3,18 @@ id: jacob-johann-vollmer-1657
 name: Jacob Johann Vollmer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1657"
-  confidence: P
+  confidence: U
   sources: [fs-PH6Y-2JS]
 death:
   date: "1731"
-  confidence: P
+  confidence: U
   sources: [fs-PH6Y-2JS]
 parents:
   father: jacob-vollmer-1630
-  confidence: P
+  confidence: U
   sources: [fs-PH6Y-2JS]
 spouses:
   - person: margarete-koster

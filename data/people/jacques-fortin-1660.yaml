@@ -3,19 +3,19 @@ id: jacques-fortin-1660
 name: Jacques Fortin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1660"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1730"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 parents:
   father: julien-fortin-1621
   mother: genevieve-gamache-1636
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: catherine-biville-1674

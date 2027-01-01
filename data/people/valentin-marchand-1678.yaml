@@ -3,15 +3,15 @@ id: valentin-marchand-1678
 name: Valentin Marchand
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1678"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 parents:
   father: charles-marchand-1654
   mother: bonne-guerrier-1645
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 spouses:
   - person: marie-louise-garnier-1676

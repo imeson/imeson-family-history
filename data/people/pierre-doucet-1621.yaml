@@ -3,18 +3,18 @@ id: pierre-doucet-1621
 name: Pierre Doucet
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1621"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 death:
   date: "1713"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 parents:
   father: germain-doucet-1595
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: henriette-pelletret-1641

@@ -3,25 +3,25 @@ id: georg-friedrich-conrad-1710
 name: Georg Friedrich Conrad
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1710"
-  confidence: P
+  confidence: U
   sources: [fs-GH2D-Y2B]
 death:
   date: "1778"
-  confidence: P
+  confidence: U
   sources: [fs-GH2D-Y2B]
 parents:
   father: johannes-conrad-1670
   mother: barbara-elisabeth-schayfter-1676
-  confidence: P
+  confidence: U
   sources: [fs-GH2D-Y2B]
 spouses:
   - person: margarethe-seibold-1714
     marriage:
       date: "1734"
-      confidence: P
+      confidence: U
       sources: [fs-GH26-FHZ]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-GH2D-Y2B]

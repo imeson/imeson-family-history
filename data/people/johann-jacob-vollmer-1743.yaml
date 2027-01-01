@@ -3,21 +3,21 @@ id: johann-jacob-vollmer-1743
 name: Johann Jacob Vollmer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 28 Dec 1743
-  confidence: P
+  confidence: U
   sources: [fs-L9PC-9NC]
 parents:
   father: daniel-vollmer-1706
   mother: maria-elisabetha-becker-1712
-  confidence: P
+  confidence: U
   sources: [fs-L9PC-9NC]
 spouses:
   - person: elisabetha-margaretha-welcker-1746
     marriage:
       date: 9 Mar 1767
-      confidence: P
+      confidence: U
       sources: [fs-29CG-1DJ]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L9PC-9NC]

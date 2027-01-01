@@ -3,25 +3,25 @@ id: johann-georg-hoeffle-1707
 name: Johann Georg Höffle
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1707"
-  confidence: P
+  confidence: U
   sources: [fs-LYN1-PGC]
 death:
   date: "1755"
-  confidence: P
+  confidence: U
   sources: [fs-LYN1-PGC]
 parents:
   father: lorenz-hoeffle-1671
   mother: anna-baurenfeind-1675
-  confidence: P
+  confidence: U
   sources: [fs-LYN1-PGC]
 spouses:
   - person: christina-kientsch-1700
     marriage:
       date: 19 Feb 1732
-      confidence: P
+      confidence: U
       sources: [fs-L8B9-VMM]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LYN1-PGC]

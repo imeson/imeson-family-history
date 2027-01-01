@@ -3,14 +3,14 @@ id: jacques-menard-1653
 name: Jacques Ménard
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1653"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-35681]
 death:
   date: "1716"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-35681]
 spouses:
   - person: marie-madeleine-royer-1662

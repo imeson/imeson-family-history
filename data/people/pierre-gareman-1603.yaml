@@ -3,10 +3,10 @@ id: pierre-gareman-1603
 name: Pierre Gareman
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1603"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-662834]
 spouses:
   - person: madeleine-charlot-1603

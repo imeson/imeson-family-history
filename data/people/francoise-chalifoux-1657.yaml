@@ -3,19 +3,19 @@ id: francoise-chalifoux-1657
 name: Françoise (Chalifoux) Nolin
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1657"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30277]
 death:
   date: "1697"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30277]
 parents:
   father: paul-charles-chalifour-1612
   mother: jacquette-archambault-1630
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30277]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-30277]

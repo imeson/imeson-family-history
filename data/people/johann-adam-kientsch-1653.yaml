@@ -3,19 +3,19 @@ id: johann-adam-kientsch-1653
 name: Johann Adam Kientsch
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1653"
-  confidence: P
+  confidence: U
   sources: [fs-LHYR-XLG]
 death:
   date: "1713"
-  confidence: P
+  confidence: U
   sources: [fs-LHYR-XLG]
 parents:
   father: christoph-kientsch-1616
   mother: anna-catharina-mueller-1615
-  confidence: P
+  confidence: U
   sources: [fs-LHYR-XLG]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LHYR-XLG]

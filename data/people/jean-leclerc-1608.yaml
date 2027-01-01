@@ -3,10 +3,10 @@ id: jean-leclerc-1608
 name: Jean Leclerc
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1608"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30278]
 spouses:
   - person: perrette-brunel-1610

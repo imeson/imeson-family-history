@@ -3,14 +3,14 @@ id: jean-mimaux-1667
 name: Jean Mimaux
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1667"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38874]
 death:
   date: "1743"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38874]
 spouses:
   - person: suzanne-filteau-1677

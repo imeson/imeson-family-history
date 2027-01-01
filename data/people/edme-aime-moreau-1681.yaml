@@ -3,14 +3,14 @@ id: edme-aime-moreau-1681
 name: Edmé-Aimé Moreau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1681"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-50060]
 death:
   date: "1754"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-50060]
 spouses:
   - person: francoise-forestier-1685

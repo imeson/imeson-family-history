@@ -3,14 +3,14 @@ id: pierre-gagnon-1612
 name: Pierre Gagnon
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1612"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30269]
 death:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30269]
 spouses:
   - person: vincente-devarieux-1624

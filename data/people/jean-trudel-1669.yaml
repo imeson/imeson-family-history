@@ -3,15 +3,15 @@ id: jean-trudel-1669
 name: Jean Trudel
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 parents:
   father: jean-trudel-1629
   mother: marguerite-thomas-1633
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 spouses:
   - person: louise-mathieu-1670

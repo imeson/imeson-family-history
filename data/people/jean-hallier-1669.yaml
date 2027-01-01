@@ -3,10 +3,10 @@ id: jean-hallier-1669
 name: Jean Hallier
 sex: M
 living: false
-confidence: P
+confidence: U
 death:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [fs-PFJ7-NHV]
 spouses:
   - person: barbe-marignan

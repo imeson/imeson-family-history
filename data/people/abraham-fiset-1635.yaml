@@ -3,10 +3,10 @@ id: abraham-fiset-1635
 name: Abraham Fiset
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1635"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-107478]
 spouses:
   - person: denise-savard-1646

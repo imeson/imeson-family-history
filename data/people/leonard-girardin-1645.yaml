@@ -3,14 +3,14 @@ id: leonard-girardin-1645
 name: Léonard Girardin dit Sansoucy
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1645"
-  confidence: P
+  confidence: U
   sources: [fs-KX5Q-ZHM]
 death:
   date: "1688"
-  confidence: P
+  confidence: U
   sources: [fs-KX5Q-ZHM]
 spouses:
   - person: charlotte-jolivet-1647

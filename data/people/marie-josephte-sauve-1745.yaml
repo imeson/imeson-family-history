@@ -3,19 +3,19 @@ id: marie-josephte-sauve-1745
 name: Marie Josephte (Sauvé) Larocque
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1745"
-  confidence: P
+  confidence: U
   sources: [fs-KJPC-TC4]
 death:
   date: "1828"
-  confidence: P
+  confidence: U
   sources: [fs-KJPC-TC4]
 parents:
   father: pierre-sauve-1700
   mother: marie-louise-ranger-1706
-  confidence: P
+  confidence: U
   sources: [fs-KJPC-TC4]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KJPC-TC4]

@@ -3,19 +3,19 @@ id: charles-gariepy-1661
 name: Charles Gariépy
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1661"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 death:
   date: "1737"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 parents:
   father: francois-gariepy-1630
   mother: marie-oudin-1641
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 spouses:
   - person: marie-anne-cloutier-1664

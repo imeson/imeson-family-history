@@ -3,14 +3,14 @@ id: jean-bordeleau-1603
 name: Jean Bordeleau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1603"
-  confidence: P
+  confidence: U
   sources: [fs-GXLN-6BY]
 death:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [fs-GXLN-6BY]
 spouses:
   - person: marie-villain-1602

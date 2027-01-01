@@ -3,14 +3,14 @@ id: philipp-jacob-vogler-1628
 name: Philipp Jacob Vogler
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1628"
-  confidence: P
+  confidence: U
   sources: [fs-KLQM-V4G]
 death:
   date: "1704"
-  confidence: P
+  confidence: U
   sources: [fs-KLQM-V4G]
 spouses:
   - person: anna-barbara-wolff-1640

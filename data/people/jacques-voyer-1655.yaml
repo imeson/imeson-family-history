@@ -3,14 +3,14 @@ id: jacques-voyer-1655
 name: Jacques Voyer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1655"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-662833]
 death:
   date: "1711"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-662833]
 spouses:
   - person: jeanne-routhier-1666

@@ -3,19 +3,19 @@ id: nicolas-roussin-1635
 name: Nicolas Roussin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1635"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1697"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 parents:
   father: jean-roussin-1597
   mother: madeleine-giguere-1605
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: madeleine-paradis-1653

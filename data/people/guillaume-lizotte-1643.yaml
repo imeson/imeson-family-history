@@ -3,10 +3,10 @@ id: guillaume-lizotte-1643
 name: Guillaume Lizotte
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1643"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 spouses:
   - person: anne-pelletier-1656

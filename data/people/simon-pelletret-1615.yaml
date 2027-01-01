@@ -3,10 +3,10 @@ id: simon-pelletret-1615
 name: Simon Pelletret
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1615"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: perrine-bourg-1626

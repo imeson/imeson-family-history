@@ -3,15 +3,15 @@ id: philippe-boucher-1666
 name: Philippe Boucher
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1666"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38874]
 parents:
   father: jean-galleran-boucher-1633
   mother: marie-leclerc-1641
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38874]
 spouses:
   - person: marie-anne-mignier-1677

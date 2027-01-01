@@ -3,10 +3,10 @@ id: pierre-jaroussel-1615
 name: Pierre Jaroussel
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1615"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 spouses:
   - person: jacquette-touraude-1612

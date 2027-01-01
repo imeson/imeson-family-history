@@ -3,10 +3,10 @@ id: jacques-leblanc-1651
 name: Jacques Leblanc
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1651"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 spouses:
   - person: catherine-hebert-1656

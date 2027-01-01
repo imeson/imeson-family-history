@@ -3,25 +3,25 @@ id: hans-christoph-widmaier-1689
 name: Hans Christoph Widmaier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1689"
-  confidence: P
+  confidence: U
   sources: [fs-KGMR-857]
 death:
   date: "1735"
-  confidence: P
+  confidence: U
   sources: [fs-KGMR-857]
 parents:
   father: christoph-widmaier-1663
   mother: magdalena-althun-1665
-  confidence: P
+  confidence: U
   sources: [fs-KGMR-857]
 spouses:
   - person: christina-barbara-neuffer-1688
     marriage:
       date: 14 Nov 1707
-      confidence: P
+      confidence: U
       sources: [fs-27SD-96S]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KGMR-857]

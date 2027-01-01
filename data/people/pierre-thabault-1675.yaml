@@ -3,26 +3,26 @@ id: pierre-thabault-1675
 name: Pierre Thabault
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1675"
-  confidence: P
+  confidence: U
   sources: [fs-LCMP-SNG]
 death:
   date: "1739"
-  confidence: P
+  confidence: U
   sources: [fs-LCMP-SNG]
 parents:
   father: pierre-thabault-1645
   mother: jeanne-francoise-roy-1660
-  confidence: P
+  confidence: U
   sources: [fs-LCMP-SNG]
 spouses:
   - person: catherine-brunet-1680
     marriage:
       date: 16 Apr 1703
       place: Lachine, Quebec
-      confidence: P
+      confidence: U
       sources: [fs-LHCZ-2G1]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LCMP-SNG]

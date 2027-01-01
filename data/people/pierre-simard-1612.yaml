@@ -3,10 +3,10 @@ id: pierre-simard-1612
 name: Pierre Simard
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1612"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-418485]
 spouses:
   - person: suzanne-durand-1610

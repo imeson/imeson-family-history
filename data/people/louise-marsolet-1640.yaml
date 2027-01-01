@@ -3,19 +3,19 @@ id: louise-marsolet-1640
 name: Louise (Marsolet) Lemire
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1640"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 death:
   date: "1712"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 parents:
   father: nicolas-marsolet-1601
   mother: marie-barbier-1619
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-771167]
