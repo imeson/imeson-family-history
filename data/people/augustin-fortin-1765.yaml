@@ -3,15 +3,15 @@ id: augustin-fortin-1765
 name: Augustin Fortin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1765"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon]
 parents:
   father: joseph-marie-fortin-1726
   mother: josephte-turcotte-1727
-  confidence: P
+  confidence: U
 spouses:
   - person: genevieve-maheu-1770
 open_questions:

@@ -3,17 +3,17 @@ id: andrew-gillespie-forrest-jr
 name: Andrew Gillespie Forrest Jr.
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1905"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 death:
   date: "1976"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 parents:
   father: andrew-forrest
   mother: elizabeth-cameron
-  confidence: P
+  confidence: U
 sources: [fs-LZPL-DFF]

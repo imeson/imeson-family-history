@@ -3,10 +3,10 @@ id: martin-grumm-1600
 name: Martin Grumm
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1600"
-  confidence: P
+  confidence: U
   sources: [fs-L15J-XBM]
 spouses:
   - person: anna-mayer-1605

@@ -3,15 +3,15 @@ id: bjorn-persson-siggarp
 name: Björn Persson
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: about 1671
-  confidence: P
+  confidence: U
   sources: [fs-LVV7-RR2]
 death:
   date: 9 Dec 1735
   place: Siggarp, Skärstad, Jönköping, Sweden
-  confidence: P
+  confidence: U
   sources: [fs-LVV7-RR2]
 spouses:
   - person: kerstin-nilsdotter-raby

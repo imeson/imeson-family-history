@@ -3,22 +3,22 @@ id: johann-wilhelm-banko
 name: Johann Wilhelm Banko
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: about 1759
   place: Geglenfelde, West Prussia
-  confidence: P
+  confidence: U
   sources: [fs-M4PY-BSF]
 death:
   date: "1855"
-  confidence: P
+  confidence: U
   sources: [fs-M4PY-BSF]
 spouses:
   - person: maria-elisabeth-werner
     marriage:
       date: about 1793
       place: Pabianice, Poland
-      confidence: P
+      confidence: U
       sources: [fs-M4PY-BSF]
 open_questions:
   - "The tree has him live from 1759 to 1855, about 96 years. The Tarutino death record it cites should be read to confirm the age."

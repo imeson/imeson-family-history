@@ -3,22 +3,22 @@ id: apolline-ruais
 name: Apolline (Ruais) Poirier
 sex: F
 living: false
-confidence: P
+confidence: U
 also_known_as:
   - Apolline Ruel
 birth:
   date: "1788"
-  confidence: P
+  confidence: U
   sources: [nosorigines-raiche-francois]
 death:
   date: 7 Apr 1868
   place: Rimouski, Quebec
-  confidence: P
+  confidence: U
   sources: [nosorigines-raiche-francois]
 parents:
   father: jean-ruest-1737
   mother: rosalie-gagnon-1753
-  confidence: P
+  confidence: U
 spouses:
   - person: joseph-sebastien-poirier
 sources: [nosorigines-raiche-francois, nosorigines-ped-poirier]

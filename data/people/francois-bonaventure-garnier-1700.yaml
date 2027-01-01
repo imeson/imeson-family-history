@@ -3,15 +3,15 @@ id: francois-bonaventure-garnier-1700
 name: François-Bonaventure Garnier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1700"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: isaac-joseph-garnier-1663
   mother: marie-houde-1669
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-860183]
 spouses:
   - person: marguerite-denevers-1694

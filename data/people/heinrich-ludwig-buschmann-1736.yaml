@@ -3,21 +3,21 @@ id: heinrich-ludwig-buschmann-1736
 name: Heinrich Ludwig Buschmann
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1736"
-  confidence: P
+  confidence: U
   sources: [fs-L2NH-6X7]
 death:
   date: "1806"
-  confidence: P
+  confidence: U
   sources: [fs-L2NH-6X7]
 spouses:
   - person: marie-catharine-holwede-1731
     marriage:
       date: 3 Dec 1755
       place: Levern, Westphalia
-      confidence: P
+      confidence: U
       sources: [fs-L2NH-6X7]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L2NH-6X7]

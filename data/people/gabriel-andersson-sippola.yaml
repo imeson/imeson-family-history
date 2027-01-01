@@ -8,14 +8,19 @@ birth:
   date: 15 Apr 1795
   place: Kauhava, Finland
   confidence: C
-  sources: [sshy-kauhava-rk-1839-sippola-42]
+  sources: [sshy-kauhava-syn-1795-gabriel, sshy-kauhava-rk-1839-sippola-42]
 parents:
+  father: anders-henriksson-sippola-1763
   mother: anna-jacobsdotter-luostari-1761
-  confidence: P
-  sources: [fs-LVGD-9JZ]
+  confidence: C
+  sources: [sshy-kauhava-syn-1795-gabriel, sshy-kauhava-rk-1797-sippola-24]
 spouses:
   - person: lisa-isaksdotter-sippola
 facts:
+  - type: Baptism register
+    text: "SSHY Kauhava syntyneet 1781–1811, image 178: Gabriel, born 15 Apr baptised 19 Apr 1795, son of Anders Sippola and Anna Jacobsdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1795-gabriel]
   - type: Household
     text: "SSHY Kauhava rippikirja 1839–1846, image 42: Gabriel Andersson (b. 15 Apr 1795) with Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela) and son Isak (b. 4 Sep 1834) (C for this Kauhava household)."
     confidence: C
@@ -24,11 +29,9 @@ facts:
     text: "SSHY Kauhava syntyneet 1812–1842, image 294: father of Isak, born 4 Sep baptised 7 Sep 1834, with wife Lisa Isaksdotter (C)."
     confidence: C
     sources: [sshy-kauhava-syn-1834-isak]
-  - type: Research note (probable parents)
-    text: "Same communion-book page lists Anders Hemmingsson (b. 1 Feb 1764) and Anna Jacobsdotter (b. 14 Dec 1761) as probable parents (P). The FamilySearch tree, with 15 sources attached to Gabriel, gives the same couple as Anders Henriksson (b. 1 Feb 1763) and Anna Jacobsdotter. The patronymic and the birth year still differ from this page."
-    confidence: P
-    sources: [sshy-kauhava-rk-1839-sippola-42]
-open_questions:
-  - "Father from FamilySearch tree removed 31 Dec 2026: SSHY Kauhava communion book names father Anders Hemmingsson b. 1 Feb 1764."
-notes: "Kauhava Sippola household head (C on SSHY records). Linked as probable grandfather (P) of Amalia Kangas pending 1879–1899 emigration confirmation that Isaac Kangas is Isak Gabrielsson of Kankaanpää."
-sources: [sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak, fs-LVGD-9JZ]
+  - type: Household (parents)
+    text: "SSHY Kauhava rippikirja 1797–1802, image 24, Sippola No. 17: Bonde Anders Henricsson (b. 1 Feb 1763) and H. Anna Jacobsdr (b. 14 Dec 1761), with son Gabriel (b. 15 Apr 1795) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1797-sippola-24]
+notes: "Kauhava Sippola household head (C on SSHY records). Father restored 1 Jan 2027 from the Kauhava baptism; an earlier audit misread the communion book as Anders Hemmingsson. Linked as probable grandfather (P) of Amalia Kangas pending 1879–1899 emigration confirmation that Isaac Kangas is Isak Gabrielsson of Kankaanpää."
+sources: [sshy-kauhava-syn-1795-gabriel, sshy-kauhava-rk-1797-sippola-24, sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak, fs-LVGD-9JZ]

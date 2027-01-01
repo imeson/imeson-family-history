@@ -3,11 +3,11 @@ id: eva-rosine-seeger
 name: Eva Rosine (Seeger) Brunsch
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1785"
   place: Rokowitz, Warsaw, Poland
-  confidence: P
+  confidence: U
   sources: [fs-L25Z-HPQ]
 open_questions:
   - "The FamilySearch tree makes her a daughter of Andreas Seeger and Anna Maria Hornbacher, married 1771 in Hallwangen, Württemberg, but attaches no source to her. Not used here."

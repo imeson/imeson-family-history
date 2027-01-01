@@ -3,14 +3,14 @@ id: marin-boucher-1587
 name: Marin Boucher
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1587"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 death:
   date: "1671"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 spouses:
   - person: perrine-mallet-1604

@@ -3,15 +3,15 @@ id: pierre-boucher-1673
 name: Pierre Boucher
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1673"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 parents:
   father: pierre-boucher-1639
   mother: marie-st-denis-1647
-  confidence: P
+  confidence: U
 spouses:
   - person: madeleine-dancosse-1680
 open_questions:

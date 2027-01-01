@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: susanna-johansdotter-sippola
+name: Susanna Johansdotter
+sex: F
+living: false
+confidence: C
+birth:
+  place: Kauhava, Finland
+  confidence: P
+spouses:
+  - person: henrik-johansson-sippola
+facts:
+  - type: Baptism register (son)
+    text: "SSHY Kauhava syntyneet-vihityt-kuolleet 1730–1764, image 220: named as Susanna Johansdr, with husband Henric Johansson of Sippola, on the 1/2 Feb 1763 baptism of son Andreas (Anders) (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1763-anders]
+notes: "Named as \"Susanna Johansdr\" with husband Henric Johansson of Sippola on the 1/2 Feb 1763 baptism of son Andreas (Anders)."
+sources: [sshy-kauhava-syn-1763-anders]

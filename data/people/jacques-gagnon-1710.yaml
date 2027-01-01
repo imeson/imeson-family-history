@@ -3,15 +3,15 @@ id: jacques-gagnon-1710
 name: Jacques Gagnon
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1710"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 parents:
   father: jacques-gagnon-1666
   mother: madeleine-rochon-1676
-  confidence: P
+  confidence: U
 spouses:
   - person: madeleine-pinel-1726
 open_questions:

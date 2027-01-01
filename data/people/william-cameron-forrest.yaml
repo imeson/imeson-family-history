@@ -3,17 +3,17 @@ id: william-cameron-forrest
 name: William Cameron Forrest
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1902"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 death:
   date: "1972"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 parents:
   father: andrew-forrest
   mother: elizabeth-cameron
-  confidence: P
+  confidence: U
 sources: [fs-LZPL-DFF]

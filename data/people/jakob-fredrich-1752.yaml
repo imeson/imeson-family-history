@@ -3,16 +3,16 @@ id: jakob-fredrich-1752
 name: Jakob Fredrich
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 28 May 1752
   place: Beilstein, Württemberg
-  confidence: P
+  confidence: U
   sources: [fs-LD9Y-YTB]
 death:
   date: 12 Feb 1821
   place: Tarutino, Bessarabia
-  confidence: P
+  confidence: U
   sources: [fs-LD9Y-YTB]
 spouses:
   - person: dorothea-louise-schreck

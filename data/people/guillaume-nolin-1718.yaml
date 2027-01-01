@@ -3,19 +3,19 @@ id: guillaume-nolin-1718
 name: Guillaume Nolin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1718"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 death:
   date: "1769"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 parents:
   father: guillaume-nolin-1693
   mother: therese-trudel-1694
-  confidence: P
+  confidence: U
 spouses:
   - person: madeleine-leclerc-1729
 open_questions:

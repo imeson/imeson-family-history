@@ -3,21 +3,21 @@ id: johann-friedrich-erdmann
 name: Johann Friedrich Erdmann
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 24 Jun 1788
   place: Popow, Prussia
-  confidence: P
+  confidence: U
   sources: [fs-LZVR-C6N]
 death:
   date: 22 Feb 1871
   place: Tarutino, Bessarabia
-  confidence: P
+  confidence: U
   sources: [fs-LZVR-C6N]
 parents:
   father: christian-erdmann
   mother: anna-katharina-dalke
-  confidence: P
+  confidence: U
   sources: [fs-LZVR-C6N]
 spouses:
   - person: anna-christina-gelhorn

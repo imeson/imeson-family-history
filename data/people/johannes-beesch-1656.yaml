@@ -3,21 +3,21 @@ id: johannes-beesch-1656
 name: Johannes Beesch
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1656"
-  confidence: P
+  confidence: U
   sources: [fs-GPMG-3Z7]
 death:
   date: "1722"
-  confidence: P
+  confidence: U
   sources: [fs-GPMG-3Z7]
 spouses:
   - person: waldpurga-mueck-1657
     marriage:
       date: 25 Feb 1677
       place: Peterzell, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-K41R-X6Z]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-GPMG-3Z7]

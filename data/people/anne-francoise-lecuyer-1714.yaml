@@ -3,19 +3,19 @@ id: anne-francoise-lecuyer-1714
 name: Anne-Françoise (Lécuyer) Ayotte
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1714"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 death:
   date: "1798"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 parents:
   father: pierre-lecuyer-1681
   mother: francoise-marguerite-gailloux-1684
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-thibodeau]

@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johan-joransson-keski-perna
+name: Johan Jöransson Keski-Perna
+sex: M
+living: false
+confidence: P
+birth:
+  place: Kauhava, Finland
+  confidence: P
+spouses:
+  - person: stina-keski-perna
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet 1781–1811, image 280: named as Bonden Johan Jöransson Keski Perna, with wife Stina, on the 5/10 Jul 1803 baptism of daughter Elisabeth (P)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1803-lisa]
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1839–1846, image 75: Lisa Johansdotter (b. 5 Jul 1803, from Pernoja) is the probable daughter of this Keski-Perna couple (P)."
+    confidence: P
+    sources: [sshy-kauhava-rk-1839-annala-75]
+open_questions:
+  - Verify in Kauhava RK 1803-1809 Perna to upgrade to C.
+notes: "Bonden at Keski-Perna (Pernoja), Kauhava; probable father of Lisa/Elisabeth Johansdotter (b. 5 Jul 1803, bp. 10 Jul 1803). Verify in Kauhava RK 1803-1809 Perna to upgrade to C."
+sources: [sshy-kauhava-syn-1803-lisa, sshy-kauhava-rk-1839-annala-75]

@@ -3,17 +3,17 @@ id: james-weir-forrest
 name: James Weir Forrest
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1913"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 death:
   date: "2000"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 parents:
   father: andrew-forrest
   mother: elizabeth-cameron
-  confidence: P
+  confidence: U
 sources: [fs-LZPL-DFF]

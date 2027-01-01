@@ -3,26 +3,26 @@ id: gerd-luelf-schmidt-1685
 name: Gerd Lülf Schmidt
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1685"
-  confidence: P
+  confidence: U
   sources: [fs-L6G4-1V7]
 death:
   date: "1748"
-  confidence: P
+  confidence: U
   sources: [fs-L6G4-1V7]
 parents:
   father: johann-heinrich-schmidt-1643
   mother: christine-puls-1642
-  confidence: P
+  confidence: U
   sources: [fs-L6G4-1V7]
 spouses:
   - person: catharine-elisabeth-kroeger-1684
     marriage:
       date: 13 Sep 1709
       place: Wehdem, Westphalia
-      confidence: P
+      confidence: U
       sources: [fs-LKVD-XF8]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L6G4-1V7]

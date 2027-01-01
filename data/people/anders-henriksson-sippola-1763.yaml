@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anders-henriksson-sippola-1763
+name: Anders Henriksson Sippola
+sex: M
+living: false
+confidence: C
+birth:
+  date: 1 Feb 1763
+  place: Sippola, Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-syn-1763-anders, sshy-kauhava-rk-1797-sippola-24]
+parents:
+  father: henrik-johansson-sippola
+  mother: susanna-johansdotter-sippola
+  confidence: C
+  sources: [sshy-kauhava-syn-1763-anders]
+spouses:
+  - person: anna-jacobsdotter-luostari-1761
+facts:
+  - type: Baptism register
+    text: "SSHY Kauhava syntyneet-vihityt-kuolleet 1730–1764, image 220: Andreas, born 1 Feb baptised 2 Feb 1763, son of Sippola Henric Johansson and Susanna Johansdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1763-anders]
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1797–1802, image 24, Sippola No. 17: Bonde Anders Henricsson (b. 1 Feb 1763), wife Anna Jacobsdr, son Gabriel (b. 15 Apr 1795) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1797-sippola-24]
+  - type: Baptism register (son)
+    text: "SSHY Kauhava syntyneet 1781–1811, image 178: father of Gabriel, born 15 Apr baptised 19 Apr 1795, with Anna Jacobsdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1795-gabriel]
+notes: "Bonde at Sippola No. 17, Kauhava; born 1 Feb 1763, baptised 2 Feb 1763. Corrects earlier audit misreading as \"Anders Hemmingsson\"."
+sources: [sshy-kauhava-syn-1795-gabriel, sshy-kauhava-rk-1797-sippola-24, sshy-kauhava-syn-1763-anders]

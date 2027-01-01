@@ -3,14 +3,14 @@ id: jean-petit-1730
 name: Jean Petit
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1730"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 death:
   date: "1776"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 spouses:
   - person: marie-careste-1730

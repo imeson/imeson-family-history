@@ -3,19 +3,19 @@ id: marie-anne-ouellet-1694
 name: Marie-Anne (Ouellet) Pinel
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1694"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 death:
   date: "1783"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 parents:
   father: joseph-ouellet-1667
   mother: francoise-lizotte-1672
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.

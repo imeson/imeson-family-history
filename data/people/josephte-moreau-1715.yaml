@@ -3,15 +3,15 @@ id: josephte-moreau-1715
 name: Josephte (Moreau) Beauparlant
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1715"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 parents:
   father: edme-aime-moreau-1681
   mother: francoise-forestier-1685
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-50060]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.

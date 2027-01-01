@@ -3,19 +3,19 @@ id: paul-paquin-1781
 name: Paul Paquin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 20 Apr 1781
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin, nosorigines-paquin-antoine]
 death:
   date: 22 May 1859
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin, nosorigines-paquin-antoine]
 parents:
   father: paul-paquin-1754
   mother: genevieve-auclair-1751
-  confidence: P
+  confidence: U
 spouses:
   - person: marie-louise-hangard-1782
 open_questions:

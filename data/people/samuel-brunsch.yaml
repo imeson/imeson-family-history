@@ -3,16 +3,16 @@ id: samuel-brunsch
 name: Samuel Brunsch
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1775"
   place: Poland
-  confidence: P
+  confidence: U
   sources: [fs-9W39-C1L]
 death:
   date: 22 Feb 1840
   place: Tarutino, Bessarabia
-  confidence: P
+  confidence: U
   sources: [fs-9W39-C1L]
 spouses:
   - person: eva-rosine-seeger

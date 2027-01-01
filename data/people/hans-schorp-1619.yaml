@@ -3,14 +3,14 @@ id: hans-schorp-1619
 name: Hans Schorp
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1619"
-  confidence: P
+  confidence: U
   sources: [fs-LZHL-J9N]
 death:
   date: "1691"
-  confidence: P
+  confidence: U
   sources: [fs-LZHL-J9N]
 spouses:
   - person: maria-link-1625

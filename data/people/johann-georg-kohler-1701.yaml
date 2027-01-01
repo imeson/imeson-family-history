@@ -3,25 +3,25 @@ id: johann-georg-kohler-1701
 name: Johann Georg Kohler
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1701"
-  confidence: P
+  confidence: U
   sources: [fs-K2WB-XYQ]
 death:
   date: "1745"
-  confidence: P
+  confidence: U
   sources: [fs-K2WB-XYQ]
 parents:
   father: jerg-kohler-1662
   mother: barbara-becker-1669
-  confidence: P
+  confidence: U
   sources: [fs-K2WB-XYQ]
 spouses:
   - person: maria-gallmann-1704
     marriage:
       date: 24 Apr 1725
-      confidence: P
+      confidence: U
       sources: [fs-KCY2-1YL]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-K2WB-XYQ]

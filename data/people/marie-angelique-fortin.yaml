@@ -3,16 +3,16 @@ id: marie-angelique-fortin
 name: Marie-Angélique (Fortin) Garon
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: 9 Oct 1791
   place: St-François-de-Beauce, Quebec
-  confidence: P
+  confidence: U
   sources: [nosorigines-raiche-francois]
 parents:
   father: augustin-fortin-1765
   mother: genevieve-maheu-1770
-  confidence: P
+  confidence: U
 spouses:
   - person: francois-regis-garon-sr
 sources: [nosorigines-raiche-francois, nosorigines-ped-garon]

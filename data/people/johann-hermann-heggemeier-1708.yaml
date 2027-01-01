@@ -3,26 +3,26 @@ id: johann-hermann-heggemeier-1708
 name: Johann Hermann Heggemeier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1708"
-  confidence: P
+  confidence: U
   sources: [fs-MKM5-3ZW]
 death:
   date: "1771"
-  confidence: P
+  confidence: U
   sources: [fs-MKM5-3ZW]
 parents:
   father: johann-luelf-heggemeyer-1676
   mother: catharine-margarethe-schwarzmeier-1684
-  confidence: P
+  confidence: U
   sources: [fs-MKM5-3ZW]
 spouses:
   - person: anne-marie-elisabeth-rohlfing-1725
     marriage:
       date: 24 Apr 1749
       place: Wehdem, Westphalia
-      confidence: P
+      confidence: U
       sources: [fs-MKM5-3ZW]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-MKM5-3ZW]

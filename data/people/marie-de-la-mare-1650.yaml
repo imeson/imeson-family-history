@@ -5,10 +5,10 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1650"
-  place: Saint-Maclou, Rouen, France
+  date: 16 Aug 1650
+  place: Saint-Maclou, Rouen, Normandie, France
   confidence: P
-  sources: [tanguay-v1]
+  sources: [tanguay-v1, nosorigines-delamarre-marie]
 death:
   date: "1708"
   confidence: P
@@ -24,5 +24,5 @@ parents:
   sources: [tanguay-v1]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
-notes: "Tanguay, vol. 1, under Regnault."
-sources: [tanguay-v1]
+notes: "Tanguay, vol. 1, under Regnault. Baptised 16 Aug 1650 at Saint-Maclou, Rouen. Mother Anne Busevestre's birth year is unknown."
+sources: [tanguay-v1, nosorigines-delamarre-marie]

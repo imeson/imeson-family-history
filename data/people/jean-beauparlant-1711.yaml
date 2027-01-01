@@ -3,14 +3,14 @@ id: jean-beauparlant-1711
 name: Jean Beauparlant
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1711"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 death:
   date: "1776"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 spouses:
   - person: josephte-moreau-1715

@@ -3,15 +3,15 @@ id: per-hakansson-berghem
 name: Per Håkansson
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: Jan 1643
-  confidence: P
+  confidence: U
   sources: [fs-L8WS-YWG]
 death:
   date: 30 Sep 1716
   place: Skärstad, Jönköping, Sweden
-  confidence: P
+  confidence: U
   sources: [fs-L8WS-YWG]
 spouses:
   - person: kirstin-nilsdotter-berghem

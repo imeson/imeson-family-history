@@ -3,19 +3,19 @@ id: jacques-barbeau-1715
 name: Jacques Barbeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1715"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 death:
   date: "1792"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 parents:
   father: jacques-barbeau-1676
   mother: marie-anne-bisson-1688
-  confidence: P
+  confidence: U
 spouses:
   - person: marie-charlotte-savard-1725
 open_questions:

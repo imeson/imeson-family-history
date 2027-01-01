@@ -3,10 +3,10 @@ id: michael-eck-1620
 name: Michael Eck
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [fs-LTXT-SJN]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LTXT-SJN]

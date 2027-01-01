@@ -3,23 +3,23 @@ id: marie-louise-girardier
 name: Marie-Louise (Girardier) Garon
 sex: F
 living: false
-confidence: P
+confidence: U
 also_known_as:
   - Marie-Louise Blais
 birth:
   date: 25 Sep 1763
   place: Notre-Dame de Québec
-  confidence: P
+  confidence: U
   sources: [nosorigines-garon-jb]
 death:
   date: 11 Jan 1816
   place: Rivière-Ouelle, Quebec
-  confidence: P
+  confidence: U
   sources: [nosorigines-garon-jb]
 parents:
   father: julien-girardier-1731
   mother: marie-louise-elie-1740
-  confidence: P
+  confidence: U
 spouses:
   - person: jean-marie-garon
 notes: "Buried as Marie-Louise Blais; daughter of Julien Girardier of Arras, Artois."

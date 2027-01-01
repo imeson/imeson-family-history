@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: stina-keski-perna
+name: Stina (Keski-Perna)
+sex: F
+living: false
+confidence: P
+birth:
+  place: Kauhava, Finland
+  confidence: P
+spouses:
+  - person: johan-joransson-keski-perna
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet 1781–1811, image 280: named as wife Stina of Bonden Johan Jöransson Keski Perna on the 5/10 Jul 1803 baptism of daughter Elisabeth (P)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1803-lisa]
+notes: "Wife of Bonden Johan Jöransson Keski-Perna; probable mother of Lisa/Elisabeth Johansdotter (b. 5 Jul 1803, Kauhava)."
+sources: [sshy-kauhava-syn-1803-lisa]

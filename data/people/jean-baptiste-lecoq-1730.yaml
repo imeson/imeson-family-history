@@ -3,10 +3,10 @@ id: jean-baptiste-lecoq-1730
 name: Jean-Baptiste Lecoq
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1730"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 spouses:
   - person: marguerite-houatte-1740

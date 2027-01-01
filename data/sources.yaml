@@ -2924,7 +2924,7 @@ sources:
     url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1812-1842_uk132/294.htm
     type: record
   - id: sshy-kauhava-rk-1839-sippola-42
-    title: "SSHY Kauhava rippikirja 1839–1846, image 42: Sippola household — Gabriel Andersson (b. 15 Apr 1795), Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela), son Isak (b. 4 Sep 1834); probable grandparents Anders Hemmingsson (b. 1 Feb 1764) and Anna Jacobsdotter (b. 14 Dec 1761) on same page"
+    title: "SSHY Kauhava rippikirja 1839–1846, image 42: Sippola household — Gabriel Andersson (b. 15 Apr 1795), Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela), son Isak (b. 4 Sep 1834)"
     url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1839-1846_uk127-128/42.htm
     type: record
   - id: sshy-kauhava-syn-1835-sanna
@@ -8013,3 +8013,37 @@ sources:
     title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/3 (1808–1860), C0021415, p. 25, image 20: baptism of Carl Johannisson, 6 Aug 1816, with drummer Samuel Björkelund of Forserum as godfather"
     url: https://sok.riksarkivet.se/bildvisning/C0021415_00020
     type: record
+
+  # Review 1 Jan 2027 — Kauhava SSHY scans and NosOrigines Delamarre page
+  - id: sshy-kauhava-syn-1795-gabriel
+    title: "SSHY Kauhava syntyneet 1781–1811, image 178: Gabriel, born 15 Apr baptised 19 Apr 1795, son of Anders Sippola and Anna Jacobsdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1781-1811_uk130/178.htm
+    type: record
+  - id: sshy-kauhava-rk-1797-sippola-24
+    title: "SSHY Kauhava rippikirja 1797–1802, image 24: Sippola No. 17 — Bonde Anders Henricsson (b. 1 Feb 1763), H. Anna Jacobsdr (b. 14 Dec 1761), son Gabriel (b. 15 Apr 1795)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1797-1802_uk125/24.htm
+    type: record
+  - id: sshy-kauhava-syn-1763-anders
+    title: "SSHY Kauhava syntyneet-vihityt-kuolleet 1730–1764, image 220: Andreas, born 1 Feb baptised 2 Feb 1763, son of Sippola Henric Johansson and Susanna Johansdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet-vihityt-kuolleet_1730-1764_uk130/220.htm
+    type: record
+  - id: sshy-kauhava-syn-1796-lisa
+    title: "SSHY Kauhava syntyneet 1781–1811, image 195: Elisabetha, born 6 Nov baptised 7 Nov 1796, daughter of Isaac Thomasson i Ala Hanuxela and Maria Mattsdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1781-1811_uk130/195.htm
+    type: record
+  - id: sshy-kauhava-rk-1797-hannuksela-70
+    title: "SSHY Kauhava rippikirja 1797–1802, image 70: Ala-Hannuksela No. 24 — Isaac Thomasson (b. 26 Jan 1771), H. Maria Mattsdr (b. 30 Jun 1774), daughter Lisa Isaacsdr (b. 6 Nov 1796)"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/rippikirja_1797-1802_uk125/70.htm
+    type: record
+  - id: sshy-kauhava-syn-1774-maria
+    title: "SSHY Kauhava syntyneet-vihityt-kuolleet 1765–1779, image 95: Maria, born 30 Jun baptised 3 Jul 1774 at Finni, daughter of Matts Mattsson Finni and Susanna Johansdotter"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet-vihityt-kuolleet_1765-1779_uk130/95.htm
+    type: record
+  - id: sshy-kauhava-syn-1803-lisa
+    title: "SSHY Kauhava syntyneet 1781–1811, image 280: Elisabeth, born 5 Jul baptised 10 Jul 1803 at Keski-Perna, daughter of Bonden Johan Jöransson Keski Perna and wife Stina"
+    url: https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kauhava/syntyneet_1781-1811_uk130/280.htm
+    type: record
+  - id: nosorigines-delamarre-marie
+    title: "NosOrigines: Marie Delamarre (b. 16 Aug 1650, Saint-Maclou, Rouen), daughter of David Delamarre and Anne Busevestre"
+    url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Delamarre_Marie&pid=21180
+    type: tree

@@ -3,15 +3,15 @@ id: jean-francois-alarie-1689
 name: Jean-François Alarie
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1689"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: rene-alarie-1646
   mother: louise-thibault-1667
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471252]
 spouses:
   - person: marie-louise-lemay-1693

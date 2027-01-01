@@ -3,25 +3,25 @@ id: martin-wolf-1679
 name: Martin Wolf
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1679"
-  confidence: P
+  confidence: U
   sources: [fs-L2LN-C69]
 death:
   date: "1737"
-  confidence: P
+  confidence: U
   sources: [fs-L2LN-C69]
 parents:
   father: jakob-wolff-1647
-  confidence: P
+  confidence: U
   sources: [fs-L2LN-C69]
 spouses:
   - person: anna-catharina-haffner-1684
     marriage:
       date: 7 May 1703
       place: Dotternhausen, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-LC7J-4CT]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L2LN-C69]

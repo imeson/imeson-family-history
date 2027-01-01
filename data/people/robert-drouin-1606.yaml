@@ -29,12 +29,6 @@ spouses:
       place: Québec
       confidence: P
       sources: [tanguay-v1]
-  - person: marie-chapelier-1626
-    marriage:
-      date: 29 Nov 1649
-      place: Québec
-      confidence: P
-      sources: [fs-L6R6-YZ9]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Drouin, p. 201."
