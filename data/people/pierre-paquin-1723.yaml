@@ -3,19 +3,19 @@ id: pierre-paquin-1723
 name: Pierre Paquin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1723"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 death:
   date: "1768"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: nicolas-paquin-1677
   mother: therese-groleau-1688
-  confidence: P
+  confidence: U
 spouses:
   - person: cecile-st-onge-1729
 open_questions:

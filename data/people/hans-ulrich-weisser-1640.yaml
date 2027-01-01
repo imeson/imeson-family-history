@@ -3,14 +3,14 @@ id: hans-ulrich-weisser-1640
 name: Hans Ulrich Weisser
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1640"
-  confidence: P
+  confidence: U
   sources: [fs-K82Y-JQK]
 death:
   date: "1689"
-  confidence: P
+  confidence: U
   sources: [fs-K82Y-JQK]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-K82Y-JQK]

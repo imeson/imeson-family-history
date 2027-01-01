@@ -3,10 +3,10 @@ id: johann-georg-lutz-1700
 name: Johann Georg Lutz
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1700"
-  confidence: P
+  confidence: U
   sources: [fs-KZWJ-3VF]
 spouses:
   - person: magdalena-georg-1700

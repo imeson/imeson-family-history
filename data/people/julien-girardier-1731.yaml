@@ -3,14 +3,14 @@ id: julien-girardier-1731
 name: Julien Girardier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1731"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]
 death:
   date: 29 Sep 1801
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]
 spouses:
   - person: marie-louise-elie-1740

@@ -3,32 +3,32 @@ id: jean-marie-garon
 name: Jean-Marie Garon
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 8 Nov 1761
   place: L'Islet, Quebec
-  confidence: P
+  confidence: U
   sources: [nosorigines-garon-jb]
 death:
   date: 11 Sep 1847
   place: Rivière-Ouelle, Quebec
-  confidence: P
+  confidence: U
   sources: [nosorigines-garon-jb]
 parents:
   father: jean-baptiste-garon
   mother: francoise-boucher
-  confidence: P
+  confidence: U
 spouses:
   - person: marie-louise-girardier
     marriage:
       date: 4 Nov 1788
       place: Notre-Dame de Montréal, Quebec
-      confidence: P
+      confidence: U
       sources: [nosorigines-garon-jb]
 facts:
   - type: Occupation
     text: Teacher in Beauce.
-    confidence: P
+    confidence: U
     sources: [nosorigines-garon-jb]
 conflicts:
   - "His 13 Sep 1847 burial entry calls him husband of the late \"Madeleine Blais\", not Marie-Louise Girardier (herself buried as Marie-Louise Blais). Probably the same woman, but not proved."

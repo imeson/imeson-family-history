@@ -3,17 +3,17 @@ id: margaret-forrest-caskey
 name: Margaret (Forrest) Caskey
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "about Aug 1896"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 death:
   date: "1979"
-  confidence: P
+  confidence: U
   sources: [fs-LZPL-DFF]
 parents:
   father: andrew-forrest
   mother: elizabeth-cameron
-  confidence: P
+  confidence: U
 sources: [fs-LZPL-DFF]

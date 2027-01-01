@@ -3,21 +3,21 @@ id: christoph-lehmann-1620
 name: Christoph Lehmann
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [fs-27S8-XCK]
 death:
   date: "1694"
-  confidence: P
+  confidence: U
   sources: [fs-27S8-XCK]
 spouses:
   - person: maria-fischer-1625
     marriage:
       date: "1647"
       place: Tennenbronn, Baden
-      confidence: P
+      confidence: U
       sources: [fs-27S8-CNK]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-27S8-XCK]

@@ -3,15 +3,15 @@ id: mathieu-doucet-1685
 name: Mathieu Doucet
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1685"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 parents:
   father: pierre-doucet-1621
   mother: henriette-pelletret-1641
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: anne-laure-1687

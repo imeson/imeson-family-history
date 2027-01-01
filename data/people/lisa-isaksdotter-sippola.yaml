@@ -6,14 +6,24 @@ living: false
 confidence: P
 also_known_as:
   - Lisa Isaksdotter (from Hannuksela)
+  - Elisabetha Isaksdotter
 birth:
   date: 6 Nov 1796
   place: Hannuksela, Kauhava, Finland
   confidence: C
-  sources: [sshy-kauhava-rk-1839-sippola-42]
+  sources: [sshy-kauhava-syn-1796-lisa, sshy-kauhava-rk-1839-sippola-42]
+parents:
+  father: isak-thomasson-hannuksela-1771
+  mother: maria-mattsdotter-1774
+  confidence: C
+  sources: [sshy-kauhava-syn-1796-lisa, sshy-kauhava-rk-1797-hannuksela-70]
 spouses:
   - person: gabriel-andersson-sippola
 facts:
+  - type: Baptism register
+    text: "SSHY Kauhava syntyneet 1781–1811, image 195: Elisabetha, born 6 Nov baptised 7 Nov 1796, daughter of Isaac Thomasson i Ala Hanuxela and Maria Mattsdotter (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1796-lisa]
   - type: Household
     text: "SSHY Kauhava rippikirja 1839–1846, image 42: Lisa Isaksdotter (b. 6 Nov 1796, from Hannuksela), wife of Gabriel Andersson Sippola, mother of Isak (b. 4 Sep 1834) (C)."
     confidence: C
@@ -22,5 +32,9 @@ facts:
     text: "SSHY Kauhava syntyneet 1812–1842, image 294: mother of Isak, born 4 Sep baptised 7 Sep 1834 (C)."
     confidence: C
     sources: [sshy-kauhava-syn-1834-isak]
+  - type: Household (parents)
+    text: "SSHY Kauhava rippikirja 1797–1802, image 70, Ala-Hannuksela No. 24: Isaac Thomasson (b. 26 Jan 1771) and H. Maria Mattsdr (b. 30 Jun 1774), with daughter Lisa Isaacsdr (b. 6 Nov 1796) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1797-hannuksela-70]
 notes: "Kauhava Sippola mother (C on SSHY records). Linked as probable grandmother (P) of Amalia Kangas pending emigration confirmation."
-sources: [sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak]
+sources: [sshy-kauhava-syn-1796-lisa, sshy-kauhava-rk-1797-hannuksela-70, sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak]

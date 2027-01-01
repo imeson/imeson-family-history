@@ -3,26 +3,26 @@ id: hans-martin-hartmann-1720
 name: Hans Martin Hartmann
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1720"
-  confidence: P
+  confidence: U
   sources: [fs-LZV3-W48]
 death:
   date: "1782"
-  confidence: P
+  confidence: U
   sources: [fs-LZV3-W48]
 parents:
   father: johann-georg-hartmann-1679
   mother: maria-mueller-1681
-  confidence: P
+  confidence: U
   sources: [fs-LZV3-W48]
 spouses:
   - person: anna-maria-stoll-1729
     marriage:
       date: 28 Apr 1750
       place: Freudenstadt, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-LHVJ-BTL]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LZV3-W48]

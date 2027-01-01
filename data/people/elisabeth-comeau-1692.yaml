@@ -3,15 +3,15 @@ id: elisabeth-comeau-1692
 name: Élisabeth (Comeau) Thibodeau
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1692"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 parents:
   father: pierre-comeau-1652
   mother: jeanne-bourg-1659
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.

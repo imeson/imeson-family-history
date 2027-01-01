@@ -3,21 +3,21 @@ id: christian-palmtag-1600
 name: Christian Palmtag
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1600"
-  confidence: P
+  confidence: U
   sources: [fs-GD86-W5Z]
 death:
   date: "1658"
-  confidence: P
+  confidence: U
   sources: [fs-GD86-W5Z]
 spouses:
   - person: anna-rudolph-1609
     marriage:
       date: about 1629
       place: Schwenningen, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-G99J-CXS]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-GD86-W5Z]

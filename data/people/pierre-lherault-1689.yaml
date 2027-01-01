@@ -3,19 +3,19 @@ id: pierre-lherault-1689
 name: Pierre L'Hérault
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1689"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 death:
   date: "1771"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 parents:
   father: pierre-lherault-1660
   mother: marguerite-badeau-1673
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 spouses:
   - person: marie-dumont-1693

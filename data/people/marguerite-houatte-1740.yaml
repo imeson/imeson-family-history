@@ -3,10 +3,10 @@ id: marguerite-houatte-1740
 name: Marguerite (Houatte) Lecoq
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1740"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-thibodeau]
 parents:
   father: pierre-houatte-1718

@@ -3,14 +3,14 @@ id: jakob-strohm-1657
 name: Jakob Strohm
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1657"
-  confidence: P
+  confidence: U
   sources: [fs-LT5B-16K]
 death:
   date: "1729"
-  confidence: P
+  confidence: U
   sources: [fs-LT5B-16K]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LT5B-16K]

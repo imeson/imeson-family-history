@@ -3,19 +3,19 @@ id: paul-paquin-1754
 name: Paul Paquin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1754"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 death:
   date: "1828"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: pierre-paquin-1723
   mother: cecile-st-onge-1729
-  confidence: P
+  confidence: U
 spouses:
   - person: genevieve-auclair-1751
 open_questions:

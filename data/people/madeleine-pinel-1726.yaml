@@ -3,19 +3,19 @@ id: madeleine-pinel-1726
 name: Madeleine (Pinel) Gagnon
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1726"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 death:
   date: "1800"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 parents:
   father: charles-francois-pinel-1695
   mother: marie-anne-ouellet-1694
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-poirier]

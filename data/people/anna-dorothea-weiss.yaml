@@ -3,14 +3,14 @@ id: anna-dorothea-weiss
 name: Anna Dorothea (Weiß) Hartmann
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1802"
-  confidence: P
+  confidence: U
   sources: [fs-LJ1D-QMT]
 death:
   date: "1878"
-  confidence: P
+  confidence: U
   sources: [fs-LJ1D-QMT]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LJ1D-QMT]

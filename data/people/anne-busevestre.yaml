@@ -4,11 +4,8 @@ name: Anne (Busevestre) de la Mare
 sex: F
 living: false
 confidence: P
-birth:
-  date: "1599"
-  confidence: P
-  sources: [nosorigines-ped-662833]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
-notes: "Tanguay, vol. 1, under Regnault."
-sources: [tanguay-v1, nosorigines-ped-662833]
+  - Birth year unknown. The 1599 year was copied from husband David Delamarre (b. 2 Jan 1599) on NosOrigines and is not used.
+notes: "Tanguay, vol. 1, under Regnault. Birth year unknown."
+sources: [tanguay-v1, nosorigines-ped-662833, nosorigines-delamarre-marie]

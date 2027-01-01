@@ -3,19 +3,19 @@ id: helena-burgbacher-1699
 name: Helena (Burgbacher) Weißer
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [fs-27S8-2N5]
 death:
   date: "1763"
-  confidence: P
+  confidence: U
   sources: [fs-27S8-2N5]
 parents:
   father: andreas-burgbacher-1654
   mother: barbara-hackenjos-1656
-  confidence: P
+  confidence: U
   sources: [fs-27S8-2N5]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-27S8-2N5]

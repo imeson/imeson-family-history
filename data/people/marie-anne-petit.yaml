@@ -3,20 +3,20 @@ id: marie-anne-petit
 name: Marie-Anne (Petit) Poirier
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1754"
   place: Louisbourg area, Île Royale
-  confidence: P
+  confidence: U
   sources: [nosorigines-raiche-francois]
 death:
   date: "1840"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-poirier]
 parents:
   father: jean-petit-1730
   mother: marie-careste-1730
-  confidence: P
+  confidence: U
 spouses:
   - person: sebastien-poirier
 sources: [nosorigines-raiche-francois, nosorigines-ped-poirier]

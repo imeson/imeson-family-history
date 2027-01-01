@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matts-mattsson-finni
+name: Matts Mattsson Finni
+sex: M
+living: false
+confidence: P
+birth:
+  place: Kauhava, Finland
+  confidence: P
+spouses:
+  - person: susanna-johansdotter-finni
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet-vihityt-kuolleet 1765–1779, image 95: named as Finni Matts Mattsson, with Susanna Johansdotter, on the 30 Jun / 3 Jul 1774 baptism of daughter Maria (P)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1774-maria]
+open_questions:
+  - Marriage record linking Maria Finni to Isak Thomasson Hannuksela still to be checked.
+notes: "Probable father of Maria Mattsdotter (b. 30 Jun 1774, bp. 3 Jul 1774 at Finni, Kauhava); marriage record linking Maria Finni to Isak Thomasson Hannuksela still to be checked."
+sources: [sshy-kauhava-syn-1774-maria]

@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isak-thomasson-hannuksela-1771
+name: Isak Thomasson (Ala-Hannuksela)
+sex: M
+living: false
+confidence: C
+birth:
+  date: 26 Jan 1771
+  place: Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1797-hannuksela-70]
+spouses:
+  - person: maria-mattsdotter-1774
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet 1781–1811, image 195: named as Isaac Thomason i Ala Hanuxela, with Maria Mattsdotter, on daughter Elisabetha's 6/7 Nov 1796 baptism (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1796-lisa]
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1797–1802, image 70, Ala-Hannuksela No. 24: Isaac Thomasson (b. 26 Jan 1771), wife Maria Mattsdr, daughter Lisa Isaacsdr (b. 6 Nov 1796) (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1797-hannuksela-70]
+open_questions:
+  - Jan 1771 baptism entry on Kauhava syntyneet image 64 is ink-blotted over the parent names.
+notes: "Of Ala-Hannuksela No. 24, Kauhava. Named as \"Isaac Thomason i Ala Hanuxela\" on daughter Elisabetha/Lisa's 6/7 Nov 1796 baptism; RK 1797-1802 gives birth 26 Jan 1771 (Jan 1771 baptism entry on img 64 is ink-blotted over parent names)."
+sources: [sshy-kauhava-syn-1796-lisa, sshy-kauhava-rk-1797-hannuksela-70]

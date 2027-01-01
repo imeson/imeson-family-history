@@ -3,23 +3,23 @@ id: nicolaus-schreck
 name: Nicolaus Schreck
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 29 Jun 1719
   place: Deidesheim, Palatinate
-  confidence: P
+  confidence: U
   sources: [fs-K6CJ-9PR]
 death:
   date: 6 Jul 1756
   place: Königsbach an der Weinstraße, Palatinate
-  confidence: P
+  confidence: U
   sources: [fs-K6CJ-9PR]
 spouses:
   - person: maria-agnes-eckel
     marriage:
       date: 4 Feb 1744
       place: Königsbach an der Weinstraße, Palatinate
-      confidence: P
+      confidence: U
       sources: [fs-K6CJ-9PR]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-K6CJ-9PR]

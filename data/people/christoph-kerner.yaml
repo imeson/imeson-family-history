@@ -3,23 +3,23 @@ id: christoph-kerner
 name: Christoph Kerner
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 17 Sep 1777
   place: Oberlenningen, Württemberg
-  confidence: P
+  confidence: U
   sources: [fs-L5VT-VTT]
 death:
   date: 9 Jun 1849
   place: Oberlenningen, Württemberg
-  confidence: P
+  confidence: U
   sources: [fs-L5VT-VTT]
 spouses:
   - person: margaretha-kicherer
     marriage:
       date: 15 Feb 1803
       place: Oberlenningen, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-L5VT-VTT]
 conflicts:
   - "His tree father, Jakob, is shown born 29 Sep 1769, only eight years before him, so his parents are not added."

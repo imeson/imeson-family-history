@@ -1,0 +1,33 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-mattsdotter-1774
+name: Maria Mattsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: 30 Jun 1774
+  place: Kauhava, Finland
+  confidence: C
+  sources: [sshy-kauhava-rk-1797-hannuksela-70, sshy-kauhava-syn-1774-maria]
+parents:
+  father: matts-mattsson-finni
+  mother: susanna-johansdotter-finni
+  confidence: P
+  sources: [sshy-kauhava-syn-1774-maria]
+spouses:
+  - person: isak-thomasson-hannuksela-1771
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet 1781–1811, image 195: named as Maria Mattsdotter, with Isaac Thomasson i Ala Hanuxela, on daughter Elisabetha's 6/7 Nov 1796 baptism (C)."
+    confidence: C
+    sources: [sshy-kauhava-syn-1796-lisa]
+  - type: Household
+    text: "SSHY Kauhava rippikirja 1797–1802, image 70, Ala-Hannuksela No. 24: H. Maria Mattsdr (b. 30 Jun 1774), wife of Isaac Thomasson, mother of Lisa Isaacsdr (C)."
+    confidence: C
+    sources: [sshy-kauhava-rk-1797-hannuksela-70]
+  - type: Baptism register
+    text: "SSHY Kauhava syntyneet-vihityt-kuolleet 1765–1779, image 95: Maria, born 30 Jun baptised 3 Jul 1774 at Finni, daughter of Matts Mattsson Finni and Susanna Johansdotter (P until the marriage to Isak Thomasson is verified)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1774-maria]
+notes: "Wife of Isak Thomasson at Ala-Hannuksela No. 24, Kauhava (C). Birth 30 Jun 1774 matches the 30 Jun / 3 Jul 1774 Finni baptism of Maria, daughter of Matts Mattsson Finni and Susanna Johansdotter (P)."
+sources: [sshy-kauhava-syn-1796-lisa, sshy-kauhava-rk-1797-hannuksela-70, sshy-kauhava-syn-1774-maria]

@@ -3,19 +3,19 @@ id: marie-ursule-poulin-1726
 name: Marie-Ursule (Poulin) Maheu
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1726"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon]
 death:
   date: "1777"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon]
 parents:
   father: andre-poulin-1690
   mother: marie-therese-caron-1695
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-garon]

@@ -3,15 +3,15 @@ id: louis-auclair-1695
 name: Louis Auclair
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1695"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: andre-auclair-1662
   mother: marie-bedard-1664
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740374]
 spouses:
   - person: therese-elisabeth-roy-1704

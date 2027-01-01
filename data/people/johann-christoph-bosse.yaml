@@ -3,25 +3,25 @@ id: johann-christoph-bosse
 name: Johann Christoph Bosse
 sex: M
 living: false
-confidence: P
+confidence: U
 also_known_as:
   - Johann Christoph Knüppel
 birth:
   date: 5 Jul 1766
   place: Oppendorf, Westphalia
-  confidence: P
+  confidence: U
   sources: [fs-L61V-S2K]
 death:
   date: 3 Sep 1831
   place: Oppendorf, Westphalia
-  confidence: P
+  confidence: U
   sources: [fs-L61V-S2K]
 spouses:
   - person: catharine-margarethe-meyer
     marriage:
       date: 3 Sep 1792
       place: Wehdem, Westphalia
-      confidence: P
+      confidence: U
       sources: [fs-L61V-S2K]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L61V-S2K]

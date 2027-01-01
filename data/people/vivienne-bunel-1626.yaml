@@ -3,14 +3,14 @@ id: vivienne-bunel-1626
 name: Vivienne (Bunel) St-Denis
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1626"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 death:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.

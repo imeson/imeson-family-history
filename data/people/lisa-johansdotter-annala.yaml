@@ -6,16 +6,26 @@ living: false
 confidence: P
 also_known_as:
   - Lisa Johansdotter (from Pernoja)
+  - Elisabeth Johansdotter
 birth:
-  date: "1803"
-  place: Pernoja, Kauhava, Finland
+  date: 5 Jul 1803
+  place: Pernoja / Keski-Perna, Kauhava, Finland
   confidence: C
-  sources: [sshy-kauhava-rk-1839-annala-75]
+  sources: [sshy-kauhava-syn-1803-lisa, sshy-kauhava-rk-1839-annala-75]
+parents:
+  father: johan-joransson-keski-perna
+  mother: stina-keski-perna
+  confidence: P
+  sources: [sshy-kauhava-syn-1803-lisa]
 spouses:
   - person: gustaf-mattsson-annala
 facts:
+  - type: Baptism register
+    text: "SSHY Kauhava syntyneet 1781–1811, image 280: Elisabeth, born 5 Jul baptised 10 Jul 1803 at Keski-Perna, daughter of Bonden Johan Jöransson Keski Perna and his wife Stina (P for the parent link until Kauhava RK 1803–1809 Perna is checked)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1803-lisa]
   - type: Household
-    text: "SSHY Kauhava rippikirja 1839–1846, image 75: Lisa Johansdotter (b. 1803, from Pernoja), wife of Gustaf Mattsson Annala, mother of Sanna Paulina (b. 17 Sep 1835) (C)."
+    text: "SSHY Kauhava rippikirja 1839–1846, image 75: Lisa Johansdotter (b. 5 Jul 1803, from Pernoja), wife of Gustaf Mattsson Annala, mother of Sanna Paulina (b. 17 Sep 1835) (C)."
     confidence: C
     sources: [sshy-kauhava-rk-1839-annala-75]
   - type: Birth register (daughter)
@@ -23,4 +33,4 @@ facts:
     confidence: C
     sources: [sshy-kauhava-syn-1835-sanna]
 notes: "Kauhava Annala mother (C on SSHY records). Linked as probable grandmother (P) of Amalia Kangas pending emigration confirmation."
-sources: [sshy-kauhava-rk-1839-annala-75, sshy-kauhava-syn-1835-sanna]
+sources: [sshy-kauhava-syn-1803-lisa, sshy-kauhava-rk-1839-annala-75, sshy-kauhava-syn-1835-sanna]

@@ -3,15 +3,15 @@ id: marie-charlotte-savard-1725
 name: Marie-Charlotte (Savard) Barbeau
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1725"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lacroix]
 parents:
   father: jacques-savard-1702
   mother: marie-francoise-falardeau-1707
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-lacroix]

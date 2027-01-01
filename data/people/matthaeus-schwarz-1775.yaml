@@ -3,28 +3,28 @@ id: matthaeus-schwarz-1775
 name: Matthäus Schwarz
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: 26 Sep 1775
   place: Oberlenningen, Württemberg
-  confidence: P
+  confidence: U
   sources: [fs-KZB2-4M3]
 death:
   date: 28 Oct 1831
   place: Oberlenningen, Württemberg
-  confidence: P
+  confidence: U
   sources: [fs-KZB2-4M3]
 parents:
   father: matthaeus-schwarz-1744
   mother: katharina-beate-birkenmajer
-  confidence: P
+  confidence: U
   sources: [fs-KZB2-4M3]
 spouses:
   - person: anna-maria-dreher
     marriage:
       date: 20 Feb 1798
       place: Oberlenningen, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-KZB2-4M3]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KZB2-4M3]

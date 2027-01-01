@@ -3,17 +3,17 @@ id: johannes-brandstetter-1662
 name: Johannes Brandstetter
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1662"
-  confidence: P
+  confidence: U
   sources: [fs-KZ1Z-1P6]
 spouses:
   - person: maria-schmid-1662
     marriage:
       date: 28 Oct 1684
       place: Marschalkenzimmern, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-KC5Y-FT7]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KZ1Z-1P6]

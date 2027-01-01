@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: susanna-johansdotter-finni
+name: Susanna Johansdotter
+sex: F
+living: false
+confidence: P
+birth:
+  place: Kauhava, Finland
+  confidence: P
+spouses:
+  - person: matts-mattsson-finni
+facts:
+  - type: Baptism register (daughter)
+    text: "SSHY Kauhava syntyneet-vihityt-kuolleet 1765–1779, image 95: named as Susanna Johansdotter, with Finni Matts Mattsson, on the 30 Jun / 3 Jul 1774 baptism of daughter Maria (P)."
+    confidence: P
+    sources: [sshy-kauhava-syn-1774-maria]
+notes: "Probable mother of Maria Mattsdotter (b. 30 Jun 1774, bp. 3 Jul 1774 at Finni, Kauhava)."
+sources: [sshy-kauhava-syn-1774-maria]

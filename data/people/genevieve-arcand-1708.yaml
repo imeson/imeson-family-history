@@ -3,19 +3,19 @@ id: genevieve-arcand-1708
 name: Geneviève (Arcand) Martineau
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1708"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 death:
   date: "1775"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: simon-arcand-1663
   mother: marie-anne-inard-1673
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-107478]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.

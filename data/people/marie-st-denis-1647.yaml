@@ -3,19 +3,19 @@ id: marie-st-denis-1647
 name: Marie (St-Denis) Boucher
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1647"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 death:
   date: "1705"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-boucher]
 parents:
   father: pierre-st-denis-1622
   mother: vivienne-bunel-1626
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-boucher]

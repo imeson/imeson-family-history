@@ -3,20 +3,20 @@ id: gottfried-lehmann-1770
 name: Gottfried Lehmann
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1770"
-  confidence: P
+  confidence: U
   sources: [fs-GDJF-9JF]
 death:
   date: "1847"
-  confidence: P
+  confidence: U
   sources: [fs-GDJF-9JF]
 spouses:
   - person: anna-regine-siering
     marriage:
       date: 30 Jan 1800
-      confidence: P
+      confidence: U
       sources: [fs-GDJF-9JF]
 conflicts:
   - "The tree marriage date, 30 Jan 1800, falls after Anna Marie's birth on 15 Oct 1799."

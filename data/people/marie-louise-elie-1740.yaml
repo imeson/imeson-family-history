@@ -3,15 +3,15 @@ id: marie-louise-elie-1740
 name: Marie-Louise (Élie) Girardier
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: 1 Jul 1740
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]
 parents:
   father: pierre-elie-1701
   mother: louise-lefebvre-1706
-  confidence: P
+  confidence: U
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
 sources: [nosorigines-ped-garon, nosorigines-garon-jean-marie]

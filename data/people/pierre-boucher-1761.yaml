@@ -3,19 +3,19 @@ id: pierre-boucher-1761
 name: Pierre Boucher
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1761"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lefrancois]
 death:
   date: "1840"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-lefrancois]
 parents:
   father: pierre-boucher-1713
   mother: marie-toussaint-1732
-  confidence: P
+  confidence: U
 spouses:
   - person: angelique-hebert-1767
 open_questions:

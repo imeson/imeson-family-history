@@ -3,26 +3,26 @@ id: johann-christoph-heggemeyer
 name: Johann Christoph Heggemeyer
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1749"
-  confidence: P
+  confidence: U
   sources: [fs-L6LX-2GT]
 death:
   date: "1808"
-  confidence: P
+  confidence: U
   sources: [fs-L6LX-2GT]
 parents:
   father: johann-hermann-heggemeier-1708
   mother: anne-marie-elisabeth-rohlfing-1725
-  confidence: P
+  confidence: U
   sources: [fs-MKM5-3ZW]
 spouses:
   - person: agnese-wilhelmine-buschmann
     marriage:
       date: 25 Nov 1778
       place: Wehdem, Westphalia
-      confidence: P
+      confidence: U
       sources: [fs-L6LX-2GT]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L6LX-2GT, fs-MKM5-3ZW]

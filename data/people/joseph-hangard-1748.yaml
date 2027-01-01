@@ -3,19 +3,19 @@ id: joseph-hangard-1748
 name: Joseph Hangard
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1748"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 death:
   date: "1828"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-paquin]
 parents:
   father: gilles-louis-hangard-1727
   mother: marguerite-grenier-1729
-  confidence: P
+  confidence: U
 spouses:
   - person: marie-louise-blais-1757
 open_questions:

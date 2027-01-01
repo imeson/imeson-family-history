@@ -3,14 +3,14 @@ id: jerg-kohler-1662
 name: Jerg Kohler
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1662"
-  confidence: P
+  confidence: U
   sources: [fs-M7JX-C6T]
 death:
   date: "1729"
-  confidence: P
+  confidence: U
   sources: [fs-M7JX-C6T]
 spouses:
   - person: barbara-becker-1669

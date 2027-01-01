@@ -3,7 +3,7 @@ id: margaret-weir-cameron
 name: Margaret (Weir) Cameron
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: 10 Jan 1831
   confidence: U
@@ -13,7 +13,7 @@ spouses:
     marriage:
       date: 13 Sep 1861
       place: Hamilton, Lanarkshire, Scotland
-      confidence: P
+      confidence: U
       sources: [fs-L4QL-DT6]
 open_questions:
   - Death in Scotland in the 1890s (Find a Grave note on William); parents unknown (Thomson grandmother is only a hypothesis).
