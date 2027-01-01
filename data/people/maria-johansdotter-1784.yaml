@@ -8,13 +8,34 @@ also_known_as:
   - Maria Johannesdotter
   - Maria Johansdotter (Björklund)
 birth:
-  date: 1784
-  place: Gränna, Jönköping, Sweden
+  date: 8 Jul 1784
+  place: Hult, Forserum, Jönköping, Sweden
   confidence: C
-  sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+  sources: [ra-forserum-ai6-hult-1813, ra-forserum-c2-1784-maria, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
+parents:
+  father: johannes-jonsson-hult
+  mother: lisa-jonsdotter-hult
+  confidence: C
+  sources: [ra-forserum-c2-1784-maria, ra-forserum-ai6-hult-1801, ra-forserum-ai6-hult-1813]
 spouses:
   - person: lars-magnus-bjorklund
 facts:
+  - type: Baptism register
+    text: 'Forserum C I/2, p. 215: Maria Johansdotter, born 8 and baptized 11 Jul 1784 at Hult; father Johannes, mother Lisken.'
+    confidence: C
+    sources: [ra-forserum-c2-1784-maria]
+  - type: Household (with her parents)
+    text: 'Forserum A I/6 (1801–1817), p. 17, Hult, 1801–1805: daughter Maria, 1784, with Johannes Jonsson, 1756, and Lisa Jonsdotter, 1750. Struck out as moved to Gränna in 1803.'
+    confidence: C
+    sources: [ra-forserum-ai6-hult-1801]
+  - type: Household
+    text: 'Forserum A I/6 (1801–1817), p. 124, Hult, 1813–1814: drummer Lars M. Björklund, born 10 Nov 1774; wife Maria Johansdotter, born 8 Jul 1784; children Carl Magnus, 26 Jan 1805, Anna Stina, 13 Jan 1807, Maja Lena, 17 Aug 1810, and Lisa, 5 Oct 1813. Struck out as moved to Skärstad.'
+    confidence: C
+    sources: [ra-forserum-ai6-hult-1813]
+  - type: Baptism register (daughter Lisa)
+    text: 'Forserum C I/3, p. 17: daughter Lisa, born 5 and baptized 6 Oct 1813 at Hult, to drummer Lars Magnus Björkelund and his wife Maria Johannisdotter.'
+    confidence: C
+    sources: [ra-forserum-c3-1813-lisa]
   - type: Baptism register (daughter)
     text: "Named as mother — wife Maria Johansdotter — on the 17 Aug 1810 Malmbäck baptism of daughter Maja Lena, baptised 19 Aug 1810."
     confidence: C
@@ -28,6 +49,6 @@ facts:
     confidence: C
     sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp]
 conflicts:
-  - "Birthplace: Gränna in the Skärstad household books (kept) vs Forserum, 8 Jul 1784, in the FamilySearch tree. If the household books are right, the parents given in the tree may belong to another Maria."
-notes: "Confirmed mother (C) of Maja Lena Björklund. Also written Maria Johannesdotter. Born 1784 in Gränna (household books write Grenna)."
-sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-JQD]
+  - "Birthplace: the Skärstad household books say Gränna. Forserum is kept: her exact birth date in the Forserum household book matches the baptism at Hult, and the household book there shows Maria, 1784, moving to Gränna in 1803, which explains the later entry."
+notes: "Confirmed mother (C) of Maja Lena Björklund. Also written Maria Johannesdotter. Born 8 Jul 1784 at Hult, Forserum; moved to Gränna in 1803 and was back at Hult with her husband by 1813."
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-JQD, ra-forserum-c3-1813-lisa, ra-forserum-ai6-hult-1813, ra-forserum-ai6-hult-1801, ra-forserum-c2-1784-maria]

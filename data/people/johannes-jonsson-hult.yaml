@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-jonsson-hult
+name: Johannes Jonsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: "1756"
+  confidence: P
+  sources: [ra-forserum-ai6-hult-1801]
+spouses:
+  - person: lisa-jonsdotter-hult
+facts:
+  - type: Baptism register (daughter)
+    text: 'Forserum C I/2, p. 215: parents, as Johannes and Lisken, of Maria, born 8 Jul 1784 at Hult.'
+    confidence: C
+    sources: [ra-forserum-c2-1784-maria]
+  - type: Household
+    text: 'Forserum A I/6 (1801–1817), p. 17, Hult, 1801–1805: Johannes Jonsson, 1756; wife Lisa Jonsdotter, 1750; son Jacob, 1780; daughters Maria, 1784, Catharina, 1786, and Margreta, 1793.'
+    confidence: C
+    sources: [ra-forserum-ai6-hult-1801]
+  - type: Research note (Forserum birth, negative)
+    text: 'Forserum C I/2, images 48–49: no Johannes among the births of 1756. He was born in another parish, or the year in the household book is slightly off.'
+    confidence: C
+    sources: [ra-forserum-c2-1756-neg]
+open_questions:
+  - "Birth parish and parents."
+notes: "Of Hult, Forserum. His birth year comes only from the household book."
+sources: [ra-forserum-c2-1784-maria, ra-forserum-ai6-hult-1801, ra-forserum-c2-1756-neg]

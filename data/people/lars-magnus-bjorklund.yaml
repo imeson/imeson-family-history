@@ -7,14 +7,41 @@ confidence: C
 also_known_as:
   - L. M. Björklund
   - Lars Magnus Biörklund
+  - Lars Magnus Björkelund
+  - Carl Magnus Carlsson (baptism entry)
 birth:
-  date: 1774
-  place: Forserum, Jönköping, Sweden
+  date: 10 Nov 1774
+  place: Ekön, Forserum, Jönköping, Sweden
   confidence: C
-  sources: [ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, ra-malmback-c1-1810-maja-lena]
+  sources: [ra-forserum-ai6-hult-1813, ra-forserum-c2-1774-lars-magnus, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, ra-malmback-c1-1810-maja-lena]
+parents:
+  father: carl-bjorkelund-ekon
+  mother: annica-jonsdotter-ekon
+  confidence: P
+  sources: [ra-forserum-c2-1774-lars-magnus, ra-forserum-ai6-hult-1813]
 spouses:
   - person: maria-johansdotter-1784
 facts:
+  - type: Baptism register
+    text: 'Forserum C I/2, p. 168: Carl Magnus Carlsson, born 10 and baptized 13 Nov 1774 at Ekön; father Carl Björkelund, mother Annica Jönsdotter.'
+    confidence: P
+    sources: [ra-forserum-c2-1774-lars-magnus]
+  - type: Household
+    text: 'Forserum A I/6 (1801–1817), p. 124, Hult, 1813–1814: drummer Lars M. Björklund, born 10 Nov 1774; wife Maria Johansdotter, born 8 Jul 1784; children Carl Magnus, 26 Jan 1805, Anna Stina, 13 Jan 1807, Maja Lena, 17 Aug 1810, and Lisa, 5 Oct 1813. Struck out as moved to Skärstad.'
+    confidence: C
+    sources: [ra-forserum-ai6-hult-1813]
+  - type: Baptism register (daughter)
+    text: 'Forserum C I/3, p. 17: daughter Lisa, born 5 and baptized 6 Oct 1813 at Hult, to drummer Lars Magnus Björkelund and his wife Maria Johannisdotter.'
+    confidence: C
+    sources: [ra-forserum-c3-1813-lisa]
+  - type: Possible relative
+    text: 'A drummer named Samuel Björkelund, of Forserum, was a godfather there on 6 Aug 1816. He may be a brother; the entry states no relationship.'
+    confidence: U
+    sources: [ra-forserum-c3-1816-samuel]
+  - type: Research note (births of children, negative)
+    text: 'Forserum C I/2, images 157–159: no Björklund child among the births from January 1805 to December 1807, so Carl Magnus and Anna Stina were baptized in another parish.'
+    confidence: C
+    sources: [ra-forserum-c2-1805-1807-neg]
   - type: Occupation
     text: "Drummer (trumslagare), named on the 17 Aug 1810 Malmbäck baptism of daughter Maja Lena and in the Skärstad household books at Staffanstorp."
     confidence: C
@@ -31,5 +58,9 @@ facts:
     text: "The FamilySearch tree gives born 10 Nov 1774 in Forserum, married 7 Mar 1804 in Forserum, died 11 Feb 1838 in Skärstad. No sources are attached."
     confidence: U
     sources: [fs-LZL4-NPX]
-notes: "Confirmed father (C) of Maja Lena Björklund. Drummer. Born 1774 in Forserum per the household books. Family moved from Forserum to Staffanstorp, Skärstad, in 1814. Also written L. M. Björklund."
-sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-NPX]
+conflicts:
+  - "First name: the baptism entry of 10 Nov 1774 at Ekön writes Carl Magnus, while every later record writes Lars Magnus. The entry is taken as his because the exact birth date, the parish, the father's surname and the second name all match, and because the same parents named another son Carl in 1784. The link to the parents is kept at probable for this reason."
+open_questions:
+  - "Marriage: the FamilySearch tree says 7 Mar 1804 in Forserum, not yet checked. Maria had moved to Gränna in 1803 and the couple had no children baptized in Forserum in 1805–1807, so Gränna should be checked too."
+notes: "Confirmed father (C) of Maja Lena Björklund. Drummer. Born 10 Nov 1774 at Ekön, Forserum. Lived at Hult, Forserum, his wife's home farm, in 1813. Family moved from Forserum to Staffanstorp, Skärstad, in 1814. Also written L. M. Björklund."
+sources: [ra-malmback-c1-1810-maja-lena, ra-skarstad-ai8-staffanstorp, ra-skarstad-ai9-staffanstorp, fs-LZL4-NPX, ra-forserum-c2-1805-1807-neg, ra-forserum-c3-1816-samuel, ra-forserum-c3-1813-lisa, ra-forserum-ai6-hult-1813, ra-forserum-c2-1774-lars-magnus]

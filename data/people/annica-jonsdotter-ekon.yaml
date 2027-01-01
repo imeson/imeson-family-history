@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: annica-jonsdotter-ekon
+name: Annica Jönsdotter
+sex: F
+living: false
+confidence: C
+facts:
+  - type: Baptism register (son)
+    text: 'Forserum C I/2, p. 168: named as parents of a son born 10 and baptized 13 Nov 1774 at Ekön: Carl Björkelund and his wife Annica Jönsdotter.'
+    confidence: C
+    sources: [ra-forserum-c2-1774-lars-magnus]
+  - type: Baptism register (son Carl)
+    text: 'Forserum C I/2, p. 214: a son Carl, born 1 Feb 1784 at Ekön, to Carl Björkelund and Annika.'
+    confidence: C
+    sources: [ra-forserum-c2-1784-carl]
+open_questions:
+  - "Marriage and origins. No marriage for them is in the Forserum list for 1774; earlier years are unchecked."
+  - "A godmother in 1774 was the wife Caisa Jönsdotter of Fintorp, who may be her sister; the entry states no relationship."
+notes: "Wife of Carl Björkelund of Ekön, Forserum. Also written Annika."
+sources: [ra-forserum-c2-1774-lars-magnus, ra-forserum-c2-1784-carl, ra-forserum-c2-1774-marr-neg]

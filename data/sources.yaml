@@ -7969,3 +7969,47 @@ sources:
     title: "MyTrees: William Keay and Euphemia Terras married 1756 in Forgan"
     url: https://www.mytrees.com/ancestry-family/ir000150-489/Family_Preview_for_William_Keay_married_1756_Euphemia_Terras_in_Forgan.html
     type: tree
+  - id: ra-forserum-c2-1774-lars-magnus
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, p. 168, image 97: Carl Magnus Carlsson, born 10 and baptized 13 Nov 1774 at Ekön, son of Carl Björkelund and Annica Jönsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00097
+    type: record
+  - id: ra-forserum-c2-1784-maria
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, p. 215, image 120: Maria Johansdotter, born 8 and baptized 11 Jul 1784 at Hult, daughter of Johannes and Lisken"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00120
+    type: record
+  - id: ra-forserum-c2-1784-carl
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, p. 214, image 120: Carl Carlsson, born 1 Feb 1784 at Ekön, son of Carl Björkelund and Annika"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00120
+    type: record
+  - id: ra-forserum-c3-1813-lisa
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/3 (1808–1860), C0021415, p. 17, image 16: Lisa Larsdotter, born 5 and baptized 6 Oct 1813 at Hult, daughter of drummer Lars Magnus Björkelund and Maria Johannisdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0021415_00016
+    type: record
+  - id: ra-forserum-ai6-hult-1813
+    title: "Riksarkivet: Forserums kyrkoarkiv, Husförhörslängder A I/6 (1801–1817), C0021397, p. 124, image 181, Hult, 1813–1817: drummer Lars M. Björklund, born 10 Nov 1774, wife Maria Johansdotter, born 8 Jul 1784, and four children"
+    url: https://sok.riksarkivet.se/bildvisning/C0021397_00181
+    type: record
+  - id: ra-forserum-ai6-hult-1801
+    title: "Riksarkivet: Forserums kyrkoarkiv, Husförhörslängder A I/6 (1801–1817), C0021397, p. 17, image 25, Hult, 1801–1805: Johannes Jonsson 1756, wife Lisa Jonsdotter 1750, and children, with Maria, 1784, moved to Gränna in 1803"
+    url: https://sok.riksarkivet.se/bildvisning/C0021397_00025
+    type: record
+  - id: ra-forserum-ai6-ekon
+    title: "Riksarkivet: Forserums kyrkoarkiv, Husförhörslängder A I/6 (1801–1817), C0021397, p. 36, image 44, Ekön, 1801–1805: no Björkelund listed"
+    url: https://sok.riksarkivet.se/bildvisning/C0021397_00044
+    type: record
+  - id: ra-forserum-c2-1805-1807-neg
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, images 157–159: births January 1805 to December 1807, no Björklund child"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00158
+    type: record
+  - id: ra-forserum-c2-1756-neg
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, images 48–49: births of 1756, no Johannes"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00048
+    type: record
+  - id: ra-forserum-c2-1774-marr-neg
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/2 (1740–1807), C0021414, p. 169, image 97: marriages of 1774, no Björkelund"
+    url: https://sok.riksarkivet.se/bildvisning/C0021414_00097
+    type: record
+  - id: ra-forserum-c3-1816-samuel
+    title: "Riksarkivet: Forserums kyrkoarkiv, Födelse- och dopböcker C I/3 (1808–1860), C0021415, p. 25, image 20: baptism of Carl Johannisson, 6 Aug 1816, with drummer Samuel Björkelund of Forserum as godfather"
+    url: https://sok.riksarkivet.se/bildvisning/C0021415_00020
+    type: record
