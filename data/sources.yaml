@@ -7871,3 +7871,33 @@ sources:
     title: "L’Estuaire, L’occupation historique de l’île d’Anticosti (1680–1895), notes 31 and 35, Jolliet family notarial records"
     url: "https://semaphore.uqar.ca/id/eprint/2880/1/L%27occupation%20historique%20de%20l%27%C3%AEle%20d%27Anticosti%20%281680-1895%29.pdf"
     type: article
+
+  # Pass 28 — Hackerson line: Tofteryd Norra Ryd household and Fryele Mjöhult (31 Dec 2026)
+  - id: ra-tofteryd-ai6-norra-ryd
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/6 (1793–1797), C0023342, image 18, Norra Ryd: Gudmund Carlsson (b. 1758, 23 Junii), hustru Gunnil Cath: Magnidotter (b. 1760), Son Magnus (1786, 17 April), Dott: Christina Magdalena (1788, 25 Dec), Son Gustaf (1791, 26 Feb), Dott: Maria Catharina (1793, 23 Jul, död), Dott: Maria Catharina (1797, 2 Maj)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023342_00018
+    type: record
+  - id: ra-tofteryd-ai8-norra-ryd
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/8 (1803–1807), C0023344, image 20, Norra Ryd: Gudmund Carlsson (1758, 23 Jun), Hust. Gunilla Cath. Magnid. (1760), Son Magnus (1786, 19 Apr), Dott. Christina Magdalena (1788, 25 Dec), Son Gustaf (1791, 26 Feb), Dott. Maria Catharina (1797, 2 Maj), Dott. Inga Lisa (1799, 15 Nov?), Dott. Johanna (1802, 16 Maj)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023344_00020
+    type: record
+  - id: ra-tofteryd-ai9-norra-ryd
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/9 (1808–1814), C0023345, p. 10, image 18, Norra Ryd: Gudmund Carlsson (1758, 23/6), H. Gunilla Cath. Magnid. (1760), Sn Magnus (1786, 19/4), Dr Christina Magdalena (1788, 25/12), Sn Gustaf (1791, 26/2), Dr Inga Lisa (1794?, 15/2), Dr Maria Catharina (1797, 2/5), Dr Johanna (1802, 16/5)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023345_00018
+    type: record
+  - id: ra-tofteryd-ai10-norra-ryd
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/10 (1815–1819), C0023346, p. 46, image 55, Ryd Norra: Gudmund Carlsson (1758, 23/6), Hustru Gunilla Catharina Magnidotter (1760, 23/10), children including Dott. Maria Catharina (1797, 2/5) with moving-out note '1817 fryele' on her line"
+    url: https://sok.riksarkivet.se/bildvisning/C0023346_00055
+    type: record
+  - id: ra-tofteryd-c3-1797-maria-catharina
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/3 (1781–1834), C0023368, image 45: 'Norra Ryd d. 2 Junii Soldat Gudmund Carlsson och hustru Gunnil Catharina Magnidotter barn i norra Ryd och döpt d. 5 D:o — Nom: Maria Catharina'"
+    url: https://sok.riksarkivet.se/bildvisning/C0023368_00045
+    type: record
+  - id: ra-fryele-c3-1787-jons-cajsa
+    title: "Riksarkivet: Fryele kyrkoarkiv, Lysnings- och vigselböcker C/3 (1785–1849), C0021479, image 11, marriages 1787 no. 5: 'Nº 5. den 14 Nov: vigdes drängen Jöns Andersson från B… i Nydahla samt Enkm: Cajsa Persdotter i Mjöhult' (farm name unresolved)"
+    url: https://sok.riksarkivet.se/bildvisning/C0021479_00011
+    type: record
+  - id: ra-fryele-ai4-mjohult-norregard
+    title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/4 (1804–1814), C0021460, p. 7, image 130, Mjöhult Norregård: M. Jöns Anders[son] b. 1753, h. Cathrina b. 1750, S. Anders b. 1782, af S. Håkan b. 5 Jun 1791; no birth parish written"
+    url: https://sok.riksarkivet.se/bildvisning/C0021460_00130
+    type: record
