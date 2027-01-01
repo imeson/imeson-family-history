@@ -5,9 +5,9 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1702"
+  date: "about 1702"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nosorigines-ped-poirier, nsa-1633]
 death:
   date: "1757"
   confidence: P
@@ -16,14 +16,13 @@ parents:
   father: michel-poirier-1674
   mother: madeleine-bourgeois-1683
   confidence: P
-  sources: [ac-poirier-1727, ac-poirier-1698]
+  sources: [nsa-1633, ac-poirier-1727, ac-poirier-1698]
 spouses:
   - person: marie-josephte-savoie-1706
     marriage:
       date: "14 Oct 1727"
       place: "Port-Royal, Acadia"
       confidence: P
-      sources: [gfan-85607, ac-poirier-1727]
-open_questions:
-  - Check the parish registers against the published family reconstructions.
-sources: [nosorigines-ped-poirier, ac-poirier-1727, ac-poirier-1698, gfan-85607]
+      sources: [nsa-1633, gfan-85607, ac-poirier-1727]
+notes: "The parish transcription identifies the groom as 25 and resident at Beaubassin. It names Michel Poirier and Marie Magdelaine Bourgeois as his parents and identifies Germain Savoye as both father of the bride and witness. The groom’s age supports an approximate birth year only."
+sources: [nosorigines-ped-poirier, ac-poirier-1727, ac-poirier-1698, gfan-85607, nsa-1633]

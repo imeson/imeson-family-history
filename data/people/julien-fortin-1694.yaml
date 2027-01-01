@@ -12,8 +12,13 @@ death:
   date: "1731"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: jacques-fortin-1660
+  mother: catherine-biville-1674
+  confidence: P
+  sources: [nosorigines-ped-25982]
 spouses:
   - person: marie-tremblay-1697
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-25982]

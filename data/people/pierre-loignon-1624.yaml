@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-loignon-1624
+name: Pierre Loignon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1624"
+  confidence: P
+  sources: [fs-LV2Y-6JZ]
+death:
+  date: "1690"
+  confidence: P
+  sources: [fs-LV2Y-6JZ]
+spouses:
+  - person: francoise-roussin-1631
+    marriage:
+      date: 8 Oct 1652
+      place: Québec
+      confidence: P
+      sources: [fs-LCFV-WG5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LV2Y-6JZ]

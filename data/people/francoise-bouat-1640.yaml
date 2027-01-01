@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francoise-bouat-1640
+name: Françoise (Bouat) Roy
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1640"
+  confidence: P
+  sources: [fs-LVHW-DFP]
+death:
+  date: "1722"
+  confidence: P
+  sources: [fs-LVHW-DFP]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVHW-DFP]

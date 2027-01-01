@@ -78,6 +78,10 @@ hubs:
     lon: 23.13
     match:
       - Lohtaja
+      - Raahe
+      - Pyhäjoki
+      - Kaustar
+      - Lappajärvi
       - Lohtea
       - Kaarlela
       - Korplax
@@ -453,7 +457,40 @@ hubs:
       - St-Roch
       - Québec
       - Quebec, Canada
+      - Île d'Orléans
+      - L’Ancienne-Lorette
+      - Pointe-Lévy
+      - Neuville, Quebec
+      - Saint-Antoine-de-Tilly
+      - Lévis, Quebec
+      - Cap-de-la-Madeleine
+      - Trois-Rivières
+      - Deschambault
+      - Saint-Pierre-de-la-Rivière-du-Sud
+      - Saint-François, Quebec
       - /^Quebec$/i
+
+  - id: montreal-qc
+    label: Montréal and Vaudreuil, QC
+    region: North America
+    lat: 45.45
+    lon: -73.95
+    match:
+      - Montréal, Quebec
+      - Lachine, Quebec
+      - Pointe-Claire
+      - Sainte-Anne-de-Bellevue
+      - Vaudreuil
+      - Rigaud
+
+  - id: glengarry-on
+    label: Glengarry, ON
+    region: North America
+    lat: 45.2
+    lon: -74.6
+    match:
+      - Glengarry
+      - Williamstown, Ontario
 
   - id: wakefield-qc
     label: Wakefield, QC

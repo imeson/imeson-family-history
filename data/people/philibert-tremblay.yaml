@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: philibert-tremblay
+name: Philibert Tremblay
+sex: M
+living: false
+confidence: P
+death:
+  date: 17 Nov 1642
+  place: Randonnai, Perche, France
+  confidence: P
+  sources: [fo-tremblay]
+spouses:
+  - person: jeanne-coignet
+    marriage:
+      date: 3 Oct 1623
+      place: Normandel, Perche, France
+      confidence: P
+      sources: [fo-tremblay]
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Pierre Tremblay. Fichier Origine's record for Pierre Tremblay."
+sources: [fo-tremblay]

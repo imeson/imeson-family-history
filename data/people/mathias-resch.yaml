@@ -10,7 +10,21 @@ birth:
   date: "about 1713"
   confidence: U
   sources: [wikitree-resche-5]
+death:
+  date: "1780"
+  confidence: P
+  sources: [fs-KJLW-58Z]
+parents:
+  father: johannes-resch-1687
+  mother: catharina-beck
+  confidence: P
+  sources: [fs-KJLW-58Z]
 spouses:
   - person: agatha-burger
+    marriage:
+      date: 23 Apr 1738
+      place: Biederbach, Breisgau
+      confidence: P
+      sources: [fs-KJLW-58Z]
 notes: "NosOrigines names him, of Elzach in the diocese of Freiburg im Breisgau, as father of the schoolmaster Jean-Baptiste Resche who married at L’Ancienne-Lorette in 1788. His birth year comes from the Elzach/Biederbach family on WikiTree and depends on that match."
-sources: [nosorigines-resche, wikitree-resche-5]
+sources: [nosorigines-resche, wikitree-resche-5, fs-KJLW-58Z]

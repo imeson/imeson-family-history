@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: james-kay-1700
+name: James Kay
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1700"
+  confidence: P
+  sources: [fs-LZ2C-15S]
+spouses:
+  - person: ann-lees-1707
+    marriage:
+      date: 24 May 1729
+      place: Leuchars, Fife, Scotland
+      confidence: P
+      sources: [fs-K24H-99G]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZ2C-15S]

@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: angelique-therese-parent-1713
+name: Angélique-Thérèse (Parent) Trudel
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+death:
+  date: "1798"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+parents:
+  father: etienne-parent-1674
+  mother: marie-therese-chevalier-1675
+  confidence: P
+  sources: [nosorigines-ped-835143]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-835143]

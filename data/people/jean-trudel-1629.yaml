@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-trudel-1629
+name: Jean Trudel
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1629"
+  place: Parfondeval, Perche, France
+  confidence: P
+  sources: [nosorigines-ped-30277, fo-trudel]
+death:
+  date: "1699"
+  confidence: P
+  sources: [nosorigines-ped-30277]
+parents:
+  father: jean-trudel
+  mother: marguerite-noyer
+  confidence: P
+  sources: [fo-trudel]
+spouses:
+  - person: marguerite-thomas-1633
+facts:
+  - type: Parentage
+    text: "Fichier Origine, which ties settlers to French parish registers, gives the parents as Jean Trudel and Marguerite Noyer, of Parfondeval, Perche. His father died at Courgeoût on 30 Dec 1652."
+    confidence: P
+    sources: [fo-trudel]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30277, fo-trudel]

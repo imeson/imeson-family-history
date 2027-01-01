@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-fiechter-1605
+name: Hans Fiechter
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1605"
+  confidence: P
+  sources: [fs-M692-B4J]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-M692-B4J]

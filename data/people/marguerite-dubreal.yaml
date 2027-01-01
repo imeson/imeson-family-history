@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marguerite-dubreal
+name: Marguerite (Dubréal) Gosselin
+sex: F
+living: false
+confidence: P
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Gabriel Gosselin. Fichier Origine's record for Gabriel Gosselin."
+sources: [fo-gosselin]

@@ -16,6 +16,11 @@ death:
   confidence: P
   sources:
     - sorensen-f17734
+parents:
+  father: georg-vial-1710
+  mother: charlotte-tron-1712
+  confidence: P
+  sources: [fs-27C3-6W2]
 spouses:
   - person: david-bellon-grandfather
 facts:
@@ -33,3 +38,4 @@ notes: "Daughter of Georg Vial (d. 1783 Schönenberg) per Sorensen. Dates and pa
 sources:
   - sorensen-f17734
   - eb-scattered
+  - fs-27C3-6W2

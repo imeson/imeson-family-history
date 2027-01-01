@@ -14,6 +14,11 @@ death:
   place: "Knittlingen, Württemberg"
   confidence: P
   sources: [zim-hoeffle]
+parents:
+  father: johann-friedrich-hoefle-1739
+  mother: dorothea-hecker-1739
+  confidence: P
+  sources: [fs-MRRQ-W7M]
 spouses:
   - person: katharina-dorothea-fink
     marriage:
@@ -21,4 +26,4 @@ spouses:
       place: "Illingen, Württemberg"
       confidence: P
       sources: [zim-hoeffle]
-sources: [zim-hoeffle]
+sources: [zim-hoeffle, fs-MRRQ-W7M]

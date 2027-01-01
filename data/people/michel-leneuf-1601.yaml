@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michel-leneuf-1601
+name: Michel LeNeuf
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1601"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+death:
+  date: "1672"
+  confidence: P
+  sources: [nosorigines-ped-788109]
+parents:
+  father: mathieu-leneuf
+  mother: jeanne-le-marchant
+  confidence: P
+  sources: [dcb-leneuf]
+notes: "Seigneur, royal judge and acting governor of Trois-Rivières, from Caen in Normandy (Dictionary of Canadian Biography). From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-788109, dcb-leneuf]

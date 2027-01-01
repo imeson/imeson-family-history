@@ -14,6 +14,11 @@ death:
   place: "Illingen, Württemberg"
   confidence: P
   sources: [zim-hoeffle]
+parents:
+  father: johannes-finck-1794
+  mother: catharina-barbara-conrad-1735
+  confidence: P
+  sources: [fs-LYHP-Y8H]
 spouses:
   - person: johann-balthas-hoeffle
-sources: [zim-hoeffle]
+sources: [zim-hoeffle, fs-LYHP-Y8H]

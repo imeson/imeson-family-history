@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margarethe-seibold-1714
+name: Margarethe (Seibold) Conrad
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1714"
+  confidence: P
+  sources: [fs-L5JR-Y4B]
+death:
+  date: "1772"
+  confidence: P
+  sources: [fs-L5JR-Y4B]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5JR-Y4B]

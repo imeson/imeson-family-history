@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-catharine-holwede-1731
+name: Marie Catharine (Holwede) Buschmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1731"
+  confidence: P
+  sources: [fs-L2NH-6RS]
+death:
+  date: "1766"
+  confidence: P
+  sources: [fs-L2NH-6RS]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2NH-6RS]

@@ -12,6 +12,11 @@ death:
   date: "1747"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: pierre-lefebvre-1674
+  mother: ambroise-francoise-fournier-1678
+  confidence: P
+  sources: [nosorigines-ped-471258]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-471258]

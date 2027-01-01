@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simon-savard-1623
+name: Simon Savard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1623"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: simon-savart-1595
+  mother: marguerite-vinante
+  confidence: P
+  sources: [fo-savart-1623, fo-savart-1655, gfan-tri581]
+spouses:
+  - person: marie-hordouille-1621
+    marriage:
+      date: "Jun 1644"
+      place: "Montreuil, France"
+      confidence: P
+      sources: [fo-savart-1623, fo-savart-1655, gfan-tri581]
+notes: "Master cartwright baptized 22 May 1623 in Montreuil. Fichier Origine gives 15 June for the marriage and Francogène gives 19 June. Check the parish entry for the day."
+sources: [nosorigines-ped-212427, fo-savart-1623, fo-savart-1655, gfan-tri581]

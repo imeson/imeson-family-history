@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ursule-sicard-1695
+name: Ursule (Sicard) Dupuis
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1695"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+death:
+  date: "1770"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+parents:
+  father: jean-sicard-1664
+  mother: genevieve-ratte-1678
+  confidence: P
+  sources: [nosorigines-ped-771166]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771166]

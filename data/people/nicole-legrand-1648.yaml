@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nicole-legrand-1648
+name: Nicole (LeGrand) Noël
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1648"
+  place: Saint-Sulpice, Paris, France
+  confidence: P
+  sources: [nosorigines-ped-30278, tanguay-v1]
+death:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+parents:
+  father: nicolas-legrand
+  mother: anne-duplessis
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Noël, gives the parents as Nicolas Legrand and Anne Duplessis, of Saint-Sulpice, Paris."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30278, tanguay-v1]

@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martin-hainen-1649
+name: Martin Hainen
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1649"
+  confidence: P
+  sources: [fs-M2Q2-GV5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-M2Q2-GV5]

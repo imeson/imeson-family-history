@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-katharina-majer-1657
+name: Anna Katharina (Majer) Körner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1657"
+  confidence: P
+  sources: [fs-LW1M-ZPQ]
+parents:
+  father: valentin-maier-1615
+  mother: catharina-schilling-1623
+  confidence: P
+  sources: [fs-LW1M-ZPQ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LW1M-ZPQ]

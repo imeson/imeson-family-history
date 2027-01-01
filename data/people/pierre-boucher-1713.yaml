@@ -12,8 +12,13 @@ death:
   date: "1784"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: philippe-boucher-1666
+  mother: marie-anne-mignier-1677
+  confidence: P
+  sources: [nosorigines-ped-38874]
 spouses:
   - person: marie-toussaint-1732
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-38874]

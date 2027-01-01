@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: georg-mann-1670
+name: Georg Mann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1670"
+  confidence: P
+  sources: [fs-K837-H5H]
+death:
+  date: "1743"
+  confidence: P
+  sources: [fs-K837-H5H]
+parents:
+  father: johann-georg-mannes-1644
+  confidence: P
+  sources: [fs-K837-H5H]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K837-H5H]

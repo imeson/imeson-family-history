@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-fleig-1675
+name: Maria (Fleig) Weisser
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1675"
+  confidence: P
+  sources: [fs-27S8-LSQ]
+death:
+  date: "1739"
+  confidence: P
+  sources: [fs-27S8-LSQ]
+parents:
+  father: hans-flaig-1642
+  mother: catharina-cammerer-1643
+  confidence: P
+  sources: [fs-27S8-LSQ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-27S8-LSQ]

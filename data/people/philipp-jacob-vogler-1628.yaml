@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: philipp-jacob-vogler-1628
+name: Philipp Jacob Vogler
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1628"
+  confidence: P
+  sources: [fs-KLQM-V4G]
+death:
+  date: "1704"
+  confidence: P
+  sources: [fs-KLQM-V4G]
+spouses:
+  - person: anna-barbara-wolff-1640
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KLQM-V4G]

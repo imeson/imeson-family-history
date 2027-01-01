@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-trudel
+name: Jean Trudel
+sex: M
+living: false
+confidence: P
+death:
+  date: 30 Dec 1652
+  place: Courgeoût, Perche, France
+  confidence: P
+  sources: [fo-trudel]
+parents:
+  father: jacques-trudel
+  mother: francoise-rouel
+  confidence: P
+  sources: [fo-trudel]
+spouses:
+  - person: marguerite-noyer
+facts:
+  - type: Parentage
+    text: "Fichier Origine's record for his son Jean names Jacques Trudel and Françoise Rouel as the paternal grandparents."
+    confidence: P
+    sources: [fo-trudel]
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Jean Trudel. Fichier Origine's record for Jean Trudel."
+sources: [fo-trudel]

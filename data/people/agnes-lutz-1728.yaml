@@ -8,7 +8,16 @@ birth:
   date: "1728"
   confidence: P
   sources: [egf-finkbeiner-ancestors]
+death:
+  date: "1792"
+  confidence: P
+  sources: [fs-KC7S-9VY]
+parents:
+  father: johann-georg-lutz-1700
+  mother: magdalena-georg-1700
+  confidence: P
+  sources: [fs-KC7S-9VY]
 spouses:
   - person: johannes-finkbeiner-1727
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [egf-finkbeiner-ancestors]
+sources: [egf-finkbeiner-ancestors, fs-KC7S-9VY]

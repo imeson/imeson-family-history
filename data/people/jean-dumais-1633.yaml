@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-dumais-1633
+name: Jean Dumais
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1633"
+  place: Saint-Jacques, Dieppe, France
+  confidence: P
+  sources: [fs-M2CT-4RP, tanguay-v1]
+death:
+  date: "1708"
+  confidence: P
+  sources: [fs-M2CT-4RP]
+parents:
+  father: jean-dumais
+  mother: barbe-maugis
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: jeanne-voidy-1637
+    marriage:
+      date: 9 Nov 1654
+      place: Québec
+      confidence: P
+      sources: [fs-KN8K-VL8]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Dumets, gives the parents as Jean Dumais and Barbe Maugis, of Saint-Jacques, Dieppe. Tanguay spells the name Dumets or Demers, and names the parents under his brother André."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-M2CT-4RP, tanguay-v1]

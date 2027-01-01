@@ -12,8 +12,13 @@ death:
   date: "1823"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: joseph-vital-caron-1699
+  mother: josephte-charlotte-jolliet-1715
+  confidence: P
+  sources: [nosorigines-ped-771166]
 spouses:
   - person: marie-anne-lafreniere-1752
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-771166]

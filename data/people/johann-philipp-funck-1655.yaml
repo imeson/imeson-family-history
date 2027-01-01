@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-philipp-funck-1655
+name: Johann Philipp Funck
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1655"
+  confidence: P
+  sources: [fs-K6M6-S33]
+death:
+  date: "1738"
+  confidence: P
+  sources: [fs-K6M6-S33]
+spouses:
+  - person: anna-baier-1652
+    marriage:
+      date: 8 Sep 1678
+      place: Kälbertshausen, Baden
+      confidence: P
+      sources: [fs-KLZ1-XJB]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K6M6-S33]

@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacqueline-heron-1646
+name: Jacqueline (Héron) Galarneau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1646"
+  place: Saint-Nicolas-des-Champs, Paris, France
+  confidence: P
+  sources: [fs-LR5Y-DSP, tanguay-v1]
+death:
+  date: "1716"
+  confidence: P
+  sources: [fs-LR5Y-DSP]
+parents:
+  father: pierre-heron
+  mother: cecile-dupont
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Galarneau, gives the parents as Pierre Héron and Cécile Dupont, of Saint-Nicolas-des-Champs, Paris."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LR5Y-DSP, tanguay-v1]

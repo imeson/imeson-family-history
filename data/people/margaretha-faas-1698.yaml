@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-faas-1698
+name: Margaretha (Faas) Ochner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1698"
+  confidence: P
+  sources: [fs-MWJ9-1PM]
+death:
+  date: "1730"
+  confidence: P
+  sources: [fs-MWJ9-1PM]
+parents:
+  father: matthaeus-faas-1671
+  mother: anna-katharina-fischer-1672
+  confidence: P
+  sources: [fs-MWJ9-1PM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MWJ9-1PM]

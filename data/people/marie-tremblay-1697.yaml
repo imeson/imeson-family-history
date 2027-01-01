@@ -8,6 +8,11 @@ birth:
   date: "1697"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: pierre-tremblay-1660
+  mother: marie-madeleine-roussin-1669
+  confidence: P
+  sources: [nosorigines-ped-25982]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-25982]

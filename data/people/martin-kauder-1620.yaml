@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: martin-kauder-1620
+name: Martin Kauder
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1620"
+  confidence: P
+  sources: [fs-MMZ6-V1P]
+death:
+  date: "1689"
+  confidence: P
+  sources: [fs-MMZ6-V1P]
+spouses:
+  - person: anna-kunigunde-siegel-1619
+    marriage:
+      date: "1648"
+      place: Kandel, Pfalz
+      confidence: P
+      sources: [fs-LZ6K-Y54]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MMZ6-V1P]

@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matthaeus-ochner-1691
+name: Matthäus Ochner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1691"
+  confidence: P
+  sources: [fs-938Z-78T]
+death:
+  date: "1754"
+  confidence: P
+  sources: [fs-938Z-78T]
+parents:
+  father: matthaeus-ochner-1652
+  confidence: P
+  sources: [fs-938Z-78T]
+spouses:
+  - person: margaretha-faas-1698
+    marriage:
+      date: 25 Jul 1719
+      confidence: P
+      sources: [fs-LBGZ-MMT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-938Z-78T]

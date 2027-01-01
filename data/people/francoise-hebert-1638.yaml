@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francoise-hebert-1638
+name: Françoise (Hébert) Fournier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1638"
+  confidence: P
+  sources: [fs-LZD8-1HD]
+death:
+  date: "1716"
+  confidence: P
+  sources: [fs-LZD8-1HD]
+parents:
+  father: guillaume-hebert
+  mother: helene-desportes
+  confidence: P
+  sources: [tanguay-v1, dcb-desportes]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871) lists her, married 20 Nov 1651 to Guillaume Fournier, as a daughter of Guillaume Hébert. His wife was Hélène Desportes, already in this tree through her second marriage to Noël Morin."
+    confidence: P
+    sources: [tanguay-v1, dcb-desportes]
+conflicts:
+  - "The tree dates the marriage to 20 Nov 1651, when she would have been about 13."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZD8-1HD, tanguay-v1, dcb-desportes]

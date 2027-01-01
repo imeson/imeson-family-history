@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-friedrich-vogler-1673
+name: Johann Friedrich Vogler
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [fs-L4JM-6BY]
+death:
+  date: "1743"
+  confidence: P
+  sources: [fs-L4JM-6BY]
+parents:
+  father: philipp-jacob-vogler-1628
+  mother: anna-barbara-wolff-1640
+  confidence: P
+  sources: [fs-L4JM-6BY]
+spouses:
+  - person: anna-barbara-banschbacher-1673
+    marriage:
+      date: 23 Apr 1695
+      confidence: P
+      sources: [fs-L4T8-9RR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L4JM-6BY]

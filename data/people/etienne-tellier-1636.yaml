@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: etienne-tellier-1636
+name: Étienne Tellier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1636"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+spouses:
+  - person: genevieve-mazuret-1648
+    marriage:
+      date: "24 Jan 1661"
+      place: "Quebec City, Quebec"
+      confidence: P
+      sources: [gfan-695]
+notes: "Francogène gives Pîtres, Eure, France as his origin and names Jacques Tellier and Catherine Guillot as parents."
+sources: [nosorigines-ped-212427, gfan-695]

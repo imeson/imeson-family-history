@@ -14,7 +14,12 @@ death:
   place: Schwenningen, Württemberg
   confidence: P
   sources: [zimbelmann-klaiber]
+parents:
+  father: johannes-schorpp-1652
+  mother: maria-kaefer-1657
+  confidence: P
+  sources: [fs-MTC2-1DK]
 spouses:
   - person: johannes-klaiber-1694
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-klaiber]
+sources: [zimbelmann-klaiber, fs-MTC2-1DK]

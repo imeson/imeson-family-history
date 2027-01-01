@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christina-catharina-vogler-1729
+name: Christina Catharina (Vogler) Rudolph
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1729"
+  confidence: P
+  sources: [fs-K2YY-WP7]
+death:
+  date: "1796"
+  confidence: P
+  sources: [fs-K2YY-WP7]
+parents:
+  father: johann-andreas-vogler-1705
+  mother: anna-katharina-voegelein-1705
+  confidence: P
+  sources: [fs-K2YY-WP7]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K2YY-WP7]

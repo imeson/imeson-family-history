@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-fischer-1625
+name: Maria (Fischer) Lehmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1625"
+  confidence: P
+  sources: [fs-27S8-XXH]
+death:
+  date: "1684"
+  confidence: P
+  sources: [fs-27S8-XXH]
+parents:
+  father: wolf-fischer-1600
+  confidence: P
+  sources: [fs-27S8-XXH]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-27S8-XXH]

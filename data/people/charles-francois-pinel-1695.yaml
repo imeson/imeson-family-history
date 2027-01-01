@@ -12,8 +12,13 @@ death:
   date: "1760"
   confidence: P
   sources: [nosorigines-ped-poirier]
+parents:
+  father: francois-xavier-pinel-1664
+  mother: louise-constantineau-1670
+  confidence: P
+  sources: [nosorigines-ped-45464]
 spouses:
   - person: marie-anne-ouellet-1694
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-poirier]
+sources: [nosorigines-ped-poirier, nosorigines-ped-45464]

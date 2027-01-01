@@ -4,7 +4,21 @@ name: Maria Johanna (Koerner) Hauser
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1710"
+  confidence: P
+  sources: [fs-27SD-9QR]
+death:
+  date: "1771"
+  confidence: P
+  sources: [fs-27SD-9QR]
+parents:
+  father: hans-jacob-koerner-1679
+  mother: maria-johanna-bofinger-1680
+  confidence: P
+  sources: [fs-27SD-9QR]
 spouses:
   - person: abraham-friedrich-hauser
 sources:
   - zim-f89194
+  - fs-27SD-9QR

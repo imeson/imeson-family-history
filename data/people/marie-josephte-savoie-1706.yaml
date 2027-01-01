@@ -5,9 +5,9 @@ sex: F
 living: false
 confidence: P
 birth:
-  date: "1706"
+  date: "5 Oct 1706"
   confidence: P
-  sources: [nosorigines-ped-poirier]
+  sources: [nsa-164, gfan-85607]
 death:
   date: "1757"
   confidence: P
@@ -15,13 +15,12 @@ death:
 parents:
   father: germain-savoie-1654
   mother: marie-brault-1662
-  confidence: P
-  sources: [gfan-85607, ac-poirier-1727]
-open_questions:
-  - Check the parish registers against the published family reconstructions.
+  confidence: C
+  sources: [nsa-164, nsa-1633, gfan-85607, ac-poirier-1727]
 facts:
   - type: Baptism
-    text: "Francogène distinguishes a 5 October 1706 birth from a 7 October baptism at Port-Royal. The date of baptism also appears as her birth date in some compilations."
+    text: "Baptized at Port-Royal on 7 October 1706, two days after birth. The register names Germaine Savoye Le Jeune and Marguerite Terriot as godparents."
     confidence: P
-    sources: [gfan-85607]
-sources: [nosorigines-ped-poirier, gfan-85607, ac-poirier-1727]
+    sources: [nsa-164, gfan-85607]
+notes: "The 1706 baptism and 1727 marriage name the same parents. The bride was recorded as twenty, nine days after her apparent 21st birthday. Her brother Germain married Genevieve Babinot in 1709. Their daughter Marie Joseph, born in 1719, married Michel Dupuis in 1744."
+sources: [nosorigines-ped-poirier, gfan-85607, ac-poirier-1727, nsa-164, nsa-1633, nsa-1243, nsa-795, nsa-2695]

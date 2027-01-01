@@ -4,7 +4,26 @@ name: Alexander Ireland
 sex: M
 living: false
 confidence: U
+birth:
+  date: 29 Aug 1736
+  place: Forgan, Fife, Scotland
+  confidence: P
+  sources: [fs-L811-8RG]
+death:
+  date: 30 Mar 1812
+  place: Strathmiglo, Fife, Scotland
+  confidence: P
+  sources: [fs-L811-8RG]
+parents:
+  father: james-ireland-1715
+  mother: elspeth-young-1716
+  confidence: P
+  sources: [fs-L811-8RG]
 spouses:
   - person: isobel-young
+    marriage:
+      date: 20 Nov 1755
+      confidence: P
+      sources: [fs-L811-8RG]
 notes: "WeRelate: William (c.1764) was probably christened 3 Jun 1764 Forgan, parents Alexander Ireland and Isobel Young (compiler's own probably)."
-sources: [werelate-alexander-ireland]
+sources: [werelate-alexander-ireland, fs-L811-8RG]

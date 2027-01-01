@@ -4,7 +4,21 @@ name: Anna Maria (Mitschele) Ochner
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1733"
+  confidence: P
+  sources: [fs-L1TC-8JC]
+death:
+  date: "1791"
+  confidence: P
+  sources: [fs-L1TC-8JC]
+parents:
+  father: johann-georg-mitschele-1690
+  mother: maria-barbara-nofer-1689
+  confidence: P
+  sources: [fs-L1TC-8JC]
 spouses:
   - person: johannes-ochner
 sources:
   - zim-f73963
+  - fs-L1TC-8JC

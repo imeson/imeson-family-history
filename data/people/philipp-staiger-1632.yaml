@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: philipp-staiger-1632
+name: Philipp Staiger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1632"
+  confidence: P
+  sources: [fs-GY68-Z5V]
+death:
+  date: "1713"
+  confidence: P
+  sources: [fs-GY68-Z5V]
+parents:
+  father: stoffel-staiger-1595
+  confidence: P
+  sources: [fs-GY68-Z5V]
+spouses:
+  - person: margaretha-fiechter-1639
+    marriage:
+      date: 4 May 1657
+      place: Tennenbronn, Baden
+      confidence: P
+      sources: [fs-MXBT-R23]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GY68-Z5V]

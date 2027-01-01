@@ -1,0 +1,30 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-hebert-1575
+name: Louis Hébert
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1575"
+  place: Paris, France
+  confidence: P
+  sources: [dcb-hebert]
+death:
+  date: 25 Jan 1627
+  place: Québec
+  confidence: P
+  sources: [dcb-hebert]
+parents:
+  father: nicolas-hebert-paris
+  mother: jacqueline-pajot
+  confidence: P
+  sources: [dcb-hebert]
+spouses:
+  - person: marie-rollet
+    marriage:
+      date: 19 Feb 1601
+      place: Saint-Sulpice, Paris, France
+      confidence: P
+      sources: [dcb-hebert]
+notes: "Apothecary, king's attorney and the first farmer at Québec. From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-hebert]

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: barbara-elisabeth-schayfter-1676
+name: Barbara Elisabeth (Schayfter) Conrad
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1676"
+  confidence: P
+  sources: [fs-L5DK-YX2]
+death:
+  date: "1733"
+  confidence: P
+  sources: [fs-L5DK-YX2]
+parents:
+  father: johann-schayfter-1632
+  confidence: P
+  sources: [fs-L5DK-YX2]
+conflicts:
+  - "The tree dates the marriage to 12 Jan 1690, when she would have been about 14."
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5DK-YX2]

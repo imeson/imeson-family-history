@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-strohm-1657
+name: Jakob Strohm
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1657"
+  confidence: P
+  sources: [fs-LT5B-16K]
+death:
+  date: "1729"
+  confidence: P
+  sources: [fs-LT5B-16K]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LT5B-16K]

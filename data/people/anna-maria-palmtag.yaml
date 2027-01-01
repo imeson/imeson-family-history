@@ -4,7 +4,20 @@ name: Anna Maria (Palmtag) Lauffer
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1664"
+  confidence: P
+  sources: [fs-29WW-NGN]
+death:
+  date: "1729"
+  confidence: P
+  sources: [fs-29WW-NGN]
+parents:
+  father: christian-palmtag-1635
+  mother: anna-schlenker-1638
+  confidence: P
+  sources: [fs-29WW-NGN]
 spouses:
   - person: christian-lauffer-1664
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [schifferdecker-lauffer]
+sources: [schifferdecker-lauffer, fs-29WW-NGN]

@@ -14,5 +14,10 @@ death:
   place: Mönchweiler, Baden
   confidence: P
   sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+parents:
+  father: andreas-weisser-1707
+  mother: helena-burgbacher-1699
+  confidence: P
+  sources: [fs-K2QL-Z7Q]
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors, fs-K2QL-Z7Q]

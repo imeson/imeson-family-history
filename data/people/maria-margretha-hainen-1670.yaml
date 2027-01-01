@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-margretha-hainen-1670
+name: Maria Margretha (Hainen) Rudolph
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1670"
+  confidence: P
+  sources: [fs-KLQM-G3N]
+death:
+  date: "1728"
+  confidence: P
+  sources: [fs-KLQM-G3N]
+parents:
+  father: martin-hainen-1649
+  confidence: P
+  sources: [fs-KLQM-G3N]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KLQM-G3N]

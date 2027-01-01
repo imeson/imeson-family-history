@@ -12,8 +12,13 @@ death:
   date: "1759"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: jacques-nolin-1650
+  mother: francoise-chalifoux-1657
+  confidence: P
+  sources: [nosorigines-ped-30277]
 spouses:
   - person: therese-trudel-1694
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-30277]

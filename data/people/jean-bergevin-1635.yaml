@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-bergevin-1635
+name: Jean Bergevin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1635"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: mathurin-bergevin-1604
+  mother: marie-tesnier-1610
+  confidence: P
+  sources: [nosorigines-ped-212427, gfan-747, fo-bergevin]
+spouses:
+  - person: marie-piton-1651
+    marriage:
+      date: "26 Nov 1668"
+      place: "Notre-Dame de Québec, Quebec"
+      confidence: P
+      sources: [gfan-747, fo-bergevin, brassard-piton]
+death:
+  date: "2 Feb 1703"
+  confidence: P
+  sources: [gfan-747]
+notes: "Baptized 11 March 1635 at Saint-Jacques, Angers, France. The Québec marriage contract uses the spelling Bregevin."
+sources: [nosorigines-ped-212427, gfan-747, fo-bergevin, brassard-piton]

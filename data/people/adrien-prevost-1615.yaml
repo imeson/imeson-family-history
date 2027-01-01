@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: adrien-prevost-1615
+name: Adrien Prévost
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1615"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+spouses:
+  - person: marie-leblond-1620
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771167]

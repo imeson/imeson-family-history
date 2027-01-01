@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jerg-dietrich-koerner-1623
+name: Jerg Dietrich Körner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1623"
+  confidence: P
+  sources: [fs-LHQH-Q18]
+death:
+  date: "1692"
+  confidence: P
+  sources: [fs-LHQH-Q18]
+spouses:
+  - person: anna-barbara-schneider-1622
+    marriage:
+      date: 7 May 1644
+      confidence: P
+      sources: [fs-LW1M-CK2]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHQH-Q18]

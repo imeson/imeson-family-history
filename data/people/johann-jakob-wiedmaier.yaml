@@ -4,5 +4,25 @@ name: Johann Jakob Wiedmaier
 sex: M
 living: false
 confidence: P
+birth:
+  date: 16 Apr 1711
+  confidence: P
+  sources: [fs-27SD-96S]
+death:
+  date: 12 Jul 1761
+  confidence: P
+  sources: [fs-27SD-96S]
+parents:
+  father: hans-christoph-widmaier-1689
+  mother: christina-barbara-neuffer-1688
+  confidence: P
+  sources: [fs-27SD-96S]
+spouses:
+  - person: elisabeth-barbara-jauss-1711
+    marriage:
+      date: 17 Nov 1733
+      confidence: P
+      sources: [fs-LCR4-HTZ]
 sources:
   - zim-f89194
+  - fs-27SD-96S

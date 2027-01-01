@@ -12,8 +12,13 @@ death:
   date: "1771"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: pierre-lherault-1660
+  mother: marguerite-badeau-1673
+  confidence: P
+  sources: [nosorigines-ped-383832]
 spouses:
   - person: marie-dumont-1693
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-383832]

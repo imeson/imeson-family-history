@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: matts-andersson-borg-1727
+name: Matts Andersson Borg
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1727"
+  confidence: P
+  sources: [fs-LD3H-36Z]
+death:
+  date: "1798"
+  confidence: P
+  sources: [fs-LD3H-36Z]
+parents:
+  father: anders-johansson-borg-1697
+  mother: carin-hansdotter-1695
+  confidence: P
+  sources: [fs-LD3H-36Z]
+spouses:
+  - person: anna-eriksdotter-nikula-1727
+    marriage:
+      date: 6 Jun 1751
+      confidence: P
+      sources: [fs-LH84-4PY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LD3H-36Z]

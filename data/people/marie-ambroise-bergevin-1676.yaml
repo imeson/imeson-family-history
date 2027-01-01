@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-ambroise-bergevin-1676
+name: Marie-Ambroise (Bergevin) Falardeau
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1676"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: jean-bergevin-1635
+  mother: marie-piton-1651
+  confidence: P
+  sources: [nosorigines-ped-212427, gfan-6606, gfan-747]
+death:
+  date: "1 Oct 1758"
+  confidence: P
+  sources: [gfan-6606, gfan-747]
+notes: "Baptized 8 May 1676 in Québec and buried 2 October 1758 at Charlesbourg."
+sources: [nosorigines-ped-212427, gfan-6606, gfan-747]

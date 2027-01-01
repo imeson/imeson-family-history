@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-hauser-1688
+name: Daniel Hauser
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1688"
+  confidence: P
+  sources: [fs-LHNQ-ZDY]
+death:
+  date: "1729"
+  confidence: P
+  sources: [fs-LHNQ-ZDY]
+parents:
+  father: abraham-hauser-1639
+  mother: anna-dobler-1651
+  confidence: P
+  sources: [fs-LHNQ-ZDY]
+spouses:
+  - person: magdalena-catherina-hirnwurst-1689
+    marriage:
+      date: 20 Nov 1708
+      confidence: P
+      sources: [fs-27SD-97D]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHNQ-ZDY]

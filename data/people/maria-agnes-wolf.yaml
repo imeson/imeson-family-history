@@ -14,7 +14,12 @@ death:
   place: Marschalkenzimmern, Württemberg
   confidence: P
   sources: [zimbelmann-baesch]
+parents:
+  father: martin-wolf-1679
+  mother: anna-catharina-haffner-1684
+  confidence: P
+  sources: [fs-LC7J-4CT]
 open_questions:
   - "The same tree names her parents as Martin Wolf and Anna Catharina Haffner, without dates on the page read."
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
-sources: [zimbelmann-baesch]
+sources: [zimbelmann-baesch, fs-LC7J-4CT]

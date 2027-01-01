@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-schlenker-1615
+name: Hans Schlenker
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1615"
+  confidence: P
+  sources: [fs-G99J-QVZ]
+death:
+  date: "1654"
+  confidence: P
+  sources: [fs-G99J-QVZ]
+spouses:
+  - person: barbara-oetter-1610
+    marriage:
+      date: about 1630
+      confidence: P
+      sources: [fs-K2SY-NYJ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G99J-QVZ]

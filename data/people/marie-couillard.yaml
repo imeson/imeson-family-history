@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-couillard
+name: Marie (Couillard) Bissot
+sex: F
+living: false
+confidence: P
+parents:
+  father: guillaume-couillard-1591
+  mother: guillemette-hebert
+  confidence: P
+  sources: [dcb-bissot]
+notes: "Fifth child of Guillaume Couillard and Guillemette Hébert. From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-bissot]

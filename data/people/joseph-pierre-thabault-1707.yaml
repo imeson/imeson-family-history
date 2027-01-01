@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-pierre-thabault-1707
+name: Joseph Pierre Thabault
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1707"
+  confidence: P
+  sources: [fs-LHCZ-2G1]
+death:
+  date: "1795"
+  confidence: P
+  sources: [fs-LHCZ-2G1]
+parents:
+  father: pierre-thabault-1675
+  mother: catherine-brunet-1680
+  confidence: P
+  sources: [fs-LHCZ-2G1]
+spouses:
+  - person: marie-veronique-robillard-1727
+    marriage:
+      date: 8 Oct 1759
+      place: Sainte-Anne-de-Bellevue, Quebec
+      confidence: P
+      sources: [fs-LZDK-BRD]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LHCZ-2G1]

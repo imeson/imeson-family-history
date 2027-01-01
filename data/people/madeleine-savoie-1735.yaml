@@ -12,6 +12,11 @@ death:
   date: "1809"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: jean-baptiste-savoie-1715
+  mother: marie-anne-hache-1713
+  confidence: P
+  sources: [nosorigines-ped-38875]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-38875]

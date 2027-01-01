@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rosalie-simard-1680
+name: Rosalie (Simard) Caron
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1680"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+death:
+  date: "1714"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+parents:
+  father: noel-simard-1637
+  mother: madeleine-racine-1646
+  confidence: P
+  sources: [nosorigines-ped-418485]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-418485]

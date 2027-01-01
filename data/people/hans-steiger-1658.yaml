@@ -14,6 +14,11 @@ death:
   place: Tennenbronn, Baden
   confidence: P
   sources: [zimbelmann-steiger]
+parents:
+  father: philipp-staiger-1632
+  mother: margaretha-fiechter-1639
+  confidence: P
+  sources: [fs-MXBT-R23]
 spouses:
   - person: maria-lehmann-1665
     marriage:
@@ -22,4 +27,4 @@ spouses:
       confidence: P
       sources: [zimbelmann-steiger]
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-steiger]
+sources: [zimbelmann-steiger, fs-MXBT-R23]

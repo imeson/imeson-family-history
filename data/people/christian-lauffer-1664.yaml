@@ -14,6 +14,11 @@ death:
   place: Schwenningen, Württemberg
   confidence: P
   sources: [schifferdecker-lauffer]
+parents:
+  father: jacob-lauffer-1622
+  mother: anna-kaiser-1642
+  confidence: P
+  sources: [fs-KT72-15R]
 spouses:
   - person: anna-maria-palmtag
     marriage:
@@ -27,4 +32,4 @@ facts:
     confidence: P
     sources: [schifferdecker-lauffer]
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [schifferdecker-lauffer]
+sources: [schifferdecker-lauffer, fs-KT72-15R]

@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: mathias-larsson-1740
+name: Mathias Larsson
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1740"
+  confidence: P
+  sources: [fs-M8DF-PR6]
+death:
+  date: "1790"
+  confidence: P
+  sources: [fs-M8DF-PR6]
+parents:
+  father: lars-johansson-1711
+  mother: magdalena-nilsdotter-1718
+  confidence: P
+  sources: [fs-M8DF-PR6]
+spouses:
+  - person: lisa-mattsdotter-1738
+    marriage:
+      date: 15 Feb 1761
+      confidence: P
+      sources: [fs-GQH6-HKG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-M8DF-PR6]

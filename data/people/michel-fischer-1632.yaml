@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michel-fischer-1632
+name: Michel Fischer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1632"
+  confidence: P
+  sources: [fs-LH2G-8VW]
+death:
+  date: "1686"
+  confidence: P
+  sources: [fs-LH2G-8VW]
+parents:
+  father: jacob-fischer-1596
+  confidence: P
+  sources: [fs-LH2G-8VW]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LH2G-8VW]

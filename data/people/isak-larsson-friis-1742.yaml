@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: isak-larsson-friis-1742
+name: Isak Larsson Friis
+sex: M
+living: false
+confidence: P
+birth:
+  date: 28 May 1742
+  place: Hilli, Kaarlela, Finland
+  confidence: P
+  sources: [fs-GQH6-9SY]
+death:
+  date: 1 May 1779
+  confidence: P
+  sources: [fs-GQH6-9SY]
+parents:
+  father: lars-andersson-friis-1696
+  mother: maria-jakobsdotter-1706
+  confidence: P
+  sources: [fs-GQH6-9SY]
+spouses:
+  - person: maria-mattsdotter-borg-1756
+    marriage:
+      date: 5 Jul 1776
+      confidence: P
+      sources: [fs-L697-5WR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GQH6-9SY]

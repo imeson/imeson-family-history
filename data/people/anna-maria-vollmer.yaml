@@ -16,6 +16,11 @@ death:
   confidence: P
   sources:
     - zim-f27888
+parents:
+  father: johann-jacob-vollmer-1743
+  mother: elisabetha-margaretha-welcker-1746
+  confidence: P
+  sources: [fs-29CG-1DJ]
 spouses:
   - person: daniel-weissenburger
-sources: []
+sources: [fs-29CG-1DJ]

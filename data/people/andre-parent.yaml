@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: andre-parent
+name: André Parent
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: marie-coudray
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Named as a parent of Pierre Parent. Tanguay, vol. 1, under Parant."
+sources: [tanguay-v1]

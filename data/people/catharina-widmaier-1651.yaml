@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: catharina-widmaier-1651
+name: Catharina (Widmaier) Hirnwurst
+sex: F
+living: false
+confidence: P
+birth:
+  date: 5 Sep 1651
+  place: Sindelfingen, Württemberg
+  confidence: P
+  sources: [fs-LCL8-252]
+death:
+  date: 23 Jun 1734
+  confidence: P
+  sources: [fs-LCL8-252]
+parents:
+  father: caspar-widmaier-1601
+  mother: magdalena-buecheler-1628
+  confidence: P
+  sources: [fs-LCL8-252]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LCL8-252]

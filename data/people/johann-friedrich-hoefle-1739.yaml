@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-friedrich-hoefle-1739
+name: Johann Friedrich Höfle
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1739"
+  confidence: P
+  sources: [fs-L8B9-VMM]
+parents:
+  father: johann-georg-hoeffle-1707
+  mother: christina-kientsch-1700
+  confidence: P
+  sources: [fs-L8B9-VMM]
+spouses:
+  - person: dorothea-hecker-1739
+    marriage:
+      date: 25 Nov 1760
+      confidence: P
+      sources: [fs-MRRQ-W7M]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8B9-VMM]

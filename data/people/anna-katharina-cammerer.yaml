@@ -14,7 +14,12 @@ death:
   place: Mönchweiler, Baden
   confidence: P
   sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+parents:
+  father: martin-cammerer-1653
+  mother: margaretha-kern-1669
+  confidence: P
+  sources: [fs-K4X7-9RR]
 spouses:
   - person: christian-flaig-1702
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-martin-flaig, egf-flaig-ancestors]
+sources: [zimbelmann-martin-flaig, egf-flaig-ancestors, fs-K4X7-9RR]

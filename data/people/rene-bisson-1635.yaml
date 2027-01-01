@@ -17,6 +17,10 @@ burial:
   date: 21 Mar 1708
   confidence: P
   sources: [tanguay-v1]
+parents:
+  father: rene-bisson
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: anne-laisne
     marriage:
@@ -24,6 +28,11 @@ spouses:
       place: Charlesbourg, Quebec
       confidence: P
       sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Bisson, gives the parent as René Bisson. The mother's name could not be read reliably in the scanned text, so she is not linked."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Bisson. His first wife was Louise Valet. Marie-Anne is from the second marriage."

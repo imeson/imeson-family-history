@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-barbara-schneider-1622
+name: Anna Barbara (Schneider) Körner
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1622"
+  confidence: P
+  sources: [fs-L7JQ-9QF]
+death:
+  date: "1666"
+  confidence: P
+  sources: [fs-L7JQ-9QF]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L7JQ-9QF]

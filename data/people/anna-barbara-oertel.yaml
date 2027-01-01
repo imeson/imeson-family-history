@@ -4,7 +4,21 @@ name: Anna Barbara (Örtel) Weißenburger
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1716"
+  confidence: P
+  sources: [fs-KLX2-HT8]
+death:
+  date: "1746"
+  confidence: P
+  sources: [fs-KLX2-HT8]
+parents:
+  father: daniel-ertel-1682
+  mother: maria-catharina-hessert-1693
+  confidence: P
+  sources: [fs-KLX2-HT8]
 spouses:
   - person: johann-daniel-weissenburger
 sources:
   - zim-f27889
+  - fs-KLX2-HT8

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simon-savard-1655
+name: Simon Savard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1655"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: simon-savard-1623
+  mother: marie-hordouille-1621
+  confidence: P
+  sources: [nosorigines-ped-212427, gfan-5955, fo-savart-1655, gfan-tri581]
+spouses:
+  - person: francoise-tellier-1668
+    marriage:
+      date: "1681"
+      place: "Quebec"
+      confidence: P
+      sources: [gfan-5955, fo-savart-1655]
+death:
+  date: "23 Mar 1715"
+  confidence: P
+  sources: [gfan-5955]
+notes: "Baptized 10 March 1655 at Saints-Pierre-et-Paul, Montreuil, France. Francogène dates the Becquet contract to 27 October 1681. Fichier Origine uses that day for the Sillery marriage."
+sources: [nosorigines-ped-212427, gfan-5955, fo-savart-1655, gfan-tri581]

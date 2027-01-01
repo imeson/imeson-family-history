@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-thauvette-1761
+name: Daniel Thauvette
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1761"
+  confidence: P
+  sources: [fs-LZDK-YD3]
+death:
+  date: "1813"
+  confidence: P
+  sources: [fs-LZDK-YD3]
+parents:
+  father: michel-thauvette-1726
+  mother: marguerite-robert-1724
+  confidence: P
+  sources: [fs-LZDK-YD3]
+spouses:
+  - person: marie-veronique-thabault-1760
+    marriage:
+      date: 12 May 1783
+      place: Sainte-Geneviève, Montréal, Quebec
+      confidence: P
+      sources: [fs-PM5G-FT4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZDK-YD3]

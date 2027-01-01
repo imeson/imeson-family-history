@@ -10,4 +10,9 @@ birth:
 spouses:
   - person: marie-bourg
 notes: "In 1671 Vincent Brot, 40, and Marie Bourg, 26, had four children at Port-Royal. Their eldest listed child was Marie, aged nine."
-sources: [gfan-86123, acadia-1671]
+facts:
+  - type: Family
+    text: "The marriages of Jeanne Brau in 1714 and René Brau in 1715 independently identify both parents as Vincent Brau, deceased, and Marie Bourg."
+    confidence: P
+    sources: [nsa-1310, nsa-1317]
+sources: [gfan-86123, acadia-1671, nsa-1310, nsa-1317]

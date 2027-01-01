@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-brandstetter-1685
+name: Anna Maria (Brandstetter) Besch
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1685"
+  confidence: P
+  sources: [fs-KC5Y-FT7]
+death:
+  date: "1757"
+  confidence: P
+  sources: [fs-KC5Y-FT7]
+parents:
+  father: johannes-brandstetter-1662
+  mother: maria-schmid-1662
+  confidence: P
+  sources: [fs-KC5Y-FT7]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KC5Y-FT7]

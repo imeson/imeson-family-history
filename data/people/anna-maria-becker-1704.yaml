@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-maria-becker-1704
+name: Anna Maria (Becker) Kauder
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1704"
+  confidence: P
+  sources: [fs-L2JT-G59]
+death:
+  date: "1764"
+  confidence: P
+  sources: [fs-L2JT-G59]
+parents:
+  father: johann-valentin-becker-1672
+  confidence: P
+  sources: [fs-L2JT-G59]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2JT-G59]

@@ -12,6 +12,11 @@ death:
   date: "1775"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: simon-arcand-1663
+  mother: marie-anne-inard-1673
+  confidence: P
+  sources: [nosorigines-ped-107478]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-107478]

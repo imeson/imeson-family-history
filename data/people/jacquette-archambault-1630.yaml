@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacquette-archambault-1630
+name: Jacquette (Archambault) Chalifour
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1630"
+  confidence: P
+  sources: [nosorigines-ped-383832]
+death:
+  date: "1700"
+  confidence: P
+  sources: [nosorigines-ped-383832]
+parents:
+  father: jacques-archambault-1605
+  mother: francoise-tourault-1599
+  confidence: P
+  sources: [nosorigines-ped-30277]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-383832, nosorigines-ped-30277]

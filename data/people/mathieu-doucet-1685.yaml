@@ -8,8 +8,13 @@ birth:
   date: "1685"
   confidence: P
   sources: [nosorigines-ped-thibodeau]
+parents:
+  father: pierre-doucet-1621
+  mother: henriette-pelletret-1641
+  confidence: P
+  sources: [nosorigines-ped-110973]
 spouses:
   - person: anne-laure-1687
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-thibodeau]
+sources: [nosorigines-ped-thibodeau, nosorigines-ped-110973]

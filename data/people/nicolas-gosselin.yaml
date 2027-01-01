@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nicolas-gosselin
+name: Nicolas Gosselin
+sex: M
+living: false
+confidence: P
+parents:
+  father: francois-gosselin
+  confidence: P
+  sources: [fo-gosselin]
+spouses:
+  - person: marguerite-dubreal
+facts:
+  - type: Parentage
+    text: "Fichier Origine's record for his son Gabriel names François Gosselin and a wife surnamed LeCarpentier, whose first name is unclear, as the paternal grandparents."
+    confidence: P
+    sources: [fo-gosselin]
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Gabriel Gosselin. Fichier Origine's record for Gabriel Gosselin."
+sources: [fo-gosselin]

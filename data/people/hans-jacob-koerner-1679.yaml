@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-jacob-koerner-1679
+name: Hans Jacob Körner
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1679"
+  confidence: P
+  sources: [fs-27SD-943]
+death:
+  date: "1761"
+  confidence: P
+  sources: [fs-27SD-943]
+parents:
+  father: joerg-dietrich-koerner-1653
+  mother: anna-katharina-majer-1657
+  confidence: P
+  sources: [fs-27SD-943]
+spouses:
+  - person: maria-johanna-bofinger-1680
+    marriage:
+      date: "1701"
+      confidence: P
+      sources: [fs-27SD-9QR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-27SD-943]

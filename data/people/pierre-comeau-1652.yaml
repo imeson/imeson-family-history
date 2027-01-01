@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-comeau-1652
+name: Pierre Comeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1652"
+  confidence: P
+  sources: [nosorigines-ped-110972]
+death:
+  date: "1730"
+  confidence: P
+  sources: [nosorigines-ped-110972]
+parents:
+  father: pierre-comeau-1598
+  mother: rose-baillon-1631
+  confidence: P
+  sources: [nosorigines-ped-110972]
+spouses:
+  - person: jeanne-bourg-1659
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-110972]

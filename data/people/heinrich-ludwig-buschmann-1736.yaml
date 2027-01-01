@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: heinrich-ludwig-buschmann-1736
+name: Heinrich Ludwig Buschmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1736"
+  confidence: P
+  sources: [fs-L2NH-6X7]
+death:
+  date: "1806"
+  confidence: P
+  sources: [fs-L2NH-6X7]
+spouses:
+  - person: marie-catharine-holwede-1731
+    marriage:
+      date: 3 Dec 1755
+      place: Levern, Westphalia
+      confidence: P
+      sources: [fs-L2NH-6X7]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2NH-6X7]

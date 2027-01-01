@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: dorothea-hecker-1739
+name: Dorothea (Hecker) Höfle
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1739"
+  confidence: P
+  sources: [fs-L8B9-JT4]
+parents:
+  father: hans-balthas-hecker-1701
+  confidence: P
+  sources: [fs-L8B9-JT4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8B9-JT4]

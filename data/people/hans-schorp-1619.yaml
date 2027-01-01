@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-schorp-1619
+name: Hans Schorp
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1619"
+  confidence: P
+  sources: [fs-LZHL-J9N]
+death:
+  date: "1691"
+  confidence: P
+  sources: [fs-LZHL-J9N]
+spouses:
+  - person: maria-link-1625
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZHL-J9N]

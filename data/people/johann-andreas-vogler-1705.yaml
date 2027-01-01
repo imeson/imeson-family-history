@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-andreas-vogler-1705
+name: Johann Andreas Vogler
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1705"
+  confidence: P
+  sources: [fs-L4T8-9RR]
+death:
+  date: "1783"
+  confidence: P
+  sources: [fs-L4T8-9RR]
+parents:
+  father: johann-friedrich-vogler-1673
+  mother: anna-barbara-banschbacher-1673
+  confidence: P
+  sources: [fs-L4T8-9RR]
+spouses:
+  - person: anna-katharina-voegelein-1705
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L4T8-9RR]

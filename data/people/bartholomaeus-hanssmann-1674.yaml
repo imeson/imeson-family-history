@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: bartholomaeus-hanssmann-1674
+name: Bartholomäus Hanssmann
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1674"
+  confidence: P
+  sources: [fs-K84Y-NTZ]
+death:
+  date: "1751"
+  confidence: P
+  sources: [fs-K84Y-NTZ]
+parents:
+  father: jacob-hanssmann-1649
+  mother: barbara-weisser-1650
+  confidence: P
+  sources: [fs-K84Y-NTZ]
+spouses:
+  - person: anna-barbara-strohm-1684
+    marriage:
+      date: 18 Jan 1705
+      confidence: P
+      sources: [fs-KZ4L-5XB]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K84Y-NTZ]

@@ -12,8 +12,13 @@ death:
   date: "1741"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: pierre-elie-1676
+  mother: marie-rosalie-pepin-1684
+  confidence: P
+  sources: [nosorigines-ped-471258]
 spouses:
   - person: louise-lefebvre-1706
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-471258]

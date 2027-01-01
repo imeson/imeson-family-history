@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francois-thibault-1647
+name: François Thibault
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+death:
+  date: "1724"
+  confidence: P
+  sources: [nosorigines-ped-206609]
+parents:
+  father: louis-thibault-1613
+  mother: renee-gauthier-1621
+  confidence: P
+  sources: [nosorigines-ped-206609]
+spouses:
+  - person: elisabeth-agnes-lefebvre-1655
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-206609]

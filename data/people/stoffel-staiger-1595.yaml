@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: stoffel-staiger-1595
+name: Stoffel Staiger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1595"
+  confidence: P
+  sources: [fs-KHWN-CRM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KHWN-CRM]

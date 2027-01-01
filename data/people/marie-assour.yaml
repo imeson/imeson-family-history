@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-assour
+name: Marie (Assour) Bissot
+sex: F
+living: false
+confidence: P
+notes: "From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-bissot]

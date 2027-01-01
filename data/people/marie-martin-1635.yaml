@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-martin-1635
+name: Marie (Martin) Cloutier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1635"
+  confidence: P
+  sources: [nosorigines-ped-30268]
+death:
+  date: "1699"
+  confidence: P
+  sources: [nosorigines-ped-30268]
+parents:
+  father: abraham-martin-1589
+  mother: marguerite-langlois-1602
+  confidence: P
+  sources: [nosorigines-ped-1174]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30268, nosorigines-ped-1174]

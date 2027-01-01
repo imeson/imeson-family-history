@@ -12,6 +12,11 @@ death:
   date: "1743"
   confidence: P
   sources: [nosorigines-ped-garon]
+parents:
+  father: jacques-menard-1653
+  mother: marie-madeleine-royer-1662
+  confidence: P
+  sources: [nosorigines-ped-35681]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-garon]
+sources: [nosorigines-ped-garon, nosorigines-ped-35681]

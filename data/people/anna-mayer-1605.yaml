@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-mayer-1605
+name: Anna (Mayer) Grumm
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1605"
+  confidence: P
+  sources: [fs-GVRF-6J5]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GVRF-6J5]

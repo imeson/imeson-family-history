@@ -8,7 +8,12 @@ birth:
   date: "1626"
   confidence: P
   sources: [tanguay-v1]
+parents:
+  father: thomas-goulet-1593
+  mother: marie-chalumel-1600
+  confidence: P
+  sources: [nosorigines-ped-30277]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Letartre."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-30277]

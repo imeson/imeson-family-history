@@ -4,7 +4,11 @@ name: Françoise (Penigaud) Blais
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1614"
+  confidence: P
+  sources: [nosorigines-ped-471251]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Blais."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-471251]

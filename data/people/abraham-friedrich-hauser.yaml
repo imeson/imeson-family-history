@@ -4,7 +4,25 @@ name: Abraham Friedrich Hauser
 sex: M
 living: false
 confidence: P
+birth:
+  date: 11 Jul 1710
+  confidence: P
+  sources: [fs-27SD-97D]
+death:
+  date: "1752"
+  confidence: P
+  sources: [fs-27SD-97D]
+parents:
+  father: daniel-hauser-1688
+  mother: magdalena-catherina-hirnwurst-1689
+  confidence: P
+  sources: [fs-27SD-97D]
 spouses:
   - person: maria-johanna-koerner
+    marriage:
+      date: 13 Jul 1734
+      confidence: P
+      sources: [fs-27SD-97D]
 sources:
   - zim-f89194
+  - fs-27SD-97D

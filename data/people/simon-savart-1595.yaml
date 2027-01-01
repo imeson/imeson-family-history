@@ -1,0 +1,19 @@
+id: simon-savart-1595
+name: "Simon Savart"
+sex: M
+living: false
+confidence: P
+parents:
+  father: jehan-savart
+  mother: marguerite-thubye
+  confidence: P
+  sources: [fo-savart-1623, pq-savart-1595]
+spouses:
+  - person: marguerite-vinante
+birth:
+  date: "3 Feb 1595"
+  place: "Montreuil, France"
+  confidence: P
+  sources: [fo-savart-1623, pq-savart-1595]
+notes: "Baptized the following day according to Fichier Origine. The later union with Diane Certel belongs to this Simon."
+sources: [fo-savart-1623, pq-savart-1595]

@@ -1,0 +1,10 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-grand
+name: Marie (Grand) Marceau
+sex: F
+living: false
+confidence: P
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Named as a parent of François Marceau. Tanguay, vol. 1, under Marceau."
+sources: [tanguay-v1]

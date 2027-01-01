@@ -1,0 +1,18 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-tiers-1615
+name: Antoine Tiers
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1615"
+  confidence: P
+  sources: [fs-G8FF-8MW]
+death:
+  date: "1669"
+  confidence: P
+  sources: [fs-G8FF-8MW]
+spouses:
+  - person: francoise-lavigne-1620
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G8FF-8MW]

@@ -18,6 +18,11 @@ death:
   confidence: P
   sources:
     - eb-scattered
+parents:
+  father: jacques-tiers-1635
+  mother: suzanne-puy-1640
+  confidence: P
+  sources: [fs-93FC-F9Q]
 spouses:
   - person: blaise-bellon-serre
 facts:
@@ -47,3 +52,4 @@ notes: Birth year and place remain P (Sorensen only; the book gives neither). Pa
 sources:
   - refuge-huguenot
   - eb-scattered
+  - fs-93FC-F9Q

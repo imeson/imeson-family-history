@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: christian-burgbacher-1651
+name: Christian Burgbacher
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [fs-L1K5-4R1]
+death:
+  date: "1710"
+  confidence: P
+  sources: [fs-L1K5-4R1]
+parents:
+  father: elias-burgbacher-1628
+  mother: barbara-miller-1630
+  confidence: P
+  sources: [fs-L1K5-4R1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L1K5-4R1]

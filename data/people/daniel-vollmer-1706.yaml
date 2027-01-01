@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: daniel-vollmer-1706
+name: Daniel Vollmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1706"
+  confidence: P
+  sources: [fs-G78Q-T7P]
+death:
+  date: "1746"
+  confidence: P
+  sources: [fs-G78Q-T7P]
+parents:
+  father: jacob-johann-vollmer-1657
+  mother: margarete-koster
+  confidence: P
+  sources: [fs-G78Q-T7P]
+spouses:
+  - person: maria-elisabetha-becker-1712
+    marriage:
+      date: 18 Apr 1735
+      confidence: P
+      sources: [fs-L9PC-9NC]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G78Q-T7P]

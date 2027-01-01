@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-paradis-1644
+name: Guillaume Paradis
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1644"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+death:
+  date: "1716"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+parents:
+  father: pierre-paradis-1604
+  mother: barbe-guyon-1617
+  confidence: P
+  sources: [nosorigines-ped-30278]
+spouses:
+  - person: genevieve-milloir-1654
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30278]

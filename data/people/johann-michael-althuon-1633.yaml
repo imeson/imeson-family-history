@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-michael-althuon-1633
+name: Johann Michael Althuon
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1633"
+  confidence: P
+  sources: [fs-LWMH-YV7]
+death:
+  date: "1679"
+  confidence: P
+  sources: [fs-LWMH-YV7]
+spouses:
+  - person: eva-jos-1630
+    marriage:
+      date: 27 Feb 1655
+      confidence: P
+      sources: [fs-LWMH-YZH]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LWMH-YV7]

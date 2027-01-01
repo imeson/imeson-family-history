@@ -16,5 +16,10 @@ death:
   place: Mönchweiler, Baden
   confidence: P
   sources: [zimbelmann-jakob-flaig]
+parents:
+  father: jacob-jaeckle-1671
+  mother: maria-schmidt-1665
+  confidence: P
+  sources: [fs-27S8-VMP]
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors, fs-27S8-VMP]

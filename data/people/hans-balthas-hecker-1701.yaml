@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-balthas-hecker-1701
+name: Hans Balthas Hecker
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1701"
+  confidence: P
+  sources: [fs-L8B9-JK4]
+parents:
+  father: johann-georg-hecker-1673
+  mother: anna-catharina-kunckle-1673
+  confidence: P
+  sources: [fs-L8B9-JK4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8B9-JK4]

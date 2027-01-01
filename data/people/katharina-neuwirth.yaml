@@ -4,7 +4,22 @@ name: Katharina Margaretha Barbara (Neuwirth) Rudolph
 sex: F
 living: false
 confidence: P
+birth:
+  date: 12 Apr 1764
+  place: Neckarbischofsheim, Baden
+  confidence: P
+  sources: [fs-GS6L-B1M]
+death:
+  date: 12 Sep 1843
+  confidence: P
+  sources: [fs-GS6L-B1M]
+parents:
+  father: christian-ludwig-neuwirth-1788
+  mother: jacobina-schmidt
+  confidence: P
+  sources: [fs-GS6L-B1M]
 spouses:
   - person: georg-michael-rudolph
 sources:
   - zim-f75165
+  - fs-GS6L-B1M

@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-doucet-1621
+name: Pierre Doucet
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1621"
+  confidence: P
+  sources: [nosorigines-ped-110973]
+death:
+  date: "1713"
+  confidence: P
+  sources: [nosorigines-ped-110973]
+parents:
+  father: germain-doucet-1595
+  confidence: P
+  sources: [nosorigines-ped-110973]
+spouses:
+  - person: henriette-pelletret-1641
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-110973]

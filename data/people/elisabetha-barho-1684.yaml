@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elisabetha-barho-1684
+name: Elisabetha (Barho) Neipp
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1684"
+  confidence: P
+  sources: [fs-L4HD-5RP]
+death:
+  date: "1748"
+  confidence: P
+  sources: [fs-L4HD-5RP]
+parents:
+  father: hans-barrho-1645
+  mother: anna-catharina-irion-1650
+  confidence: P
+  sources: [fs-L4HD-5RP]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L4HD-5RP]

@@ -9,6 +9,11 @@ birth:
   confidence: P
   sources:
     - zim-f27889
+parents:
+  father: hieronymus-kauder-1703
+  mother: anna-maria-becker-1704
+  confidence: P
+  sources: [fs-2DXT-8J4]
 spouses:
   - person: johann-valentin-weissenburger
-sources: []
+sources: [fs-2DXT-8J4]

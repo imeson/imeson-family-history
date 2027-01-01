@@ -9,6 +9,10 @@ birth:
   place: Heselbach, Württemberg
   confidence: P
   sources: [schwarzwald-emigrants]
+death:
+  date: "1810"
+  confidence: P
+  sources: [fs-LHVJ-B58]
 parents:
   father: johannes-finkbeiner-1727
   mother: agnes-lutz-1728
@@ -16,10 +20,15 @@ parents:
   sources: [egf-finkbeiner-ancestors]
 spouses:
   - person: anna-hartmann-1758
+    marriage:
+      date: 18 May 1784
+      place: Röt, Württemberg
+      confidence: P
+      sources: [fs-LHVJ-B58]
 facts:
   - type: Emigration
     text: "Left for Brzeznica in Prussian Poland in 1803 with a household of seven."
     confidence: P
     sources: [schwarzwald-emigrants]
 notes: "From published compilations; not checked against the church registers."
-sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors]
+sources: [schwarzwald-emigrants, egf-finkbeiner-ancestors, fs-LHVJ-B58]

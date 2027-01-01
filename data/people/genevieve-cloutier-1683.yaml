@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: genevieve-cloutier-1683
+name: Geneviève (Cloutier) Barrette
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1683"
+  confidence: P
+  sources: [nosorigines-ped-30268]
+death:
+  date: "1740"
+  confidence: P
+  sources: [nosorigines-ped-30268]
+parents:
+  father: jean-cloutier-1652
+  mother: louise-belanger-1657
+  confidence: P
+  sources: [nosorigines-ped-30268]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30268]

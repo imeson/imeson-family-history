@@ -1,0 +1,22 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-jerg-nofer-1643
+name: Hans Jerg Nofer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1643"
+  confidence: P
+  sources: [fs-LZ8S-WGY]
+death:
+  date: "1712"
+  confidence: P
+  sources: [fs-LZ8S-WGY]
+spouses:
+  - person: anna-katharina-kunz-1643
+    marriage:
+      date: 20 Apr 1667
+      confidence: P
+      sources: [fs-LRBV-YNJ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZ8S-WGY]

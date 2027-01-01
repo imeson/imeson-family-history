@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-madeleine-enard-1667
+name: Marie Madeleine (Énard) Robert
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1667"
+  confidence: P
+  sources: [fs-LRLM-VNT]
+death:
+  date: "1706"
+  confidence: P
+  sources: [fs-LRLM-VNT]
+parents:
+  father: simeon-enard-1645
+  mother: marie-loubier-1646
+  confidence: P
+  sources: [fs-LRLM-VNT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LRLM-VNT]

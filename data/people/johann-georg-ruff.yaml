@@ -4,7 +4,26 @@ name: Johann Georg Ruff
 sex: M
 living: false
 confidence: P
+birth:
+  date: 30 Jun 1734
+  confidence: P
+  sources: [fs-L2R7-BM1]
+death:
+  date: 29 Nov 1804
+  confidence: P
+  sources: [fs-L2R7-BM1]
+parents:
+  father: johann-georg-ruof-1685
+  mother: agnes-waltz-1687
+  confidence: P
+  sources: [fs-L2R7-BM1]
 spouses:
   - person: catharina-sinn
+    marriage:
+      date: 30 Jul 1755
+      place: Dobel, Württemberg
+      confidence: P
+      sources: [fs-L2R7-BM1]
 sources:
   - zim-f73963
+  - fs-L2R7-BM1

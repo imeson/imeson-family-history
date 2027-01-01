@@ -7,5 +7,9 @@ birth:
   date: "about 1625"
   confidence: P
   sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+death:
+  date: "1707"
+  confidence: P
+  sources: [nosorigines-ped-38875]
 notes: "The 1671 transcription uses Marie Judith. The 1686 census and family reconstruction use Marguerite."
-sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas, nosorigines-ped-38875]

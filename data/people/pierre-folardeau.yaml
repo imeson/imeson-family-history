@@ -1,0 +1,8 @@
+id: pierre-folardeau
+name: "Pierre Folardeau"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: jeanne-cousteau
+sources: [gfan-6606, fo-falardeau]

@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-dabancourt
+name: Marie (d'Abancourt) Jolliet
+sex: F
+living: false
+confidence: P
+notes: "Mother of the explorer Louis Jolliet. From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-jolliet]

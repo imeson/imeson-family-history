@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-bernhard-duerrwaechter-1682
+name: Johann Bernhard Dürrwächter
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1682"
+  confidence: P
+  sources: [fs-LT89-KCM]
+death:
+  date: "1716"
+  confidence: P
+  sources: [fs-LT89-KCM]
+parents:
+  father: hanns-duerrwaechter-1654
+  mother: anna-barbara-rubens-1655
+  confidence: P
+  sources: [fs-LT89-KCM]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LT89-KCM]

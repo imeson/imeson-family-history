@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-nolin-1650
+name: Jacques Nolin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1650"
+  place: Saint-Jean-du-Perrot, La Rochelle, France
+  confidence: P
+  sources: [nosorigines-ped-30277, tanguay-v1]
+death:
+  date: "1729"
+  confidence: P
+  sources: [nosorigines-ped-30277]
+parents:
+  father: jacques-nolin
+  mother: marguerite-gaillard
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: francoise-chalifoux-1657
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Nolin, gives the parents as Jacques Nolin and Marguerite Gaillard, of Saint-Jean-du-Perrot, La Rochelle."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30277, tanguay-v1]

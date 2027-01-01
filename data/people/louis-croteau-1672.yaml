@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-croteau-1672
+name: Louis Croteau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1672"
+  confidence: P
+  sources: [fs-LV7G-5JV]
+death:
+  date: "1747"
+  confidence: P
+  sources: [fs-LV7G-5JV]
+parents:
+  father: vincent-croteau-1647
+  mother: jeanne-godequin-1648
+  confidence: P
+  sources: [fs-LV7G-5JV]
+spouses:
+  - person: marie-louise-bordeleau-1676
+    marriage:
+      date: 22 Nov 1695
+      place: Neuville, Quebec
+      confidence: P
+      sources: [fs-L6Q3-JBZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LV7G-5JV]

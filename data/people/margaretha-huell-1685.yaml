@@ -1,0 +1,20 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: margaretha-huell-1685
+name: Margaretha (Hüll) Weißenburger
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1685"
+  confidence: P
+  sources: [fs-KH4K-N3V]
+death:
+  date: "1743"
+  confidence: P
+  sources: [fs-KH4K-N3V]
+parents:
+  father: johann-georg-huell-1649
+  confidence: P
+  sources: [fs-KH4K-N3V]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KH4K-N3V]

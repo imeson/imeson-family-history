@@ -13,7 +13,12 @@ death:
   date: 23 Jul 1772
   confidence: P
   sources: [zimbelmann-neipp]
+parents:
+  father: bartholomaeus-hanssmann-1674
+  mother: anna-barbara-strohm-1684
+  confidence: P
+  sources: [fs-KZ4L-5XB]
 spouses:
   - person: michael-neipp-1722
 notes: "From published compilations; not checked against the church registers. One source only."
-sources: [zimbelmann-neipp]
+sources: [zimbelmann-neipp, fs-KZ4L-5XB]

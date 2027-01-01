@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marguerite-martin-1624
+name: Marguerite (Martin) Racine
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1624"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+death:
+  date: "1679"
+  confidence: P
+  sources: [nosorigines-ped-418485]
+parents:
+  father: abraham-martin-1589
+  mother: marguerite-langlois-1602
+  confidence: P
+  sources: [dcb-martin]
+notes: "Daughter of Abraham Martin. She married Étienne Racine in 1638 (Dictionary of Canadian Biography). From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-418485, dcb-martin]

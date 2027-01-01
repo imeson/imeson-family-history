@@ -12,6 +12,11 @@ death:
   date: "1744"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: jean-roy-1670
+  mother: marie-therese-jobin-1672
+  confidence: P
+  sources: [nosorigines-ped-740374]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-740374]

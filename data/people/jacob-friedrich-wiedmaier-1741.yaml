@@ -17,6 +17,7 @@ death:
     - zim-f89194
 parents:
   father: johann-jakob-wiedmaier
+  mother: elisabeth-barbara-jauss-1711
   confidence: P
 spouses:
   - person: maria-johanna-hauser
@@ -26,4 +27,4 @@ spouses:
       confidence: P
       sources:
         - zim-f89194
-sources: []
+sources: [fs-LCR4-HTZ]

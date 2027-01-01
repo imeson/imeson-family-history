@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-mathieu-larocque-1739
+name: Joseph Mathieu Larocque
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1739"
+  confidence: P
+  sources: [fs-L5T5-ZMW]
+death:
+  date: "1813"
+  confidence: P
+  sources: [fs-L5T5-ZMW]
+parents:
+  father: louis-larocque-1684
+  mother: marie-madeleine-francoise-sabourin-1699
+  confidence: P
+  sources: [fs-L5T5-ZMW]
+spouses:
+  - person: marie-josephte-sauve-1745
+    marriage:
+      date: 20 Feb 1764
+      place: Sainte-Anne-de-Bellevue, Quebec
+      confidence: P
+      sources: [fs-LZDV-1GR]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L5T5-ZMW]

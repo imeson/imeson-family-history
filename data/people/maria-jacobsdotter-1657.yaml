@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-jacobsdotter-1657
+name: Maria (Jacobsdotter) Stor Tarvonen
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1657"
+  confidence: P
+  sources: [fs-4HL6-4LK]
+death:
+  date: "1741"
+  confidence: P
+  sources: [fs-4HL6-4LK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-4HL6-4LK]

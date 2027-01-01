@@ -14,7 +14,12 @@ death:
   place: Tuttlingen, Württemberg
   confidence: P
   sources: [zimbelmann-christian-irion]
+parents:
+  father: martin-grumm-1600
+  mother: anna-mayer-1605
+  confidence: P
+  sources: [fs-L15J-FRL]
 spouses:
   - person: christian-irion-1628
 notes: "From published compilations; not checked against the church registers."
-sources: [zimbelmann-christian-irion, malo-irion]
+sources: [zimbelmann-christian-irion, malo-irion, fs-L15J-FRL]

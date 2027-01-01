@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-melchior-bofinger-1600
+name: Hans Melchior Bofinger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1600"
+  confidence: P
+  sources: [fs-GFJT-QBL]
+spouses:
+  - person: sabina-kuemer-1615
+    marriage:
+      date: "1637"
+      place: Feuerbach, Württemberg
+      confidence: P
+      sources: [fs-KLG3-H3C]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GFJT-QBL]

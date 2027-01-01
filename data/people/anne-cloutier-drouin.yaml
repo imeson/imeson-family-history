@@ -4,6 +4,10 @@ name: Anne (Cloutier) Drouin
 sex: F
 living: false
 confidence: P
+birth:
+  date: "1626"
+  confidence: P
+  sources: [nosorigines-ped-35681]
 death:
   date: "1648"
   confidence: P
@@ -19,4 +23,4 @@ parents:
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Drouin, p. 201."
-sources: [tanguay-v1]
+sources: [tanguay-v1, nosorigines-ped-35681]

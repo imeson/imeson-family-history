@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anders-hansson-haermaelae-1764
+name: Anders Hansson Härmälä
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1764"
+  confidence: P
+  sources: [fs-GQH6-9KC]
+death:
+  date: "1830"
+  confidence: P
+  sources: [fs-GQH6-9KC]
+parents:
+  father: hans-hansson-haermaelae-1740
+  mother: anna-catharina-larsdotter-friis-1744
+  confidence: P
+  sources: [fs-GQH6-9KC]
+spouses:
+  - person: maria-mattsdotter-valkama-1761
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GQH6-9KC]

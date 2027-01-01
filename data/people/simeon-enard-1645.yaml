@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: simeon-enard-1645
+name: Siméon Énard
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1645"
+  confidence: P
+  sources: [fs-G36V-PCL]
+death:
+  date: "1676"
+  confidence: P
+  sources: [fs-G36V-PCL]
+spouses:
+  - person: marie-loubier-1646
+    marriage:
+      date: 20 Jun 1666
+      place: La Rochelle, France
+      confidence: P
+      sources: [fs-LRLM-VNT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G36V-PCL]

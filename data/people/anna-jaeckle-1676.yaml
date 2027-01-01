@@ -14,7 +14,10 @@ death:
   place: Sulgen, Württemberg
   confidence: P
   sources: [zimbelmann-woessner-parents]
-open_questions:
-  - "The same tree names her parents as Jakob Jäckle and Maria Rehberger."
-notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
-sources: [zimbelmann-woessner-parents]
+parents:
+  father: jakob-jaeckle-1647
+  mother: maria-rehberger-1641
+  confidence: P
+  sources: [fs-M4LB-JV2]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. The Zimbelmann tree and the FamilySearch tree name the same parents."
+sources: [zimbelmann-woessner-parents, fs-M4LB-JV2]

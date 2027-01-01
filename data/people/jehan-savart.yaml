@@ -1,0 +1,9 @@
+id: jehan-savart
+name: "Jehan Savart"
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: marguerite-thubye
+notes: "Cartwright. Fichier Origine names an earlier Jehan Savard and Guillemette Greneuse as his parents and cites a will dated 13 February 1565 for the elder Jehan, a soldier at Vincennes. Verify the will before extending this link."
+sources: [fo-savart-1623, pq-savart-1595]

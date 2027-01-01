@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: michel-thauvette-1726
+name: Michel Thauvette
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1726"
+  confidence: P
+  sources: [fs-LZD2-BXF]
+death:
+  date: "1793"
+  confidence: P
+  sources: [fs-LZD2-BXF]
+spouses:
+  - person: marguerite-robert-1724
+    marriage:
+      date: 23 May 1756
+      place: Cap-de-la-Madeleine, Quebec
+      confidence: P
+      sources: [fs-LZDK-YD3]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZD2-BXF]

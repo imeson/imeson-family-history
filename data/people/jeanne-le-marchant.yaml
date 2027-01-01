@@ -1,0 +1,8 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeanne-le-marchant
+name: Jeanne (Le Marchant) Leneuf
+sex: F
+living: false
+confidence: P
+notes: "From the Dictionary of Canadian Biography. The original records were not checked."
+sources: [dcb-leneuf]

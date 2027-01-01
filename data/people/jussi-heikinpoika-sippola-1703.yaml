@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jussi-heikinpoika-sippola-1703
+name: Jussi Heikinpoika Sippola
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1703"
+  confidence: P
+  sources: [fs-GS9D-L6C]
+death:
+  date: "1745"
+  confidence: P
+  sources: [fs-GS9D-L6C]
+parents:
+  father: heikki-juhonpoika-sippola-1678
+  mother: susanna-gustavsdotter-1684
+  confidence: P
+  sources: [fs-GS9D-L6C]
+spouses:
+  - person: maria-yrjoentytaer-1701
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GS9D-L6C]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: agatha-huss-1704
+name: Agatha (Huss) Stoll
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1704"
+  confidence: P
+  sources: [fs-KZ74-K2L]
+death:
+  date: "1786"
+  confidence: P
+  sources: [fs-KZ74-K2L]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KZ74-K2L]

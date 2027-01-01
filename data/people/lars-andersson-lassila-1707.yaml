@@ -1,0 +1,27 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: lars-andersson-lassila-1707
+name: Lars Andersson Lassila
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1707"
+  confidence: P
+  sources: [fs-LZKL-418]
+death:
+  date: "1789"
+  confidence: P
+  sources: [fs-LZKL-418]
+parents:
+  father: anders-henricsson-koppar-lassila-1678
+  mother: lisa-henrichsdotter-1668
+  confidence: P
+  sources: [fs-LZKL-418]
+spouses:
+  - person: margeta-josephsdotter-pellinen-1709
+    marriage:
+      date: 16 Nov 1729
+      confidence: P
+      sources: [fs-LZVV-9VT]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZKL-418]

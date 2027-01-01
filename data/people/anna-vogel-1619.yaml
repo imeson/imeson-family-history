@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-vogel-1619
+name: Anna (Vogel) Widmer
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1619"
+  confidence: P
+  sources: [fs-9MWD-T1F]
+death:
+  date: "1686"
+  confidence: P
+  sources: [fs-9MWD-T1F]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9MWD-T1F]

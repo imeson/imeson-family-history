@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: william-lees-1679
+name: William Lees
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1679"
+  confidence: P
+  sources: [fs-G18S-27Z]
+spouses:
+  - person: agnes-russell-1685
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G18S-27Z]

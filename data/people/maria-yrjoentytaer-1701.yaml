@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-yrjoentytaer-1701
+name: Maria (Yrjöntytär) Sippola
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1701"
+  confidence: P
+  sources: [fs-GS9D-KHW]
+death:
+  date: "1769"
+  confidence: P
+  sources: [fs-GS9D-KHW]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GS9D-KHW]

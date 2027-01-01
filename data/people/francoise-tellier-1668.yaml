@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francoise-tellier-1668
+name: Françoise (Tellier) Savard
+sex: F
+living: false
+confidence: P
+parents:
+  father: etienne-tellier-1636
+  mother: genevieve-mazuret-1648
+  confidence: P
+  sources: [nosorigines-ped-212427, gfan-695, gfan-5955]
+birth:
+  date: "26 Feb 1668"
+  confidence: P
+  sources: [gfan-695]
+death:
+  date: "25 Feb 1746"
+  confidence: P
+  sources: [gfan-695]
+notes: "Baptized at Sillery on 27 February 1668 and buried at Charlesbourg on 26 February 1746."
+sources: [nosorigines-ped-212427, gfan-695, gfan-5955]

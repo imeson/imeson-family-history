@@ -1,0 +1,24 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hubert-ranger-1662
+name: Hubert Ranger dit Laviolette
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1662"
+  confidence: P
+  sources: [fs-2F11-HW6]
+parents:
+  father: pierre-ranger-1625
+  mother: jeanne-boutin-1632
+  confidence: P
+  sources: [fs-2F11-HW6]
+spouses:
+  - person: anne-jeanne-girardin-1674
+    marriage:
+      date: 30 Jul 1686
+      place: Lachine, Quebec
+      confidence: P
+      sources: [fs-LFJR-HJC]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-2F11-HW6]

@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: francois-marceau-1641
+name: François Marceau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1641"
+  place: Diocese of Luçon, Poitou, France
+  confidence: P
+  sources: [fs-LVRD-F2F, tanguay-v1]
+death:
+  date: "1686"
+  confidence: P
+  sources: [fs-LVRD-F2F]
+parents:
+  father: andre-marceau
+  mother: marie-grand
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: marie-louise-bolper-1651
+    marriage:
+      date: 12 Oct 1671
+      place: Sainte-Famille, Île d'Orléans, Quebec
+      confidence: P
+      sources: [fs-L6XX-FSG]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Marceau, gives the parents as André Marceau and Marie Grand, of the diocese of Luçon, Poitou."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVRD-F2F, tanguay-v1]

@@ -1,0 +1,26 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hieronymus-kauder-1703
+name: Hieronymus Kauder
+sex: M
+living: false
+confidence: P
+birth:
+  date: about 1703
+  confidence: P
+  sources: [fs-9XMZ-BHY]
+death:
+  date: 4 Feb 1746
+  confidence: P
+  sources: [fs-9XMZ-BHY]
+parents:
+  father: hieronymus-kauter-1653
+  confidence: P
+  sources: [fs-9XMZ-BHY]
+spouses:
+  - person: anna-maria-becker-1704
+    marriage:
+      date: 13 Jan 1733
+      confidence: P
+      sources: [fs-2DXT-8J4]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-9XMZ-BHY]

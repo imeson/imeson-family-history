@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-mueller-1681
+name: Maria (Müller) Hartmann
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1681"
+  confidence: P
+  sources: [fs-MXPH-Z17]
+death:
+  date: "1728"
+  confidence: P
+  sources: [fs-MXPH-Z17]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MXPH-Z17]

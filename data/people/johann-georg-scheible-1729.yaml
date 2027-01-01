@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-georg-scheible-1729
+name: Johann Georg Scheible
+sex: M
+living: false
+confidence: P
+birth:
+  date: 17 Oct 1729
+  place: Knittlingen, Württemberg
+  confidence: P
+  sources: [fs-LLWL-1NJ]
+death:
+  date: 13 Apr 1785
+  confidence: P
+  sources: [fs-LLWL-1NJ]
+parents:
+  father: johann-michael-scheible-1702
+  mother: anna-maria-duerrwaechter-1706
+  confidence: P
+  sources: [fs-LLWL-1NJ]
+spouses:
+  - person: eva-katherine-tiers-1728
+    marriage:
+      date: 5 Feb 1755
+      confidence: P
+      sources: [fs-27C3-D3T]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LLWL-1NJ]

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-marceau-1678
+name: Louis Marceau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1678"
+  confidence: P
+  sources: [fs-L6XX-FSG]
+death:
+  date: "1753"
+  confidence: P
+  sources: [fs-L6XX-FSG]
+parents:
+  father: francois-marceau-1641
+  mother: marie-louise-bolper-1651
+  confidence: P
+  sources: [fs-L6XX-FSG]
+spouses:
+  - person: jeanne-dumas-1673
+    marriage:
+      date: about Mar 1697
+      place: Québec
+      confidence: P
+      sources: [fs-L6XX-XRW]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L6XX-FSG]

@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-tesnier-1610
+name: Marie (Tesnier) Bergevin
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1610"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+notes: "Brassard reports the spelling Tessier in the 1668 contract."
+sources: [nosorigines-ped-212427, gfan-747, fo-bergevin, brassard-piton]

@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: hans-ruff-1590
+name: Hans Ruff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1590"
+  confidence: P
+  sources: [fs-L2RD-FCC]
+death:
+  date: "1649"
+  confidence: P
+  sources: [fs-L2RD-FCC]
+spouses:
+  - person: katharina-sprengnagel-1595
+    marriage:
+      date: 1 Jun 1617
+      place: Löchgau, Württemberg
+      confidence: P
+      sources: [fs-9CKN-62S]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L2RD-FCC]

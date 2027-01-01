@@ -9,6 +9,15 @@ birth:
   place: Mönchweiler, Baden
   confidence: P
   sources: [zimbelmann-jakob-flaig]
+death:
+  date: "1758"
+  confidence: P
+  sources: [fs-27S8-V4L]
+parents:
+  father: johann-georg-flaig-1678
+  mother: catharina-stockburger-1680
+  confidence: P
+  sources: [fs-27S8-V4L]
 spouses:
   - person: elisabetha-jaeckle
     marriage:
@@ -17,4 +26,4 @@ spouses:
       confidence: P
       sources: [zimbelmann-jakob-flaig]
 notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers."
-sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors]
+sources: [zimbelmann-jakob-flaig, egf-flaig-ancestors, fs-27S8-V4L]

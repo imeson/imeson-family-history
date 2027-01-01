@@ -12,6 +12,11 @@ death:
   date: "1765"
   confidence: P
   sources: [nosorigines-ped-lacroix]
+parents:
+  father: nicolas-trudel-1662
+  mother: barbe-letarte-1664
+  confidence: P
+  sources: [nosorigines-ped-30277]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lacroix]
+sources: [nosorigines-ped-lacroix, nosorigines-ped-30277]

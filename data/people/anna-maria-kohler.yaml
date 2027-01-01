@@ -9,6 +9,11 @@ birth:
   place: Talheim, Württemberg
   confidence: P
   sources: [schwarzwald-emigrants, wittenberg-vorfahren]
+parents:
+  father: hans-martin-kohler-1731
+  mother: maria-mayer-1738
+  confidence: P
+  sources: [fs-KNSP-LGY]
 conflicts:
   - "Birth: 10 Jan 1761 (Black Forest emigrant list; the village history also gives 1761) vs about 1772 (Zimbelmann)."
 spouses:
@@ -16,4 +21,4 @@ spouses:
 open_questions:
   - "Zimbelmann names her father as Martin Kohler, born 1746, who is too young to be the father of a woman born in 1761. Not added."
 notes: "From published compilations; not checked against the church registers."
-sources: [schwarzwald-emigrants, wittenberg-vorfahren, zimbelmann-kohler, hanak-schlenker-kohler]
+sources: [schwarzwald-emigrants, wittenberg-vorfahren, zimbelmann-kohler, hanak-schlenker-kohler, fs-KNSP-LGY]

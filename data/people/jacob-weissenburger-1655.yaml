@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-weissenburger-1655
+name: Jacob Weißenburger
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1655"
+  confidence: P
+  sources: [fs-GD7B-PXY]
+death:
+  date: "1707"
+  confidence: P
+  sources: [fs-GD7B-PXY]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GD7B-PXY]

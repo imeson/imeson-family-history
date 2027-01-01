@@ -9,11 +9,14 @@ birth:
   confidence: P
   sources: [nosorigines-ped-poirier, gfan-85607, gfan-86123, acadia-1671, acadia-1686]
 death:
-  date: "1749"
+  date: "23 Oct 1749"
   confidence: P
-  sources: [nosorigines-ped-poirier]
-open_questions:
-  - Check the parish registers against the published family reconstructions.
+  sources: [nsa-3121, nosorigines-ped-poirier]
+burial:
+  date: "24 Oct 1749"
+  place: "Port-Royal, Acadia"
+  confidence: P
+  sources: [nsa-3121]
 parents:
   father: vincent-brault
   mother: marie-bourg
@@ -24,4 +27,5 @@ facts:
     text: "Marie was nine in the 1671 Brot household. The 1686 entry with Germain Savoye gives her age as 21, suggesting about 1665 instead of 1662."
     confidence: P
     sources: [gfan-85607, gfan-86123, acadia-1671, acadia-1686]
-sources: [nosorigines-ped-poirier, gfan-85607, gfan-86123, acadia-1671, acadia-1686]
+notes: "The 1727 marriage calls her Marie Brau. Her burial entry identifies Marie Breau as Germain Savoye’s widow, aged about ninety. That age is approximate."
+sources: [nosorigines-ped-poirier, gfan-85607, gfan-86123, acadia-1671, acadia-1686, nsa-3121, nsa-1633]

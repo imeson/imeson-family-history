@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-letarte-1651
+name: Anne (Letarte) Mathieu
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1651"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+death:
+  date: "1696"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+parents:
+  father: rene-letartre-1627
+  mother: louise-goulet-1626
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Mathieu, calls her Anne Du Tertre, daughter of Pierre and Louise-Anne Goulet, from the diocese of Chartres. Louise Goulet was the wife of René Letartre, so this is taken as the same couple."
+    confidence: P
+    sources: [tanguay-v1]
+conflicts:
+  - "Father's first name: Tanguay prints Pierre, but Louise Goulet's husband in his own Letartre entry is René."
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-835143, tanguay-v1]

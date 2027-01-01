@@ -1,0 +1,34 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: louis-fortin-1638
+name: Louis Fortin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1638"
+  place: Incarville, diocese of Évreux, France
+  confidence: P
+  sources: [fs-LZLC-BSK, tanguay-v1]
+death:
+  date: "1687"
+  confidence: P
+  sources: [fs-LZLC-BSK]
+parents:
+  father: philippe-fortin
+  mother: agnes-londin
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: catherine-godin-1659
+    marriage:
+      date: 21 Nov 1672
+      place: Montréal, Quebec
+      confidence: P
+      sources: [fs-LCLY-M37]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Fortin, gives the parents as Philippe Fortin and Agnès Londin, of Incarville, diocese of Évreux. Tanguay calls the father a vine grower and gives Louis's birth as 1647."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZLC-BSK, tanguay-v1]

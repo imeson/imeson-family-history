@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-conille-1665
+name: Marie (Conille) Fontaine
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1665"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+death:
+  date: "1737"
+  confidence: P
+  sources: [nosorigines-ped-835143]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-835143]

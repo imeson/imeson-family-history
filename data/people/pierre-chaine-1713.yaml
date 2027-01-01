@@ -12,8 +12,13 @@ death:
   date: "1760"
   confidence: P
   sources: [nosorigines-ped-lefrancois]
+parents:
+  father: jean-baptiste-chaine-1682
+  mother: elisabeth-boucher-1682
+  confidence: P
+  sources: [nosorigines-ped-206608]
 spouses:
   - person: genevieve-cote-1719
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-lefrancois]
+sources: [nosorigines-ped-lefrancois, nosorigines-ped-206608]

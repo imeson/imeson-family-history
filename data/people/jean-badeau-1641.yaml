@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-badeau-1641
+name: Jean Badeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1641"
+  confidence: P
+  sources: [nosorigines-ped-383832]
+death:
+  date: "1711"
+  confidence: P
+  sources: [nosorigines-ped-383832]
+parents:
+  father: jacques-badeau-1605
+  mother: anne-ardouin-1617
+  confidence: P
+  sources: [nosorigines-ped-383832]
+spouses:
+  - person: marguerite-chalifoux-1652
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-383832]

@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-link-1625
+name: Maria (Link) Schorp
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1625"
+  confidence: P
+  sources: [fs-LZHL-J78]
+death:
+  date: "1713"
+  confidence: P
+  sources: [fs-LZHL-J78]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LZHL-J78]

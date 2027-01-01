@@ -8,6 +8,11 @@ birth:
   date: "1694"
   confidence: P
   sources: [nosorigines-ped-paquin]
+parents:
+  father: etienne-denevers-1661
+  mother: marie-jeanne-lemay-1667
+  confidence: P
+  sources: [nosorigines-ped-860183]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-paquin]
+sources: [nosorigines-ped-paquin, nosorigines-ped-860183]

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: guillaume-falardeau-1669
+name: Guillaume Falardeau
+sex: M
+living: false
+confidence: P
+birth:
+  date: "about 1669"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: pierre-folardeau
+  mother: jeanne-cousteau
+  confidence: P
+  sources: [gfan-6606, fo-falardeau]
+spouses:
+  - person: marie-ambroise-bergevin-1676
+    marriage:
+      date: "25 Jan 1694"
+      place: "Beauport, Quebec"
+      confidence: P
+      sources: [gfan-6606, fo-falardeau]
+death:
+  date: "30 Nov 1726"
+  confidence: P
+  sources: [gfan-6606]
+notes: "Both sources identify Saint-Sauveur, Bignay, Charente-Maritime, France. Birth estimates differ. Fichier Origine also cites his sister Jeanne’s 1688 Bignay marriage and his widowed mother’s 1673 contract."
+sources: [nosorigines-ped-212427, gfan-6606, fo-falardeau]

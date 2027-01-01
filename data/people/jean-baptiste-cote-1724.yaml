@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-baptiste-cote-1724
+name: Jean-Baptiste Côté
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1724"
+  confidence: P
+  sources: [fs-LVDP-SDS]
+death:
+  date: "1805"
+  confidence: P
+  sources: [fs-LVDP-SDS]
+parents:
+  father: pierre-cote-1701
+  mother: dorothee-marceau-1702
+  confidence: P
+  sources: [fs-LVDP-SDS]
+spouses:
+  - person: marie-marthe-ruel-1724
+    marriage:
+      date: 6 Nov 1747
+      place: Saint-Laurent, Île d'Orléans, Quebec
+      confidence: P
+      sources: [fs-LCT2-M8Q]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LVDP-SDS]

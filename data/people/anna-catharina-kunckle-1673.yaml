@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anna-catharina-kunckle-1673
+name: Anna Catharina (Kunckle) Hecker
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1673"
+  confidence: P
+  sources: [fs-L8B9-JZ1]
+death:
+  date: "1756"
+  confidence: P
+  sources: [fs-L8B9-JZ1]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8B9-JZ1]

@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johannes-schorpp-1652
+name: Johannes Schorpp
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1652"
+  confidence: P
+  sources: [fs-MTC2-9VH]
+death:
+  date: "1724"
+  confidence: P
+  sources: [fs-MTC2-9VH]
+parents:
+  father: hans-schorp-1619
+  mother: maria-link-1625
+  confidence: P
+  sources: [fs-MTC2-9VH]
+spouses:
+  - person: maria-kaefer-1657
+    marriage:
+      date: 16 Jul 1676
+      place: Schwenningen, Württemberg
+      confidence: P
+      sources: [fs-MTC2-1DK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-MTC2-9VH]

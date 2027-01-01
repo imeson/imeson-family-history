@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: maria-mattsdotter-valkama-1761
+name: Maria Mattsdotter (Valkama) Härmälä
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1761"
+  confidence: P
+  sources: [fs-GQH6-HKG]
+death:
+  date: "1837"
+  confidence: P
+  sources: [fs-GQH6-HKG]
+parents:
+  father: mathias-larsson-1740
+  mother: lisa-mattsdotter-1738
+  confidence: P
+  sources: [fs-GQH6-HKG]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-GQH6-HKG]

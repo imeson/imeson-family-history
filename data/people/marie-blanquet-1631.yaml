@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-blanquet-1631
+name: Marie (Blanquet) Leclerc
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1631"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+death:
+  date: "1709"
+  confidence: P
+  sources: [nosorigines-ped-30278]
+parents:
+  father: adrien-blanquet-1605
+  mother: catherine-prevost-1605
+  confidence: P
+  sources: [nosorigines-ped-30278]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-30278]

@@ -1,0 +1,14 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: pierre-grenon-1681
+name: Pierre Grenon
+sex: M
+living: false
+confidence: P
+death:
+  date: "1681"
+  confidence: P
+  sources: [fs-G6X7-BT4]
+spouses:
+  - person: marie-soseaux-1618
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-G6X7-BT4]

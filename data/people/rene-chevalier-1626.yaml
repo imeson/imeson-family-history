@@ -1,0 +1,25 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: rene-chevalier-1626
+name: René Chevalier
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1626"
+  place: Anjou, France
+  confidence: P
+  sources: [nosorigines-ped-835143, tanguay-v1]
+parents:
+  father: rene-chevalier
+  mother: marie-lucre
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: jeanne-langlois-1643
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Chevalier, p. 126, gives the parents as René Chevalier and Marie Lucré, of Anjou. Tanguay calls him a mason and names the village as Tausé. The mother's surname reads Lucre in the scanned text."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-835143, tanguay-v1]

@@ -17,13 +17,18 @@ death:
   sources:
     - o3-rohr185d
     - zim-f96221
+parents:
+  father: bernhard-andreas-vaatz
+  mother: maria-dettin
+  confidence: P
+  sources: [fs-G24J-W47]
 spouses:
   - person: stief-vaatz
     marriage:
-      date: "1819"
-      place: Neuplatendorf, Prussian Saxony (banns)
+      date: 26 Sep 1819
+      place: Neuplatendorf, Anhalt
       confidence: P
-      sources: [neuplatendorf-kb-index]
+      sources: [neuplatendorf-kb-index, fs-G24J-W47]
 facts:
   - type: "Marriage banns (index)"
     text: "Neuplatendorf church book, 1819 banns: \"Fried Christian (T)atz\" and Marie Catharine Stief. The transcriber was unsure of the first letter of his surname. The same index has a baptism of Friedr Andreas Ernst \"(T/V)atz\" in 1820, which fits his son Friedrich, born 20 Feb 1820 at Neuplatendorf."
@@ -38,9 +43,10 @@ conflicts:
   - Death 15 Jan 1853 (Zimbelmann) vs 17 Feb 1853 (Rohrbach death index).
   - "A son born 1851 to a wife born 1796 is unlikely: perhaps two wives or two Friedrichs."
 open_questions:
-  - "Read the 1819 banns in the Neuplatendorf church book. They should give his age and both fathers."
+  - "The FamilySearch tree names both sets of parents and dates the marriage to 26 Sep 1819. Reading the entry in the Neuplatendorf church book would confirm them."
 sources:
   - stumpp
   - o3-rohr185d
   - zim-f96221
   - neuplatendorf-kb-index
+  - fs-G24J-W47

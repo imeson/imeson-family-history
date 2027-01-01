@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: anne-catherine-rousseau-1668
+name: Anne Catherine (Rousseau) Fournier
+sex: F
+living: false
+confidence: P
+birth:
+  date: "1668"
+  confidence: P
+  sources: [fs-L8VR-BKB]
+death:
+  date: "1749"
+  confidence: P
+  sources: [fs-L8VR-BKB]
+parents:
+  father: thomas-rousseau-1626
+  mother: madeleine-olivier-1637
+  confidence: P
+  sources: [fs-L8VR-BKB]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-L8VR-BKB]

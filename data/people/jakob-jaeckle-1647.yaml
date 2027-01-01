@@ -1,0 +1,28 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-jaeckle-1647
+name: Jakob Jäckle
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [fs-LBQV-5RN]
+death:
+  date: "1708"
+  confidence: P
+  sources: [fs-LBQV-5RN]
+parents:
+  father: stoffel-jaecklin-1610
+  mother: maria-krone-1610
+  confidence: P
+  sources: [fs-LBQV-5RN]
+spouses:
+  - person: maria-rehberger-1641
+    marriage:
+      date: 31 Aug 1675
+      place: Weiler, Baden
+      confidence: P
+      sources: [fs-M4LB-JV2]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LBQV-5RN]

@@ -14,6 +14,11 @@ death:
   place: Marschalkenzimmern, Württemberg
   confidence: P
   sources: [zimbelmann-baesch]
+parents:
+  father: georg-besch-1682
+  mother: anna-maria-brandstetter-1685
+  confidence: P
+  sources: [fs-L41Y-4Z4]
 spouses:
   - person: maria-agnes-wolf
     marriage:
@@ -21,7 +26,5 @@ spouses:
       place: Marschalkenzimmern, Württemberg
       confidence: P
       sources: [zimbelmann-baesch]
-open_questions:
-  - "The same tree names his parents as Georg Besch and Anna Maria Brandstetter, without dates on the page read."
-notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. One source only."
-sources: [zimbelmann-baesch]
+notes: "From compiled genealogies of the Black Forest emigrants; not checked against the church registers. The Zimbelmann tree and the FamilySearch tree name the same parents."
+sources: [zimbelmann-baesch, fs-L41Y-4Z4]

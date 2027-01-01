@@ -7,7 +7,11 @@ birth:
   date: "about 1616"
   confidence: P
   sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+death:
+  date: "1698"
+  confidence: P
+  sources: [nosorigines-ped-38875]
 spouses:
   - person: marguerite-doucet
 notes: "The 1671 transcription lists Abraham as a gunsmith and Magdeleine as seven. It calls his wife Marie Judith Doucet. The 1686 census and Francogène use Marguerite Doucet."
-sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas]
+sources: [gfan-42835, acadia-1671, acadia-1686, ac-bourgeois-dugas, nosorigines-ped-38875]

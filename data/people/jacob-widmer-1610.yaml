@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacob-widmer-1610
+name: Jacob Widmer
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1610"
+  confidence: P
+  sources: [fs-KC7B-NM3]
+death:
+  date: "1678"
+  confidence: P
+  sources: [fs-KC7B-NM3]
+spouses:
+  - person: anna-vogel-1619
+    marriage:
+      date: about 1640
+      place: Boll, Württemberg
+      confidence: P
+      sources: [fs-KF5M-J2D]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-KC7B-NM3]

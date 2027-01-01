@@ -4,7 +4,23 @@ name: Delphine (Tovette) Bergeron
 sex: F
 living: false
 confidence: C
+birth:
+  date: 25 Jul 1833
+  place: Rigaud, Vaudreuil, Quebec
+  confidence: P
+  sources: [fs-GV6V-Z72]
+death:
+  date: 8 Mar 1912
+  place: Charlottenburg, Glengarry, Ontario
+  confidence: P
+  sources: [fs-GV6V-Z72]
+parents:
+  father: claude-charles-thauvette-1796
+  mother: marie-jeanne-chantal-sauve-1802
+  confidence: P
+  sources: [fs-GV6V-Z72]
 spouses:
   - person: anton-bergeron
 sources:
   - sbn-dufresne-15
+  - fs-GV6V-Z72

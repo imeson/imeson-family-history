@@ -1,0 +1,29 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jean-lemire-1625
+name: Jean Lemire
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1625"
+  place: Saint-Vivien, Rouen, France
+  confidence: P
+  sources: [nosorigines-ped-771167, tanguay-v1]
+death:
+  date: "1684"
+  confidence: P
+  sources: [nosorigines-ped-771167]
+parents:
+  father: mathurin-lemire
+  mother: jeanne-bouvier
+  confidence: P
+  sources: [tanguay-v1]
+spouses:
+  - person: louise-marsolet-1640
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Lemire, p. 378, gives the parents as Mathurin Lemire and Jeanne Bouvier, of Saint-Vivien, Rouen."
+    confidence: P
+    sources: [tanguay-v1]
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771167, tanguay-v1]

@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: joseph-lupien-1701
+name: Joseph Lupien
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1701"
+  confidence: P
+  sources: [nosorigines-ped-771166]
+parents:
+  father: andre-ethier-1678
+  mother: marie-marthe-chauvin-1662
+  confidence: P
+  sources: [nosorigines-ped-771166]
+spouses:
+  - person: marie-anne-lemire-1703
+notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
+sources: [nosorigines-ped-771166]

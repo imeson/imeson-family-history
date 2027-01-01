@@ -1,0 +1,16 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jakob-wolff-1647
+name: Jakob Wolff
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1647"
+  confidence: P
+  sources: [fs-LB7Y-7FZ]
+death:
+  date: "1713"
+  confidence: P
+  sources: [fs-LB7Y-7FZ]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-LB7Y-7FZ]

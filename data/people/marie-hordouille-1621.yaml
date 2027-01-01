@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: marie-hordouille-1621
+name: Marie (Hordouille) Savard
+sex: F
+living: false
+confidence: P
+birth:
+  date: "about 1621"
+  confidence: P
+  sources: [nosorigines-ped-212427]
+parents:
+  father: quentin-hordouille
+  mother: marie-souhaitte
+  confidence: P
+  sources: [fo-savart-1655, gfan-tri581]
+death:
+  date: "24 Nov 1703"
+  confidence: P
+  sources: [gfan-tri581]
+notes: "Fichier Origine cites two contracts of 25 February 1663 before Nicolas Chauvin at Noisy-le-Sec (AD93/Et135). Marie arranged for the Montreuil property while planning to join her husband in Trois-Rivières."
+sources: [nosorigines-ped-212427, fo-savart-1623, fo-savart-1655, gfan-tri581]

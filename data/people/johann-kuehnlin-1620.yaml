@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: johann-kuehnlin-1620
+name: Johann Kühnlin
+sex: M
+living: false
+confidence: P
+birth:
+  date: "1620"
+  confidence: P
+  sources: [fs-K4JN-YS2]
+death:
+  date: "1660"
+  confidence: P
+  sources: [fs-K4JN-YS2]
+spouses:
+  - person: maria-cleophe-heerbrand-1620
+    marriage:
+      date: 14 Jun 1642
+      place: Warmbronn, Württemberg
+      confidence: P
+      sources: [fs-LVXQ-RBK]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+sources: [fs-K4JN-YS2]
