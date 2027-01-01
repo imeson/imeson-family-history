@@ -40,6 +40,7 @@ spouses:
       place: Tarutino, Bessarabia
       confidence: P
       sources:
+        - drefs-tarutino-marr-1841-1900
         - fag-141418056
         - suko-roloff-1990-printouts
 facts:
@@ -66,3 +67,4 @@ sources:
   - bonnie-roloff-ancestor-chart
   - wa-death-ferdinand-suko
   - o3-bes186xb
+  - drefs-tarutino-marr-1841-1900
