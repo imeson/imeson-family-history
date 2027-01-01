@@ -1,0 +1,35 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: carl-gudmundsson-norra-ryd
+name: Carl Gudmundsson
+sex: M
+living: false
+confidence: C
+birth:
+  date: 10 May 1714
+  place: Ryd, Tofteryd, Jönköping, Sweden
+  confidence: C
+  sources: [ra-tofteryd-c1-1714-carl]
+parents:
+  father: gudmund-gudmundsson-ryd
+  mother: ingjerd-svensdotter-ryd
+  confidence: C
+  sources: [ra-tofteryd-c1-1714-carl, ra-tofteryd-ai4-norra-ryd]
+spouses:
+  - person: cathrina-jonsdotter-norra-ryd
+facts:
+  - type: Baptism register
+    text: 'Tofteryd C I/1, p. 59: born 10 May 1714 at Ryd with a twin sister, Elin, and baptized 17 May; children of Gudmund Gudmundsson and his wife Ingjerd Svensdotter.'
+    confidence: C
+    sources: [ra-tofteryd-c1-1714-carl]
+  - type: Baptism register (son)
+    text: 'Tofteryd C I/2, p. 92: named with his wife Cathrina Jonsdotter of Norra Ryd as parents of Gudmund, born 23 Jun 1758.'
+    confidence: C
+    sources: [ra-tofteryd-c2-1758-gudmund]
+  - type: Household
+    text: 'Tofteryd A I/4 (1778–1787), p. 24, Ryd: Carl Gudmundsson 1714, wife Catharina 1722, daughter Helena 1752, son Gudmund 1758. Ingjerd Svensdotter, 1680, is written above them and marked dead.'
+    confidence: C
+    sources: [ra-tofteryd-ai4-norra-ryd]
+open_questions:
+  - "His marriage was not found in the Tofteryd marriages for 1745 to March 1751; it may be in the bride's parish."
+notes: "Of Ryd, later Norra Ryd, Tofteryd. His birth year in the household book matches his 1714 baptism."
+sources: [ra-tofteryd-c1-1714-carl, ra-tofteryd-c2-1758-gudmund, ra-tofteryd-ai4-norra-ryd, ra-tofteryd-c2-marr-neg]
