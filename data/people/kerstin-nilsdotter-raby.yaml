@@ -8,10 +8,20 @@ birth:
   date: 31 Jul 1681
   place: Råby, Skärstad, Jönköping, Sweden
   confidence: P
-  sources: [fs-LVV7-T7C]
+  sources: [ra-skarstad-c1-1681-kerstin, fs-LVV7-T7C]
 death:
   date: 9 Jan 1745
   confidence: P
   sources: [fs-LVV7-T7C]
-notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
-sources: [fs-LVV7-T7C]
+parents:
+  father: nils-jonsson-raby
+  mother: elin-persdotter-raby
+  confidence: P
+  sources: [ra-skarstad-c1-1681-kerstin]
+facts:
+  - type: Baptism register
+    text: 'Skärstad C/1, p. 51: Kerstin, daughter of Nils Jonsson and Elin Persdotter of Råby, baptized 31 Jul 1681. The list gives baptism dates, so she was born on or shortly before that day.'
+    confidence: C
+    sources: [ra-skarstad-c1-1681-kerstin]
+notes: "From the FamilySearch Family Tree (a shared, compiled tree). Her baptism was checked in the parish book; her death was not."
+sources: [fs-LVV7-T7C, ra-skarstad-c1-1681-kerstin]

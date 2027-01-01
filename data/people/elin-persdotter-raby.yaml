@@ -1,0 +1,13 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: elin-persdotter-raby
+name: Elin Persdotter
+sex: F
+living: false
+confidence: P
+facts:
+  - type: Baptism register (daughter)
+    text: 'Skärstad C/1, p. 51: mother, with Nils Jonsson of Råby, of Kerstin, baptized 31 Jul 1681.'
+    confidence: C
+    sources: [ra-skarstad-c1-1681-kerstin]
+notes: "Of Råby, Skärstad. Probable because the daughter's identity rests on a compiled tree that gives the same date and farm."
+sources: [ra-skarstad-c1-1681-kerstin]

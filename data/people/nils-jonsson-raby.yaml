@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: nils-jonsson-raby
+name: Nils Jonsson
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: elin-persdotter-raby
+facts:
+  - type: Baptism register (daughter)
+    text: 'Skärstad C/1, p. 51: father, with Elin Persdotter of Råby, of Kerstin, baptized 31 Jul 1681.'
+    confidence: C
+    sources: [ra-skarstad-c1-1681-kerstin]
+notes: "Of Råby, Skärstad. Probable because the daughter's identity rests on a compiled tree that gives the same date and farm."
+sources: [ra-skarstad-c1-1681-kerstin]

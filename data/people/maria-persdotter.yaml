@@ -11,9 +11,13 @@ birth:
 spouses:
   - person: nils-eriksson
 facts:
+  - type: Research note (1718 birth negative)
+    text: 'No Maria, daughter of Per, in the May 1718 births of Skärstad (C/1, p. 234) or Ölmstad (C/1, p. 307).'
+    confidence: C
+    sources: [ra-skarstad-c1-1718-neg, ra-olmstad-c1-1718-neg]
   - type: Birth register (son)
     text: "Skärstad C:2, p. 84 (C0023090_00090): named as mother of Eric, born 28 Apr baptised 4 May 1746 at Gillinge Skattegård, with husband Nils Eriksson."
     confidence: C
     sources: [ra-skarstad-c2-1746-erik]
 notes: "Confirmed mother (C) of Erik Nilsson of Skärstad / Ölmstad Stomgård."
-sources: [ra-skarstad-c2-1746-erik, fs-GY5J-Y12]
+sources: [ra-skarstad-c2-1746-erik, fs-GY5J-Y12, ra-skarstad-c1-1718-neg, ra-olmstad-c1-1718-neg]

@@ -1,0 +1,15 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: gudmund-gudmundsson-ryd
+name: Gudmund Gudmundsson
+sex: M
+living: false
+confidence: C
+spouses:
+  - person: ingjerd-svensdotter-ryd
+facts:
+  - type: Baptism register (children)
+    text: 'Tofteryd C I/1, p. 59: father, with wife Ingjerd Svensdotter, of the twins Carl and Elin, born 10 May 1714 at Ryd.'
+    confidence: C
+    sources: [ra-tofteryd-c1-1714-carl]
+notes: "Of Ryd, Tofteryd. His patronymic gives his father's first name as Gudmund."
+sources: [ra-tofteryd-c1-1714-carl]

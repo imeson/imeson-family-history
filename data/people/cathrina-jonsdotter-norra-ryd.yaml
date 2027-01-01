@@ -1,0 +1,23 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: cathrina-jonsdotter-norra-ryd
+name: Cathrina Jonsdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: "1722"
+  confidence: P
+  sources: [ra-tofteryd-ai4-norra-ryd]
+facts:
+  - type: Baptism register (son)
+    text: 'Tofteryd C I/2, p. 92: named with Carl Gudmundsson of Norra Ryd as parents of Gudmund, born 23 Jun 1758.'
+    confidence: C
+    sources: [ra-tofteryd-c2-1758-gudmund]
+  - type: Household
+    text: 'Tofteryd A I/4 (1778–1787), p. 24, Ryd: wife Catharina, 1722, with Carl Gudmundsson, 1714.'
+    confidence: C
+    sources: [ra-tofteryd-ai4-norra-ryd]
+open_questions:
+  - "Home parish and parents. Her marriage is not in the Tofteryd marriages for 1745 to March 1751."
+notes: "Wife of Carl Gudmundsson of Norra Ryd, Tofteryd. The patronymic is abbreviated in the register and could also be read Jönsdotter."
+sources: [ra-tofteryd-c2-1758-gudmund, ra-tofteryd-ai4-norra-ryd, ra-tofteryd-c2-marr-neg]

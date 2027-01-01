@@ -7921,3 +7921,43 @@ sources:
     title: "Fichier Origine, 240072: Jacquette Archambault"
     url: "https://www.fichierorigine.com/fr/repertoire/archambault"
     type: index
+  - id: ra-tofteryd-c2-1758-gudmund
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/2 (1744–1780), C0023367, p. 92, image 54: Gudmund, born 23 Jun and baptized 2 Jul 1758 at Norra Ryd, son of Carl Gudmundsson and Cathrina Jonsdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00054
+    type: record
+  - id: ra-tofteryd-ai4-norra-ryd
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Husförhörslängder A I/4 (1778–1787), C0023340, p. 24, image 20, Ryd: Ingjerd Svensdotter 1680 (dead), Carl Gudmundsson 1714, wife Catharina 1722, daughter Helena 1752, son Gudmund 1758"
+    url: https://sok.riksarkivet.se/bildvisning/C0023340_00020
+    type: record
+  - id: ra-tofteryd-c1-1714-carl
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/1 (1698–1741), C0023366, p. 59, image 38: twins Carl and Elin, born 10 May and baptized 17 May 1714 at Ryd, children of Gudmund Gudmundsson and Ingjerd Svensdotter"
+    url: https://sok.riksarkivet.se/bildvisning/C0023366_00038
+    type: record
+  - id: ra-skarstad-c1-1681-kerstin
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker C/1 (1679–1733), C0023089, p. 51, image 35: Kerstin, baptized 31 Jul 1681, daughter of Nils Jonsson and Elin Persdotter of Råby"
+    url: https://sok.riksarkivet.se/bildvisning/C0023089_00035
+    type: record
+  - id: ra-tofteryd-c1-boarp-neg
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/1 (1698–1741), C0023366: negative search, births 1726 to April 1727 (images 53–54) and September 1734 to December 1735 (images 65–67)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023366_00053
+    type: record
+  - id: ra-tofteryd-c2-1760-neg
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Födelse- och dopböcker C I/2 (1744–1780), C0023367: negative search, births October 1760 (images 60–61)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00060
+    type: record
+  - id: ra-tofteryd-c2-marr-neg
+    title: "Riksarkivet: Tofteryds kyrkoarkiv, Lysnings- och vigselböcker C I/2 (1744–1780), C0023367: negative search, marriages 1745 to March 1751 (images 140, 141, 148 and 149)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023367_00140
+    type: record
+  - id: ra-skarstad-c1-1707-neg
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker C/1 (1679–1733), C0023089: negative search, births August 1707 (image 71)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023089_00071
+    type: record
+  - id: ra-skarstad-c1-1718-neg
+    title: "Riksarkivet: Skärstads kyrkoarkiv, Födelse- och dopböcker C/1 (1679–1733), C0023089: negative search, births May 1718 (image 128)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023089_00128
+    type: record
+  - id: ra-olmstad-c1-1718-neg
+    title: "Riksarkivet: Ölmstads kyrkoarkiv, Födelse- och dopböcker C/1 (1666–1735), C0023789: negative search, births May 1718 (image 162)"
+    url: https://sok.riksarkivet.se/bildvisning/C0023789_00162
+    type: record

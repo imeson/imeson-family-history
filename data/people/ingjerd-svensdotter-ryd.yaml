@@ -1,0 +1,21 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: ingjerd-svensdotter-ryd
+name: Ingjerd Svensdotter
+sex: F
+living: false
+confidence: C
+birth:
+  date: about 1680
+  confidence: P
+  sources: [ra-tofteryd-ai4-norra-ryd]
+facts:
+  - type: Baptism register (children)
+    text: 'Tofteryd C I/1, p. 59: mother, with Gudmund Gudmundsson, of the twins Carl and Elin, born 10 May 1714 at Ryd. Written Ingiär Svensdotter.'
+    confidence: C
+    sources: [ra-tofteryd-c1-1714-carl]
+  - type: Household
+    text: 'Tofteryd A I/4 (1778–1787), p. 24, Ryd: Ingjerd Svensdotter, 1680, listed above Carl Gudmundsson and his family, crossed out and marked dead. Taken to be Carl''s mother, living with him in old age.'
+    confidence: P
+    sources: [ra-tofteryd-ai4-norra-ryd]
+notes: "Of Ryd, Tofteryd. If the household entry is right she lived to about 98; ages that high were often rounded up."
+sources: [ra-tofteryd-c1-1714-carl, ra-tofteryd-ai4-norra-ryd]

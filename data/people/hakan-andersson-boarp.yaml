@@ -6,7 +6,6 @@ living: false
 confidence: C
 birth:
   date: "1726"
-  place: Boarp, Tofteryd, Jönköping, Sweden
   confidence: C
   sources: [ra-tofteryd-ai8-boarp-1803, ra-tofteryd-ai4-boarp-1778, ra-tofteryd-c3-1807-hakan]
 death:
@@ -17,6 +16,10 @@ death:
 spouses:
   - person: cajsa-andersdotter-boarp
 facts:
+  - type: Research note (birth negative)
+    text: 'Not in the Tofteryd births for 1726 or for January to April 1727 (C I/1, pp. 88–91). Boarp was given here as his birthplace, but the household books only show him living there, so the birthplace is now blank.'
+    confidence: C
+    sources: [ra-tofteryd-c1-boarp-neg]
   - type: Household
     text: "Tofteryd husförhörslängd A I/4 (C0023340, 1778–1787), Boarp, p. 366, image 193: heading Boarp explicitly lists Håkan Andersson — 1726, hust: Cajsa — 1735, Dott: Stina — 1767, Son Johannes — 1770, Dott: anna Catharina — 1773 (C). Confirms Håkan and Cajsa as parents of Johannes."
     confidence: C
@@ -30,4 +33,4 @@ facts:
     confidence: C
     sources: [ra-tofteryd-c3-1807-hakan]
 notes: "Confirmed father (C) of Johannes Håkansson of Boarp, Tofteryd, on Tofteryd A I/4 Boarp (1778–1787). Birth year 1726 from A I/4 / A I/8 and age 80y 11m at death 7 Jan 1807 (C). Pass 20 reading also places him as a godparent in Boarp on 12 Jan 1771 (Tofteryd C I/2)."
-sources: [ra-tofteryd-ai4-boarp-1778, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1807-hakan]
+sources: [ra-tofteryd-ai4-boarp-1778, ra-tofteryd-ai8-boarp-1803, ra-tofteryd-c3-1807-hakan, ra-tofteryd-c1-boarp-neg]
