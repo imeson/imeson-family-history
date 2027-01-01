@@ -706,6 +706,73 @@ function renderAgeAtDeathSection() {
   return h;
 }
 
+function occRoleBlock(stats, { heading } = {}) {
+  let h = '<div class="occ-scope" data-occ-scope>';
+  if (heading) h += '<h3>' + esc(heading) + '</h3>';
+  if (!stats.roles.length) {
+    h += '<p class="muted">No occupations recorded for this view.</p>';
+    h += '</div>';
+    return h;
+  }
+  h += '<div class="occ-roles no-print" role="group" aria-label="Trade">';
+  stats.roles.forEach((role, i) => {
+    h += '<button type="button" class="mig-btn" data-occ-role="' + esc(role.key) + '" aria-pressed="' + (i === 0 ? 'true' : 'false') + '">'
+      + esc(role.label) + ' (' + role.count + ')</button>';
+  });
+  h += '</div>';
+  stats.roles.forEach((role, i) => {
+    h += '<div data-occ-panel="' + esc(role.key) + '"' + (i === 0 ? '' : ' hidden') + '>';
+    h += '<ul class="insight-mil">';
+    for (const pe of role.people) {
+      h += '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
+        + (pe.trade ? ' <span class="muted">\u2014 ' + esc(pe.trade) + '</span>' : '')
+        + '</li>';
+    }
+    h += '</ul></div>';
+  });
+  h += '<p class="muted small">' + stats.total + ' people with a recorded trade or matching note.</p>';
+  h += '</div>';
+  return h;
+}
+
+function renderOccupationsSection(occ, sideMeta) {
+  let h = '<section id="occupations"><h2>Trades &amp; occupations</h2>';
+  h += '<p>Roles parsed at build time from Occupation facts and notes (farmers and <i>hemmansägare</i>, teachers, weavers, smiths, stockingers, carpenters, shoemakers, soldiers, ministers, tailors, and more). Living people are omitted.</p>';
+  if (!occ.views.combined.roles.length) {
+    h += '<p class="muted">No occupations recorded yet.</p>';
+    h += '</section>';
+    return h;
+  }
+
+  const viewButtons = [
+    { key: 'combined', label: 'Combined' },
+    ...sideMeta.map(s => ({ key: s.key, label: s.chartLabel })),
+    ...(TWO_SIDES ? [{ key: 'overlay', label: 'Both sides' }] : []),
+  ];
+  if (SIDES.length) {
+    h += '<div class="occ-controls no-print">';
+    h += '<div class="insight-sides" role="tablist" aria-label="Trades view">';
+    for (const v of viewButtons) {
+      h += '<button type="button" class="occ-side-tab" data-occ-view="' + v.key + '" aria-selected="' + (v.key === 'combined' ? 'true' : 'false') + '">' + esc(v.label) + '</button>';
+    }
+    h += '</div></div>';
+  }
+
+  h += '<div class="occ-view" data-occ-view-panel="combined">' + occRoleBlock(occ.views.combined) + '</div>';
+  for (const s of sideMeta) {
+    h += '<div class="occ-view" data-occ-view-panel="' + s.key + '" hidden>' + occRoleBlock(occ.views[s.key]) + '</div>';
+  }
+  if (TWO_SIDES) {
+    h += '<div class="occ-view occ-both" data-occ-view-panel="overlay" hidden>';
+    for (const s of sideMeta) {
+      h += occRoleBlock(occ.views[s.key], { heading: s.chartLabel });
+    }
+    h += '</div>';
+  }
+  h += '</section>';
+  return h;
+}
+
 function insightsPage() {
   const bySide = computeSideInsights(people, origins, SIDES, nameRules);
   const nameLink = (id) => {
@@ -1052,12 +1119,8 @@ function insightsPage() {
 
   {
     const contemp = computeContemporaries(people, SIDES);
-    const occSideSets = SIDES.map(s => ({ key: s.key, ids: collectAncestors(people, s.root) }));
-    const sideOfOcc = (id) => {
-      const on = occSideSets.filter(s => s.ids.has(id));
-      return on.length > 1 ? 'both' : on.length ? on[0].key : 'neither';
-    };
-    const occ = computeOccupations(people, { sideOf: sideOfOcc });
+    const occ = computeOccupations(people, SIDES);
+    const occSideMeta = SIDES.map(s => ({ ...s, chartLabel: sideChartLabel(s) }));
 
     h += '<section id="contemporaries"><h2>Who was alive together</h2>';
     h += '<p>Direct ancestors whose lifespans overlap. Pick a year or an ancestor to see who shared the world at the same time. Living relatives are omitted (years only on the rest of the site).</p>';
@@ -1083,30 +1146,7 @@ function insightsPage() {
 
     h += renderAgeAtDeathSection();
 
-    h += '<section id="occupations"><h2>Trades &amp; occupations</h2>';
-    h += '<p>Roles parsed at build time from Occupation facts and notes (farmers and <i>hemmansägare</i>, teachers, weavers, smiths, stockingers, carpenters, shoemakers, soldiers, ministers, tailors, and more). Living people are omitted.</p>';
-    if (!occ.roles.length) {
-      h += '<p class="muted">No occupations recorded yet.</p>';
-    } else {
-      h += '<div class="occ-roles no-print" role="group" aria-label="Trade">';
-      occ.roles.forEach((role, i) => {
-        h += '<button type="button" class="mig-btn" data-occ-role="' + esc(role.key) + '" aria-pressed="' + (i === 0 ? 'true' : 'false') + '">'
-          + esc(role.label) + ' (' + role.count + ')</button>';
-      });
-      h += '</div>';
-      occ.roles.forEach((role, i) => {
-        h += '<div data-occ-panel="' + esc(role.key) + '"' + (i === 0 ? '' : ' hidden') + '>';
-        h += '<ul class="insight-mil">';
-        for (const pe of role.people) {
-          h += '<li><a href="/people/' + esc(pe.id) + '/">' + esc(pe.name) + '</a>'
-            + (pe.trade ? ' <span class="muted">\u2014 ' + esc(pe.trade) + '</span>' : '')
-            + '</li>';
-        }
-        h += '</ul></div>';
-      });
-      h += '<p class="muted small">' + occ.total + ' people with a recorded trade or matching note.</p>';
-    }
-    h += '</section>';
+    h += renderOccupationsSection(occ, occSideMeta);
   }
 
   h += '<section id="surnames">';

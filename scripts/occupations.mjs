@@ -1,6 +1,8 @@
 // Parse trades and occupations from facts and notes at build time.
 // Zero external APIs — everything comes from existing YAML.
 
+import { collectSide } from './insights.mjs';
+
 const ROLE_RULES = [
   { key: 'farmer', label: 'Farmers / Hemmansägare', patterns: [/\bfarmer\b/i, /\bhemmansägare\b/i, /\bh\.?\s*eg(?:are|\.?)\b/i, /\bbonde\b/i, /\bplanter\b/i, /\bagricultur/i, /\bfarm\s*owner\b/i] },
   { key: 'teacher', label: 'Teachers', patterns: [/\bteacher\b/i, /\bschoolmaster\b/i, /\bschool\s*teacher\b/i, /\binstructor\b/i] },
@@ -67,12 +69,55 @@ function displayTrade(chunks, roleKeys) {
   return first ? first.label.replace(/\s*\/.*$/, '') : 'Trade recorded';
 }
 
+function rolesFromPeople(personRows) {
+  const byRole = new Map(ROLE_RULES.map(r => [r.key, { ...r, people: [] }]));
+  for (const row of personRows) {
+    for (const key of row.roles) {
+      if (key === '_other') continue;
+      const bucket = byRole.get(key);
+      if (bucket && !bucket.people.some(x => x.id === row.id)) {
+        bucket.people.push({ id: row.id, name: row.name, trade: row.trade, sides: row.sides });
+      }
+    }
+  }
+  return ROLE_RULES.map(r => {
+    const b = byRole.get(r.key);
+    return {
+      key: r.key,
+      label: r.label,
+      count: b.people.length,
+      people: b.people.sort((a, c) => a.name.localeCompare(c.name, 'en')),
+    };
+  }).filter(r => r.count > 0)
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'en'));
+}
+
+function viewStats(personRows) {
+  return {
+    roles: rolesFromPeople(personRows),
+    people: personRows,
+    total: personRows.length,
+  };
+}
+
 /**
  * Occupations for Insights. Living people are omitted (privacy).
- * Returns { roles: [{key,label,count,people}], people: [{id,name,side,trade,roles,year}] }
+ * Side membership uses collectSide, the same helper as Age at death over time:
+ * a person can belong to one side, both, or neither.
+ * Returns { people, sides, views: { combined, [sideKey]: { roles, people, total } } }
  */
-export function computeOccupations(people, { sideOf } = {}) {
-  const byRole = new Map(ROLE_RULES.map(r => [r.key, { ...r, people: [] }]));
+export function computeOccupations(people, sides) {
+  const sideSets = (sides || []).map(s => ({
+    key: s.key,
+    name: s.name,
+    color: s.color,
+    ids: collectSide(people, s.root),
+  }));
+
+  function sidesOf(id) {
+    return sideSets.filter(s => s.ids.has(id)).map(s => s.key);
+  }
+
   const personRows = [];
 
   for (const p of people.values()) {
@@ -85,32 +130,26 @@ export function computeOccupations(people, { sideOf } = {}) {
     if (!roles.length && !hasOccFact) continue;
 
     const trade = displayTrade(chunks, roles);
-    const row = {
+    personRows.push({
       id: p.id,
       name: p.name,
-      side: sideOf ? sideOf(p.id) : 'neither',
+      sides: sidesOf(p.id),
       trade,
       roles: roles.length ? roles : ['_other'],
       year: yearOf(p.birth?.date),
-    };
-    personRows.push(row);
-    for (const key of roles) {
-      const bucket = byRole.get(key);
-      if (bucket && !bucket.people.some(x => x.id === p.id)) bucket.people.push({ id: p.id, name: p.name, trade, side: row.side });
-    }
+    });
   }
 
-  const roles = ROLE_RULES.map(r => {
-    const b = byRole.get(r.key);
-    return {
-      key: r.key,
-      label: r.label,
-      count: b.people.length,
-      people: b.people.sort((a, c) => a.name.localeCompare(c.name, 'en')),
-    };
-  }).filter(r => r.count > 0)
-    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'en'));
-
   personRows.sort((a, b) => a.name.localeCompare(b.name, 'en'));
-  return { roles, people: personRows, total: personRows.length };
+
+  const views = { combined: viewStats(personRows) };
+  for (const s of sideSets) {
+    views[s.key] = viewStats(personRows.filter(r => r.sides.includes(s.key)));
+  }
+
+  return {
+    people: personRows,
+    sides: sideSets.map(s => ({ key: s.key, name: s.name, color: s.color })),
+    views,
+  };
 }
