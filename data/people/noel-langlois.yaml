@@ -1,0 +1,17 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: noel-langlois
+name: Noël Langlois
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: francoise-grenier
+    marriage:
+      date: 25 Jul 1634
+      place: Québec
+      confidence: P
+      sources: [tanguay-v1]
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Pilot at Québec, buried at Beauport on 10 or 15 Jul 1684. Tanguay, vol. 1, under Langlois. Ancestor through two daughters, Anne and Jeanne."
+sources: [tanguay-v1]

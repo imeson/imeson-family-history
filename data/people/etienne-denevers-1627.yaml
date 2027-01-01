@@ -6,9 +6,19 @@ living: false
 confidence: P
 birth:
   date: "1627"
+  place: Épinay, Champagne, France
   confidence: P
-  sources: [nosorigines-ped-860183]
+  sources: [nosorigines-ped-860183, tanguay-v1]
+parents:
+  father: etienne-denevers
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: anne-ayotte-1640
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under De Nevers, gives the parent as Étienne Denevers, of Épinay, Champagne. The mother is named Agnès, but her surname could not be read reliably, so she is not linked."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-860183]
+sources: [nosorigines-ped-860183, tanguay-v1]

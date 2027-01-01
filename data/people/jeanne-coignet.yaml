@@ -1,0 +1,19 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jeanne-coignet
+name: Jeanne (Coignet) Tremblay
+sex: F
+living: false
+confidence: P
+parents:
+  father: jean-coignet
+  confidence: P
+  sources: [fo-tremblay]
+facts:
+  - type: Parentage
+    text: "Fichier Origine's record for her son Pierre names Jean Coignet and Barbe (surname cut off on the page) as the maternal grandparents."
+    confidence: P
+    sources: [fo-tremblay]
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Pierre Tremblay. Fichier Origine's record for Pierre Tremblay."
+sources: [fo-tremblay]

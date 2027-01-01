@@ -7901,3 +7901,23 @@ sources:
     title: "Riksarkivet: Fryele kyrkoarkiv, Husförhörslängder A I/4 (1804–1814), C0021460, p. 7, image 130, Mjöhult Norregård: M. Jöns Anders[son] b. 1753, h. Cathrina b. 1750, S. Anders b. 1782, af S. Håkan b. 5 Jun 1791; no birth parish written"
     url: https://sok.riksarkivet.se/bildvisning/C0021460_00130
     type: record
+  - id: fo-tremblay
+    title: "Fichier Origine, 243978: Pierre Tremblay"
+    url: "https://www.fichierorigine.com/fr/repertoire/tremblay"
+    type: index
+  - id: fo-croteau
+    title: "Fichier Origine, 241082: Vincent Croteau"
+    url: "https://www.fichierorigine.com/fr/repertoire/croteau"
+    type: index
+  - id: fo-trudel
+    title: "Fichier Origine, 243992: Jean Trudel"
+    url: "https://www.fichierorigine.com/fr/repertoire/trudel"
+    type: index
+  - id: fo-gosselin
+    title: "Fichier Origine, 241847: Gabriel Gosselin"
+    url: "https://www.fichierorigine.com/fr/repertoire/gosselin"
+    type: index
+  - id: fo-archambault
+    title: "Fichier Origine, 240072: Jacquette Archambault"
+    url: "https://www.fichierorigine.com/fr/repertoire/archambault"
+    type: index

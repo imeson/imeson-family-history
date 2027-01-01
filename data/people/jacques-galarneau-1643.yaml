@@ -6,12 +6,18 @@ living: false
 confidence: P
 birth:
   date: "1643"
+  place: Notre-Dame de Cogne, La Rochelle, France
   confidence: P
-  sources: [fs-LRBJ-CPD]
+  sources: [fs-LRBJ-CPD, tanguay-v1]
 death:
   date: "1701"
   confidence: P
   sources: [fs-LRBJ-CPD]
+parents:
+  father: pierre-galarneau
+  mother: isabelle-goujat
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: jacqueline-heron-1646
     marriage:
@@ -19,5 +25,10 @@ spouses:
       place: Québec
       confidence: P
       sources: [fs-LR5Y-KFR]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Galarneau, gives the parents as Pierre Galarneau and Isabelle Goujat, of Notre-Dame de Cogne, La Rochelle."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
-sources: [fs-LRBJ-CPD]
+sources: [fs-LRBJ-CPD, tanguay-v1]

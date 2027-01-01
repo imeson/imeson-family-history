@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: antoine-archambault
+name: Antoine Archambault
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: renee-ouvrard
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a parent of Jacques Archambault. Fichier Origine's record for Jacques Archambault."
+sources: [fo-archambault]

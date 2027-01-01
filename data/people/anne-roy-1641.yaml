@@ -6,11 +6,22 @@ living: false
 confidence: P
 birth:
   date: "1641"
+  place: Saint-Germain, Paris, France
   confidence: P
-  sources: [nosorigines-ped-788109]
+  sources: [nosorigines-ped-788109, tanguay-v1]
 death:
   date: "1715"
   confidence: P
   sources: [nosorigines-ped-788109]
+parents:
+  father: francois-roy
+  mother: anne-bourdais
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Rodrigue, p. 525, gives the parents as François Roy and Anne Bourdais, of Saint-Germain, Paris. Tanguay spells her surname Le Roy."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-788109]
+sources: [nosorigines-ped-788109, tanguay-v1]

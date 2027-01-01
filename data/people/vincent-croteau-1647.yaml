@@ -6,12 +6,18 @@ living: false
 confidence: P
 birth:
   date: "1647"
+  place: Veules-les-Roses, Normandy, France
   confidence: P
-  sources: [fs-PJ16-NCM]
+  sources: [fs-PJ16-NCM, fo-croteau]
 death:
   date: "1709"
   confidence: P
   sources: [fs-PJ16-NCM]
+parents:
+  father: andre-croteau
+  mother: marguerite-metayer
+  confidence: P
+  sources: [fo-croteau]
 spouses:
   - person: jeanne-godequin-1648
     marriage:
@@ -19,5 +25,12 @@ spouses:
       place: Québec
       confidence: P
       sources: [fs-LV7G-5JV]
+facts:
+  - type: Parentage
+    text: "Fichier Origine, which ties settlers to French parish registers, gives the parents as André Croteau and Marguerite Métayer, of Veules-les-Roses, Normandy. Baptized 29 Mar 1644 at Saint-Nicolas, Veules-les-Roses."
+    confidence: P
+    sources: [fo-croteau]
+conflicts:
+  - "Birth year: 1647 (FamilySearch tree) vs a baptism on 29 Mar 1644 (Fichier Origine)."
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
-sources: [fs-PJ16-NCM]
+sources: [fs-PJ16-NCM, fo-croteau]

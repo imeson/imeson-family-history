@@ -6,7 +6,18 @@ living: false
 confidence: P
 birth:
   date: "1655"
+  place: Saint-Sulpice, Paris, France
   confidence: P
-  sources: [nosorigines-ped-471258]
+  sources: [nosorigines-ped-471258, tanguay-v1]
+parents:
+  father: pierre-hubert
+  mother: bonne-brie
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Fournier, gives the parents as Pierre Hubert and Bonne Brie, of Saint-Sulpice, Paris."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-471258]
+sources: [nosorigines-ped-471258, tanguay-v1]

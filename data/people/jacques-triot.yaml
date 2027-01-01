@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-triot
+name: Jacques Triot
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: catherine-guichart
+open_questions:
+  - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
+notes: "Named as a parent of Marie-Madeleine Lefrançois. Tanguay, vol. 1, under Lefrançois."
+sources: [tanguay-v1]

@@ -6,13 +6,24 @@ living: false
 confidence: P
 birth:
   date: "1645"
+  place: Diocese of Poitiers, France
   confidence: P
-  sources: [nosorigines-ped-383832]
+  sources: [nosorigines-ped-383832, tanguay-v1]
 death:
   date: "1710"
   confidence: P
   sources: [nosorigines-ped-383832]
+parents:
+  father: jacques-morin
+  mother: michelle-dion
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marguerite-moreau-1649
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Morin, gives the parents as Jacques Morin and Michelle Dion, of the diocese of Poitiers."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-383832]
+sources: [nosorigines-ped-383832, tanguay-v1]

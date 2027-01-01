@@ -6,10 +6,21 @@ living: false
 confidence: P
 birth:
   date: "1642"
+  place: Saint-Étienne-du-Mont, Paris, France
   confidence: P
-  sources: [nosorigines-ped-662834]
+  sources: [nosorigines-ped-662834, tanguay-v1]
+parents:
+  father: nicolas-rose
+  mother: jeanne-tarif
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-montminy-1646
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Rose, gives the parents as Nicolas Rose and Jeanne Tarif, of Saint-Étienne-du-Mont, Paris."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from the scanned text of Tanguay's 1871 dictionary, which compiles the parish registers but has known errors; the register entries have not been checked.
 notes: "Tanguay, vol. 1, under Turcot, p. 576. Known here only as the father named for Marie in Jean Turcot's entry. His own entry has not been read yet."

@@ -6,12 +6,18 @@ living: false
 confidence: P
 birth:
   date: "1619"
+  place: Coulmer, Normandy, France
   confidence: P
-  sources: [fs-LX39-LZM]
+  sources: [fs-LX39-LZM, tanguay-v1]
 death:
   date: "1699"
   confidence: P
   sources: [fs-LX39-LZM]
+parents:
+  father: gilles-fournier
+  mother: noelle-gagnon
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: francoise-hebert-1638
     marriage:
@@ -19,5 +25,10 @@ spouses:
       place: Québec
       confidence: P
       sources: [fs-LR9R-DJQ]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Fournier, gives the parents as Gilles Fournier and Noëlle Gagnon, of Coulmer, Normandy."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
-sources: [fs-LX39-LZM]
+sources: [fs-LX39-LZM, tanguay-v1]

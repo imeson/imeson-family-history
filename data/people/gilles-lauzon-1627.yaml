@@ -6,13 +6,24 @@ living: false
 confidence: P
 birth:
   date: "1627"
+  place: Saint-Julien, Le Mans, France
   confidence: P
-  sources: [nosorigines-ped-50060]
+  sources: [nosorigines-ped-50060, tanguay-v1]
 death:
   date: "1687"
   confidence: P
   sources: [nosorigines-ped-50060]
+parents:
+  father: pierre-lauzon
+  mother: anne-boivin
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-anne-archambault-1638
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Lauzon, gives the parents as Pierre Lauzon and Anne Boivin, of Saint-Julien, Le Mans. Tanguay calls Gilles a master coppersmith, born 1631, married at Montréal on 27 Nov 1656."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-50060]
+sources: [nosorigines-ped-50060, tanguay-v1]

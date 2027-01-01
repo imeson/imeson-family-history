@@ -6,14 +6,25 @@ living: false
 confidence: P
 birth:
   date: "1635"
+  place: Andilly-les-Marais, Aunis, France
   confidence: P
-  sources: [nosorigines-ped-boucher]
+  sources: [nosorigines-ped-boucher, tanguay-v1]
 death:
   date: "1709"
   confidence: P
   sources: [nosorigines-ped-boucher]
+parents:
+  father: clement-bouchard
+  mother: louise-bressard
+  confidence: P
+  sources: [tanguay-v1]
 spouses:
   - person: marie-trottain-1645
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Bouchard, gives the parents as Clément Bouchard and Louise Bressard, of Andilly-les-Marais, Aunis. This entry calls the mother Clémence; the entry for his brother Nicolas calls her Louise, used here."
+    confidence: P
+    sources: [tanguay-v1]
 open_questions:
   - Read from a NosOrigines compiled chart; the parish register entries have not been checked.
-sources: [nosorigines-ped-boucher]
+sources: [nosorigines-ped-boucher, tanguay-v1]

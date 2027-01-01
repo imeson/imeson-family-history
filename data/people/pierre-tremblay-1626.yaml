@@ -6,9 +6,20 @@ living: false
 confidence: P
 birth:
   date: "1626"
+  place: Randonnai, Perche, France
   confidence: P
-  sources: [nosorigines-ped-25982]
+  sources: [nosorigines-ped-25982, fo-tremblay]
+parents:
+  father: philibert-tremblay
+  mother: jeanne-coignet
+  confidence: P
+  sources: [fo-tremblay]
 spouses:
   - person: ozanne-anne-achon-1633
+facts:
+  - type: Parentage
+    text: "Fichier Origine, which ties settlers to French parish registers, gives the parents as Philibert Tremblay and Jeanne Coignet, of Randonnai, Perche. Parents married 3 Oct 1623 at Normandel. The father, a ploughman, died at Randonnai on 17 Nov 1642."
+    confidence: P
+    sources: [fo-tremblay]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-25982]
+sources: [nosorigines-ped-25982, fo-tremblay]

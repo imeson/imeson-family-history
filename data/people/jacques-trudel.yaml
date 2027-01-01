@@ -1,0 +1,12 @@
+# Person file. Edit freely; see CONTRIBUTING.md. Confidence: C = confirmed, P = probable, U = unverified.
+id: jacques-trudel
+name: Jacques Trudel
+sex: M
+living: false
+confidence: P
+spouses:
+  - person: francoise-rouel
+open_questions:
+  - Compiled from French parish registers by Fichier Origine; the register images have not been viewed.
+notes: "Named as a grandparent on Fichier Origine's record."
+sources: [fo-trudel]

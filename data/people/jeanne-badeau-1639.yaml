@@ -12,5 +12,15 @@ death:
   date: "1706"
   confidence: P
   sources: [nosorigines-ped-835143]
+parents:
+  father: jacques-badeau-1605
+  mother: anne-ardouin-1617
+  confidence: P
+  sources: [tanguay-v1]
+facts:
+  - type: Parentage
+    text: "Tanguay's dictionary (vol. 1, 1871), under Parant, calls her the daughter of Jacques Badeau. His wife in this tree is Anne Ardouin; Badeau's own entry has not been read."
+    confidence: P
+    sources: [tanguay-v1]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
-sources: [nosorigines-ped-835143]
+sources: [nosorigines-ped-835143, tanguay-v1]
