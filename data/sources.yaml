@@ -8047,3 +8047,16 @@ sources:
     title: "NosOrigines: Marie Delamarre (b. 16 Aug 1650, Saint-Maclou, Rouen), daughter of David Delamarre and Anne Busevestre"
     url: https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Delamarre_Marie&pid=21180
     type: tree
+  - id: drefs-tarutino-marr-1841-1900
+    title: "Tarutino Marriages 1841–1900, Drefs index, Black Sea German Research"
+    url: "https://web.archive.org/web/20180821082947id_/http://www.blackseagr.org/pdfs/drefs/tarutino%20marriages%201841-1900.pdf"
+    type: index
+  - id: wagenweb-lincoln-odessa-cem-whwi
+    title: "Lincoln County WA obituary transcriptions, Odessa cemeteries: Odessa City Cemetery, Wh–Wi"
+    url: https://www.wagenweb.org/lincoln/obitsodessacitycemwhwi.htm
+    type: obituary
+  - id: wagenweb-lincoln-odessa-vicin2-wz
+    title: "Lincoln County WA obituary transcriptions, Odessa cemeteries: Odessa vicinity deaths, W–Z"
+    url: https://www.wagenweb.org/lincoln/obitsodessavicin2wthruz.htm
+    type: obituary
+

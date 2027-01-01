@@ -17,7 +17,22 @@ death:
 parents:
   father: jacob-widmer
   mother: dorothea-finkbeiner
-  confidence: U
+  confidence: P
+  sources: [drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
 spouses:
   - person: ferdinand-suko
-sources: [suko-roloff-1990-printouts, fag-141418056]
+    marriage:
+      date: 5 Nov 1892
+      place: Tarutino, Bessarabia
+      confidence: P
+      sources: [drefs-tarutino-marr-1841-1900, fag-141418056, suko-roloff-1990-printouts]
+facts:
+  - type: Marriage
+    text: "Tarutino marriage index (Drefs): Ferdinand Sucko, 28, married Anna Maria Widmer, 20, on 5 Nov 1892; bride's father Jakob. FamilySearch film 1766565 item 5, p. 26."
+    confidence: P
+    sources: [drefs-tarutino-marr-1841-1900]
+  - type: Family
+    text: "Brothers Daniel Widmer (obituary 1934) and Jacob Widmer (b. 1880, obituary 1956) list their sister as Mrs. Mary Suko of Warden. Daniel's mortuary record names his parents as Jake Widmer and Dorothy Finkbeiner."
+    confidence: P
+    sources: [wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
+sources: [suko-roloff-1990-printouts, fag-141418056, drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
