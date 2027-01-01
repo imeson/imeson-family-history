@@ -44,6 +44,12 @@ svg .rowline{stroke:#e3ddcf;stroke-width:1;stroke-dasharray:2 10}
 /* Sit above legend/zoom controls, never over the sticky header/nav. */
 #toast{position:fixed;left:50%;bottom:calc(72px + env(safe-area-inset-bottom,0px));top:auto;transform:translateX(-50%);max-width:min(420px,calc(100vw - 24px));background:#22303f;color:#fff;padding:10px 16px;border-radius:20px;z-index:25;font-size:14px;line-height:1.35;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer;-webkit-tap-highlight-color:transparent}#toast a{color:#ffd54f;cursor:pointer}#toast:focus{outline:none}#toast:focus-visible{outline:2px solid #ffd54f;outline-offset:3px}
 @media (max-width:640px){header.top{gap:8px;padding:6px 10px}.brand{font-size:.95rem;width:100%}.searchbox{order:2;max-width:none}header.top nav{order:3;font-size:.85rem}}
+@media (max-width:768px), (max-height:500px) and (orientation:landscape) and (pointer:coarse){
+  header.top{gap:8px;padding:6px 10px}
+  .brand{width:auto;flex:1}
+  .searchbox{order:2;max-width:none}
+  header.top nav{order:3}
+}
 .region{position:absolute;display:none;pointer-events:none;transform:translateY(-100%);padding-bottom:calc(var(--inv,1) * 6px);text-align:center}
 .region span{display:inline-block;font-weight:700;font-size:calc(var(--inv,1) * var(--lf,14px));line-height:1.15;color:#fff;background:var(--bc);padding:calc(var(--inv,1) * 3px) calc(var(--inv,1) * 8px);border-radius:calc(var(--inv,1) * 6px);white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 #world.far .region{display:block}
