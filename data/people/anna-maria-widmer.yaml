@@ -18,21 +18,23 @@ parents:
   father: jacob-widmer
   mother: dorothea-finkbeiner
   confidence: P
-  sources: [drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
+  sources: [fs-tarutino-1892-marr-81, drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
 spouses:
   - person: ferdinand-suko
     marriage:
       date: 5 Nov 1892
       place: Tarutino, Bessarabia
-      confidence: P
-      sources: [drefs-tarutino-marr-1841-1900, fag-141418056, suko-roloff-1990-printouts]
+      confidence: C
+      sources: [fs-tarutino-1892-marr-81, drefs-tarutino-marr-1841-1900, fag-141418056, suko-roloff-1990-printouts]
 facts:
   - type: Marriage
-    text: "Tarutino marriage index (Drefs): Ferdinand Sucko, 28, married Anna Maria Widmer, 20, on 5 Nov 1892; bride's father Jakob. FamilySearch film 1766565 item 5, p. 26."
-    confidence: P
-    sources: [drefs-tarutino-marr-1841-1900]
+    text: "Tarutino marriage register 1892, no. 81 (Russian, names also in Latin script): betrothed 13 Oct, banns 18 and 25 Oct and 1 Nov, married 5 Nov 1892. Ferdinand Suko, Tarutino settler, widower, 28; Anna Maria Widmer, lawful daughter of the Kulm settler Jakob Widmer, unmarried, 20."
+    confidence: C
+    sources: [fs-tarutino-1892-marr-81, drefs-tarutino-marr-1841-1900]
   - type: Family
     text: "Brothers Daniel Widmer (obituary 1934) and Jacob Widmer (b. 1880, obituary 1956) list their sister as Mrs. Mary Suko of Warden. Daniel's mortuary record names his parents as Jake Widmer and Dorothy Finkbeiner."
     confidence: P
     sources: [wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
-sources: [suko-roloff-1990-printouts, fag-141418056, drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz]
+open_questions:
+  - "The 1892 marriage calls her father a Kulm settler, while Jakob Widmer (b. 1849) was born in Wittenberg and married in Tarutino in 1870; her Dec 1871 birth entry was not found on film 1884125 item 2 (p. 381 appears missing from the film; Wittenberg 1872 births not located)."
+sources: [suko-roloff-1990-printouts, fag-141418056, drefs-tarutino-marr-1841-1900, wagenweb-lincoln-odessa-cem-whwi, wagenweb-lincoln-odessa-vicin2-wz, fs-tarutino-1892-marr-81]
