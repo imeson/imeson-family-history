@@ -3,10 +3,10 @@ id: jacques-dandonneau-1593
 name: Jacques Dandonneau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1593"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-788109]
 spouses:
   - person: isabelle-fain-1593

@@ -3,10 +3,10 @@ id: jean-theriault-1601
 name: Jean Thériault
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1601"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 spouses:
   - person: perrine-rheault-1611

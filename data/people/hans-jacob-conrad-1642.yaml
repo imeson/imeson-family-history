@@ -3,14 +3,14 @@ id: hans-jacob-conrad-1642
 name: Hans Jacob Conrad
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1642"
-  confidence: P
+  confidence: U
   sources: [fs-GMB3-Z9Y]
 death:
   date: "1710"
-  confidence: P
+  confidence: U
   sources: [fs-GMB3-Z9Y]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-GMB3-Z9Y]

@@ -3,14 +3,14 @@ id: simon-lherault-1624
 name: Simon L'Hérault
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1624"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 death:
   date: "1670"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 spouses:
   - person: suzanne-jaroussel-1641

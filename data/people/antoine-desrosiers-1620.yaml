@@ -3,14 +3,14 @@ id: antoine-desrosiers-1620
 name: Antoine Desrosiers
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-788109]
 death:
   date: "1691"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-788109]
 spouses:
   - person: anne-leneuf-1631

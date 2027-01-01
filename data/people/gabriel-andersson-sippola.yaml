@@ -10,7 +10,6 @@ birth:
   confidence: C
   sources: [sshy-kauhava-rk-1839-sippola-42]
 parents:
-  father: anders-henriksson-sippola-1763
   mother: anna-jacobsdotter-luostari-1761
   confidence: P
   sources: [fs-LVGD-9JZ]
@@ -29,5 +28,7 @@ facts:
     text: "Same communion-book page lists Anders Hemmingsson (b. 1 Feb 1764) and Anna Jacobsdotter (b. 14 Dec 1761) as probable parents (P). The FamilySearch tree, with 15 sources attached to Gabriel, gives the same couple as Anders Henriksson (b. 1 Feb 1763) and Anna Jacobsdotter. The patronymic and the birth year still differ from this page."
     confidence: P
     sources: [sshy-kauhava-rk-1839-sippola-42]
+open_questions:
+  - "Father from FamilySearch tree removed 31 Dec 2026: SSHY Kauhava communion book names father Anders Hemmingsson b. 1 Feb 1764."
 notes: "Kauhava Sippola household head (C on SSHY records). Linked as probable grandfather (P) of Amalia Kangas pending 1879–1899 emigration confirmation that Isaac Kangas is Isak Gabrielsson of Kankaanpää."
 sources: [sshy-kauhava-rk-1839-sippola-42, sshy-kauhava-syn-1834-isak, fs-LVGD-9JZ]

@@ -3,17 +3,17 @@ id: eva-katherine-tiers-1728
 name: Eva Katherine (Tiers) Scheible
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1728"
-  confidence: P
+  confidence: U
   sources: [fs-27C3-D95]
 parents:
   father: pierre-tiers-1696
   mother: suzanne-vasserot-1765
-  confidence: P
+  confidence: U
   sources: [fs-27C3-D95]
 conflicts:
-  - "She would have been about 49 when Anna Maria Bellon was born."
+  - "She would have been about 49 when Anna Maria (Scheible) Bellon was born."
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-27C3-D95]

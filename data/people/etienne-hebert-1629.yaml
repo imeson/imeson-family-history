@@ -3,10 +3,10 @@ id: etienne-hebert-1629
 name: Étienne Hébert
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1629"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 spouses:
   - person: marie-gaudet-1633

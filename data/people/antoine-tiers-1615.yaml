@@ -3,14 +3,14 @@ id: antoine-tiers-1615
 name: Antoine Tiers
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1615"
-  confidence: P
+  confidence: U
   sources: [fs-G8FF-8MW]
 death:
   date: "1669"
-  confidence: P
+  confidence: U
   sources: [fs-G8FF-8MW]
 spouses:
   - person: francoise-lavigne-1620

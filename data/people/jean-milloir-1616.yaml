@@ -3,10 +3,10 @@ id: jean-milloir-1616
 name: Jean Milloir
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1616"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30278]
 spouses:
   - person: jeanne-roy-1626

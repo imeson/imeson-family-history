@@ -3,10 +3,10 @@ id: louis-clausier-1670
 name: Louis Clausier dit Lapensée
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1670"
-  confidence: P
+  confidence: U
   sources: [fs-LB84-M7W]
 spouses:
   - person: anne-vincent-1675

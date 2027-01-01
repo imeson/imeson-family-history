@@ -3,10 +3,10 @@ id: michel-mignier-1610
 name: Michel Mignier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1610"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38874]
 spouses:
   - person: catherine-masson-1612

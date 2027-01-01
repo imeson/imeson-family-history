@@ -3,25 +3,25 @@ id: johann-hermann-scheible-1675
 name: Johann Hermann Scheible
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1675"
-  confidence: P
+  confidence: U
   sources: [fs-9SMN-3WH]
 death:
   date: "1746"
-  confidence: P
+  confidence: U
   sources: [fs-9SMN-3WH]
 parents:
   father: michael-scheible-1650
-  confidence: P
+  confidence: U
   sources: [fs-9SMN-3WH]
 spouses:
   - person: jacobina-scherer-1678
     marriage:
       date: 13 Feb 1700
       place: Ötisheim, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-GQMJ-31F]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-9SMN-3WH]

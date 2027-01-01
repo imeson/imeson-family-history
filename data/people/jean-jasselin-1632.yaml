@@ -3,14 +3,14 @@ id: jean-jasselin-1632
 name: Jean Jasselin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1632"
-  confidence: P
+  confidence: U
   sources: [fs-LR1R-48X]
 death:
   date: "1684"
-  confidence: P
+  confidence: U
   sources: [fs-LR1R-48X]
 spouses:
   - person: catherine-gillet-1634

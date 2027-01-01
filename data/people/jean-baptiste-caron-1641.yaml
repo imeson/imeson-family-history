@@ -3,19 +3,19 @@ id: jean-baptiste-caron-1641
 name: Jean-Baptiste Caron
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1641"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-418485]
 death:
   date: "1706"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-418485]
 parents:
   father: robert-caron-1603
   mother: marie-crevet-1615
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-418485]
 spouses:
   - person: marguerite-gagnon-1645

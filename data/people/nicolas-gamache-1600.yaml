@@ -3,10 +3,10 @@ id: nicolas-gamache-1600
 name: Nicolas Gamache
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1600"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: jacqueline-cadot-1600

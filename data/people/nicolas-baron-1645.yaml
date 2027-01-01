@@ -3,10 +3,10 @@ id: nicolas-baron-1645
 name: Nicolas Baron
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1645"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 spouses:
   - person: marie-marthe-chauvin-1662

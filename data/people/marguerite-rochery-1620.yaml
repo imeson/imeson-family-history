@@ -3,14 +3,14 @@ id: marguerite-rochery-1620
 name: Marguerite (Rochery) Ruel
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [fs-PFF1-495]
 death:
   date: "1650"
-  confidence: P
+  confidence: U
   sources: [fs-PFF1-495]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-PFF1-495]

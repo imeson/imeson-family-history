@@ -3,19 +3,19 @@ id: pierre-tremblay-1660
 name: Pierre Tremblay
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1660"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1736"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 parents:
   father: pierre-tremblay-1626
   mother: ozanne-anne-achon-1633
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: marie-madeleine-roussin-1669

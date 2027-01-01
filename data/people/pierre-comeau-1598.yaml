@@ -3,10 +3,10 @@ id: pierre-comeau-1598
 name: Pierre Comeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1598"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 spouses:
   - person: rose-baillon-1631

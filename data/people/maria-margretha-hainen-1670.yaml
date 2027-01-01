@@ -3,18 +3,18 @@ id: maria-margretha-hainen-1670
 name: Maria Margretha (Hainen) Rudolph
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1670"
-  confidence: P
+  confidence: U
   sources: [fs-KLQM-G3N]
 death:
   date: "1728"
-  confidence: P
+  confidence: U
   sources: [fs-KLQM-G3N]
 parents:
   father: martin-hainen-1649
-  confidence: P
+  confidence: U
   sources: [fs-KLQM-G3N]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-KLQM-G3N]

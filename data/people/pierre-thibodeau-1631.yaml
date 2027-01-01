@@ -3,14 +3,14 @@ id: pierre-thibodeau-1631
 name: Pierre Thibodeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1631"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 death:
   date: "1704"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 spouses:
   - person: jeanne-theriault-1643

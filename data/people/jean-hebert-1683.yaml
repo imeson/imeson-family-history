@@ -3,15 +3,15 @@ id: jean-hebert-1683
 name: Jean Hébert
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1683"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 parents:
   father: emmanuel-hebert-1653
   mother: andree-brun-1646
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 spouses:
   - person: madeleine-dugas-1689

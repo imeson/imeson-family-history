@@ -3,14 +3,14 @@ id: renee-lariviere-1631
 name: Renée (Larivière) Rémondière
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1631"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30278]
 death:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30278]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-30278]

@@ -3,14 +3,14 @@ id: jean-mathieu-1637
 name: Jean Mathieu
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1637"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 death:
   date: "1699"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 spouses:
   - person: anne-letarte-1651

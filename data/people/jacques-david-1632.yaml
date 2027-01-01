@@ -3,10 +3,10 @@ id: jacques-david-1632
 name: Jacques David
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1632"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835142]
 spouses:
   - person: marie-grandry-1646

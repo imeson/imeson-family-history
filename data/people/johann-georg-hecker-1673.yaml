@@ -3,26 +3,26 @@ id: johann-georg-hecker-1673
 name: Johann Georg Hecker
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1673"
-  confidence: P
+  confidence: U
   sources: [fs-L8B9-JMJ]
 death:
   date: "1756"
-  confidence: P
+  confidence: U
   sources: [fs-L8B9-JMJ]
 parents:
   father: lorentz-hecker-1623
   mother: anna-margaretha-barner-1653
-  confidence: P
+  confidence: U
   sources: [fs-L8B9-JMJ]
 spouses:
   - person: anna-catharina-kunckle-1673
     marriage:
       date: 3 Nov 1697
       place: Illingen, Württemberg
-      confidence: P
+      confidence: U
       sources: [fs-L8B9-JK4]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L8B9-JMJ]

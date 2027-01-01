@@ -3,19 +3,19 @@ id: anna-jacobsdotter-luostari-1761
 name: Anna Jacobsdotter (Luostari) Sippola
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1761"
-  confidence: P
+  confidence: U
   sources: [fs-M8X9-RMP]
 death:
   date: "1847"
-  confidence: P
+  confidence: U
   sources: [fs-M8X9-RMP]
 parents:
   father: jacob-larsson-1734
   mother: kreeta-tarvonen-1741
-  confidence: P
+  confidence: U
   sources: [fs-M8X9-RMP]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-M8X9-RMP]

@@ -3,14 +3,14 @@ id: pierre-labreche-1686
 name: Pierre Labrèche
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1686"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 death:
   date: "1766"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-771167]
 spouses:
   - person: marie-anne-baron-1691

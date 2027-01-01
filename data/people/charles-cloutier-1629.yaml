@@ -3,19 +3,19 @@ id: charles-cloutier-1629
 name: Charles Cloutier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1629"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 death:
   date: "1709"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 parents:
   father: zacharie-cloutier
   mother: sainte-dupont-1596
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-740373]
 spouses:
   - person: louise-morin-1643

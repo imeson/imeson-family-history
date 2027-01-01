@@ -3,14 +3,14 @@ id: anders-frijs-1640
 name: Anders Frijs
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1640"
-  confidence: P
+  confidence: U
   sources: [fs-LK6B-XLQ]
 death:
   date: "1722"
-  confidence: P
+  confidence: U
   sources: [fs-LK6B-XLQ]
 spouses:
   - person: maria-catharina-mejer-1650

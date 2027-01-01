@@ -3,26 +3,26 @@ id: simon-fournier-1667
 name: Simon Fournier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1667"
-  confidence: P
+  confidence: U
   sources: [fs-LR9R-DJQ]
 death:
   date: "1738"
-  confidence: P
+  confidence: U
   sources: [fs-LR9R-DJQ]
 parents:
   father: guillaume-fournier-1619
   mother: francoise-hebert-1638
-  confidence: P
+  confidence: U
   sources: [fs-LR9R-DJQ]
 spouses:
   - person: anne-catherine-rousseau-1668
     marriage:
       date: 12 Nov 1691
       place: Saint-Pierre, Île d'Orléans, Quebec
-      confidence: P
+      confidence: U
       sources: [fs-LZFR-VP4]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LR9R-DJQ]

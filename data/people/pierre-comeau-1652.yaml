@@ -3,19 +3,19 @@ id: pierre-comeau-1652
 name: Pierre Comeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1652"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 death:
   date: "1730"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 parents:
   father: pierre-comeau-1598
   mother: rose-baillon-1631
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110972]
 spouses:
   - person: jeanne-bourg-1659

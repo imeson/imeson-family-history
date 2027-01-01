@@ -3,10 +3,10 @@ id: francois-belanger-1612
 name: François Bélanger
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1612"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 spouses:
   - person: marie-guyon-1624

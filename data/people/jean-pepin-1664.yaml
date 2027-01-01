@@ -3,15 +3,15 @@ id: jean-pepin-1664
 name: Jean Pépin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1664"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 parents:
   father: antoine-pepin-1636
   mother: marie-testu-1638
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-835143]
 spouses:
   - person: madeleine-fontaine-1688

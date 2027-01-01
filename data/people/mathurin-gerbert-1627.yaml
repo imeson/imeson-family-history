@@ -3,14 +3,14 @@ id: mathurin-gerbert-1627
 name: Mathurin Gerbert
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1627"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206609]
 death:
   date: "1687"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206609]
 spouses:
   - person: elisabeth-isabelle-targer-1634

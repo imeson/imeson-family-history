@@ -3,10 +3,10 @@ id: jean-achon-1605
 name: Jean Achon
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1605"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: helene-regnaud-1610

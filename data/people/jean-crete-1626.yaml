@@ -3,19 +3,19 @@ id: jean-crete-1626
 name: Jean Crête
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1626"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 death:
   date: "1717"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 parents:
   father: antoine-crete-1592
   mother: jeanne-legrand-1595
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-16816]
 spouses:
   - person: marguerite-gaulin-1627

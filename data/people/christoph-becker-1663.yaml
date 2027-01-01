@@ -3,14 +3,14 @@ id: christoph-becker-1663
 name: Christoph Becker
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1663"
-  confidence: P
+  confidence: U
   sources: [fs-2736-1JZ]
 death:
   date: "1734"
-  confidence: P
+  confidence: U
   sources: [fs-2736-1JZ]
 spouses:
   - person: anna-elisabetha-wallraff-1678

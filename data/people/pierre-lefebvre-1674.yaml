@@ -3,19 +3,19 @@ id: pierre-lefebvre-1674
 name: Pierre Lefebvre
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1674"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 death:
   date: "1714"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 parents:
   father: claude-lefebvre-1649
   mother: marie-arcular-1651
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471258]
 spouses:
   - person: ambroise-francoise-fournier-1678

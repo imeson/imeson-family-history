@@ -3,14 +3,14 @@ id: rene-ouellet-1644
 name: René Ouellet
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1644"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 death:
   date: "1722"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-45464]
 spouses:
   - person: anne-rivet-1635

@@ -5,10 +5,10 @@ sex: M
 living: false
 confidence: P
 birth:
-  date: "1647"
-  place: Veules-les-Roses, Normandy, France
+  date: 29 Mar 1644
+  place: Veules-les-Roses (Saint-Nicolas), Seine-Maritime, France
   confidence: P
-  sources: [fs-PJ16-NCM, fo-croteau]
+  sources: [fo-croteau]
 death:
   date: "1709"
   confidence: P
@@ -30,7 +30,5 @@ facts:
     text: "Fichier Origine, which ties settlers to French parish registers, gives the parents as André Croteau and Marguerite Métayer, of Veules-les-Roses, Normandy. Baptized 29 Mar 1644 at Saint-Nicolas, Veules-les-Roses."
     confidence: P
     sources: [fo-croteau]
-conflicts:
-  - "Birth year: 1647 (FamilySearch tree) vs a baptism on 29 Mar 1644 (Fichier Origine)."
-notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+notes: "Fichier Origine gives baptism 29 Mar 1644 at Saint-Nicolas, Veules-les-Roses, Seine-Maritime. The FamilySearch tree had birth year 1647."
 sources: [fs-PJ16-NCM, fo-croteau]

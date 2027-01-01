@@ -3,10 +3,10 @@ id: francois-girouard-1621
 name: François Girouard
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1621"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: jeanne-aucoin-1630

@@ -3,14 +3,14 @@ id: jean-roussin-1597
 name: Jean Roussin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1597"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1682"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: madeleine-giguere-1605

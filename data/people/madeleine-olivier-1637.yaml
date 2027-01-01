@@ -3,14 +3,14 @@ id: madeleine-olivier-1637
 name: Madeleine (Olivier) Rousseau
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1637"
-  confidence: P
+  confidence: U
   sources: [fs-G2NJ-72L]
 death:
   date: "1690"
-  confidence: P
+  confidence: U
   sources: [fs-G2NJ-72L]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-G2NJ-72L]

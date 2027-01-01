@@ -3,10 +3,10 @@ id: thomas-geoffroy-1687
 name: Thomas Geoffroy
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1687"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-926917]
 spouses:
   - person: marie-jeanne-salois-1687

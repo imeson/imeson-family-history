@@ -3,10 +3,10 @@ id: nicolas-gailloux-1590
 name: Nicolas Gailloux
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1590"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-16816]
 spouses:
   - person: vivienne-gaudet-1595

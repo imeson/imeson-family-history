@@ -3,10 +3,10 @@ id: jacob-frank-1590
 name: Jacob Frank
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1590"
-  confidence: P
+  confidence: U
   sources: [fs-P36B-1DW]
 spouses:
   - person: maria-noerrlinger-1591

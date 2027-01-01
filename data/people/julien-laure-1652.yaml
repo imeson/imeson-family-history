@@ -3,10 +3,10 @@ id: julien-laure-1652
 name: Julien Laure
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1652"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: anne-charlotte-girouard-1660

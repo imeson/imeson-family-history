@@ -3,14 +3,14 @@ id: rene-alarie-1646
 name: René Alarie
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1646"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471252]
 death:
   date: "1700"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-471252]
 spouses:
   - person: louise-thibault-1667

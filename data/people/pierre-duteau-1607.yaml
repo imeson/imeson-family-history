@@ -3,14 +3,14 @@ id: pierre-duteau-1607
 name: Pierre Duteau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1607"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-860183]
 death:
   date: "1658"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-860183]
 spouses:
   - person: jeanne-perrin-1615

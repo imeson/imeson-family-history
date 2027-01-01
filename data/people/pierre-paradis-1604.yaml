@@ -3,14 +3,14 @@ id: pierre-paradis-1604
 name: Pierre Paradis
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1604"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1675"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 spouses:
   - person: barbe-guyon-1617

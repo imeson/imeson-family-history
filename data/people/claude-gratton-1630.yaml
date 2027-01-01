@@ -3,10 +3,10 @@ id: claude-gratton-1630
 name: Claude Gratton
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1630"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-206608]
 spouses:
   - person: marguerite-moncion-1630

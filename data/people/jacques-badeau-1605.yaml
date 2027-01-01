@@ -3,14 +3,14 @@ id: jacques-badeau-1605
 name: Jacques Badeau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1605"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 death:
   date: "1658"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-383832]
 spouses:
   - person: anne-ardouin-1617

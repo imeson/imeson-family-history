@@ -3,10 +3,10 @@ id: paul-inard-1647
 name: Paul Inard
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1647"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-107478]
 spouses:
   - person: marie-debonville-1651

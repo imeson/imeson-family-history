@@ -3,14 +3,14 @@ id: marie-lavie-1600
 name: Marie (Lavie) Fortin
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1600"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 death:
   date: "1628"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-25982]
 notes: "From a NosOrigines ancestor chart (a compiled genealogy). The parish register entries were not checked."
 sources: [nosorigines-ped-25982]

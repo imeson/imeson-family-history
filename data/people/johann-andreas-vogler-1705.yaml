@@ -3,19 +3,19 @@ id: johann-andreas-vogler-1705
 name: Johann Andreas Vogler
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1705"
-  confidence: P
+  confidence: U
   sources: [fs-L4T8-9RR]
 death:
   date: "1783"
-  confidence: P
+  confidence: U
   sources: [fs-L4T8-9RR]
 parents:
   father: johann-friedrich-vogler-1673
   mother: anna-barbara-banschbacher-1673
-  confidence: P
+  confidence: U
   sources: [fs-L4T8-9RR]
 spouses:
   - person: anna-katharina-voegelein-1705

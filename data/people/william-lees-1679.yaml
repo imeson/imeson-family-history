@@ -3,10 +3,10 @@ id: william-lees-1679
 name: William Lees
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1679"
-  confidence: P
+  confidence: U
   sources: [fs-G18S-27Z]
 spouses:
   - person: agnes-russell-1685

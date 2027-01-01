@@ -3,19 +3,19 @@ id: jean-cloutier-1620
 name: Jean Cloutier
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1620"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 death:
   date: "1690"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-30268]
 parents:
   father: zacharie-cloutier
   mother: sainte-dupont-1596
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-1173]
 spouses:
   - person: marie-martin-1635

@@ -3,15 +3,15 @@ id: francois-savoie-1684
 name: François Savoie
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1684"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 parents:
   father: germain-savoie-1654
   mother: marie-brault-1662
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-38875]
 spouses:
   - person: marie-josephe-richard-1691

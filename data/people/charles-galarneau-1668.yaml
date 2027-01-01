@@ -3,26 +3,26 @@ id: charles-galarneau-1668
 name: Charles Galarneau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1668"
-  confidence: P
+  confidence: U
   sources: [fs-LR5Y-KFR]
 death:
   date: "1700"
-  confidence: P
+  confidence: U
   sources: [fs-LR5Y-KFR]
 parents:
   father: jacques-galarneau-1643
   mother: jacqueline-heron-1646
-  confidence: P
+  confidence: U
   sources: [fs-LR5Y-KFR]
 spouses:
   - person: genevieve-greslon-1672
     marriage:
       date: 13 Jan 1689
       place: Québec
-      confidence: P
+      confidence: U
       sources: [fs-9WJZ-LHC]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-LR5Y-KFR]

@@ -9,9 +9,9 @@ birth:
   confidence: P
   sources: [fs-KJ4W-C8K]
 death:
-  date: "1689"
+  date: before Jan 1688
   confidence: P
-  sources: [fs-KJ4W-C8K]
+  sources: [eb-scattered]
 parents:
   father: antoine-tiers-1615
   mother: francoise-lavigne-1620
@@ -24,7 +24,5 @@ spouses:
       place: Meyriès, Dauphiné
       confidence: P
       sources: [fs-93FC-F9Q]
-conflicts:
-  - "Death: 1689 in the FamilySearch tree, but his wife was already called a widow in Jan 1688."
-notes: "Eugen Bellon's book says Marie's mother Suzanne was born Puy, and a Geneva relief entry of Jan 1688 names Suzanne Puy as widow of Jacques Tiers. That is a year before the death the tree gives him. From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
+notes: "Eugen Bellon's book says Marie's mother Suzanne was born Puy, and a Geneva relief entry of Jan 1688 names Suzanne Puy as widow of Jacques Tiers. Death is therefore before Jan 1688, not the 1689 date from the FamilySearch tree."
 sources: [fs-KJ4W-C8K, eb-scattered]

@@ -3,14 +3,14 @@ id: dorothea-hecker-1739
 name: Dorothea (Hecker) Höfle
 sex: F
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1739"
-  confidence: P
+  confidence: U
   sources: [fs-L8B9-JT4]
 parents:
   father: hans-balthas-hecker-1701
-  confidence: P
+  confidence: U
   sources: [fs-L8B9-JT4]
 notes: "From the FamilySearch Family Tree (a shared, compiled tree). The original records were not checked."
 sources: [fs-L8B9-JT4]

@@ -3,10 +3,10 @@ id: martin-aucoin-1595
 name: Martin Aucoin
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1595"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-110973]
 spouses:
   - person: barbe-minguet-1600

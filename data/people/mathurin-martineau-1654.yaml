@@ -3,10 +3,10 @@ id: mathurin-martineau-1654
 name: Mathurin Martineau
 sex: M
 living: false
-confidence: P
+confidence: U
 birth:
   date: "1654"
-  confidence: P
+  confidence: U
   sources: [nosorigines-ped-107478]
 spouses:
   - person: marguerite-madeleine-fiset-1667
